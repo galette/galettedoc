@@ -9,9 +9,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-11-25 00:10+0100\n"
-"PO-Revision-Date: 2026-11-20 14:51+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-advanced/sl/>\n"
 "Language: sl\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: ../usermanual/avancee.rst:5
 msgid "Experienced users"
@@ -297,7 +297,7 @@ msgstr ""
 
 #: ../usermanual/avancee.rst:87
 msgid "Change allowed file extensions"
-msgstr ""
+msgstr "Spremeni dovoljene končnice datotek"
 
 #: ../usermanual/avancee.rst:91
 msgid ""
@@ -306,24 +306,35 @@ msgid ""
 "extension is in the list set by ``pref_upload_extensions``, reachable from "
 "the :ref:`advanced configuration <advanced_config>` page."
 msgstr ""
+"Dokumenti in datoteke, priloženi :ref:`e-poštnemu sporočilu <emailing>` ali "
+"shranjeni v :ref:`dinamičnem polju <dynamic_fields>`, so sprejeti le, če je "
+"njihova končnica na seznamu, določenem s parametrom "
+"``pref_upload_extensions``, ki je dostopen na strani z :ref:`naprednimi "
+"nastavitvami <advanced_config>`."
 
 #: ../usermanual/avancee.rst:93
 msgid ""
 "Extensions are separated by spaces, without their dot. The default list "
 "holds office documents, pictures, text and zip archives:"
 msgstr ""
+"Končnice so ločene s presledki in zapisane brez pike. Privzeti seznam "
+"vključuje pisarniške dokumente, slike, besedila in arhive zip:"
 
 #: ../usermanual/avancee.rst:99
 msgid ""
 "Add the extensions your association needs, or remove those it does not want "
 "to receive. An empty list lets any extension in."
 msgstr ""
+"Dodajte pripone, ki jih vaše združenje potrebuje, ali odstranite tiste, ki "
+"jih ne želi prejemati. Prazen seznam omogoča sprejem vseh pripon."
 
 #: ../usermanual/avancee.rst:101
 msgid ""
 "Member pictures, logos and CSV imports are not concerned: they keep the "
 "fixed list of formats they can work with."
 msgstr ""
+"To ne velja za slike članov, logotipe in uvoze datotek CSV: zanje še naprej "
+"velja določen nabor podprtih formatov."
 
 #: ../usermanual/avancee.rst:105
 msgid ""
@@ -331,6 +342,9 @@ msgid ""
 "whatever the list says. Adding such an extension to the list is refused as "
 "well."
 msgstr ""
+"Datoteke, ki bi jih spletni strežnik lahko zagnal – na primer tiste s "
+"končnico ``.php`` – so vedno zavrnjene, ne glede na to, kaj navaja seznam. "
+"Prav tako je zavrnjeno dodajanje takšne končnice na seznam."
 
 #: ../usermanual/avancee.rst:111
 msgid "Log IP addresses behind a proxy"
@@ -1079,7 +1093,7 @@ msgstr "Konstante behavior.inc.php razume"
 
 #: ../usermanual/avancee.rst:377
 msgid "Cache"
-msgstr ""
+msgstr "Predpomnilnik"
 
 #: ../usermanual/avancee.rst:381
 msgid ""
@@ -1088,36 +1102,47 @@ msgid ""
 "others. Clearing it is the first thing to try when a change does not show, "
 "after an update for example."
 msgstr ""
+"Galette v predpomnilniku hrani datoteke, ki jih lahko po potrebi znova "
+"ustvari: prevedene strani, vir novic, seznam razpoložljivih izdaj in še "
+"nekatere druge. Če se sprememba ne prikaže – na primer po posodobitvi – je "
+"prvo, kar lahko poskusite, brisanje tega predpomnilnika."
 
 #: ../usermanual/avancee.rst:383
 msgid ""
 "The **Cache** tab of the advanced configuration page sums the cache up in "
 "cards, each with its own button:"
 msgstr ""
+"Zavihek **Predpomnilnik** na strani z naprednimi nastavitvami prikazuje "
+"predpomnilnik v obliki kartic, od katerih ima vsaka svoj gumb:"
 
 #: ../usermanual/avancee.rst:385
 msgid ""
 "**Galette cache**: what the running version keeps. **Clear cache** removes "
 "it. No data is lost, the next pages are only slower to display,"
 msgstr ""
+"**Predpomnilnik Galette**: kar shrani delujoča različica. **Počisti "
+"predpomnilnik** to odstrani. Podatki se ne izgubijo, naslednje strani se le "
+"počasneje prikazujejo,"
 
 #: ../usermanual/avancee.rst:386
 msgid ""
 "**Previous versions**: caches left behind by updates, no longer used. "
 "**Delete previous versions** removes them,"
 msgstr ""
+"**Prejšnje različice**: predpomnilniki, ki so jih pustile posodobitve in se "
+"ne uporabljajo več. **Izbriši prejšnje različice** jih odstrani,"
 
 #: ../usermanual/avancee.rst:387
 msgid ""
 "**OPcache used**: the memory PHP uses to keep its scripts compiled. **Reset "
 "OPcache** empties it."
 msgstr ""
+"**Uporabljen OPcache**: pomnilnik, ki ga PHP uporablja za shranjevanje "
+"prevedenih skript. Z možnostjo **Ponastavi OPcache** ga izpraznite."
 
 #: ../usermanual/avancee.rst:389
-#, fuzzy
-#| msgid "Galette advanced configuration"
 msgid "The cache tab of the advanced configuration"
-msgstr "Napredna konfiguracija Galette"
+msgstr "Zavihek predpomnilnika v naprednih nastavitvah"
 
 #: ../usermanual/avancee.rst:394
 msgid ""
@@ -1125,6 +1150,9 @@ msgid ""
 "with the wrong owner, as happens when they are removed by hand from another "
 "account."
 msgstr ""
+"Datoteke odstrani sam spletni strežnik, zato nobena ne ostane z napačnim "
+"lastnikom, kar se sicer lahko zgodi, če jih ročno odstranimo iz drugega "
+"računa."
 
 #: ../usermanual/avancee.rst:396
 msgid ""
@@ -1133,12 +1161,18 @@ msgid ""
 "OPcache is enabled, and when its functions are not restricted to other "
 "scripts by ``opcache.restrict_api``."
 msgstr ""
+"Kartica **Prejšnje različice** je prikazana le, če se predpomnilnik nahaja v "
+"svojem privzetem imeniku, ``galette/data/cache``. Kartica **Uporabljen "
+"OPcache** je prikazana le, če je OPcache omogočen in če njegove funkcije "
+"niso z ``opcache.restrict_api`` omejene na druge skripte."
 
 #: ../usermanual/avancee.rst:400
 msgid ""
 "OPcache memory is shared by every application of the same PHP pool: "
 "resetting it applies to all of them, not only to Galette."
 msgstr ""
+"Pomnilnik OPcache si delijo vse aplikacije v istem naboru PHP ; njegova "
+"ponastavitev zato vpliva na vse te aplikacije, ne le na Galette."
 
 #: ../usermanual/avancee.rst:402
 msgid ""
@@ -1149,6 +1183,14 @@ msgid ""
 "with the :ref:`galette:cache:clear command <cli_cache_clear>`, which also "
 "lists what each cache holds."
 msgstr ""
+"Nekateri predpomnilniki se ne izbrišejo hkrati z drugimi, saj njihovo "
+"brisanje ni brezplačno: to so podatki o mestih, povezanih z :ref:`zemljevidi "
+"<maps>`, datum zadnjega pošiljanja telemetričnih podatkov, datoteke, "
+"posredovane skripti, ki se izvede po vnosu podatkov, ter zahtevki, "
+"zabeleženi v orodni vrstici za razhroščevanje (debug bar). Te predpomnilnike "
+"je mogoče izbrisati le posamično, z uporabo ukaza :ref:`galette:cache:clear "
+"<cli_cache_clear>`, ki hkrati prikaže tudi vsebino posameznega "
+"predpomnilnika."
 
 #: ../usermanual/avancee.rst:407
 msgid "Galette modes"
