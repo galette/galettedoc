@@ -9,9 +9,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-11-25 00:10+0100\n"
-"PO-Revision-Date: 2026-10-21 05:04+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 09:51+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "command-line/sl/>\n"
 "Language: sl\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: ../command-line.rst:3
 msgid "Command line"
@@ -263,7 +263,7 @@ msgstr ""
 
 #: ../command-line.rst:282
 msgid "Cache"
-msgstr ""
+msgstr "Predpomnilnik"
 
 #: ../command-line.rst:286
 msgid ""
@@ -271,6 +271,10 @@ msgid ""
 "<advanced_config_cache>` page. This command does the same from the machine "
 "hosting Galette, and can also clear one cache at a time."
 msgstr ""
+"Predpomnilnik lahko počistite na strani :ref:`naprednih nastavitev "
+"<advanced_config_cache>`. Ta ukaz omogoča isto dejanje na strežniku, na "
+"katerem je nameščen sistem Galette, poleg tega pa omogoča tudi brisanje "
+"posameznih predpomnilnikov."
 
 #: ../command-line.rst:288
 msgid ""
@@ -278,6 +282,10 @@ msgid ""
 "web server, ``apache`` or ``www-data`` depending on your system, or the web "
 "server may then be unable to remove or rewrite them:"
 msgstr ""
+"Datoteke se odstranijo v imenu uporabnika, ki izvaja ukaz. Ukaz zaženite kot "
+"uporabnik spletnega strežnika – odvisno od vašega sistema je to lahko "
+"``apache`` ali ``www-data`` – sicer spletni strežnik morda ne bo mogel "
+"odstraniti ali prepisati teh datotek:"
 
 #: ../command-line.rst:299
 msgid ""
@@ -285,12 +293,17 @@ msgid ""
 "clears. ``--list`` shows every cache, what it holds, and whether it is "
 "cleared by default:"
 msgstr ""
+"Brez dodatnih argumentov ukaz počisti isto vsebino kot stran za napredne "
+"nastavitve. ``--list`` prikaže vse predpomnilnike, njihovo vsebino ter "
+"podatek, ali se privzeto počistijo:"
 
 #: ../command-line.rst:321
 msgid ""
 "Name one or several caches to clear only them, including those that are not "
 "cleared by default:"
 msgstr ""
+"Navedite enega ali več predpomnilnikov, če želite počistiti samo te – "
+"vključno s tistimi, ki se privzeto ne počistijo:"
 
 #: ../command-line.rst:329
 msgid ""
@@ -298,6 +311,9 @@ msgid ""
 "own, the one of the web server is only reset from the advanced configuration "
 "page."
 msgstr ""
+"OPcachea od tod ni mogoče ponastaviti: ukazna vrstica ima svoj lastni "
+"OPcache, tistega na spletnem strežniku pa je mogoče ponastaviti le prek "
+"strani z naprednimi nastavitvami."
 
 #: ../command-line.rst:332
 msgid "Plugins commands"
