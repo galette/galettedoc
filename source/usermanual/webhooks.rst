@@ -76,6 +76,8 @@ Members fields follow the :ref:`core fields access rights <fields_acls>`: a fiel
 
 The group manager level only restricts fields: such a webhook is notified of every member, not only those of the groups a manager handles. It is never notified of contributions nor transactions, which group managers cannot see.
 
+Data is filtered when the notification is queued. If the access level of a webhook is lowered afterwards, its notifications still waiting are given up rather than sent with data it no longer may receive; this also applies to **Send again**.
+
 Contributions and transactions carry their type and payment type labels as they are stored, not translated, and a short summary of the member they belong to, filtered the same way; their comment or description is sent from the staff member level only. A ``member.deleted`` event only carries the identifier, name, first name and email address of the removed member, since nothing else is left once they are removed.
 
 Requests also have the following headers:
@@ -150,6 +152,8 @@ Per default, notifications are sent at the end of the request that recorded the 
 
 In both cases, Galette starts no new notification after 10 seconds. Those left are sent by the next requests with PHP-FPM, and only by the cron task otherwise.
 
+When notifications should have been sent for more than 15 minutes, the webhooks list shows a warning: this usually means the cron task is needed, and not scheduled.
+
 For regular attempts, schedule a cron task:
 
 ::
@@ -174,3 +178,7 @@ Local services
 Galette refuses webhooks to loopback, private, link-local or reserved addresses, such as ``127.0.0.1``, ``localhost``, ``192.168.1.10`` or ``10.0.0.5``, and to names resolving to such addresses. Requests are sent from the server: allowing them would let anyone able to set up a webhook reach services only the server can reach, and read the start of their answers in the deliveries log. Addresses are checked when the webhook is stored, and again before each notification is sent.
 
 If the receiving service runs on the same server or the same private network - an automation tool installed next to Galette, for instance - set ``pref_webhooks_allow_local`` from the :ref:`advanced configuration <advanced_config>`. Do it only when everyone able to manage webhooks may also reach those services.
+
+.. note::
+
+   When the server reaches the Internet through a proxy, set with the ``HTTPS_PROXY`` or ``HTTP_PROXY`` environment variables, the proxy resolves the address of the receiver itself: Galette checks it, but cannot make sure the proxy connects to the same address. Configure the proxy to refuse local and private addresses as well.
