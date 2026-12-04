@@ -21,8 +21,8 @@ Managing webhooks
 Webhooks are managed from the **Configuration > Webhooks** menu, which only administrators can reach. Each webhook has:
 
 * **Name**: a label for you, never sent,
-* **URL**: the address requests are sent to. Only ``http`` and ``https`` addresses are accepted, without any login or password in them. Prefer ``https``: with ``http``, data travels unencrypted, and the list shows a warning next to such addresses,
-* **Data access level**: members data is sent as a user with this role would see it - see :ref:`what is sent <webhooks_payload>`,
+* **URL**: the address requests are sent to. Only ``http`` and ``https`` addresses are accepted, without any login or password in them. Prefer ``https``: with ``http``, data travels unencrypted, and the list shows a warning next to such addresses. The address must also be a public one, see :ref:`local services <webhooks_local>`,
+* **Data access level**: members data is sent as a user with this role would see it - see :ref:`what is sent <webhooks_payload>`. Contributions and transactions events require at least the staff member level,
 * **Active**: an inactive webhook is kept, but nothing is sent to it,
 * **Events**: what the service is notified of.
 
@@ -74,7 +74,9 @@ Every request carries a JSON body with the event type, the date it occurred on, 
 
 Members fields follow the :ref:`core fields access rights <fields_acls>`: a field is sent only if a user with the webhook **data access level** - group manager, staff member or administrator - is allowed to see it. The password is never sent, whatever the level. Choose the lowest level the service actually needs.
 
-Contributions and transactions carry a short summary of the member they belong to, filtered the same way; their comment or description is sent from the staff member level only. A ``member.deleted`` event only carries the identifier, name, first name and email address of the removed member, since nothing else is left once they are removed.
+The group manager level only restricts fields: such a webhook is notified of every member, not only those of the groups a manager handles. It is never notified of contributions nor transactions, which group managers cannot see.
+
+Contributions and transactions carry their type and payment type labels as they are stored, not translated, and a short summary of the member they belong to, filtered the same way; their comment or description is sent from the staff member level only. A ``member.deleted`` event only carries the identifier, name, first name and email address of the removed member, since nothing else is left once they are removed.
 
 Requests also have the following headers:
 
@@ -143,8 +145,10 @@ Galette only stores notifications while it records a change, and sends them afte
 
 Per default, notifications are sent at the end of the request that recorded the change:
 
-* when PHP runs with PHP-FPM, the page goes to the browser first, then every notification due is sent - those waiting for a new attempt included. Attempts are therefore made the next time something changes,
+* when PHP runs with PHP-FPM, the page goes to the browser first, then up to 5 notifications due are sent - those waiting for a new attempt included. Attempts are therefore made the next time something changes,
 * otherwise, the page waits until the notifications of that change are sent, and those waiting for a new attempt are never sent again.
+
+In both cases, Galette starts no new notification after 10 seconds. Those left are sent by the next requests with PHP-FPM, and only by the cron task otherwise.
 
 For regular attempts, schedule a cron task:
 
@@ -159,3 +163,14 @@ Or use the console command, :doc:`from the command line </command-line>`:
    $ php bin/console galette:webhooks:process
 
 Then set ``pref_webhooks_cron`` from the :ref:`advanced configuration <advanced_config>`: Galette stops sending at the end of requests, and leaves it all to the cron task.
+
+The command ends in error when it gave up on a notification during its run - after its last failed attempt - so that a monitored cron task reports it.
+
+.. _webhooks_local:
+
+Local services
+==============
+
+Galette refuses webhooks to loopback, private, link-local or reserved addresses, such as ``127.0.0.1``, ``localhost``, ``192.168.1.10`` or ``10.0.0.5``, and to names resolving to such addresses. Requests are sent from the server: allowing them would let anyone able to set up a webhook reach services only the server can reach, and read the start of their answers in the deliveries log. Addresses are checked when the webhook is stored, and again before each notification is sent.
+
+If the receiving service runs on the same server or the same private network - an automation tool installed next to Galette, for instance - set ``pref_webhooks_allow_local`` from the :ref:`advanced configuration <advanced_config>`. Do it only when everyone able to manage webhooks may also reach those services.
