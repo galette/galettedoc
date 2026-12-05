@@ -38,6 +38,12 @@ Some directories keep data and/or configurations and should be copied back to th
 
 Finally, change your web server configuration so it points to the ``galette/webroot`` directory of the new installation directory (see :ref:`web server directory exposition <installationsubdir>`), and reload it. Keep the previous installation directory until the update is over: along with your database backup, it is your way back.
 
+.. note::
+
+   If the new files are reached through the same path as the old ones (a symbolic link, for example), PHP may keep running the previous version from its cache, and Galette asks for an update that is already done.
+
+   Reload PHP (PHP-FPM, or your web server) once the new files are in place.
+
 Once files are updated, go to your Galette instance. It will ask you if needed to proceed to the update of your database.
 
 If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: https://your.domain.name/installer.php). Galette sees your configuration file and runs an update, you have nothing to choose.
