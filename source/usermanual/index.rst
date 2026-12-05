@@ -46,5 +46,6 @@ Main dashboard part propose you a quick access to main Galette features :)
    pdf_models.rst
    preferences.rst
    roles.rst
+   webhooks.rst
    avancee.rst
 
