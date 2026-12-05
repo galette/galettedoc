@@ -150,7 +150,7 @@ Per default, notifications are sent at the end of the request that recorded the 
 * when PHP runs with PHP-FPM, the page goes to the browser first, then up to 5 notifications due are sent - those waiting for a new attempt included. Attempts are therefore made the next time something changes,
 * otherwise, the page waits until the notifications of that change are sent, and those waiting for a new attempt are never sent again.
 
-In both cases, Galette starts no new notification after 10 seconds. Those left are sent by the next requests with PHP-FPM, and only by the cron task otherwise.
+In both cases, Galette starts no new notification after 10 seconds. Those left are sent by the next requests that record a change with PHP-FPM, and only by the cron task otherwise.
 
 When notifications should have been sent for more than 15 minutes, the webhooks list shows a warning: this usually means the cron task is needed, and not scheduled.
 
