@@ -18,11 +18,11 @@ Each notification is an HTTP ``POST`` request with a JSON body, signed so the re
 Managing webhooks
 =================
 
-Webhooks are managed from the **Configuration > Webhooks** menu, which only administrators can reach. Each webhook has:
+Webhooks are managed from the **Configuration > Webhooks** menu, by those granted the **Manage webhooks** permission - administrators by default, see :ref:`roles <roles>`. Each webhook has:
 
 * **Name**: a label for you, never sent,
 * **URL**: the address requests are sent to. Only ``http`` and ``https`` addresses are accepted, without any login or password in them. Prefer ``https``: with ``http``, data travels unencrypted, and the list shows a warning next to such addresses. The address must also be a public one, see :ref:`local services <webhooks_local>`,
-* **Data access level**: members data is sent as a user with this role would see it - see :ref:`what is sent <webhooks_payload>`. Contributions and transactions events require at least the staff member level,
+* **Data access level**: staff member or administrator; members data is sent as a user with this role would see it - see :ref:`what is sent <webhooks_payload>`. It cannot be higher than your own access level,
 * **Active**: an inactive webhook is kept, but nothing is sent to it,
 * **Events**: what the service is notified of.
 
@@ -72,13 +72,13 @@ Every request carries a JSON body with the event type, the date it occurred on, 
        }
    }
 
-Members fields follow the :ref:`core fields access rights <fields_acls>`: a field is sent only if a user with the webhook **data access level** - group manager, staff member or administrator - is allowed to see it. The password is never sent, whatever the level. Choose the lowest level the service actually needs.
+Members fields follow the :ref:`core fields access rights <fields_acls>`: a field is sent only if a user with the webhook **data access level** - staff member or administrator - is allowed to see it. The password is never sent, whatever the level. Choose the lowest level the service actually needs.
 
-The group manager level only restricts fields: such a webhook is notified of every member, not only those of the groups a manager handles. It is never notified of contributions nor transactions, which group managers cannot see.
+Since a webhook gives access to the data it sends, through its address and its deliveries log, a webhook whose access level is higher than yours is not shown to you at all: a staff member granted the **Manage webhooks** permission only sees and manages staff member level webhooks.
 
 Data is filtered when the notification is queued. If the access level of a webhook is lowered afterwards, its notifications still waiting are given up rather than sent with data it no longer may receive; this also applies to **Send again**.
 
-Contributions and transactions carry their type and payment type labels as they are stored, not translated, and a short summary of the member they belong to, filtered the same way; their comment or description is sent from the staff member level only. A ``member.deleted`` event only carries the identifier, name, first name and email address of the removed member, since nothing else is left once they are removed.
+Contributions and transactions carry their type and payment type labels as they are stored, not translated, and a short summary of the member they belong to, filtered the same way, and their comment or description. A ``member.deleted`` event only carries the identifier, name, first name and email address of the removed member, since nothing else is left once they are removed.
 
 Requests also have the following headers:
 
