@@ -168,7 +168,24 @@ msgstr ""
 "jour soit terminée : avec votre sauvegarde de base de données, c'est votre "
 "ticket de retour."
 
-#: ../installation/update.rst:41
+#: ../installation/update.rst:43
+msgid ""
+"If the new files are reached through the same path as the old ones (a "
+"symbolic link, for example), PHP may keep running the previous version from "
+"its cache, and Galette asks for an update that is already done."
+msgstr ""
+"Si les nouveaux fichiers sont servis par le même chemin que les anciens "
+"(un lien symbolique, par exemple), PHP peut continuer à exécuter la version "
+"précédente depuis son cache, et Galette demande une mise à jour déjà faite."
+
+#: ../installation/update.rst:45
+msgid ""
+"Reload PHP (PHP-FPM, or your web server) once the new files are in place."
+msgstr ""
+"Rechargez PHP (PHP-FPM, ou votre serveur web) une fois les nouveaux fichiers "
+"en place."
+
+#: ../installation/update.rst:47
 msgid ""
 "Once files are updated, go to your Galette instance. It will ask you if "
 "needed to proceed to the update of your database."
@@ -176,7 +193,7 @@ msgstr ""
 "Une fois les fichiers mis à jour, allez sur votre instance de Galette. Elle "
 "vous demandera si besoin de procéder à la mise à jour de la base de données."
 
-#: ../installation/update.rst:43
+#: ../installation/update.rst:49
 msgid ""
 "If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/"
 "ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: "
@@ -189,15 +206,15 @@ msgstr ""
 "votre fichier de configuration et exécute une mise à jour, vous n'avez rien "
 "à choisir."
 
-#: ../installation/update.rst:45
+#: ../installation/update.rst:51
 msgid "If it asks you nothing you're just done already ;)"
 msgstr "Si rien ne vous est demandé, c'est que c'est déjà bon ;)"
 
-#: ../installation/update.rst:49
+#: ../installation/update.rst:55
 msgid "Updating database"
 msgstr "Mise à jour de la base de données"
 
-#: ../installation/update.rst:53
+#: ../installation/update.rst:59
 msgid ""
 "Installing a new Galette release does not strictly means a database update "
 "will be required! Sometimes, only updating the files will be enough; even "
@@ -207,14 +224,14 @@ msgstr ""
 "une mise à jour de la base de données. Quelquefois, la seule mise à jour des "
 "fichiers sera suffisante ; même pour une version majeure."
 
-#: ../installation/update.rst:55
+#: ../installation/update.rst:61
 msgid ""
 "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
 "Galette vous dira qu'une mise à jour est nécessaire, pas la peine d'essayer "
 "de « forcer » une mise à jour."
 
-#: ../installation/update.rst:57
+#: ../installation/update.rst:63
 msgid ""
 "Update process is very similar to :doc:`Galette installation process "
 "<galette>`, with some steps that change. All is mostly transparent, "
@@ -224,11 +241,11 @@ msgstr ""
 "d'installation de Galette <galette>`, avec quelques étapes qui changent. "
 "Tout est assez transparent, des informations sont fournies à chaque étape."
 
-#: ../installation/update.rst:60
+#: ../installation/update.rst:66
 msgid "Database information"
 msgstr "Informations de la base de données"
 
-#: ../installation/update.rst:64
+#: ../installation/update.rst:70
 msgid ""
 "Database information are not asked anymore, and neither is the installation "
 "type."
@@ -236,7 +253,7 @@ msgstr ""
 "Les informations de base de données ne sont plus demandées nulle part, ni le "
 "type d'installation."
 
-#: ../installation/update.rst:66
+#: ../installation/update.rst:72
 msgid ""
 "The update reads the database type, host, port, name, user, password and "
 "table prefix from your configuration file, and goes straight to the access "
@@ -250,17 +267,17 @@ msgstr ""
 "pas être lu ou est incomplet - pour le remplir avec les mêmes informations "
 "qu'avant, le préfixe de table inclus."
 
-#: ../installation/update.rst:69
+#: ../installation/update.rst:75
 msgid "Previous version selection"
 msgstr "Sélection de la version précédente"
 
-#: ../installation/update.rst:73
+#: ../installation/update.rst:79
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 "Lorsque la version peut être lue de la base de données, cette étape est "
 "ignorée."
 
-#: ../installation/update.rst:75
+#: ../installation/update.rst:81
 msgid ""
 "Galette reads the version its database holds and updates from there. The "
 "step below is only displayed when that reading is not conclusive - which is "
@@ -274,7 +291,7 @@ msgstr ""
 "tenant la version n'existait pas encore. Sélectionnez la version depuis "
 "laquelle vous venez, celle que Galette a devinée est affichée en texte gras :"
 
-#: ../installation/update.rst:81
+#: ../installation/update.rst:87
 msgid ""
 "The step is also displayed when your database is already up to date, so you "
 "get a chance to stop before running the scripts again:"
@@ -283,13 +300,13 @@ msgstr ""
 "jour, vous obtenez donc une chance de s'arrêter avant de lancer les scripts "
 "à nouveau :"
 
-#: ../installation/update.rst:87
+#: ../installation/update.rst:93
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr ""
 "Une fois que les scripts de mise à jour auront été exécutés, un "
 "récapitulatif sera affiché."
 
-#: ../installation/update.rst:91
+#: ../installation/update.rst:97
 msgid ""
 "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
