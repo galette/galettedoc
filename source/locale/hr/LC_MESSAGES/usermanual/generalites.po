@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.3\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-25 12:37+0100\n"
+"POT-Creation-Date: 2026-12-07 07:33+0100\n"
 "PO-Revision-Date: 2026-10-13 08:40+0000\n"
 "Last-Translator: Marko Puljic "
 "<markopuljic.uo@users.noreply.hosted.weblate.org>\n"
@@ -208,10 +208,16 @@ msgid "Two-factor authentication"
 msgstr "Dvofaktorska autentifikacija"
 
 #: ../usermanual/generalites.rst:65
+#, fuzzy
+#| msgid ""
+#| "Once :ref:`a policy has been set in the preferences <pref_2fa>`, every "
+#| "account can protect itself with a second factor: after the password, "
+#| "Galette asks for a six digits code that changes every thirty seconds."
 msgid ""
-"Once :ref:`a policy has been set in the preferences <pref_2fa>`, every "
-"account can protect itself with a second factor: after the password, Galette "
-"asks for a six digits code that changes every thirty seconds."
+"Every account can protect itself with a second factor: after the password, "
+"Galette asks for a six digits code that changes every thirty seconds. "
+"The :ref:`preferences <pref_2fa>` describe the policies an association can "
+"choose."
 msgstr ""
 "Nakon :ref:`postavljanja pravila u postavkama <pref_2fa>` svaki se račun "
 "može zaštititi drugim faktorom: nakon lozinke Galette traži "
@@ -443,13 +449,21 @@ msgstr ""
 
 #: ../usermanual/generalites.rst:129
 msgid ""
+"**Two-factor suspended**: the second factor has been :ref:`suspended "
+"<cli_twofactor_suspend>` for the whole instance, and nobody is asked for a "
+"code until the date its tooltip gives; displayed to administrators and staff "
+"members,"
+msgstr ""
+
+#: ../usermanual/generalites.rst:130
+msgid ""
 "**Superadmin**: you are logged in as super administrator, who is not a "
 "member."
 msgstr ""
 "**Glavni administrator**: prijavljeni ste kao glavni administrator, koji "
 "nije član."
 
-#: ../usermanual/generalites.rst:131
+#: ../usermanual/generalites.rst:132
 msgid ""
 "When a new Galette release is available, an icon is displayed next to the "
 "version number at the bottom of the pages, for administrators and staff "
@@ -458,33 +472,33 @@ msgstr ""
 "Kada je dostupno novo izdanje Galettea, administratorima i članovima uprave "
 "prikazuje se ikona uz broj verzije na dnu stranice."
 
-#: ../usermanual/generalites.rst:134
+#: ../usermanual/generalites.rst:135
 msgid "Interface"
 msgstr "Sučelje"
 
-#: ../usermanual/generalites.rst:136
+#: ../usermanual/generalites.rst:137
 msgid "We do our best for the Galette interface to be:"
 msgstr "Nastojimo da sučelje Galettea bude:"
 
-#: ../usermanual/generalites.rst:138
+#: ../usermanual/generalites.rst:139
 msgid "logical and consistent (you will always find icons at familiar places),"
 msgstr "logično i dosljedno, s ikonama na poznatim mjestima,"
 
-#: ../usermanual/generalites.rst:139
+#: ../usermanual/generalites.rst:140
 msgid "web standards compliant (HTML and CSS valid),"
 msgstr "usklađeno s mrežnim standardima, uz valjani HTML i CSS,"
 
-#: ../usermanual/generalites.rst:140
+#: ../usermanual/generalites.rst:141
 msgid "HTML semantic respectful,"
 msgstr "u skladu s HTML semantikom,"
 
-#: ../usermanual/generalites.rst:141
+#: ../usermanual/generalites.rst:142
 msgid "accessible (without any WCAG, WAI or equivalent tests run)."
 msgstr ""
 "pristupačno, iako nisu provedene provjere prema WCAG-u, WAI-ju ili sličnim "
 "standardima."
 
-#: ../usermanual/generalites.rst:143
+#: ../usermanual/generalites.rst:144
 msgid ""
 "If you find places where one of those points is incorrect, do not hesitate "
 "to tell us on the tracker or on the mailing list!"
@@ -492,11 +506,11 @@ msgstr ""
 "Ako pronađete odstupanja, javite nam putem sustava za prijave ili dopisne "
 "liste!"
 
-#: ../usermanual/generalites.rst:148
+#: ../usermanual/generalites.rst:149
 msgid "History"
 msgstr "Povijest"
 
-#: ../usermanual/generalites.rst:150
+#: ../usermanual/generalites.rst:151
 msgid ""
 "Galette keeps a history of what happens: logins, failed logins, members "
 "added or changed, contributions, mailings sent... Administrators and staff "
@@ -506,11 +520,11 @@ msgstr ""
 "izmjene članova, uplate, poslane skupne poruke i slično. Administratori i "
 "uprava mogu je čitati putem **Upravljanje**, zatim **Zapisnici**."
 
-#: ../usermanual/generalites.rst:152
+#: ../usermanual/generalites.rst:153
 msgid "Logs"
 msgstr "Zapisnici"
 
-#: ../usermanual/generalites.rst:157
+#: ../usermanual/generalites.rst:158
 msgid ""
 "Each line gives the date, the address the action came from, the user who did "
 "it, the action and a short description. The list can be filtered on a "
@@ -520,14 +534,14 @@ msgstr ""
 "radnju i kratki opis. Popis možete filtrirati prema razdoblju, članu i "
 "radnji."
 
-#: ../usermanual/generalites.rst:159
+#: ../usermanual/generalites.rst:160
 msgid ""
 "**Flush the logs** empties the history, after a confirmation. This cannot be "
 "undone."
 msgstr ""
 "**Očisti zapisnike** briše povijest nakon potvrde. To se ne može poništiti."
 
-#: ../usermanual/generalites.rst:163
+#: ../usermanual/generalites.rst:164
 msgid ""
 "Actions are stored in the language of the user who did them: a history can "
 "therefore mix several languages."
@@ -535,32 +549,32 @@ msgstr ""
 "Radnje se spremaju na jeziku korisnika koji ih je izvršio pa povijest može "
 "sadržavati više jezika."
 
-#: ../usermanual/generalites.rst:168
+#: ../usermanual/generalites.rst:169
 msgid "Telemetry"
 msgstr "Telemetrija"
 
-#: ../usermanual/generalites.rst:172
+#: ../usermanual/generalites.rst:173
 msgid "Galette propose to send some telemetry information:"
 msgstr "Galette nudi slanje telemetrijskih podataka koji su:"
 
-#: ../usermanual/generalites.rst:174
+#: ../usermanual/generalites.rst:175
 msgid ""
 "**entirely anonymous**: no information about your association or your "
 "members is sent,"
 msgstr "**potpuno anonimni**: ne šalju se podaci o udruzi ni članovima,"
 
-#: ../usermanual/generalites.rst:175
+#: ../usermanual/generalites.rst:176
 msgid ""
 "**deliberately blurred**: we retrieve an estimation of members count, never "
 "a real count,"
 msgstr ""
 "**namjerno približni**: dobivamo procjenu broja članova, nikad točan broj,"
 
-#: ../usermanual/generalites.rst:176
+#: ../usermanual/generalites.rst:177
 msgid "sent by a **secured** way (`HTTPS`) on https://telemetry.galette.eu."
 msgstr "poslani **sigurno** putem `HTTPS` na https://telemetry.galette.eu."
 
-#: ../usermanual/generalites.rst:178
+#: ../usermanual/generalites.rst:179
 msgid ""
 "Sending telemetry data is a manual process, nothing will be sent until you "
 "**explicitly** ask it. With those information, we can have a better "
@@ -571,7 +585,7 @@ msgstr ""
 "ne zatražite. Ti nam podaci pomažu razumjeti različite načine korištenja "
 "Galettea, broj članova i uplata, korištene dodatke i slično."
 
-#: ../usermanual/generalites.rst:180
+#: ../usermanual/generalites.rst:181
 msgid ""
 "Those information are useful for the project development and promotion. When "
 "you send those information, you can review data that would be sent."
@@ -579,11 +593,11 @@ msgstr ""
 "Podaci su korisni za razvoj i promicanje projekta. Prije slanja možete "
 "pregledati što će biti poslano."
 
-#: ../usermanual/generalites.rst:182
+#: ../usermanual/generalites.rst:183
 msgid "Preview Telemetry data"
 msgstr "Pregled telemetrijskih podataka"
 
-#: ../usermanual/generalites.rst:187
+#: ../usermanual/generalites.rst:188
 msgid ""
 "After data has been sent once, Galette will propose to send an update from "
 "time to time. You can also send them from Galette preferences."
@@ -591,11 +605,11 @@ msgstr ""
 "Nakon prvog slanja Galette će povremeno ponuditi ažuriranje. Podatke možete "
 "poslati i iz postavki Galettea."
 
-#: ../usermanual/generalites.rst:189
+#: ../usermanual/generalites.rst:190
 msgid "Telemetry update reminder"
 msgstr "Podsjetnik za ažuriranje telemetrije"
 
-#: ../usermanual/generalites.rst:193
+#: ../usermanual/generalites.rst:194
 msgid ""
 "It is also possible to register your association on the website, of course, "
 "not anonymously, but it is not possible to link telemetry and registration. "
@@ -605,7 +619,7 @@ msgstr ""
 "registraciju nije moguće povezati s telemetrijom. Novi zapisi podliježu "
 "moderiranju."
 
-#: ../usermanual/generalites.rst:195
+#: ../usermanual/generalites.rst:196
 msgid ""
 "You can update your registration information from Galette preferences. The "
 "form will be blank (because it is not possible to retrieve data you've sent) "
@@ -617,11 +631,11 @@ msgstr ""
 "ažurirat će se svi podaci zahvaljujući jedinstvenom identifikatoru "
 "registracije vaše instalacije."
 
-#: ../usermanual/generalites.rst:197
+#: ../usermanual/generalites.rst:198
 msgid "Telemetry from preferences"
 msgstr "Telemetrija iz postavki"
 
-#: ../usermanual/generalites.rst:201
+#: ../usermanual/generalites.rst:202
 msgid ""
 "A new panel has been added on Galette dashboard to send telemetry "
 "information and/or register your instance. Once those steps has been "
@@ -631,7 +645,7 @@ msgstr ""
 "registraciju instalacije. Nakon tih koraka ploča nestaje. Možete je i "
 "jednostavno isključiti."
 
-#: ../usermanual/generalites.rst:203
+#: ../usermanual/generalites.rst:204
 msgid "Telemetry on dashboard"
 msgstr "Telemetrija na nadzornoj ploči"
 
