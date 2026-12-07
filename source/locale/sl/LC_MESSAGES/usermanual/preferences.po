@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-25 12:37+0100\n"
+"POT-Creation-Date: 2026-12-07 07:33+0100\n"
 "PO-Revision-Date: 2026-11-10 07:28+0000\n"
 "Last-Translator: Jože Felicijan "
 "<felicijan@users.noreply.hosted.weblate.org>\n"
@@ -1241,21 +1241,25 @@ msgstr ""
 "zapusti vašega strežnika."
 
 #: ../usermanual/preferences.rst:376
-msgid "Two policies are available:"
-msgstr "Na voljo sta dve politiki:"
-
-#: ../usermanual/preferences.rst:378
-msgid "**disabled** (default): nothing changes, nobody is asked for a code,"
-msgstr ""
-"**onemogočeno** (privzeto): nič se ne spremeni, nikogar se ne zahteva koda,"
-
-#: ../usermanual/preferences.rst:379
+#, fuzzy
+#| msgid ""
+#| "**optional**: everybody may enable it from their own account, nobody has "
+#| "to."
 msgid ""
-"**optional**: everybody may enable it from their own account, nobody has to."
+"Two-factor authentication is always available: everybody may enable it from "
+"their own account, nobody has to. This is the **optional** policy, the "
+"default one."
 msgstr ""
 "**izbirno**: vsak ga lahko omogoči iz svojega računa, nikomur ni treba."
 
-#: ../usermanual/preferences.rst:381
+#: ../usermanual/preferences.rst:380
+msgid ""
+"The **disabled** policy has been removed. Instances where it was selected "
+"switch to **optional** on update; second factors enabled before are asked "
+"for again."
+msgstr ""
+
+#: ../usermanual/preferences.rst:382
 msgid ""
 "Making the second factor **compulsory** — for administrators and staff "
 "members, or for everyone — is written and tested, but it is not offered yet: "
@@ -1271,7 +1275,7 @@ msgstr ""
 "bazi podatkov. Načrtovano je za poznejšo različico, ko bo izbirni pravilnik "
 "uporabljen na terenu."
 
-#: ../usermanual/preferences.rst:383
+#: ../usermanual/preferences.rst:384
 msgid ""
 "Since nobody is forced to enrol, administrators and staff members — the "
 "accounts that can read the civil status, the addresses and the financial "
@@ -1286,21 +1290,15 @@ msgstr ""
 "**Ne sprašuj več**. Zavrnitev si zapomni piškotek brskalnika, zato se vabilo "
 "vrne v novem brskalniku ali po enem letu."
 
-#: ../usermanual/preferences.rst:387
+#: ../usermanual/preferences.rst:386
 msgid ""
-"Switching the policy back to **disabled** does not delete anything. Codes "
-"are no longer asked for, and the second factors already enabled start being "
-"asked for again as soon as you enable a policy back. While the policy is "
-"disabled, the pages to enable a second factor answer nothing: a factor "
-"enrolled then would never be asked for."
+"When nobody can give a code the server accepts -- its clock drifted, for "
+"instance -- the second factor can be :ref:`suspended for a few hours "
+"<cli_twofactor_suspend>` from the command line, for the whole instance. "
+"Second factors are kept, and asked for again once the suspension ends."
 msgstr ""
-"Preklop pravilnika nazaj na **onemogočeno** ne izbriše ničesar. Kode niso "
-"več zahtevane, drugi dejavniki, ki so že omogočeni, pa se znova začnejo "
-"zahtevati takoj, ko znova omogočite pravilnik. Medtem ko je pravilnik "
-"onemogočen, strani za omogočanje drugega faktorja ne odgovorijo na nič: "
-"takrat vpisan faktor ne bi bil nikoli zahtevan."
 
-#: ../usermanual/preferences.rst:389
+#: ../usermanual/preferences.rst:388
 msgid ""
 "The super administrator is covered as well, as any other account. As it is "
 "not a member, it has no recovery codes; see :ref:`what to do should you lose "
@@ -1309,7 +1307,7 @@ msgstr ""
 "Pokrit je tudi superskrbnik, kot kateri koli drug račun. Ker ni član, nima "
 "obnovitvenih kod; glejte :ref:`kaj storiti, če ga izgubite <faq_2fa>`."
 
-#: ../usermanual/preferences.rst:391
+#: ../usermanual/preferences.rst:390
 msgid ""
 "Members enable and manage their own second factor from their account; this "
 "is described in :ref:`the members part of this manual <man_2fa>`. "
@@ -1321,11 +1319,11 @@ msgstr ""
 "uslužbenci lahko :ref:`ponastavijo drugi faktor člana <member_2fa_reset>`, "
 "ki ga je izgubil."
 
-#: ../usermanual/preferences.rst:396
+#: ../usermanual/preferences.rst:395
 msgid "Authentication attempts"
 msgstr "Poskusi avtentikacije"
 
-#: ../usermanual/preferences.rst:400
+#: ../usermanual/preferences.rst:399
 msgid ""
 "To protect accounts against people trying passwords one after the other, "
 "Galette counts the failed logins. After too many failures, further attempts "
@@ -1337,28 +1335,28 @@ msgstr ""
 "nekaj časa zavrnjeni, tudi s pravim geslom. Enako velja za zahteve za "
 "obnovitev gesla in samoregistracije."
 
-#: ../usermanual/preferences.rst:402
+#: ../usermanual/preferences.rst:401
 msgid "By default:"
 msgstr "Privzeto:"
 
-#: ../usermanual/preferences.rst:404
+#: ../usermanual/preferences.rst:403
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
 msgstr "5 neuspešnih prijav na en račun, z enega naslova, v 15 minutah,"
 
-#: ../usermanual/preferences.rst:405
+#: ../usermanual/preferences.rst:404
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 "30 neuspešnih prijav z enega naslova, na kateri koli račun, v 15 minutah,"
 
-#: ../usermanual/preferences.rst:406
+#: ../usermanual/preferences.rst:405
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr "100 neuspešnih prijav v en račun, od koder koli, v enem dnevu,"
 
-#: ../usermanual/preferences.rst:407
+#: ../usermanual/preferences.rst:406
 msgid "3 password recovery requests within an hour,"
 msgstr "3 zahteve za obnovitev gesla v eni uri,"
 
-#: ../usermanual/preferences.rst:409
+#: ../usermanual/preferences.rst:408
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
@@ -1366,7 +1364,7 @@ msgstr ""
 "zavrnitev nadaljnjih poskusov za 15 minut. Te pragove in trajanja je mogoče "
 "spremeniti v :ref:`napredni konfiguraciji <advanced_config>`."
 
-#: ../usermanual/preferences.rst:411
+#: ../usermanual/preferences.rst:410
 msgid ""
 "**Configuration**, then **Authentication attempts** lists what is refused "
 "right now: what is counted, the account, the address, the number of failures "
@@ -1376,11 +1374,11 @@ msgstr ""
 "trenutno zavrnjeno: kaj se šteje, račun, naslov, število neuspešnih poskusov "
 "in do kdaj so poskusi zavrnjeni."
 
-#: ../usermanual/preferences.rst:413
+#: ../usermanual/preferences.rst:412
 msgid "Authentication attempts currently refused"
 msgstr "Poskusi avtentikacije trenutno zavrnjeni"
 
-#: ../usermanual/preferences.rst:418
+#: ../usermanual/preferences.rst:417
 msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
@@ -1389,11 +1387,11 @@ msgstr ""
 "omogoči, da takoj poskusi znova, **Dvigni jih vse** pa počisti celoten "
 "seznam."
 
-#: ../usermanual/preferences.rst:421
+#: ../usermanual/preferences.rst:420
 msgid "Super administrator credentials"
 msgstr "Poverilnice superskrbnika"
 
-#: ../usermanual/preferences.rst:425
+#: ../usermanual/preferences.rst:424
 msgid ""
 "The super administrator login and password are no longer in the preferences. "
 "Once logged in as super administrator, go to **My account**, then **My "
@@ -1403,13 +1401,34 @@ msgstr ""
 "prijavljeni kot super skrbnik, pojdite na **Moj račun** in nato na **Moje "
 "informacije**. Galette zahteva trenutno geslo, preden shrani novo."
 
-#: ../usermanual/preferences.rst:427
+#: ../usermanual/preferences.rst:426
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."
 msgstr ""
 "Če se to geslo izgubi, ga lahko spremenite :ref:`v ukazni vrstici "
 "<cli_superadmin_password>`."
+
+#~ msgid "Two policies are available:"
+#~ msgstr "Na voljo sta dve politiki:"
+
+#~ msgid "**disabled** (default): nothing changes, nobody is asked for a code,"
+#~ msgstr ""
+#~ "**onemogočeno** (privzeto): nič se ne spremeni, nikogar se ne zahteva "
+#~ "koda,"
+
+#~ msgid ""
+#~ "Switching the policy back to **disabled** does not delete anything. Codes "
+#~ "are no longer asked for, and the second factors already enabled start "
+#~ "being asked for again as soon as you enable a policy back. While the "
+#~ "policy is disabled, the pages to enable a second factor answer nothing: a "
+#~ "factor enrolled then would never be asked for."
+#~ msgstr ""
+#~ "Preklop pravilnika nazaj na **onemogočeno** ne izbriše ničesar. Kode niso "
+#~ "več zahtevane, drugi dejavniki, ki so že omogočeni, pa se znova začnejo "
+#~ "zahtevati takoj, ko znova omogočite pravilnik. Medtem ko je pravilnik "
+#~ "onemogočen, strani za omogočanje drugega faktorja ne odgovorijo na nič: "
+#~ "takrat vpisan faktor ne bi bil nikoli zahtevan."
 
 #~ msgid ""
 #~ "Marked **experimental**: it is complete and tested, but it is new, and "
