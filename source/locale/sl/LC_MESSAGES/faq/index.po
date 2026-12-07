@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-07 07:33+0100\n"
 "PO-Revision-Date: 2026-11-04 16:18+0000\n"
 "Last-Translator: Jože Felicijan "
 "<felicijan@users.noreply.hosted.weblate.org>\n"
@@ -105,10 +105,18 @@ msgstr ""
 "ure namesto vas."
 
 #: ../faq/index.rst:35
+msgid ""
+"When the server clock is wrong for everybody and cannot be set right at "
+"once, members can still log in with their recovery codes; the second factor "
+"can also be :ref:`suspended for the whole instance <cli_twofactor_suspend>` "
+"meanwhile."
+msgstr ""
+
+#: ../faq/index.rst:37
 msgid "Two other cases look like a refusal but are not one:"
 msgstr "Dva druga primera izgledata kot zavrnitev, vendar nista eno:"
 
-#: ../faq/index.rst:37
+#: ../faq/index.rst:39
 msgid ""
 "**the same code twice**: a code is accepted once only, so submitting the "
 "code you just used to enrol, or reloading the page after a successful login, "
@@ -119,7 +127,7 @@ msgstr ""
 "uspešni prijavi zavrnjeno. Počakajte na naslednjega -- pride največ trideset "
 "sekund kasneje."
 
-#: ../faq/index.rst:38
+#: ../faq/index.rst:40
 msgid ""
 "**too many attempts**: after a series of wrong codes, Galette stops "
 "answering for a while. Wait it out rather than trying harder."
@@ -127,11 +135,11 @@ msgstr ""
 "**preveč poskusov**: po seriji napačnih kod se Galette za nekaj časa neha "
 "javljati. Raje počakajte, kot da se bolj trudite."
 
-#: ../faq/index.rst:41
+#: ../faq/index.rst:43
 msgid "The server clock went backwards"
 msgstr "Ura strežnika je šla nazaj"
 
-#: ../faq/index.rst:43
+#: ../faq/index.rst:45
 msgid ""
 "Galette remembers the last period it accepted a code for, so that a code "
 "cannot be used twice. If the clock of the **server** moves backwards -- a "
@@ -146,7 +154,7 @@ msgstr ""
 "brez NTP -- potem vsaka koda pade v obdobje, ki je že bilo uporabljeno, in "
 "je kot taka zavrnjena, dokler ura ne dohiti zapisanega."
 
-#: ../faq/index.rst:45
+#: ../faq/index.rst:47
 msgid ""
 "Set the server clock right first. Then, for the account concerned, from the "
 "machine hosting Galette (:ref:`see the command line <cli_twofactor_reset>`):"
@@ -155,19 +163,19 @@ msgstr ""
 "računalnika, ki gosti Galette (:ref:`glejte ukazno vrstico "
 "<cli_twofactor_reset>`):"
 
-#: ../faq/index.rst:51 ../faq/index.rst:63
+#: ../faq/index.rst:53 ../faq/index.rst:65
 msgid "and, for the super administrator:"
 msgstr "in za superskrbnika:"
 
-#: ../faq/index.rst:57
+#: ../faq/index.rst:59
 msgid "Without access to the command line, the same can be done in database:"
 msgstr "Brez dostopa do ukazne vrstice lahko isto storite v podatkovni bazi:"
 
-#: ../faq/index.rst:70
+#: ../faq/index.rst:72
 msgid "I lost the device computing my codes"
 msgstr "Izgubil sem napravo, ki izračunava moje kode"
 
-#: ../faq/index.rst:72
+#: ../faq/index.rst:74
 msgid ""
 "Use one of the ten recovery codes you were given when you enabled it: the "
 "field that asks for a code takes them too. Each one works once. Once logged "
@@ -179,7 +187,7 @@ msgstr ""
 "se prijavite, onemogočite drugi faktor in ga znova omogočite v svoji novi "
 "napravi - ter obdržite nove obnovitvene kode."
 
-#: ../faq/index.rst:74
+#: ../faq/index.rst:76
 msgid ""
 "If you have no recovery code left either, ask an administrator or a staff "
 "member of your association to :ref:`reset your second factor "
@@ -188,11 +196,11 @@ msgstr ""
 "Če nimate več nobene obnovitvene kode, prosite skrbnika ali člana osebja "
 "vašega društva, da :ref:`ponastavi vaš drugi faktor <member_2fa_reset>`."
 
-#: ../faq/index.rst:77
+#: ../faq/index.rst:79
 msgid "The super administrator cannot log in anymore"
 msgstr "Superskrbnik se ne more več prijaviti"
 
-#: ../faq/index.rst:79
+#: ../faq/index.rst:81
 msgid ""
 "That account is not a member, so nobody can reset it from the interface, and "
 "it has no recovery codes. Clear its second factor from the machine hosting "
@@ -202,7 +210,7 @@ msgstr ""
 "pa nima kod za obnovitev. Odstranite njegov drugi faktor na stroju, na "
 "katerem gostuje Galette:"
 
-#: ../faq/index.rst:85
+#: ../faq/index.rst:87
 msgid ""
 "Its second factor lives in the preferences, so without access to the command "
 "line, it can be cleared in database:"
@@ -210,7 +218,7 @@ msgstr ""
 "Njegov drugi dejavnik je shranjen v nastavitvah, zato ga je – če nimate "
 "dostopa do ukazne vrstice – mogoče izbrisati v podatkovni zbirki:"
 
-#: ../faq/index.rst:92
+#: ../faq/index.rst:94
 msgid ""
 "Replace ``galette_`` with your own table prefix if you changed it (the "
 "``PREFIX_DB`` setting of your configuration file). The next login asks for "
@@ -220,27 +228,38 @@ msgstr ""
 "(nastavitev ``PREFIX_DB`` vaše konfiguracijske datoteke). Naslednja prijava "
 "zahteva samo geslo."
 
-#: ../faq/index.rst:94
+#: ../faq/index.rst:96
+#, fuzzy
+#| msgid ""
+#| "To turn the second factor off for the whole instance -- the way out when "
+#| "something goes wrong for everybody at once -- run:"
 msgid ""
-"To turn the second factor off for the whole instance -- the way out when "
-"something goes wrong for everybody at once -- run:"
+"To stop asking for codes on the whole instance -- the way out when something "
+"goes wrong for everybody at once -- :ref:`suspend the second factor "
+"<cli_twofactor_suspend>`:"
 msgstr ""
 "Če želite izklopiti drugi faktor za celotno instanco – kar pride prav, ko "
 "gre nekaj narobe za vse hkrati – zaženite:"
 
-#: ../faq/index.rst:100
-msgid "or, in database:"
-msgstr "ali v podatkovni zbirki:"
+#: ../faq/index.rst:102
+msgid ""
+"or, in database, for 24 hours (the first line for MariaDB and MySQL, the "
+"second for PostgreSQL):"
+msgstr ""
 
-#: ../faq/index.rst:106
+#: ../faq/index.rst:109
+#, fuzzy
+#| msgid ""
+#| "Members who had enabled one keep it; they are simply no longer asked for "
+#| "a code until a policy is set again."
 msgid ""
 "Members who had enabled one keep it; they are simply no longer asked for a "
-"code until a policy is set again."
+"code until the suspension ends."
 msgstr ""
 "Člani, ki so ga omogočili, ga obdržijo; od njih se preprosto ne zahteva več "
 "kode, dokler pravilnik ni ponovno nastavljen."
 
-#: ../faq/index.rst:110
+#: ../faq/index.rst:113
 msgid ""
 "Keep an access to the server hosting Galette -- its command line, or its "
 "database -- at hand before you enable a second factor on the super "
@@ -251,11 +270,11 @@ msgstr ""
 "– bodisi do ukazne vrstice bodisi do podatkovne zadeve. To je namreč edini "
 "način, da si v primeru težav znova zagotovite dostop."
 
-#: ../faq/index.rst:114
+#: ../faq/index.rst:117
 msgid "How to report a bug or ask for a feature?"
 msgstr "Kako prijaviti napako ali zahtevati funkcijo?"
 
-#: ../faq/index.rst:116
+#: ../faq/index.rst:119
 msgid ""
 "Bugs reports as well as RFE (Request For Enhancement) must be done on the "
 "`Galette tracker <https://bugs.galette.eu/projects/galette>`_, for Galette "
@@ -265,7 +284,7 @@ msgstr ""
 "`Sledilniku Galette <https://bugs.galette.eu/projects/galette>`_, za samo "
 "Galette, vse uradne vtičnike in tudi dokumentacijo."
 
-#: ../faq/index.rst:120
+#: ../faq/index.rst:123
 msgid ""
 "Unless you are sure you know, please do not attribute the ticket and do not "
 "set target version. It will be done when it is taken into account."
@@ -273,39 +292,39 @@ msgstr ""
 "Če niste prepričani, da veste, prosimo, da ne navajate avtorja zahteve in ne "
 "nastavljate ciljne različice. To bo storjeno, ko bo upoštevana."
 
-#: ../faq/index.rst:122
+#: ../faq/index.rst:125
 msgid "If you have doubts, feel free to ask your questions on mailing lists ;)"
 msgstr "Če imate dvome, jih lahko postavite na poštnih seznamih ;)"
 
-#: ../faq/index.rst:125
+#: ../faq/index.rst:128
 msgid "Report a bug"
 msgstr "Prijavi hrošča"
 
-#: ../faq/index.rst:127
+#: ../faq/index.rst:130
 msgid "Please, do not forget to:"
 msgstr "Prosim, ne pozabite:"
 
-#: ../faq/index.rst:129
+#: ../faq/index.rst:132
 msgid "tell us the Galette version you are using,"
 msgstr "povejte nam, katero različico Galette uporabljate,"
 
-#: ../faq/index.rst:130
+#: ../faq/index.rst:133
 msgid "be clear and concise,"
 msgstr "bodi jasen in jedrnat,"
 
-#: ../faq/index.rst:131
+#: ../faq/index.rst:134
 msgid "to provide all required information in order to reproduce the issue"
 msgstr "zagotoviti vse potrebne informacije za reprodukcijo težave"
 
-#: ../faq/index.rst:132
+#: ../faq/index.rst:135
 msgid "to provide related logs entries."
 msgstr "zagotoviti vse potrebne informacije za težave pri reprodukciji."
 
-#: ../faq/index.rst:135
+#: ../faq/index.rst:138
 msgid "Request For Enhancement"
 msgstr "Zahteva za izboljšavo"
 
-#: ../faq/index.rst:137
+#: ../faq/index.rst:140
 msgid ""
 "Make sure to be precise as well on RFEs. Developers may not guess what you "
 "have in mind, you have to explain them, event if this seems obvious to "
@@ -317,7 +336,7 @@ msgstr ""
 "zdi očitno ;) Zahtevane izboljšave so označene kot \"Souhaits\" (želje, v "
 "francoščini) in jih razvijalci večinoma premaknejo, ko se delo začne."
 
-#: ../faq/index.rst:140
+#: ../faq/index.rst:143
 msgid ""
 "Once you made your wishes, you can `submit it to a vote <https://"
 "vote.galette.eu/>`_, most wanted features may catch devs attention."
@@ -326,11 +345,11 @@ msgstr ""
 "vote.galette.eu/>`_, najbolj zaželene funkcije lahko pritegnejo pozornost "
 "razvijalcev."
 
-#: ../faq/index.rst:144
+#: ../faq/index.rst:147
 msgid "How to search in lists archives?"
 msgstr "Kako iskati po arhivih seznamov?"
 
-#: ../faq/index.rst:146
+#: ../faq/index.rst:149
 msgid ""
 "Mailing lists are the main communication channel for Galette, from its "
 "beginnings."
@@ -338,7 +357,7 @@ msgstr ""
 "Poštni seznami so glavni komunikacijski kanal za Galette, že od samega "
 "začetka."
 
-#: ../faq/index.rst:148
+#: ../faq/index.rst:151
 msgid ""
 "See `contact page <https://galette.eu/site/contact#mailing-lists>`_ for more "
 "information."
@@ -346,7 +365,7 @@ msgstr ""
 "Oglejte si `kontaktno stran <https://galette.eu/site/contact#mailing-"
 "lists>`_ za več informacij."
 
-#: ../faq/index.rst:150
+#: ../faq/index.rst:153
 msgid ""
 "The most simple and reliable way to `search on past Galette related "
 "discussion <https://www.mail-archive.com/search?l=all&q=galette&a=1>`_ is to "
@@ -356,19 +375,19 @@ msgstr ""
 "povezanih z Galette <https://www.mail-archive.com/search?"
 "l=all&q=galette&a=1>`_ je poizvedba v storitvah arhiviranja pošte."
 
-#: ../faq/index.rst:154
+#: ../faq/index.rst:157
 msgid "How to use same email address for several members?"
 msgstr "Kako uporabiti isti e-poštni naslov za več članov?"
 
-#: ../faq/index.rst:156
+#: ../faq/index.rst:159
 msgid "This is a very frequent question; many would love to do that..."
 msgstr "To je zelo pogosto vprašanje; mnogi bi to radi storili ..."
 
-#: ../faq/index.rst:158
+#: ../faq/index.rst:161
 msgid "**This is not possible.**"
 msgstr "**To ni mogoče.**"
 
-#: ../faq/index.rst:160
+#: ../faq/index.rst:163
 msgid ""
 "Indeed, mail addresses must be unique in the database. It is a choice for "
 "the project on which several features are built:"
@@ -376,15 +395,15 @@ msgstr ""
 "Dejansko morajo biti poštni naslovi v bazi podatkov edinstveni. To je izbira "
 "za projekt, na katerem je zgrajenih več funkcij:"
 
-#: ../faq/index.rst:162
+#: ../faq/index.rst:165
 msgid "lost password,"
 msgstr "izgubljeno geslo,"
 
-#: ../faq/index.rst:163
+#: ../faq/index.rst:166
 msgid "login (since Galette 0.9)."
 msgstr "prijava (od Galette 0.9)."
 
-#: ../faq/index.rst:165
+#: ../faq/index.rst:168
 msgid ""
 "Making them non unique is not a solution we want to rely on. This would be "
 "complicated, and should be source of many bugs."
@@ -392,7 +411,7 @@ msgstr ""
 "To, da jih naredimo ne-edinstvene, ni rešitev, na katero se želimo zanašati. "
 "To bi bilo zapleteno in bi moralo biti vir številnih hroščev."
 
-#: ../faq/index.rst:167
+#: ../faq/index.rst:170
 msgid ""
 "However, it is possible in Galette to :ref:`link several members "
 "<linkmembers>`. That way, some information such as email and postal "
@@ -402,7 +421,7 @@ msgstr ""
 "ta način bodo nekatere informacije, kot so e-poštni in poštni naslovi, "
 "pridobljene od nadrejenega člana, če manjkajo."
 
-#: ../faq/index.rst:169
+#: ../faq/index.rst:172
 msgid ""
 "This allows finally to use a unique email address for several members in "
 "database; but they are not duplicates in database."
@@ -410,11 +429,11 @@ msgstr ""
 "To končno omogoča uporabo edinstvenega e-poštnega naslova za več članov v "
 "bazi podatkov; vendar ti niso podvojeni v bazi podatkov."
 
-#: ../faq/index.rst:175
+#: ../faq/index.rst:178
 msgid "I forgot my password, what now?"
 msgstr "Pozabil sem geslo, kaj zdaj?"
 
-#: ../faq/index.rst:177
+#: ../faq/index.rst:180
 msgid ""
 "On the login page, click on **Lost your password?**, type your username or "
 "your email address, and follow the link of the email you receive. The link "
@@ -426,7 +445,7 @@ msgstr ""
 "sporočilu. Povezava deluje enkrat in 24 ur. Glejte :ref:`pozabljeno ali novo "
 "geslo <my_account_password>`."
 
-#: ../faq/index.rst:179
+#: ../faq/index.rst:182
 msgid ""
 "No email? Check your spam folder. If your member card has no email address, "
 "ask a staff member of your association to fix it, or to change your password "
@@ -436,7 +455,7 @@ msgstr ""
 "e-poštnega naslova, prosite člana osebja vašega društva, da to popravi ali "
 "spremeni vaše geslo namesto vas."
 
-#: ../faq/index.rst:181
+#: ../faq/index.rst:184
 msgid ""
 "The **super administrator** is not a member and cannot use this form. Its "
 "password can be changed :ref:`from the command line "
@@ -446,15 +465,15 @@ msgstr ""
 "lahko spremeni :ref:`v ukazni vrstici <cli_superadmin_password>` oseba, ki "
 "upravlja strežnik."
 
-#: ../faq/index.rst:187
+#: ../faq/index.rst:190
 msgid "A member cannot log in anymore"
 msgstr "Član se ne more več prijaviti"
 
-#: ../faq/index.rst:189
+#: ../faq/index.rst:192
 msgid "Check, in this order:"
 msgstr "Preverite v tem vrstnem redu:"
 
-#: ../faq/index.rst:191
+#: ../faq/index.rst:194
 msgid ""
 "**Is the account active?** An inactive account cannot log in. Open the "
 "member card, and check the **Account** field in the **Galette-related data** "
@@ -464,7 +483,7 @@ msgstr ""
 "člansko izkaznico in preverite polje **Račun** v delu **Podatki, povezani z "
 "Galette**."
 
-#: ../faq/index.rst:192
+#: ../faq/index.rst:195
 msgid ""
 "**Has the member been blocked after too many failures?** After several wrong "
 "passwords in a row, Galette refuses further attempts for 15 minutes, even "
@@ -478,7 +497,7 @@ msgstr ""
 "račun je tam naveden, če je blokiran, in **Dvig** ga takoj odblokira. "
 "Glejte :ref:`poskusi avtentikacije <auth_attempts>`."
 
-#: ../faq/index.rst:193
+#: ../faq/index.rst:196
 msgid ""
 "**Is the password right?** If in doubt, the member can ask for a new one "
 "with **Lost your password?** on the login page."
@@ -486,7 +505,7 @@ msgstr ""
 "**Je geslo pravilno?** Če ste v dvomih, lahko član zaprosi za novo z **Ste "
 "izgubili geslo?** na strani za prijavo."
 
-#: ../faq/index.rst:194
+#: ../faq/index.rst:197
 msgid ""
 "**Does the member use two-factor authentication?** See :ref:`my two-factor "
 "authentication codes are refused <faq_2fa>`."
@@ -494,16 +513,16 @@ msgstr ""
 "**Ali član uporablja dvostopenjsko avtentikacijo?** Glejte :ref:`moje kode "
 "za dvofaktorsko avtentikacijo so zavrnjene <faq_2fa>`."
 
-#: ../faq/index.rst:200
+#: ../faq/index.rst:203
 msgid "Emails sent by Galette never arrive"
 msgstr "E-poštna sporočila, ki jih pošlje Galette, nikoli ne prispejo"
 
-#: ../faq/index.rst:202
+#: ../faq/index.rst:205
 msgid "Go to **Configuration**, then **Settings**, **E-Mail** tab:"
 msgstr ""
 "Pojdite na **Konfiguracija**, nato na **Nastavitve**, zavihek **E-pošta**:"
 
-#: ../faq/index.rst:204
+#: ../faq/index.rst:207
 msgid ""
 "check that an **Emailing method** is selected, and that the **Sender Email** "
 "is an address of your association,"
@@ -511,7 +530,7 @@ msgstr ""
 "preverite, ali je izbrana **E-poštna metoda** in ali je **E-pošta "
 "pošiljatelja** naslov vašega društva,"
 
-#: ../faq/index.rst:205
+#: ../faq/index.rst:208
 msgid ""
 "click on **Test connection**, then on **Send a test email**, to your own "
 "address; see :ref:`testing the settings <mail_tests>`."
@@ -519,7 +538,7 @@ msgstr ""
 "kliknite na **Preizkus povezave**, nato na **Pošlji testno e-pošto**, na "
 "svoj naslov; glejte :ref:`testiranje nastavitev <mail_tests>`."
 
-#: ../faq/index.rst:207
+#: ../faq/index.rst:210
 msgid ""
 "If the test email does not arrive either, check your spam folder, then ask "
 "your web host or your mail provider which settings to use: many of them "
@@ -530,7 +549,7 @@ msgstr ""
 "nastavitve naj uporabite: mnoge od njih zahtevajo pošiljanje prek svojega "
 "strežnika SMTP z uporabniškim imenom in geslom."
 
-#: ../faq/index.rst:209
+#: ../faq/index.rst:212
 msgid ""
 "If the test email arrives but mailings do not, your mail provider may limit "
 "how many messages you can send per hour or per day; see :ref:`sending limits "
@@ -540,11 +559,11 @@ msgstr ""
 "koliko sporočil lahko pošljete na uro ali dan; glejte :ref:`omejitve "
 "pošiljanja <mail_throttling>`."
 
-#: ../faq/index.rst:215
+#: ../faq/index.rst:218
 msgid "How do I renew a membership?"
 msgstr "Kako obnovim članstvo?"
 
-#: ../faq/index.rst:217
+#: ../faq/index.rst:220
 msgid ""
 "Simply record the new membership fee: go to **Contributions**, then **Add a "
 "membership fee**, select the member, the contribution type and the amount. "
@@ -557,11 +576,14 @@ msgstr ""
 "nov konec članstva, od konca prejšnjega; noben dan ni izgubljen, če član "
 "podaljša predčasno. Glejte :ref:`pravila upravljanja <man_generalites>`."
 
-#: ../faq/index.rst:219
+#: ../faq/index.rst:222
 msgid "To remind late members to renew, see :ref:`reminders <reminders>`."
 msgstr ""
 "Če želite opomniti zamudne člane na podaljšanje, glejte :ref:`reminders "
 "<reminders>`."
+
+#~ msgid "or, in database:"
+#~ msgstr "ali v podatkovni zbirki:"
 
 #~ msgid "lost password (since... always or almost),"
 #~ msgstr "izgubljeno geslo (od ... vedno ali skoraj),"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-07 07:33+0100\n"
 "PO-Revision-Date: 2026-01-28 11:22+0000\n"
 "Last-Translator: Laura Quintana Marín <2001lauraquintana@gmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/galette/doc-faq-"
@@ -93,27 +93,35 @@ msgid ""
 msgstr ""
 
 #: ../faq/index.rst:35
-msgid "Two other cases look like a refusal but are not one:"
+msgid ""
+"When the server clock is wrong for everybody and cannot be set right at "
+"once, members can still log in with their recovery codes; the second factor "
+"can also be :ref:`suspended for the whole instance <cli_twofactor_suspend>` "
+"meanwhile."
 msgstr ""
 
 #: ../faq/index.rst:37
+msgid "Two other cases look like a refusal but are not one:"
+msgstr ""
+
+#: ../faq/index.rst:39
 msgid ""
 "**the same code twice**: a code is accepted once only, so submitting the "
 "code you just used to enrol, or reloading the page after a successful login, "
 "is refused. Wait for the next one -- it comes at most thirty seconds later."
 msgstr ""
 
-#: ../faq/index.rst:38
+#: ../faq/index.rst:40
 msgid ""
 "**too many attempts**: after a series of wrong codes, Galette stops "
 "answering for a while. Wait it out rather than trying harder."
 msgstr ""
 
-#: ../faq/index.rst:41
+#: ../faq/index.rst:43
 msgid "The server clock went backwards"
 msgstr ""
 
-#: ../faq/index.rst:43
+#: ../faq/index.rst:45
 msgid ""
 "Galette remembers the last period it accepted a code for, so that a code "
 "cannot be used twice. If the clock of the **server** moves backwards -- a "
@@ -123,25 +131,25 @@ msgid ""
 "recorded."
 msgstr ""
 
-#: ../faq/index.rst:45
+#: ../faq/index.rst:47
 msgid ""
 "Set the server clock right first. Then, for the account concerned, from the "
 "machine hosting Galette (:ref:`see the command line <cli_twofactor_reset>`):"
 msgstr ""
 
-#: ../faq/index.rst:51 ../faq/index.rst:63
+#: ../faq/index.rst:53 ../faq/index.rst:65
 msgid "and, for the super administrator:"
 msgstr ""
 
-#: ../faq/index.rst:57
+#: ../faq/index.rst:59
 msgid "Without access to the command line, the same can be done in database:"
 msgstr ""
 
-#: ../faq/index.rst:70
+#: ../faq/index.rst:72
 msgid "I lost the device computing my codes"
 msgstr ""
 
-#: ../faq/index.rst:72
+#: ../faq/index.rst:74
 msgid ""
 "Use one of the ten recovery codes you were given when you enabled it: the "
 "field that asks for a code takes them too. Each one works once. Once logged "
@@ -149,54 +157,57 @@ msgid ""
 "keep the new recovery codes."
 msgstr ""
 
-#: ../faq/index.rst:74
+#: ../faq/index.rst:76
 msgid ""
 "If you have no recovery code left either, ask an administrator or a staff "
 "member of your association to :ref:`reset your second factor "
 "<member_2fa_reset>`."
 msgstr ""
 
-#: ../faq/index.rst:77
+#: ../faq/index.rst:79
 msgid "The super administrator cannot log in anymore"
 msgstr ""
 
-#: ../faq/index.rst:79
+#: ../faq/index.rst:81
 msgid ""
 "That account is not a member, so nobody can reset it from the interface, and "
 "it has no recovery codes. Clear its second factor from the machine hosting "
 "Galette:"
 msgstr ""
 
-#: ../faq/index.rst:85
+#: ../faq/index.rst:87
 msgid ""
 "Its second factor lives in the preferences, so without access to the command "
 "line, it can be cleared in database:"
 msgstr ""
 
-#: ../faq/index.rst:92
+#: ../faq/index.rst:94
 msgid ""
 "Replace ``galette_`` with your own table prefix if you changed it (the "
 "``PREFIX_DB`` setting of your configuration file). The next login asks for "
 "the password alone."
 msgstr ""
 
-#: ../faq/index.rst:94
+#: ../faq/index.rst:96
 msgid ""
-"To turn the second factor off for the whole instance -- the way out when "
-"something goes wrong for everybody at once -- run:"
+"To stop asking for codes on the whole instance -- the way out when something "
+"goes wrong for everybody at once -- :ref:`suspend the second factor "
+"<cli_twofactor_suspend>`:"
 msgstr ""
 
-#: ../faq/index.rst:100
-msgid "or, in database:"
+#: ../faq/index.rst:102
+msgid ""
+"or, in database, for 24 hours (the first line for MariaDB and MySQL, the "
+"second for PostgreSQL):"
 msgstr ""
 
-#: ../faq/index.rst:106
+#: ../faq/index.rst:109
 msgid ""
 "Members who had enabled one keep it; they are simply no longer asked for a "
-"code until a policy is set again."
+"code until the suspension ends."
 msgstr ""
 
-#: ../faq/index.rst:110
+#: ../faq/index.rst:113
 msgid ""
 "Keep an access to the server hosting Galette -- its command line, or its "
 "database -- at hand before you enable a second factor on the super "
@@ -204,12 +215,12 @@ msgid ""
 msgstr ""
 
 # 290e1a0c33274c20aaa72596801e1a1c
-#: ../faq/index.rst:114
+#: ../faq/index.rst:117
 msgid "How to report a bug or ask for a feature?"
 msgstr ""
 
 # 9cfe3fa245b44ea0a5aa5d3ec8f546db
-#: ../faq/index.rst:116
+#: ../faq/index.rst:119
 msgid ""
 "Bugs reports as well as RFE (Request For Enhancement) must be done on the "
 "`Galette tracker <https://bugs.galette.eu/projects/galette>`_, for Galette "
@@ -217,54 +228,54 @@ msgid ""
 msgstr ""
 
 # bca646983cc6461d862f2341cd006621
-#: ../faq/index.rst:120
+#: ../faq/index.rst:123
 msgid ""
 "Unless you are sure you know, please do not attribute the ticket and do not "
 "set target version. It will be done when it is taken into account."
 msgstr ""
 
 # 622f52b8273d42a8888d19523a709aec
-#: ../faq/index.rst:122
+#: ../faq/index.rst:125
 msgid "If you have doubts, feel free to ask your questions on mailing lists ;)"
 msgstr ""
 
 # 6115ef140ad7445386f06625c866c998
-#: ../faq/index.rst:125
+#: ../faq/index.rst:128
 msgid "Report a bug"
 msgstr ""
 
 # 94f90884a43247baa5035e6682dbfc58
-#: ../faq/index.rst:127
+#: ../faq/index.rst:130
 msgid "Please, do not forget to:"
 msgstr ""
 
 # afcbe68d691e4774b96739a01b3f2c77
-#: ../faq/index.rst:129
+#: ../faq/index.rst:132
 msgid "tell us the Galette version you are using,"
 msgstr ""
 
 # 934dd6b28946473b89bda4450d21b7b7
-#: ../faq/index.rst:130
+#: ../faq/index.rst:133
 msgid "be clear and concise,"
 msgstr ""
 
 # c163b2484c9c4682a7a2df63907d3ad6
-#: ../faq/index.rst:131
+#: ../faq/index.rst:134
 msgid "to provide all required information in order to reproduce the issue"
 msgstr ""
 
 # b5276beac43a4a01886f9a39088df114
-#: ../faq/index.rst:132
+#: ../faq/index.rst:135
 msgid "to provide related logs entries."
 msgstr ""
 
 # c12586a9d42c4e6790b428cc9ce33853
-#: ../faq/index.rst:135
+#: ../faq/index.rst:138
 msgid "Request For Enhancement"
 msgstr ""
 
 # 7035ca6e321e4a6d8d4c71683f175424
-#: ../faq/index.rst:137
+#: ../faq/index.rst:140
 msgid ""
 "Make sure to be precise as well on RFEs. Developers may not guess what you "
 "have in mind, you have to explain them, event if this seems obvious to "
@@ -273,31 +284,31 @@ msgid ""
 msgstr ""
 
 # 1be5e5c9db0e494ea97a1f7b8f7db2a9
-#: ../faq/index.rst:140
+#: ../faq/index.rst:143
 msgid ""
 "Once you made your wishes, you can `submit it to a vote <https://"
 "vote.galette.eu/>`_, most wanted features may catch devs attention."
 msgstr ""
 
 # e45597d3bff24c3082f50ccce5a8c858
-#: ../faq/index.rst:144
+#: ../faq/index.rst:147
 msgid "How to search in lists archives?"
 msgstr ""
 
 # 1c28562419f7415189a689a8ca2d5536
-#: ../faq/index.rst:146
+#: ../faq/index.rst:149
 msgid ""
 "Mailing lists are the main communication channel for Galette, from its "
 "beginnings."
 msgstr ""
 
-#: ../faq/index.rst:148
+#: ../faq/index.rst:151
 msgid ""
 "See `contact page <https://galette.eu/site/contact#mailing-lists>`_ for more "
 "information."
 msgstr ""
 
-#: ../faq/index.rst:150
+#: ../faq/index.rst:153
 msgid ""
 "The most simple and reliable way to `search on past Galette related "
 "discussion <https://www.mail-archive.com/search?l=all&q=galette&a=1>`_ is to "
@@ -305,44 +316,44 @@ msgid ""
 msgstr ""
 
 # 5d8f13cc504d473482774d388dde3dc2
-#: ../faq/index.rst:154
+#: ../faq/index.rst:157
 msgid "How to use same email address for several members?"
 msgstr ""
 
 # 85e93704b1f74058b5124cc1d2552f97
-#: ../faq/index.rst:156
+#: ../faq/index.rst:159
 msgid "This is a very frequent question; many would love to do that..."
 msgstr ""
 
 # 31cde347e2a74038816ddb4cb6abebeb
-#: ../faq/index.rst:158
+#: ../faq/index.rst:161
 msgid "**This is not possible.**"
 msgstr ""
 
 # 571278e8fab04dd186689659e7119ce8
-#: ../faq/index.rst:160
+#: ../faq/index.rst:163
 msgid ""
 "Indeed, mail addresses must be unique in the database. It is a choice for "
 "the project on which several features are built:"
 msgstr ""
 
-#: ../faq/index.rst:162
+#: ../faq/index.rst:165
 msgid "lost password,"
 msgstr ""
 
-#: ../faq/index.rst:163
+#: ../faq/index.rst:166
 msgid "login (since Galette 0.9)."
 msgstr ""
 
 # 3ccbab1250b84adcbfa563076fd67366
-#: ../faq/index.rst:165
+#: ../faq/index.rst:168
 msgid ""
 "Making them non unique is not a solution we want to rely on. This would be "
 "complicated, and should be source of many bugs."
 msgstr ""
 
 # 7b704fa90544499693bf3be9ed4af4c5
-#: ../faq/index.rst:167
+#: ../faq/index.rst:170
 msgid ""
 "However, it is possible in Galette to :ref:`link several members "
 "<linkmembers>`. That way, some information such as email and postal "
@@ -350,17 +361,17 @@ msgid ""
 msgstr ""
 
 # c10fb69b526f4fc7a805f9380f00955c
-#: ../faq/index.rst:169
+#: ../faq/index.rst:172
 msgid ""
 "This allows finally to use a unique email address for several members in "
 "database; but they are not duplicates in database."
 msgstr ""
 
-#: ../faq/index.rst:175
+#: ../faq/index.rst:178
 msgid "I forgot my password, what now?"
 msgstr ""
 
-#: ../faq/index.rst:177
+#: ../faq/index.rst:180
 msgid ""
 "On the login page, click on **Lost your password?**, type your username or "
 "your email address, and follow the link of the email you receive. The link "
@@ -368,36 +379,36 @@ msgid ""
 "<my_account_password>`."
 msgstr ""
 
-#: ../faq/index.rst:179
+#: ../faq/index.rst:182
 msgid ""
 "No email? Check your spam folder. If your member card has no email address, "
 "ask a staff member of your association to fix it, or to change your password "
 "for you."
 msgstr ""
 
-#: ../faq/index.rst:181
+#: ../faq/index.rst:184
 msgid ""
 "The **super administrator** is not a member and cannot use this form. Its "
 "password can be changed :ref:`from the command line "
 "<cli_superadmin_password>`, by the person who manages the server."
 msgstr ""
 
-#: ../faq/index.rst:187
+#: ../faq/index.rst:190
 msgid "A member cannot log in anymore"
 msgstr ""
 
-#: ../faq/index.rst:189
+#: ../faq/index.rst:192
 msgid "Check, in this order:"
 msgstr ""
 
-#: ../faq/index.rst:191
+#: ../faq/index.rst:194
 msgid ""
 "**Is the account active?** An inactive account cannot log in. Open the "
 "member card, and check the **Account** field in the **Galette-related data** "
 "part."
 msgstr ""
 
-#: ../faq/index.rst:192
+#: ../faq/index.rst:195
 msgid ""
 "**Has the member been blocked after too many failures?** After several wrong "
 "passwords in a row, Galette refuses further attempts for 15 minutes, even "
@@ -406,57 +417,57 @@ msgid ""
 "unblocks it at once. See :ref:`authentication attempts <auth_attempts>`."
 msgstr ""
 
-#: ../faq/index.rst:193
+#: ../faq/index.rst:196
 msgid ""
 "**Is the password right?** If in doubt, the member can ask for a new one "
 "with **Lost your password?** on the login page."
 msgstr ""
 
-#: ../faq/index.rst:194
+#: ../faq/index.rst:197
 msgid ""
 "**Does the member use two-factor authentication?** See :ref:`my two-factor "
 "authentication codes are refused <faq_2fa>`."
 msgstr ""
 
-#: ../faq/index.rst:200
+#: ../faq/index.rst:203
 msgid "Emails sent by Galette never arrive"
 msgstr ""
 
-#: ../faq/index.rst:202
+#: ../faq/index.rst:205
 msgid "Go to **Configuration**, then **Settings**, **E-Mail** tab:"
 msgstr ""
 
-#: ../faq/index.rst:204
+#: ../faq/index.rst:207
 msgid ""
 "check that an **Emailing method** is selected, and that the **Sender Email** "
 "is an address of your association,"
 msgstr ""
 
-#: ../faq/index.rst:205
+#: ../faq/index.rst:208
 msgid ""
 "click on **Test connection**, then on **Send a test email**, to your own "
 "address; see :ref:`testing the settings <mail_tests>`."
 msgstr ""
 
-#: ../faq/index.rst:207
+#: ../faq/index.rst:210
 msgid ""
 "If the test email does not arrive either, check your spam folder, then ask "
 "your web host or your mail provider which settings to use: many of them "
 "require sending through their SMTP server, with a username and a password."
 msgstr ""
 
-#: ../faq/index.rst:209
+#: ../faq/index.rst:212
 msgid ""
 "If the test email arrives but mailings do not, your mail provider may limit "
 "how many messages you can send per hour or per day; see :ref:`sending limits "
 "<mail_throttling>`."
 msgstr ""
 
-#: ../faq/index.rst:215
+#: ../faq/index.rst:218
 msgid "How do I renew a membership?"
 msgstr ""
 
-#: ../faq/index.rst:217
+#: ../faq/index.rst:220
 msgid ""
 "Simply record the new membership fee: go to **Contributions**, then **Add a "
 "membership fee**, select the member, the contribution type and the amount. "
@@ -465,6 +476,6 @@ msgid ""
 "See :ref:`management rules <man_generalites>`."
 msgstr ""
 
-#: ../faq/index.rst:219
+#: ../faq/index.rst:222
 msgid "To remind late members to renew, see :ref:`reminders <reminders>`."
 msgstr ""
