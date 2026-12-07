@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-07 07:33+0100\n"
 "PO-Revision-Date: 2025-10-13 09:07+0000\n"
 "Last-Translator: Marco Ciampa <ciampix@posteo.net>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/galette/doc-"
@@ -183,7 +183,19 @@ msgid ""
 "database backup, it is your way back."
 msgstr ""
 
-#: ../installation/update.rst:41
+#: ../installation/update.rst:43
+msgid ""
+"If the new files are reached through the same path as the old ones (a "
+"symbolic link, for example), PHP may keep running the previous version from "
+"its cache, and Galette asks for an update that is already done."
+msgstr ""
+
+#: ../installation/update.rst:45
+msgid ""
+"Reload PHP (PHP-FPM, or your web server) once the new files are in place."
+msgstr ""
+
+#: ../installation/update.rst:47
 msgid ""
 "Once files are updated, go to your Galette instance. It will ask you if "
 "needed to proceed to the update of your database."
@@ -192,7 +204,7 @@ msgstr ""
 "Galette. Chiederà, se necessario, di procedere all'aggiornamento del "
 "database."
 
-#: ../installation/update.rst:43
+#: ../installation/update.rst:49
 msgid ""
 "If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/"
 "ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: "
@@ -200,17 +212,17 @@ msgid ""
 "file and runs an update, you have nothing to choose."
 msgstr ""
 
-#: ../installation/update.rst:45
+#: ../installation/update.rst:51
 msgid "If it asks you nothing you're just done already ;)"
 msgstr "Se non chiede nulla, è già tutto fatto ;)"
 
 # 4b6889058e484a889fe18f9a3afa4a78
-#: ../installation/update.rst:49
+#: ../installation/update.rst:55
 msgid "Updating database"
 msgstr "Aggiornamento database in corso"
 
 # 621d9cdcb39d49a99b7e21bb86741bba
-#: ../installation/update.rst:53
+#: ../installation/update.rst:59
 msgid ""
 "Installing a new Galette release does not strictly means a database update "
 "will be required! Sometimes, only updating the files will be enough; even "
@@ -221,7 +233,7 @@ msgstr ""
 "file sarà sufficiente; anche per un rilascio importante."
 
 # 37b53ace7af742b3986e4f751629065d
-#: ../installation/update.rst:55
+#: ../installation/update.rst:61
 msgid ""
 "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
@@ -229,7 +241,7 @@ msgstr ""
 "\"forzare\" un aggiornamento."
 
 # 8900502e7ad444ccb72966ba1fdb29a1
-#: ../installation/update.rst:57
+#: ../installation/update.rst:63
 msgid ""
 "Update process is very similar to :doc:`Galette installation process "
 "<galette>`, with some steps that change. All is mostly transparent, "
@@ -240,17 +252,17 @@ msgstr ""
 "per lo più trasparente, le informazioni vengono fornite ad ogni passo."
 
 # e946375277c34dbfa2f2bb7f268a7351
-#: ../installation/update.rst:60
+#: ../installation/update.rst:66
 msgid "Database information"
 msgstr "Informazioni sul database"
 
-#: ../installation/update.rst:64
+#: ../installation/update.rst:70
 msgid ""
 "Database information are not asked anymore, and neither is the installation "
 "type."
 msgstr ""
 
-#: ../installation/update.rst:66
+#: ../installation/update.rst:72
 msgid ""
 "The update reads the database type, host, port, name, user, password and "
 "table prefix from your configuration file, and goes straight to the access "
@@ -260,15 +272,15 @@ msgid ""
 msgstr ""
 
 # be706b5e535a48ea88ebb5ce1915865c
-#: ../installation/update.rst:69
+#: ../installation/update.rst:75
 msgid "Previous version selection"
 msgstr "Seleziona versione precedente"
 
-#: ../installation/update.rst:73
+#: ../installation/update.rst:79
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 
-#: ../installation/update.rst:75
+#: ../installation/update.rst:81
 msgid ""
 "Galette reads the version its database holds and updates from there. The "
 "step below is only displayed when that reading is not conclusive - which is "
@@ -277,19 +289,19 @@ msgid ""
 "is displayed as bold text:"
 msgstr ""
 
-#: ../installation/update.rst:81
+#: ../installation/update.rst:87
 msgid ""
 "The step is also displayed when your database is already up to date, so you "
 "get a chance to stop before running the scripts again:"
 msgstr ""
 
-#: ../installation/update.rst:87
+#: ../installation/update.rst:93
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr ""
 "Una volta eseguiti gli script di aggiornamento, verrà visualizzato un "
 "resoconto delle operazioni."
 
-#: ../installation/update.rst:91
+#: ../installation/update.rst:97
 msgid ""
 "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
