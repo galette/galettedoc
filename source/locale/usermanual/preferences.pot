@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-25 12:37+0100\n"
+"POT-Creation-Date: 2026-12-07 07:33+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -769,89 +769,85 @@ msgid "Galette implements the TOTP standard (:rfc:`6238`), the one every authent
 msgstr ""
 
 #: ../usermanual/preferences.rst:376
-msgid "Two policies are available:"
+msgid "Two-factor authentication is always available: everybody may enable it from their own account, nobody has to. This is the **optional** policy, the default one."
 msgstr ""
 
-#: ../usermanual/preferences.rst:378
-msgid "**disabled** (default): nothing changes, nobody is asked for a code,"
+#: ../usermanual/preferences.rst:380
+msgid "The **disabled** policy has been removed. Instances where it was selected switch to **optional** on update; second factors enabled before are asked for again."
 msgstr ""
 
-#: ../usermanual/preferences.rst:379
-msgid "**optional**: everybody may enable it from their own account, nobody has to."
-msgstr ""
-
-#: ../usermanual/preferences.rst:381
+#: ../usermanual/preferences.rst:382
 msgid "Making the second factor **compulsory** — for administrators and staff members, or for everyone — is written and tested, but it is not offered yet: under a compulsory policy, a server clock that drifts or an enrolment that goes wrong puts a whole association outside its own instance, and the only way back is a command in the database. It is planned for a later version, once the optional policy has been used in the field."
 msgstr ""
 
-#: ../usermanual/preferences.rst:383
+#: ../usermanual/preferences.rst:384
 msgid "Since nobody is forced to enrol, administrators and staff members — the accounts that can read the civil status, the addresses and the financial data of every member — are invited to set a second factor up when they log in, with a **Later** and a **Do not ask again** button. Declining is remembered in a cookie of the browser, so the invitation comes back on a new browser, or after a year."
 msgstr ""
 
-#: ../usermanual/preferences.rst:387
-msgid "Switching the policy back to **disabled** does not delete anything. Codes are no longer asked for, and the second factors already enabled start being asked for again as soon as you enable a policy back. While the policy is disabled, the pages to enable a second factor answer nothing: a factor enrolled then would never be asked for."
+#: ../usermanual/preferences.rst:386
+msgid "When nobody can give a code the server accepts -- its clock drifted, for instance -- the second factor can be :ref:`suspended for a few hours <cli_twofactor_suspend>` from the command line, for the whole instance. Second factors are kept, and asked for again once the suspension ends."
 msgstr ""
 
-#: ../usermanual/preferences.rst:389
+#: ../usermanual/preferences.rst:388
 msgid "The super administrator is covered as well, as any other account. As it is not a member, it has no recovery codes; see :ref:`what to do should you lose it <faq_2fa>`."
 msgstr ""
 
-#: ../usermanual/preferences.rst:391
+#: ../usermanual/preferences.rst:390
 msgid "Members enable and manage their own second factor from their account; this is described in :ref:`the members part of this manual <man_2fa>`. Administrators and staff members can :ref:`reset the second factor of a member <member_2fa_reset>` who lost it."
 msgstr ""
 
-#: ../usermanual/preferences.rst:396
+#: ../usermanual/preferences.rst:395
 msgid "Authentication attempts"
 msgstr ""
 
-#: ../usermanual/preferences.rst:400
+#: ../usermanual/preferences.rst:399
 msgid "To protect accounts against people trying passwords one after the other, Galette counts the failed logins. After too many failures, further attempts are refused for a while, even with the right password. The same applies to password recovery requests and to self registrations."
 msgstr ""
 
-#: ../usermanual/preferences.rst:402
+#: ../usermanual/preferences.rst:401
 msgid "By default:"
 msgstr ""
 
-#: ../usermanual/preferences.rst:404
+#: ../usermanual/preferences.rst:403
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:405
+#: ../usermanual/preferences.rst:404
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:406
+#: ../usermanual/preferences.rst:405
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:407
+#: ../usermanual/preferences.rst:406
 msgid "3 password recovery requests within an hour,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:409
+#: ../usermanual/preferences.rst:408
 msgid "get further attempts refused for 15 minutes. Those thresholds and durations can be changed from the :ref:`advanced configuration <advanced_config>`."
 msgstr ""
 
-#: ../usermanual/preferences.rst:411
+#: ../usermanual/preferences.rst:410
 msgid "**Configuration**, then **Authentication attempts** lists what is refused right now: what is counted, the account, the address, the number of failures and until when attempts are refused."
 msgstr ""
 
-#: ../usermanual/preferences.rst:413
+#: ../usermanual/preferences.rst:412
 msgid "Authentication attempts currently refused"
 msgstr ""
 
-#: ../usermanual/preferences.rst:418
+#: ../usermanual/preferences.rst:417
 msgid "When a member tells you they cannot log in anymore, look here: **Lift** lets them try again at once, and **Lift them all** clears the whole list."
 msgstr ""
 
-#: ../usermanual/preferences.rst:421
+#: ../usermanual/preferences.rst:420
 msgid "Super administrator credentials"
 msgstr ""
 
-#: ../usermanual/preferences.rst:425
+#: ../usermanual/preferences.rst:424
 msgid "The super administrator login and password are no longer in the preferences. Once logged in as super administrator, go to **My account**, then **My information**. Galette asks for the current password before saving a new one."
 msgstr ""
 
-#: ../usermanual/preferences.rst:427
+#: ../usermanual/preferences.rst:426
 msgid "Should that password be lost, it can be changed :ref:`from the command line <cli_superadmin_password>`."
 msgstr ""

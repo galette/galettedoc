@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-07 07:33+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -88,66 +88,74 @@ msgstr ""
 msgid "Finally, change your web server configuration so it points to the ``galette/webroot`` directory of the new installation directory (see :ref:`web server directory exposition <installationsubdir>`), and reload it. Keep the previous installation directory until the update is over: along with your database backup, it is your way back."
 msgstr ""
 
-#: ../installation/update.rst:41
-msgid "Once files are updated, go to your Galette instance. It will ask you if needed to proceed to the update of your database."
-msgstr ""
-
 #: ../installation/update.rst:43
-msgid "If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: https://your.domain.name/installer.php). Galette sees your configuration file and runs an update, you have nothing to choose."
+msgid "If the new files are reached through the same path as the old ones (a symbolic link, for example), PHP may keep running the previous version from its cache, and Galette asks for an update that is already done."
 msgstr ""
 
 #: ../installation/update.rst:45
-msgid "If it asks you nothing you're just done already ;)"
+msgid "Reload PHP (PHP-FPM, or your web server) once the new files are in place."
+msgstr ""
+
+#: ../installation/update.rst:47
+msgid "Once files are updated, go to your Galette instance. It will ask you if needed to proceed to the update of your database."
 msgstr ""
 
 #: ../installation/update.rst:49
-msgid "Updating database"
+msgid "If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: https://your.domain.name/installer.php). Galette sees your configuration file and runs an update, you have nothing to choose."
 msgstr ""
 
-#: ../installation/update.rst:53
-msgid "Installing a new Galette release does not strictly means a database update will be required! Sometimes, only updating the files will be enough; even for a major release."
+#: ../installation/update.rst:51
+msgid "If it asks you nothing you're just done already ;)"
 msgstr ""
 
 #: ../installation/update.rst:55
+msgid "Updating database"
+msgstr ""
+
+#: ../installation/update.rst:59
+msgid "Installing a new Galette release does not strictly means a database update will be required! Sometimes, only updating the files will be enough; even for a major release."
+msgstr ""
+
+#: ../installation/update.rst:61
 msgid "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
 
-#: ../installation/update.rst:57
+#: ../installation/update.rst:63
 msgid "Update process is very similar to :doc:`Galette installation process <galette>`, with some steps that change. All is mostly transparent, information are provided on each step."
 msgstr ""
 
-#: ../installation/update.rst:60
+#: ../installation/update.rst:66
 msgid "Database information"
 msgstr ""
 
-#: ../installation/update.rst:64
+#: ../installation/update.rst:70
 msgid "Database information are not asked anymore, and neither is the installation type."
 msgstr ""
 
-#: ../installation/update.rst:66
+#: ../installation/update.rst:72
 msgid "The update reads the database type, host, port, name, user, password and table prefix from your configuration file, and goes straight to the access and permissions check. The form only comes back if that file cannot be read or is incomplete - fill it in with the very same information as before, the table prefix included."
 msgstr ""
 
-#: ../installation/update.rst:69
+#: ../installation/update.rst:75
 msgid "Previous version selection"
 msgstr ""
 
-#: ../installation/update.rst:73
+#: ../installation/update.rst:79
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 
-#: ../installation/update.rst:75
+#: ../installation/update.rst:81
 msgid "Galette reads the version its database holds and updates from there. The step below is only displayed when that reading is not conclusive - which is the case for a pre 0.7 database, since the table holding the version did not exist yet. Select the version you are coming from, the one Galette guessed is displayed as bold text:"
 msgstr ""
 
-#: ../installation/update.rst:81
+#: ../installation/update.rst:87
 msgid "The step is also displayed when your database is already up to date, so you get a chance to stop before running the scripts again:"
 msgstr ""
 
-#: ../installation/update.rst:87
+#: ../installation/update.rst:93
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr ""
 
-#: ../installation/update.rst:91
+#: ../installation/update.rst:97
 msgid "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
