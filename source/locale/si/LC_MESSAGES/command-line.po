@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.1\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-07 07:33+0100\n"
+"POT-Creation-Date: 2026-12-07 07:36+0100\n"
 "PO-Revision-Date: 2024-09-22 09:57+0200\n"
 "Last-Translator: Johan Cwiklinski <johan@x-tnd.be>\n"
 "Language-Team: Sinhala <https://hosted.weblate.org/projects/galette/doc-"
@@ -30,59 +30,59 @@ msgid ""
 "directory <installationdir>`:"
 msgstr ""
 
-#: ../command-line.rst:51
+#: ../command-line.rst:52
 msgid ""
 "Some of those commands are meant for developers only (``galette:check-"
 "routes``, ``galette:headers:check``, ``galette:seed-fixtures``, "
 "``galette:twig-pot-references``), and are not described here."
 msgstr ""
 
-#: ../command-line.rst:53
+#: ../command-line.rst:54
 msgid ""
 "You can obtain help for a specific command by using the ``help`` command:"
 msgstr ""
 
-#: ../command-line.rst:60
+#: ../command-line.rst:61
 msgid "Requirements check"
 msgstr ""
 
-#: ../command-line.rst:62
+#: ../command-line.rst:63
 msgid ""
 "This only check for Galette prerequisites, and has no specific arguments."
 msgstr ""
 
-#: ../command-line.rst:66
+#: ../command-line.rst:67
 msgid ""
 "On some systems, PHP configuration may differ between cli and web; therefore "
 "it's recommended to check for requirements from the web script "
 "``compat_test.php``."
 msgstr ""
 
-#: ../command-line.rst:69
+#: ../command-line.rst:70
 msgid "Install"
 msgstr ""
 
-#: ../command-line.rst:71
+#: ../command-line.rst:72
 msgid "This command obviously installs Galette :)"
 msgstr ""
 
-#: ../command-line.rst:100
+#: ../command-line.rst:101
 msgid ""
 "By default, the script will check for an existing configuration file, you "
 "can ignore that using the ``--ignore-config`` option."
 msgstr ""
 
-#: ../command-line.rst:102
+#: ../command-line.rst:103
 msgid ""
 "Required options that have not been provided on script call will be asked "
 "interactively."
 msgstr ""
 
-#: ../command-line.rst:152
+#: ../command-line.rst:153
 msgid "Super administrator password"
 msgstr ""
 
-#: ../command-line.rst:156
+#: ../command-line.rst:157
 msgid ""
 "The super administrator password is normally changed from **My account**, "
 "then **My information**, or from the :ref:`advanced configuration "
@@ -91,13 +91,13 @@ msgid ""
 "so it cannot use the *forgotten password* form either."
 msgstr ""
 
-#: ../command-line.rst:158
+#: ../command-line.rst:159
 msgid ""
 "This command is the way back in. It runs on the machine hosting Galette, and "
 "that access stands as the authentication."
 msgstr ""
 
-#: ../command-line.rst:178
+#: ../command-line.rst:179
 msgid ""
 "There is no option to pass the password with: it is only ever read from a "
 "hidden prompt, so that it does not end up in your shell history nor in the "
@@ -105,24 +105,24 @@ msgid ""
 "match."
 msgstr ""
 
-#: ../command-line.rst:197
+#: ../command-line.rst:198
 msgid ""
 "The login is displayed so you know which account you just changed, but the "
 "command does not touch it. Change it from **My account**, then **My "
 "information**, as usual."
 msgstr ""
 
-#: ../command-line.rst:199
+#: ../command-line.rst:200
 msgid ""
 "The new password must satisfy the :ref:`password rules <password_rules>` of "
 "your instance, exactly as it would from the web interface."
 msgstr ""
 
-#: ../command-line.rst:204
+#: ../command-line.rst:205
 msgid "Two-factor authentication reset"
 msgstr ""
 
-#: ../command-line.rst:208
+#: ../command-line.rst:209
 msgid ""
 "The super administrator has no recovery codes, and nobody above it to reset "
 "its :ref:`second factor <pref_2fa>` from the interface. This command is the "
@@ -131,13 +131,13 @@ msgid ""
 "authentication."
 msgstr ""
 
-#: ../command-line.rst:225
+#: ../command-line.rst:226
 msgid ""
 "Without option, the command removes the second factor of the super "
 "administrator, which then logs in with its password alone:"
 msgstr ""
 
-#: ../command-line.rst:241
+#: ../command-line.rst:242
 msgid ""
 "``--login`` targets a member instead, by its login (not its email address); "
 "its recovery codes are dropped as well. Administrators and staff members can "
@@ -145,37 +145,37 @@ msgid ""
 "command is there for when nobody can log in to do so."
 msgstr ""
 
-#: ../command-line.rst:242
+#: ../command-line.rst:243
 msgid ""
 "``--clock`` keeps the second factor, and only forgets the last code accepted "
 "for the account. This is what is needed after :ref:`the server clock went "
 "backwards <faq_2fa>`."
 msgstr ""
 
-#: ../command-line.rst:244
+#: ../command-line.rst:245
 msgid ""
 "Whatever the case, a lock on the account after too many wrong codes is "
 "lifted too, and the reset is recorded in the history."
 msgstr ""
 
-#: ../command-line.rst:246
+#: ../command-line.rst:247
 msgid ""
 "The command asks for confirmation; pass ``--force`` to run it without a "
 "terminal."
 msgstr ""
 
-#: ../command-line.rst:250
+#: ../command-line.rst:251
 msgid ""
 "``--policy-off`` has been removed, along with the policy it "
 "selected; :ref:`suspending the second factor <cli_twofactor_suspend>` "
 "replaces it."
 msgstr ""
 
-#: ../command-line.rst:255
+#: ../command-line.rst:256
 msgid "Two-factor authentication suspension"
 msgstr ""
 
-#: ../command-line.rst:259
+#: ../command-line.rst:260
 msgid ""
 "When nobody can give a code the server accepts -- its clock drifted, an "
 "update went wrong -- resetting every account one after the other is the "
@@ -184,7 +184,7 @@ msgid ""
 "and keeps every second factor in place."
 msgstr ""
 
-#: ../command-line.rst:286
+#: ../command-line.rst:287
 msgid ""
 "While it runs, everybody logs in with their password alone, the super "
 "administrator included, and nobody is sent to enable a second factor, "
@@ -192,7 +192,7 @@ msgid ""
 "reminded of it by a **Two-factor suspended** banner."
 msgstr ""
 
-#: ../command-line.rst:288
+#: ../command-line.rst:289
 msgid ""
 "The suspension ends on its own: codes are asked for again without anybody "
 "having to do anything, so it cannot be forgotten. ``--resume`` ends it "
@@ -200,99 +200,116 @@ msgid ""
 "instance, and both the suspension and its end are recorded in the history."
 msgstr ""
 
-#: ../command-line.rst:293
+#: ../command-line.rst:294
 msgid "Mailing queue"
 msgstr ""
 
-#: ../command-line.rst:297
+#: ../command-line.rst:298
 msgid ""
 "When :ref:`sending limits <mail_throttling>` are configured, mass mailings "
 "and reminders are queued rather than sent in one go. This command drains "
 "what is pending:"
 msgstr ""
 
-#: ../command-line.rst:312
+#: ../command-line.rst:313
 msgid ""
 "Nothing is sent until that question is answered. Pass ``--force`` to skip "
 "it, which is what an unattended run needs: without it, a non-interactive "
 "call has no way to confirm and stops with an error rather than send."
 msgstr ""
 
-#: ../command-line.rst:318
+#: ../command-line.rst:319
 msgid ""
 "For more complete documentation, see :ref:`draining the mail queue "
 "<mailing_queue_cron>`, and the :ref:`progress page <mailing_queue>` it "
 "drains alongside."
 msgstr ""
 
-#: ../command-line.rst:323
+#: ../command-line.rst:324
 msgid "Cache"
 msgstr ""
 
-#: ../command-line.rst:327
+#: ../command-line.rst:328
 msgid ""
 "The cache can be cleared from the :ref:`advanced configuration "
 "<advanced_config_cache>` page. This command does the same from the machine "
 "hosting Galette, and can also clear one cache at a time."
 msgstr ""
 
-#: ../command-line.rst:329
+#: ../command-line.rst:330
 msgid ""
 "Files are removed as the user running the command. Run it as the user of the "
 "web server, ``apache`` or ``www-data`` depending on your system, or the web "
 "server may then be unable to remove or rewrite them:"
 msgstr ""
 
-#: ../command-line.rst:340
+#: ../command-line.rst:341
 msgid ""
 "Without argument, the command clears what the advanced configuration page "
 "clears. ``--list`` shows every cache, what it holds, and whether it is "
 "cleared by default:"
 msgstr ""
 
-#: ../command-line.rst:362
+#: ../command-line.rst:363
 msgid ""
 "Name one or several caches to clear only them, including those that are not "
 "cleared by default:"
 msgstr ""
 
-#: ../command-line.rst:370
+#: ../command-line.rst:371
 msgid ""
 "OPcache cannot be reset from here: the command line has an OPcache of its "
 "own, the one of the web server is only reset from the advanced configuration "
 "page."
 msgstr ""
 
-#: ../command-line.rst:373
+#: ../command-line.rst:376
+msgid "Webhooks"
+msgstr ""
+
+#: ../command-line.rst:380
+msgid ""
+"Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones "
+"and those waiting for a new attempt:"
+msgstr ""
+
+#: ../command-line.rst:388
+msgid ""
+"At most 50 notifications are sent per run; ``--limit`` changes that number. "
+"For more complete documentation, see :ref:`sending webhooks in the "
+"background <webhooks_cron>`."
+msgstr ""
+
+#: ../command-line.rst:391
 msgid "Plugins commands"
 msgstr ""
 
-#: ../command-line.rst:375
+#: ../command-line.rst:393
 msgid ""
 "You can list existing plugins using the ``galette:plugins:list`` command:"
 msgstr ""
 
-#: ../command-line.rst:392
+#: ../command-line.rst:410
 msgid "Available commands are:"
 msgstr ""
 
-#: ../command-line.rst:394
+#: ../command-line.rst:412
 msgid "``galette:plugins:disable``: disable a plugin"
 msgstr ""
 
-#: ../command-line.rst:395
+#: ../command-line.rst:413
 msgid "``galette:plugins:enable``: enable a plugin"
 msgstr ""
 
-#: ../command-line.rst:396
+#: ../command-line.rst:414
 msgid "``galette:plugins:install-db``: install a plugin database"
 msgstr ""
 
-#: ../command-line.rst:400
+#: ../command-line.rst:418
 msgid "Plugin database installation will remove any existing plugin tables!"
 msgstr ""
 
-#: ../command-line.rst:402
+#: ../command-line.rst:420
 msgid ""
 "For every plugin related command, you can precise which plugin(s) you want "
 "to act on, use the ``--all`` flag or either rely on interactive mode:"
