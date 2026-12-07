@@ -47,6 +47,7 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       galette:twofactor:suspend      Stop asking for a second factor for a few hours, on the whole instance
       galette:twig-cache             Compile Twig templates in cache
       galette:twig-pot-references    Point POT file references to Twig templates instead of compiled ones
+      galette:webhooks:process       Send pending webhooks deliveries, and retry failed ones that are due
 
 Some of those commands are meant for developers only (``galette:check-routes``, ``galette:headers:check``, ``galette:seed-fixtures``, ``galette:twig-pot-references``), and are not described here.
 
@@ -368,6 +369,23 @@ Name one or several caches to clear only them, including those that are not clea
      [OK] Cache cleared: nominatim, old_versions.
 
 OPcache cannot be reset from here: the command line has an OPcache of its own, the one of the web server is only reset from the advanced configuration page.
+
+.. _cli_webhooks:
+
+Webhooks
+========
+
+.. versionadded:: 1.4.0
+
+Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones and those waiting for a new attempt:
+
+::
+
+    $ php bin/console galette:webhooks:process
+
+     [OK] Webhooks processed: 3 delivered, 1 to be retried, 0 failed.
+
+At most 50 notifications are sent per run; ``--limit`` changes that number. For more complete documentation, see :ref:`sending webhooks in the background <webhooks_cron>`.
 
 Plugins commands
 ================
