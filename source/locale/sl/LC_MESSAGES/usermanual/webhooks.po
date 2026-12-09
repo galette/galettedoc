@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-07 07:36+0100\n"
-"PO-Revision-Date: 2026-12-09 17:47+0000\n"
+"PO-Revision-Date: 2026-12-09 18:04+0000\n"
 "Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
@@ -236,103 +236,178 @@ msgstr ""
 #: ../usermanual/webhooks.rst:103
 msgid "Without such a library, the check goes as follows: the secret is the part after ``whsec_``, base64 decoded. The signature is the base64 encoded HMAC-SHA256 of the ``webhook-id``, ``webhook-timestamp`` and raw body values, joined with dots, prefixed with ``v1,``. In PHP:"
 msgstr ""
+"Brez takšne knjižnice preverjanje poteka takole: skrivnost (secret) je del "
+"za oznako ``whsec_``, dekodiran iz zapisa base64. Podpis je v zapis base64 "
+"kodiran HMAC-SHA256 vrednosti, ki jo sestavljajo ``webhook-id``, ``webhook-"
+"timestamp`` in surova vsebina sporočila (raw body), med seboj ločeni s "
+"pikami, pri čemer je na začetek dodana predpona ``v1,``. V jeziku PHP:"
 
 #: ../usermanual/webhooks.rst:126
 msgid "Use the raw body exactly as received: decoding then encoding JSON again changes it, and the signature no longer matches."
 msgstr ""
+"Uporabite surovo vsebino telesa točno tako, kot ste jo prejeli: dekodiranje "
+"in ponovno kodiranje v format JSON vsebino spremenita, zaradi česar se "
+"podpis ne ujema več."
 
 #: ../usermanual/webhooks.rst:129
 msgid "Deliveries and retries"
-msgstr ""
+msgstr "Dostave in ponovni poskusi"
 
 #: ../usermanual/webhooks.rst:131
 msgid "A notification is delivered when the service answers with a ``2xx`` status code. Any other answer, no answer within 5 seconds, or a redirection - redirections are never followed - counts as a failure, and the notification is tried again later: 1 minute, 5 minutes, 30 minutes, 2 hours, then 8 hours after the previous attempt. After 6 failed attempts, Galette gives up."
 msgstr ""
+"Obvestilo se šteje za dostavljeno, ko storitev odgovori s kodo stanja "
+"``2xx``. Vsak drug odgovor, odsotnost odgovora v 5 sekundah ali preusmeritev "
+"se obravnavajo kot neuspeh, zato se obvestilo ponovno poskusi poslati "
+"pozneje: čez 1 minuto, 5 minut, 30 minut, 2 uri in nato 8 ur po prejšnjem "
+"poskusu. Po 6 neuspelih poskusih sistem Galette odneha."
 
 #: ../usermanual/webhooks.rst:133
 msgid "A ``410 Gone`` answer means the service no longer wants notifications: Galette deactivates the webhook right away. Activate it again from its form when needed."
 msgstr ""
+"Odgovor ``410 Gone`` pomeni, da storitev ne želi več prejemati obvestil: "
+"Galette spletni kavelj nemudoma deaktivira. Po potrebi ga znova aktivirajte "
+"prek ustreznega obrazca."
 
 #: ../usermanual/webhooks.rst:135
 msgid "The **Deliveries** page of each webhook lists the last notifications, with their status, the last answer received, the number of attempts and the data sent:"
 msgstr ""
+"Stran **Dostave** za vsak spletni kavelj (webhook) prikazuje zadnja "
+"obvestila, vključno z njihovim statusom, zadnjim prejetim odgovorom, "
+"številom poskusov in poslanimi podatki:"
 
 #: ../usermanual/webhooks.rst:137
 msgid "**Send a test event**: sends a ``webhook.ping`` event right away, and tells whether it was delivered. Handy to check the address and the signature check of the receiver,"
 msgstr ""
+"**Pošlji testni dogodek**: takoj pošlje dogodek ``webhook.ping`` in sporoči, "
+"ali je bil dostavljen. Uporabno za preverjanje naslova in preverjanja "
+"podpisa na strani prejemnika,"
 
 #: ../usermanual/webhooks.rst:138
 msgid "**Send again**: sends a notification again right away, failed or not, with the same ``webhook-id``."
 msgstr ""
+"**Ponovno pošlji**: takoj ponovno pošlje obvestilo – ne glede na to, ali je "
+"bilo predhodno neuspešno ali ne – z istim identifikatorjem ``webhook-id``."
 
 #: ../usermanual/webhooks.rst:140
 msgid "Webhook deliveries"
-msgstr ""
+msgstr "Dostave spletnega kavlja"
 
 #: ../usermanual/webhooks.rst:145
 msgid "Delivered and failed notifications are removed 30 days after their last attempt, each time notifications are sent, at the end of a request or :ref:`in the background <webhooks_cron>`."
 msgstr ""
+"Obvestila o uspešni dostavi in neuspešnih poskusih se odstranijo 30 dni po "
+"zadnjem poskusu; to se zgodi ob vsakem pošiljanju obvestil, ob zaključku "
+"zahteve ali :ref:`v ozadju <webhooks_cron>`."
 
 #: ../usermanual/webhooks.rst:150
 msgid "Sending in the background"
-msgstr ""
+msgstr "Pošiljanje v ozadju"
 
 #: ../usermanual/webhooks.rst:152
 msgid "Galette only stores notifications while it records a change, and sends them afterwards: a failing service never prevents a change from being recorded."
 msgstr ""
+"Galette ob zabeležitvi spremembe obvestila le shrani in jih pošlje naknadno; "
+"morebitno nedelovanje storitve nikoli ne prepreči zabeležitve spremembe."
 
 #: ../usermanual/webhooks.rst:154
 msgid "Per default, notifications are sent at the end of the request that recorded the change:"
 msgstr ""
+"Privzeto se obvestila pošljejo ob koncu zahteve, v okviru katere je bila "
+"zabeležena sprememba:"
 
 #: ../usermanual/webhooks.rst:156
 msgid "when PHP runs with PHP-FPM, the page goes to the browser first, then up to 5 notifications due are sent - those waiting for a new attempt included. Attempts are therefore made the next time something changes,"
 msgstr ""
+"Ko PHP deluje s PHP-FPM, se stran najprej naloži brskalniku, nato pa se "
+"pošlje do 5 obvestil – vključno s tistimi, ki čakajo na nov poskus. Poskusi "
+"se torej izvedejo naslednjič, ko se kaj spremeni,"
 
 #: ../usermanual/webhooks.rst:157
 msgid "otherwise, the page waits until the notifications of that change are sent, and those waiting for a new attempt are never sent again."
 msgstr ""
+"Sicer stran počaka, dokler niso poslana obvestila o tej spremembi, tista, ki "
+"čakajo na nov poskus, pa niso nikoli več poslana."
 
 #: ../usermanual/webhooks.rst:159
 msgid "In both cases, Galette starts no new notification after 10 seconds. Those left are sent by the next requests that record a change with PHP-FPM, and only by the cron task otherwise."
 msgstr ""
+"V obeh primerih Galette po 10 sekundah ne sproži nobenega novega obvestila. "
+"Preostala obvestila se pošljejo ob naslednjih zahtevkih, ki v sistemu PHP-"
+"FPM zabeležijo spremembo, v nasprotnem primeru pa jih pošlje opravilo cron."
 
 #: ../usermanual/webhooks.rst:161
 msgid "When notifications should have been sent for more than 15 minutes, the webhooks list shows a warning: this usually means the cron task is needed, and not scheduled."
 msgstr ""
+"Če bi morala biti obvestila poslana že pred več kot 15 minutami, se na "
+"seznamu spletnih kljukic (webhooks) prikaže opozorilo: to običajno pomeni, "
+"da je potrebna opravilo »cron«, ki pa ni načrtovano."
 
 #: ../usermanual/webhooks.rst:163
 msgid "For regular attempts, schedule a cron task:"
-msgstr ""
+msgstr "Za redne poskuse načrtujte opravilo cron:"
 
 #: ../usermanual/webhooks.rst:169
 msgid "Or use the console command, :doc:`from the command line </command-line>`:"
 msgstr ""
+"Ali pa uporabite ukaz konzole, :doc:`iz ukazne vrstice </command-line>`:"
 
 #: ../usermanual/webhooks.rst:175
 msgid "Then set ``pref_webhooks_cron`` from the :ref:`advanced configuration <advanced_config>`: Galette stops sending at the end of requests, and leaves it all to the cron task."
 msgstr ""
+"Nato v :ref:`naprednih nastavitvah <advanced_config>` nastavite "
+"``pref_webhooks_cron``: Galette preneha s pošiljanjem ob koncu zahtevkov in "
+"celoten postopek prepusti opravilu cron."
 
 #: ../usermanual/webhooks.rst:177
 msgid "The command ends in error when it gave up on a notification during its run - after its last failed attempt - so that a monitored cron task reports it."
 msgstr ""
+"Ukaz se zaključi z napako, če je med svojim izvajanjem – po zadnjem "
+"neuspešnem poskusu – opustil pošiljanje obvestila, zaradi česar nadzorovano "
+"opravilo cron to prijavi."
 
 #: ../usermanual/webhooks.rst:182
 msgid "Local services"
-msgstr ""
+msgstr "Lokalne storitve"
 
 #: ../usermanual/webhooks.rst:184
 msgid "Galette refuses webhooks to loopback, private, link-local or reserved addresses, such as ``127.0.0.1``, ``localhost``, ``192.168.1.10`` or ``10.0.0.5``, and to names resolving to such addresses. Requests are sent from the server: allowing them would let anyone able to set up a webhook reach services only the server can reach, and read the start of their answers in the deliveries log. Addresses are checked when the webhook is stored, and again before each notification is sent."
 msgstr ""
+"Galette zavrača spletne kljuke (webhooks), usmerjene na naslove za povratno "
+"zanko (loopback), zasebne naslove, naslove za lokalne povezave (link-local) "
+"ali rezervirane naslove – na primer ``127.0.0.1``, ``localhost``, "
+"``192.168.1.10`` ali ``10.0.0.5`` – ter na imena, ki se razrešijo v takšne "
+"naslove. Zahteve se pošiljajo s strežnika; če bi to dovolili, bi lahko "
+"vsakdo, ki lahko nastavi spletno kljuko, dostopal do storitev, do katerih "
+"ima dostop le strežnik, in v dnevniku dostav prebral začetni del njihovih "
+"odgovorov. Naslovi se preverijo ob shranjevanju spletne kljuke ter ponovno "
+"pred pošiljanjem vsakega obvestila."
 
 #: ../usermanual/webhooks.rst:186
 msgid "A webhook stored inactive with its address unchanged is not checked again: a webhook whose address is no longer accepted can still be deactivated."
 msgstr ""
+"Spletni kavelj, ki je shranjen kot neaktiven z nespremenjenim naslovom, se "
+"ne preveri ponovno: spletni kavelj, katerega naslov ni več sprejet, je še "
+"vedno mogoče deaktivirati."
 
 #: ../usermanual/webhooks.rst:188
 msgid "If the receiving service runs on the same server or the same private network - an automation tool installed next to Galette, for instance - set ``pref_webhooks_allow_local`` from the :ref:`advanced configuration <advanced_config>`. Do it only when everyone able to manage webhooks may also reach those services."
 msgstr ""
+"Če prejemna storitev deluje na istem strežniku ali v istem zasebnem omrežju "
+"– na primer orodje za avtomatizacijo, nameščeno poleg sistema Galette – "
+"nastavite parameter ``pref_webhooks_allow_local`` v razdelku :ref:`napredne "
+"konfiguracije <advanced_config>`. To storite le, če imajo vsi, ki lahko "
+"upravljajo spletne kljuke (webhooks), dostop tudi do teh storitev."
 
 #: ../usermanual/webhooks.rst:192
 msgid "Webhooks ignore proxies, such as those set with the ``HTTPS_PROXY`` or ``HTTP_PROXY`` environment variables: a proxy resolves the address of the receiver itself, Galette could not make sure it connects to the checked address. When the server can only reach the Internet through a proxy, notifications are sent through it only once ``pref_webhooks_allow_local`` is set, since addresses are no longer checked then; configure the proxy to refuse local and private addresses."
 msgstr ""
+"Spletni kljuk ne upoštevajo posredniških strežnikov (proxyjev), kot so "
+"tisti, določeni z okoljskimi spremenljivkami ``HTTPS_PROXY`` ali "
+"``HTTP_PROXY``: ker posredniški strežnik sam razreši naslov prejemnika, "
+"Galette ne more zagotoviti, da se povezuje z dejansko preverjenim naslovom. "
+"Če lahko strežnik do interneta dostopa le prek posredniškega strežnika, se "
+"obvestila prek njega pošiljajo šele, ko je nastavljena možnost "
+"``pref_webhooks_allow_local``, saj se v tem primeru naslovi ne preverjajo "
+"več; poskrbite, da bo posredniški strežnik zavračal lokalne in zasebne "
+"naslove."
