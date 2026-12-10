@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-11-08 08:06+0100\n"
-"PO-Revision-Date: 2026-12-10 01:27+0000\n"
+"PO-Revision-Date: 2026-12-11 01:51+0000\n"
 "Last-Translator: Brayan Rincon <brayan262@gmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/galette/doc-user-"
 "members/es/>\n"
@@ -93,10 +93,15 @@ msgid ""
 "to the chosen ratio; the **Cropping focus** option of the form tells which "
 "part of the picture to keep."
 msgstr ""
+"Se puede añadir una imagen a cada tarjeta de socio, en formato JPEG, PNG, "
+"GIF o WebP. Cuando se marca la opción **Fuerza proporción de imagen de "
+"socio** en las :ref:`preferencias <man_preferences>`, las imágenes se "
+"redimensionan y recortan según la proporción elegida; la opción **Enfoque de "
+"recorte** del formulario indica qué parte de la imagen se conserva."
 
 #: ../usermanual/adherents.rst:35
 msgid "Duplicate, remove"
-msgstr ""
+msgstr "Duplicar, eliminar"
 
 #: ../usermanual/adherents.rst:37
 msgid ""
@@ -104,12 +109,17 @@ msgid ""
 "with the information of the current one; useful for members of a same family "
 "or a same company."
 msgstr ""
+"Desde una tarjeta de socio, **Duplicar** abre el formulario de un nuevo "
+"socio, rellenado con la información del actual; útil para socios de la misma "
+"familia o de la misma empresa."
 
 #: ../usermanual/adherents.rst:39
 msgid ""
 "Members can be removed one by one from the actions of the list, or several "
 "at once from the **For the selection:** menu."
 msgstr ""
+"Los miembros pueden eliminarse uno a uno desde las acciones de la lista, o "
+"varios a la vez desde el menú **Para la selección:**."
 
 #: ../usermanual/adherents.rst:43
 msgid ""
@@ -118,6 +128,10 @@ msgid ""
 "This cannot be undone. To keep the history of your association, you may "
 "rather set the account as inactive."
 msgstr ""
+"La eliminación de un miembro también elimina su foto, sus cotizaciones, "
+"transacciones, recordatorios y valores de campos dinámicos, y los retira de "
+"sus grupos. Esto no se puede deshacer. Para mantener el historial de tu "
+"asociación, puedes marcar la cuenta como inactiva en lugar de eliminarla."
 
 # 3a1ab6fe05a94affac58695f3d772e46
 #: ../usermanual/adherents.rst:46
@@ -176,19 +190,15 @@ msgstr "cambios masivos."
 
 # 3e2b85bea66f4846850f57c165640b8d
 #: ../usermanual/adherents.rst:60
-#, fuzzy
-#| msgid ""
-#| "Each possible action per member is grouped at the end of the line, "
-#| "actions designed to be applied on a selection are at the bottom of the "
-#| "list. Plugins may add entries in both cases."
 msgid ""
 "Each possible action per member is grouped at the end of the line, actions "
 "designed to be applied on a selection are in the **For the selection:** menu "
 "above the list. Plugins may add entries in both cases."
 msgstr ""
 "Para cada miembro, cada acción posible se agrupa al final de la línea, las "
-"acciones a aplicar en una selección se encuentran en la parte inferior de la "
-"lista. Los complementos pueden añadir entradas en ambos casos."
+"acciones a aplicar en una selección se encuentran en el menú **Para la "
+"selección:** encima de la lista. Los complementos pueden añadir entradas en "
+"ambos casos."
 
 # ad7adbb2f6a743aaa1a223c431193801
 #: ../usermanual/adherents.rst:63
@@ -275,6 +285,8 @@ msgstr "fecha de modificación,"
 msgid ""
 "dynamic fields displayed in the list, except repeatable and free text ones."
 msgstr ""
+"campos dinámicos mostrados en la lista, excepto los repetibles y de texto "
+"libre."
 
 #: ../usermanual/adherents.rst:99
 msgid ""
@@ -282,6 +294,9 @@ msgid ""
 "donation during the current period. The **Show legend** link explains all "
 "the icons of the list."
 msgstr ""
+"En la lista, un icono verde identifica a **los patrocinadores**: los "
+"miembros que han realizado una donación durante el período actual. El enlace "
+"**Mostrar leyenda** explica todos los iconos de la lista."
 
 # 61d04431009f469d84b334930486691f
 #: ../usermanual/adherents.rst:101
@@ -301,6 +316,9 @@ msgid ""
 "direction. A choice field is ordered as its choices are defined, not "
 "alphabetically."
 msgstr ""
+"Los socios cuyos campos dinámicos estén vacíos siempre aparecen al final, "
+"independientemente de la dirección de ordenación. Un campo de elección se "
+"ordena según sus opciones definidas, no alfabéticamente."
 
 # e0b1accf22a842c89b425d142f455a43
 #: ../usermanual/adherents.rst:110
@@ -333,6 +351,11 @@ msgid ""
 "manage. Use the ``groups`` and ``groups_managed`` keys to keep those columns "
 "in the ``local_export_fields.inc.php`` file."
 msgstr ""
+"El导出以两个列表结束，列出了每个成员的组：`Grupos`和`Grupos gestionados`。组"
+"以完整名称（``Padre / Hijo``）形式书写，并用管道（``|``）分隔，这是：ref:`导"
+"入 <csv_imports_groups>` 所期望的格式。组管理者只能看到他们管理的组。使"
+"用``grupos``和``grupos_managed``键在``local_export_fields.inc.php``文件中保留"
+"这些列。"
 
 # 2aea5f21892d429ca03289ff2da35812
 #: ../usermanual/adherents.rst:128
@@ -354,22 +377,16 @@ msgstr ""
 
 # d05b6978063e45ed86ffbe9e8ff7cf18
 #: ../usermanual/adherents.rst:133
-#, fuzzy
-#| msgid ""
-#| "To send a new mailing, select members from the list and then use the "
-#| "`Send an email` button at the bottom of the list. If some of selected "
-#| "members does not have an email address, Galette will propose you to print "
-#| "corresponding labels."
 msgid ""
 "To send a new mailing, select members from the list and then choose **Mail** "
 "in the **For the selection:** menu above the list. If some of selected "
 "members does not have an email address, Galette will propose you to print "
 "corresponding labels."
 msgstr ""
-"Para enviar un nuevo correo, selecciona los miembros desde la lista y "
-"utiliza el botón `Enviar un correo electrónico` en la parte inferior de la "
-"lista. Si alguno de los miembros no tiene una dirección de correo "
-"electrónico, Galette te propondrá imprimir las etiquetas correspondientes."
+"Para enviar un nuevo correo, selecciona los miembros desde la lista y elige "
+"**Correo** en el menú **Para la selección:** encima de la lista. Si alguno "
+"de los miembros seleccionados no tiene una dirección de correo electrónico, "
+"Galette te propondrá imprimir las etiquetas correspondientes."
 
 #: ../usermanual/adherents.rst:135
 msgid "Selected members for mailing"
@@ -381,10 +398,14 @@ msgid ""
 "the mailing form: search a member by name or ID to add them, or remove one "
 "from the list. Changes are applied once validated."
 msgstr ""
+"El botón **Administrar socios seleccionados** permite cambiar los "
+"destinatarios desde el formulario de envío: buscar un socio por nombre o ID "
+"para añadirlo, o eliminar uno de la lista. Los cambios se aplican una vez "
+"validados."
 
 #: ../usermanual/adherents.rst:144
 msgid "Manage mailing recipients"
-msgstr ""
+msgstr "Administrar destinatarios de correo"
 
 #: ../usermanual/adherents.rst:151
 msgid ""
@@ -392,6 +413,9 @@ msgid ""
 "the :ref:`email preferences <pref_email>`; they can no longer be changed "
 "when sending a mailing."
 msgstr ""
+"Los envíos de correo siempre se realizan con el nombre y la dirección del "
+"remitente definidos en las **preferencias de correo electrónico <pref_email>"
+"**; ya no pueden modificarse al enviar un envío de correo."
 
 # 5725e99d780344e193a8a8f60be178df
 #: ../usermanual/adherents.rst:153
@@ -450,6 +474,8 @@ msgid ""
 "Each attachment has a maximum size of its own, which you can :ref:`change "
 "from the advanced configuration <upload_sizes>` page."
 msgstr ""
+"Cada adjunto tiene un tamaño máximo propio, que puedes :ref:`cambiar desde "
+"la página de configuración avanzada <upload_sizes>`."
 
 # b588f7c454ac4f23b6e558c821f1e581
 #: ../usermanual/adherents.rst:164
@@ -489,10 +515,8 @@ msgstr ""
 
 # 9b02e3d6398d48b6910d2411355ba29e
 #: ../usermanual/adherents.rst:178
-#, fuzzy
-#| msgid "send mailings,"
 msgid "Sending large mailings"
-msgstr "enviar correos electrónicos,"
+msgstr "Envío de correos masivos"
 
 #: ../usermanual/adherents.rst:182
 msgid ""
@@ -500,22 +524,30 @@ msgid ""
 "recipient in blind copy - but mail servers restrict what one message may "
 "carry, and how fast you may send."
 msgstr ""
+"Por defecto, un envío es un solo mensaje, enviado de inmediato, con todos "
+"los destinatarios en copia oculta - pero los servidores de correo "
+"electrónico restringen lo que puede llevar un solo mensaje, y cuánto rápido "
+"puedes enviarlo."
 
 #: ../usermanual/adherents.rst:186
 msgid ""
 "Using your \"personal\" SMTP provider is often not a good idea; dedicated "
 "services are better suited for large mailings."
 msgstr ""
+"Usar tu \"personal\" proveedor de SMTP a menudo no es una buena idea; los "
+"servicios dedicados están mejor adaptados para envíos masivos."
 
 #: ../usermanual/adherents.rst:188
 msgid "And you even may have limits on a dedicated service."
-msgstr ""
+msgstr "Y podrías tener límites en un servicio dedicado."
 
 #: ../usermanual/adherents.rst:190
 msgid ""
 "Galette :ref:`sending limits <mail_throttling>` changes what happens once "
 "you confirm the sending:"
 msgstr ""
+"Galette :ref:`cambia los límites de envío <mail_throttling>` una vez que "
+"confirmes el envío:"
 
 #: ../usermanual/adherents.rst:192
 msgid ""
@@ -524,6 +556,10 @@ msgid ""
 "them. Sending stays synchronous: the confirmation comes once everything has "
 "left,"
 msgstr ""
+"con un tamaño de lote fijado, Galette divide a los destinatarios en varios "
+"mensajes de hasta ese tamaño, y espera el retraso configurado entre uno y "
+"otro. El envío permanece sincrónico: la confirmación llega una vez que todo "
+"ha salido."
 
 #: ../usermanual/adherents.rst:193
 msgid ""
@@ -531,6 +567,9 @@ msgid ""
 "more. Galette stores the mailing, queues one entry per recipient, and takes "
 "you to a progress page."
 msgstr ""
+"con un límite horario o diario fijado, el envío no puede hacerse de un solo "
+"golpe más. Galette almacena el envío, coloca una entrada por destinatario en "
+"la cola y te lleva a una página de progreso."
 
 #: ../usermanual/adherents.rst:195
 msgid ""
@@ -538,10 +577,14 @@ msgid ""
 "is: recipients sent, remaining and failed, and what the quota has consumed "
 "so far. Leave it open until it announces the mailing has been sent."
 msgstr ""
+"La página de progreso envía el lote de envío por lotes y muestra cuánto ha "
+"avanzado: destinatarios enviados, restantes y fallidos, y qué cuota se ha "
+"consumido hasta ahora. Deja la página abierta hasta que anuncie que el envío "
+"ha sido completado."
 
 #: ../usermanual/adherents.rst:197
 msgid "A mailing being sent, halfway through its queue"
-msgstr ""
+msgstr "Un envío en curso, a mitad de su cola."
 
 #: ../usermanual/adherents.rst:202
 msgid ""
@@ -551,6 +594,11 @@ msgid ""
 "again, or from a :ref:`drainer running outside the browser "
 "<mailing_queue_cron>`."
 msgstr ""
+"No se pierde nada si lo cierras o si la cuota se agota antes del final: la "
+"cola se almacena en la base de datos. La página entonces te informa de que "
+"el envío se reanudará más tarde, y los destinatarios restantes se enviarán o "
+"desde un :ref:`drainer ejecutándose fuera del navegador <mailing_queue_cron>"
+"`."
 
 #: ../usermanual/adherents.rst:206
 msgid ""
@@ -558,12 +606,18 @@ msgid ""
 "proposes alternative methods to :ref:`drain the mail queue "
 "<mailing_queue_cron>` we really recommends ;-)"
 msgstr ""
+"La página de progreso es la única cosa que un envío de correo en cola "
+"*necesita*. Galette propone métodos alternativos para :ref:`vaciar la cola "
+"de correos <mailing_queue_cron>` y realmente los recomienda ;-)"
 
 #: ../usermanual/adherents.rst:208
 msgid ""
 "A queued mailing is stored in the history right away, and only counts as "
 "**sent** once its last recipient has left the queue."
 msgstr ""
+"Un envío de correo en cola se almacena en la historia de inmediato, y solo "
+"se considera **enviado** una vez que su último destinatario haya salido de "
+"la cola."
 
 # dcc74c1381e443ff8db505aaa51d3c8e
 #: ../usermanual/adherents.rst:211
@@ -709,6 +763,9 @@ msgid ""
 "A :ref:`repeatable field <dynamic_fields_repeat>` gets one column per value; "
 "a field with no limit gets 10 columns."
 msgstr ""
+"Los campos dinámicos de los socios también se pueden importar, excepto los "
+"campos de archivo. Un campo :ref:`repetible <dynamic_fields_repeat>` obtiene "
+"una columna por cada valor; un campo sin límite obtiene 10 columnas."
 
 # c72df9941cb444e79105459053e0ad14
 #: ../usermanual/adherents.rst:257
@@ -723,36 +780,43 @@ msgstr ""
 
 #: ../usermanual/adherents.rst:262
 msgid "Groups"
-msgstr ""
+msgstr "Grupos"
 
 #: ../usermanual/adherents.rst:266
 msgid ""
 "Once at least one group exists, two more fields can be added to the model:"
 msgstr ""
+"Una vez que exista al menos un grupo, se pueden agregar dos campos "
+"adicionales al modelo:"
 
 #: ../usermanual/adherents.rst:268
 msgid "**Groups**: the groups the member belongs to,"
-msgstr ""
+msgstr "**Grupos**: los grupos a los que pertenece el miembro,"
 
 #: ../usermanual/adherents.rst:269
 msgid "**Managed groups**: the groups the member manages."
-msgstr ""
+msgstr "**Grupos gestionados**: los grupos que gestiona el miembro."
 
 #: ../usermanual/adherents.rst:271
 msgid ""
 "Several groups are separated with a pipe (``|``) in the same cell, for "
 "example ``Section 33|Section 47``. A group can be named:"
 msgstr ""
+"Varios grupos se separan con un pipe (``|``) en la misma celda, por ejemplo "
+"``Sección 33|Sección 47``. Un grupo puede denominarse:"
 
 #: ../usermanual/adherents.rst:273
 msgid "**by its name**, when no other group has the same name,"
-msgstr ""
+msgstr "**por su nombre**, cuando ningún otro grupo tiene el mismo nombre,"
 
 #: ../usermanual/adherents.rst:274
 msgid ""
 "**by its full name** otherwise, with its parents, each followed by a slash "
 "surrounded by spaces, for example ``Federation / Section 33``."
 msgstr ""
+"**por su nombre completo** en caso contrario, junto con sus padres, cada uno "
+"seguido por una barra rodeada de espacios, por ejemplo ``Federación / "
+"Sección 33``."
 
 #: ../usermanual/adherents.rst:276
 msgid ""
@@ -760,6 +824,9 @@ msgid ""
 "error message gives the line and, for a shared name, the full names to "
 "choose from. An empty cell attaches the member to no group."
 msgstr ""
+"Un grupo desconocido, o un nombre compartido por varios grupos, detiene la "
+"importación; el mensaje de error indica la línea y, en caso de nombre "
+"compartido, las opciones de nombre a elegir."
 
 #: ../usermanual/adherents.rst:280
 msgid ""
@@ -767,6 +834,9 @@ msgid ""
 "columns order in the model: an exported file has to be adapted before it can "
 "be imported again."
 msgstr ""
+"La cabecera de la exportación CSV se traduce, mientras que la importación "
+"solo se basa en el orden de las columnas en el modelo: un archivo exportado "
+"debe ser adaptado antes de poder ser importado nuevamente."
 
 # d4b3193315fd4768821fae95b7883e7b
 #: ../usermanual/adherents.rst:283
@@ -775,22 +845,17 @@ msgstr "Importación"
 
 # 7f2c81a7a84242b29ff995171f20d185
 #: ../usermanual/adherents.rst:285
-#, fuzzy
-#| msgid ""
-#| "Once you have retrieved and fill the empty file, you have to send it "
-#| "using the form `Send a new file`. At this step, Galette will check your "
-#| "file extension is ``csv`` (or ``txt``) and it size does not exceed "
-#| "maximum upload file size (2Mio per default in PHP)."
 msgid ""
 "Once you have retrieved and fill the empty file, you have to send it using "
 "the form `Send a new file`. At this step, Galette will check your file "
 "extension is ``csv`` (or ``txt``) and its size does not exceed "
 "the :ref:`maximum size allowed for imports <upload_sizes>` (2 Mo by default)."
 msgstr ""
-"Una vez hayas recuperado y rellenado el archivo vacío, tienes que enviarlo "
-"utilizando el formulario `Enviar un archivo nuevo`. En este paso, Galette "
-"comprobará que la extensión del archivo sea ``csv`` (o ``txt``) y que el "
-"tamaño no exceda el tamaño máximo de subida (2Mio en PHP por defecto)."
+"Una vez que hayas recuperado y rellenado el archivo vacío, tienes que "
+"enviarlo utilizando el formulario `Enviar un archivo nuevo`. En este paso, "
+"Galette comprobará que la extensión del archivo sea ``csv`` (o ``txt``) y "
+"que su tamaño no exceda el :ref:`tamaño máximo permitido para las "
+"importaciones <upload_sizes>` (2 Mo por defecto)."
 
 # 56153cccf8ca44d5aeecf2506d060ef2
 #: ../usermanual/adherents.rst:289
@@ -832,17 +897,18 @@ msgid ""
 "When one line is incorrect, nothing from the file is stored in the database. "
 "Using the dry run first is still advised, to fix all errors before importing."
 msgstr ""
+"Si una línea es incorrecta, nada del archivo se almacena en la base de "
+"datos. Aun así, se recomienda realizar un análisis seco primero, para "
+"corregir todos los errores antes de importar."
 
 # 0f34549a281f49629338ea78f9575288
 #: ../usermanual/adherents.rst:304
-#, fuzzy
-#| msgid ""
-#| "You will have error messages than something went wrong (in dry-run mode "
-#| "or not):"
 msgid ""
 "Galette displays error messages if something went wrong, in dry-run mode or "
 "not. A successful dry run says nothing has been stored."
-msgstr "Habrá mensajes de error si algo sale mal (en modo simulacro o no):"
+msgstr ""
+"Galette muestra mensajes de error si algo sale mal, en modo simulacro o no. "
+"Un simulacro exitoso indica que no se ha guardado nada."
 
 # 107346bc7fad4bbe92de8b41c7223bf5
 #: ../usermanual/adherents.rst:308
@@ -910,7 +976,7 @@ msgstr ""
 
 #: ../usermanual/adherents.rst:328
 msgid "Resetting a second factor"
-msgstr ""
+msgstr "Reiniciar un factor de seguridad secundario"
 
 #: ../usermanual/adherents.rst:332
 msgid ""
@@ -920,6 +986,12 @@ msgid ""
 "factor: the secret and the remaining recovery codes are dropped, and the "
 "member logs in with their password alone until they enrol again."
 msgstr ""
+"Un socio que ha perdido el dispositivo que calcula sus códigos, y que no "
+"tiene ya :ref:`código de recuperación <man_2fa>` alguno, no puede iniciar "
+"sesión más. Desde la página del socio, los administradores y los miembros "
+"del personal pueden reiniciar su factor de seguridad secundario: se eliminan "
+"el secreto y los códigos de recuperación restantes, y el socio inicia sesión "
+"con solo su contraseña hasta que se inscriba de nuevo."
 
 #: ../usermanual/adherents.rst:334
 msgid ""
@@ -929,6 +1001,12 @@ msgid ""
 "administrator's, and an administrator cannot reset another administrator's: "
 "only the super administrator can."
 msgstr ""
+"Un reinicio solo va en una dirección. Tu propio factor de seguridad "
+"secundario no se reinicia desde aquí -- usa tu propia página, que pide un "
+"código primero, para que una sesión que alguien más encontrara abierta no "
+"pueda eliminarlo. Un miembro del personal no puede reiniciar el de un "
+"administrador, y un administrador no puede reiniciar el de otro "
+"administrador: solo el administrador supremo puede."
 
 #: ../usermanual/adherents.rst:338
 msgid ""
@@ -937,6 +1015,9 @@ msgid ""
 "getting one removed. The reset is recorded in the history, with who did it "
 "and for whom."
 msgstr ""
+"Comprueba quién pide. Reiniciar un factor de seguridad elimina una "
+"protección, y una llamada telefónica que afirma ser un socio es exactamente "
+"cómo alguien podría intentar eliminarla."
 
 # 223e5cf58e9a4d5ba43063bb9c04959a
 #: ../usermanual/adherents.rst:341
