@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-07 07:33+0100\n"
-"PO-Revision-Date: 2026-12-10 01:27+0000\n"
+"PO-Revision-Date: 2026-12-11 01:51+0000\n"
 "Last-Translator: Brayan Rincon <brayan262@gmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/galette/doc-user-"
 "preferences/es/>\n"
@@ -173,6 +173,10 @@ msgid ""
 "of the association can be used as variables in :ref:`emails contents "
 "<emails_contents>` and in :ref:`PDF models <pdf_models>`."
 msgstr ""
+"El nombre, la dirección, el número de teléfono, la dirección de correo "
+"electrónico y el sitio web de la asociación pueden utilizarse como variables "
+"en los contenidos de los correos electrónicos <emails_contents> y en los "
+"modelos de PDF <pdf_models>."
 
 #: ../usermanual/preferences.rst:43
 msgid "Social networks"
@@ -228,6 +232,8 @@ msgid ""
 "**Default payment type**: the payment type selected by default when a "
 "contribution is added,"
 msgstr ""
+"**Tipo de pago predeterminado**: el tipo de pago seleccionado por defecto "
+"cuando se añade una cotización,"
 
 #: ../usermanual/preferences.rst:67
 msgid ""
@@ -515,6 +521,10 @@ msgid ""
 "The settings it held before have been turned into permissions of the system "
 "roles when upgrading, see :ref:`roles_upgrade`."
 msgstr ""
+"Los derechos se gestionan con :ref:`roles <roles>`; esta pestaña solo enlaza "
+"a ellos. Los ajustes que se mantenían antes se han convertido en permisos de "
+"los roles del sistema durante la actualización, véase :ref:`actualización de "
+"roles <roles>`."
 
 # cbeeb62ca88c4220b7d99bddfa5a24b5
 #: ../usermanual/preferences.rst:130
@@ -647,18 +657,25 @@ msgid ""
 "Links to download :ref:`documents <documents>` can be inserted as well; "
 "see :ref:`links in emails and PDF <documents_replacements>`."
 msgstr ""
+"Enlaces para descargar :ref:`documentos <documents>` también pueden "
+"insertarse; véase :ref:`enlaces en correos electrónicos y PDF "
+"<documents_replacements>`."
 
 #: ../usermanual/preferences.rst:160
 msgid ""
 "The **qmail** method has been removed. Instances still configured with it "
 "are switched to ``sendmail`` when the database is updated."
 msgstr ""
+"El método **qmail** ha sido eliminado. Las instancias aún configuradas con "
+"él se pasan a ``sendmail`` cuando se actualiza la base de datos."
 
 #: ../usermanual/preferences.rst:161
 msgid ""
 "The **GMail** method has been removed. Instances still configured with it "
 "are switched to ``SMTP`` when the database is updated."
 msgstr ""
+"El método **GMail** ha sido eliminado. Las instancias aún configuradas con "
+"él se pasan a ``SMTP`` cuando se actualiza la base de datos."
 
 # 00f6183b026e4c48968c8042e8d55636
 #: ../usermanual/preferences.rst:163
@@ -715,27 +732,33 @@ msgstr ""
 
 #: ../usermanual/preferences.rst:177
 msgid "Testing the settings"
-msgstr ""
+msgstr "Prueba de configuración"
 
 #: ../usermanual/preferences.rst:181
 msgid ""
 "Two buttons, under the emailing method, check your settings before you rely "
 "on them:"
 msgstr ""
+"Dos botones, bajo el método de envío de correo, comprueba tus "
+"configuraciones antes de confiar en ellas:"
 
 #: ../usermanual/preferences.rst:183
 msgid "Testing the email settings"
-msgstr ""
+msgstr "Prueba de configuración de correo electrónico"
 
 #: ../usermanual/preferences.rst:188
 msgid ""
 "**Test connection** connects to the mail server and checks that it accepts "
 "your settings, without sending anything,"
 msgstr ""
+"**Prueba conexión** se conecta al servidor de correo y comprueba que acepta "
+"tus configuraciones, sin enviar nada,"
 
 #: ../usermanual/preferences.rst:189
 msgid "**Send a test email** sends a message, to make sure it really arrives."
 msgstr ""
+"**Enviar un correo de prueba** envía un mensaje para comprobar que realmente "
+"llega."
 
 #: ../usermanual/preferences.rst:191
 msgid ""
@@ -743,6 +766,10 @@ msgid ""
 "saved yet: you can try several values, and save once it works. Nothing can "
 "be tested when **Emailing disabled** is selected."
 msgstr ""
+"Los tests se ejecutan con los ajustes mostrados en el formulario, incluso "
+"los que aún no se han guardado: puedes probar varios valores e guardar una "
+"vez que funcione. No se puede probar nada cuando **El envío de correo está "
+"deshabilitado** está seleccionado."
 
 # c155269802ff4893aa68f8604e2d0198
 #: ../usermanual/preferences.rst:196
@@ -753,7 +780,7 @@ msgstr "Enviar parámetros del correo electrónico:"
 
 #: ../usermanual/preferences.rst:202
 msgid "This is an **experimental** feature."
-msgstr ""
+msgstr "Esta es una característica **experimental**."
 
 #: ../usermanual/preferences.rst:204
 msgid ""
@@ -761,6 +788,10 @@ msgid ""
 "`report what you find <https://bugs.galette.eu>`_. Leaving the settings at "
 "their default keeps Galette sending exactly as it always did."
 msgstr ""
+"Pruébalo en una instancia de prueba antes de tu instancia de producción, "
+"observa con atención y `comunica lo que encuentres <https://bugs.galette.eu>"
+"`_. Mantener las configuraciones en sus valores predeterminados hace que "
+"Galette envíe exactamente como siempre lo ha hecho."
 
 #: ../usermanual/preferences.rst:206
 msgid ""
@@ -770,6 +801,12 @@ msgid ""
 "hour or per day. Galette can respect those restrictions, from five settings "
 "of the :ref:`advanced configuration <advanced_config>` page:"
 msgstr ""
+"Los servidores de correo electrónico rara vez están dispuestos a aceptar "
+"todo lo que les arrojes. Restringen el número de destinatarios que puede "
+"llevar un solo mensaje, el número de mensajes que puede llevar una conexión, "
+"o el número de mensajes que puedes enviar por hora o por día. Galette puede "
+"respetar esas restricciones, a partir de cinco configuraciones de la página "
+"de :ref:`configuración avanzada <advanced_config>`:"
 
 #: ../usermanual/preferences.rst:208
 msgid ""
@@ -802,28 +839,38 @@ msgid ""
 "messages of a mailing instead of reconnecting for each one. Enabled by "
 "default."
 msgstr ""
+"``pref_mail_smtp_keepalive``: mantiene la conexión SMTP abierta durante los "
+"mensajes de un envío de correo en lugar de reconectar para cada uno. "
+"Habilitado por defecto."
 
 #: ../usermanual/preferences.rst:214
 msgid ""
 "Apart from the keepalive, they all ship disabled: an instance that is "
 "updated behaves exactly as it did before."
 msgstr ""
+"Aparte del keepalive, todos se envían deshabilitados: una instancia "
+"actualizada comporta exactamente igual que antes."
 
 #: ../usermanual/preferences.rst:216
 msgid ""
 "Filter the advanced configuration on ``pref_mail_`` to get them all, next to "
 "the SMTP settings. The four that drive the queue carry the **alpha** marker:"
 msgstr ""
+"Filtrar la configuración avanzada sobre ``pref_mail_`` para obtenerlos "
+"todos, junto con las opciones de SMTP. Las cuatro que impulsan la cola "
+"llevan el marcador **alfa**:"
 
 #: ../usermanual/preferences.rst:218
 msgid "The sending limits, in the advanced configuration"
-msgstr ""
+msgstr "Los límites de envío en la configuración avanzada"
 
 #: ../usermanual/preferences.rst:223
 msgid ""
 "Refer to your mail provider's documentation for the values to use, along "
 "with the SMTP settings."
 msgstr ""
+"Consulta la documentación de tu proveedor de correo para los valores a "
+"utilizar, junto con las opciones de SMTP."
 
 #: ../usermanual/preferences.rst:227
 msgid ""
@@ -831,15 +878,22 @@ msgid ""
 "<mailing_queue>`: as soon as one of them is set, a mailing can no longer be "
 "sent in a single page load."
 msgstr ""
+"Los límites horarios y diarios convierten el envío en una :ref:`cola "
+"<mailing_queue>`: tan pronto como se establezca uno de ellos, un envío ya no "
+"puede realizarse en una carga de página única."
 
 #: ../usermanual/preferences.rst:231
 msgid ""
 "Limits count **recipients**, not messages, and for all messages Galette send."
 msgstr ""
+"Limita el número de destinatarios, no los mensajes, y afecta a todos los "
+"mensajes que Galette envía."
 
 #: ../usermanual/preferences.rst:233
 msgid "The real limit of course depends on all usages of configured server."
 msgstr ""
+"El límite real, por supuesto, depende de todas las utilizaciones del "
+"servidor configurado."
 
 # 0bbb4824cd6347c5b0d2638efa8cb879
 #: ../usermanual/preferences.rst:236
@@ -855,42 +909,54 @@ msgid ""
 "This tab describes the sheets of self-adhesive labels you print the "
 "addresses of your members on. All sizes are in millimeters:"
 msgstr ""
+"Esta pestaña describe las etiquetas adhesivas que imprimes con los datos de "
+"los socios. Todas las medidas están en milímetros:"
 
 #: ../usermanual/preferences.rst:245
 msgid ""
 "**Vertical margins** and **Horizontal margins**: the blank space around the "
 "labels, on the edges of the sheet,"
 msgstr ""
+"**Margen vertical** y **Margen horizontal**: el espacio en blanco alrededor "
+"de las etiquetas, en los bordes del folio,"
 
 #: ../usermanual/preferences.rst:246
 msgid ""
 "**Vertical spacing** and **Horizontal spacing**: the blank space between two "
 "labels,"
 msgstr ""
+"**Espaciado vertical** y **Espaciado horizontal**: el espacio en blanco "
+"entre dos etiquetas,"
 
 #: ../usermanual/preferences.rst:247
 msgid "**Label width** and **Label height**: the size of one label,"
 msgstr ""
+"**Anchura de la etiqueta** y **Altura de la etiqueta**: el tamaño de una "
+"etiqueta"
 
 #: ../usermanual/preferences.rst:248
 msgid ""
 "**Number of label columns** and **Number of label lines**: how many labels a "
 "sheet holds,"
 msgstr ""
+"**Número de columnas de etiquetas** y **Número de líneas de etiquetas**: "
+"cuántas etiquetas contiene una hoja"
 
 #: ../usermanual/preferences.rst:249
 msgid "**Font size**: the size of the text printed on the labels,"
-msgstr ""
+msgstr "**Tamaño de la fuente**: el tamaño del texto impreso en las etiquetas"
 
 #: ../usermanual/preferences.rst:250
 msgid ""
 "**Print border**: print a grey border around each label, handy for a first "
 "try on plain paper."
 msgstr ""
+"**Borde de impresión**: imprimir un borde gris alrededor de cada etiqueta, "
+"útil para un primer intento en papel blanco."
 
 #: ../usermanual/preferences.rst:252
 msgid "The values usually are written on the box of the labels."
-msgstr ""
+msgstr "Los valores suelen estar escritos en la caja de las etiquetas."
 
 # ee97b5ef64aa4487abe84564b37446a8
 #: ../usermanual/preferences.rst:255
@@ -904,23 +970,31 @@ msgstr "Ajustes de Galette, pestaña tarjetas"
 #: ../usermanual/preferences.rst:262
 msgid "This tab sets the content and the look of the member cards:"
 msgstr ""
+"Esta pestaña configura el contenido y el aspecto de las tarjetas de socio:"
 
 #: ../usermanual/preferences.rst:264
 msgid ""
 "**Short Text (Card Center)**: a short text printed in the middle of the "
 "card, 10 characters at most; the acronym of your association for example,"
 msgstr ""
+"**Texto breve (centro de la tarjeta)**: un texto breve impreso en el centro "
+"de la tarjeta, hasta 10 caracteres; el acrónimo de su asociación, por "
+"ejemplo,"
 
 #: ../usermanual/preferences.rst:265
 msgid ""
 "**Long Text (Bottom Line)**: a text printed at the bottom of the card, 65 "
 "characters at most,"
 msgstr ""
+"**Texto largo (línea inferior)**: un texto impreso en la línea inferior de "
+"la tarjeta, hasta 65 caracteres;"
 
 #: ../usermanual/preferences.rst:266
 msgid ""
 "**Strip Text Color**: the color of the text written on the bottom strip,"
 msgstr ""
+"**Color del texto de la banda inferior**: el color del texto escrito en la "
+"banda inferior,"
 
 #: ../usermanual/preferences.rst:267
 msgid ""
@@ -929,27 +1003,38 @@ msgid ""
 "the status of the member; the honor color is used for benefactor and founder "
 "members,"
 msgstr ""
+"**Color del socio activo**, **Color de los miembros del consejo** y **Color "
+"de los socios honrados**: el color del texto principal y de la banda "
+"inferior, dependiendo del estado del socio; el color de honor se utiliza "
+"para socios benéficos y fundadores,"
 
 #: ../usermanual/preferences.rst:268
 msgid ""
 "**Logo**: a logo for printing, if the one of the association does not suit,"
 msgstr ""
+"**Logotipo**: un logotipo para impresión, en caso de que el de la asociación "
+"no sea adecuado,"
 
 #: ../usermanual/preferences.rst:269
 msgid ""
 "**Allow members to print card ?**: members can download their own card, as "
 "long as their membership is up to date,"
 msgstr ""
+"**Permitir a los socios imprimir la tarjeta ?**: los socios pueden descargar "
+"su propia tarjeta siempre y cuando su membresía esté actualizada,"
 
 #: ../usermanual/preferences.rst:270
 msgid "**Show title ?**: print the title (Mr., Mrs....) in front of the name,"
 msgstr ""
+"**Mostrar título ?**: imprimir el título (Sr., Sra., etc.) antes del nombre,"
 
 #: ../usermanual/preferences.rst:271
 msgid ""
 "**Address type**: what is printed under the name: email, zip code and town, "
 "nickname, profession or member number,"
 msgstr ""
+"**Tipo de dirección**: lo que se imprime bajo el nombre: email, código "
+"postal y ciudad, apodo, profesión o número de socio,"
 
 #: ../usermanual/preferences.rst:272
 msgid ""
@@ -957,19 +1042,24 @@ msgid ""
 "separated with a slash (*2026/2027*), or ``DEADLINE`` to print the end of "
 "membership of each member,"
 msgstr ""
+"**Año**: el año impreso en la tarjeta. Puede ser un año, dos años separados "
+"por una barra (*2026/2027*), o ``DEADLINE`` para imprimir la fecha de "
+"finalización de la membresía de cada socio,"
 
 #: ../usermanual/preferences.rst:273
 msgid ""
 "margins, spacing, width and height of the cards on the page, in millimeters."
 msgstr ""
+"margen, espaciado, anchura y altura de las tarjetas en la página, en "
+"milímetros."
 
 #: ../usermanual/preferences.rst:275
 msgid "Colors are written in hexadecimal notation, ``#RRGGBB``."
-msgstr ""
+msgstr "Los colores se escriben en notación hexadecimal, ``#RRGGBB``."
 
 #: ../usermanual/preferences.rst:280
 msgid "Dynamic fields"
-msgstr ""
+msgstr "Campos dinámicos"
 
 #: ../usermanual/preferences.rst:284
 msgid ""
@@ -977,6 +1067,9 @@ msgid ""
 "association that Galette does not know about: a registration number, a bank "
 "account number, the name of the president..."
 msgstr ""
+"Puedes añadir tus propios campos a las preferencias, para información sobre "
+"tu asociación que Galette no conoce: un número de registro, un número de "
+"cuenta bancaria, el nombre del presidente..."
 
 #: ../usermanual/preferences.rst:286
 msgid ""
@@ -985,6 +1078,11 @@ msgid ""
 "displayed in this tab, and can be used as variables in :ref:`emails contents "
 "<emails_contents>` and in :ref:`PDF models <pdf_models>`."
 msgstr ""
+"Los crea desde **Configuración**, luego **Campos dinámicos**, eligiendo el "
+"formulario **Configuración**; consulta :ref:`campos dinámicos "
+"<dynamic_fields>`. Luego se muestran en esta pestaña y pueden utilizarse "
+"como variables en :ref:`contenidos de correo electrónico <emails_contents>` "
+"e :ref:`modelos de PDF <pdf_models>`."
 
 # 59f3f24b2678418cbaf8264cb61c56f5
 #: ../usermanual/preferences.rst:291
@@ -1048,6 +1146,9 @@ msgid ""
 "password against the values currently selected; do not forget to save your "
 "preferences once you are happy with the result."
 msgstr ""
+"El campo **Prueba una contraseña:** al final de la pestaña comprueba "
+"cualquier contraseña contra los valores actualmente seleccionados; no "
+"olvides guardar tus preferencias una vez estés satisfecho con el resultado."
 
 # 053343e209714fffabbdaecff65a81e5
 #: ../usermanual/preferences.rst:315
@@ -1263,6 +1364,11 @@ msgid ""
 "changes every thirty seconds and comes from an application on the user own "
 "phone or computer. A stolen password is then not enough anymore."
 msgstr ""
+"La contraseña es un factor único: quien la conoce está dentro. La "
+"autenticación de dos factores, inmediatamente después de la contraseña, pide "
+"un código de seis dígitos que cambia cada treinta segundos y proviene de una "
+"aplicación en el propio teléfono o ordenador del usuario. Una contraseña "
+"robada ya no es suficiente."
 
 #: ../usermanual/preferences.rst:374
 msgid ""
@@ -1270,6 +1376,9 @@ msgid ""
 "authenticator application speaks; no third party service is involved, and "
 "nothing leaves your server."
 msgstr ""
+"Galette implementa el estándar TOTP (:rfc:`6238`), el que utilizan todas las "
+"aplicaciones de autenticación; no se involucra ningún servicio externo, y "
+"nada sale de tu servidor."
 
 #: ../usermanual/preferences.rst:376
 msgid ""
@@ -1277,6 +1386,9 @@ msgid ""
 "their own account, nobody has to. This is the **optional** policy, the "
 "default one."
 msgstr ""
+"La autenticación de dos factores está siempre disponible: todos pueden "
+"habilitarla desde su propia cuenta, nadie tiene que hacerlo. Esta es la "
+"política **opcional** por defecto."
 
 #: ../usermanual/preferences.rst:380
 msgid ""
@@ -1284,6 +1396,9 @@ msgid ""
 "switch to **optional** on update; second factors enabled before are asked "
 "for again."
 msgstr ""
+"La política **desactivada** ha sido eliminada. Las instancias donde se "
+"seleccionó esa opción pasan a **opcional** en la actualización; los segundos "
+"factores habilitados antes se solicitan nuevamente."
 
 #: ../usermanual/preferences.rst:382
 msgid ""
@@ -1294,6 +1409,13 @@ msgid ""
 "way back is a command in the database. It is planned for a later version, "
 "once the optional policy has been used in the field."
 msgstr ""
+"Hacer que el segundo factor sea **obligatorio** — para administradores y "
+"miembros del personal, o para todos— está escrito y probado, pero aún no se "
+"ofrece: bajo una política obligatoria, un reloj de servidor que se desvíe o "
+"un registro incorrecto ponen fuera de su propia instancia una asociación "
+"entera, y la única forma de volver es un comando en la base de datos. Se "
+"planea para una versión posterior, una vez que se haya utilizado la política "
+"opcional en el campo."
 
 #: ../usermanual/preferences.rst:384
 msgid ""
@@ -1304,6 +1426,13 @@ msgid ""
 "remembered in a cookie of the browser, so the invitation comes back on a new "
 "browser, or after a year."
 msgstr ""
+"Dado que nadie está obligado a inscribirse, los administradores y los "
+"miembros del personal —las cuentas que pueden leer el estado civil, las "
+"direcciones y los datos financieros de cada socio— se les invita a "
+"configurar un segundo factor de autenticación al iniciar sesión, con un "
+"botón **Más tarde** y uno **No preguntar de nuevo**. El rechazo se guarda en "
+"un cookie del navegador, por lo que la invitación vuelve en un nuevo "
+"navegador o después de un año."
 
 #: ../usermanual/preferences.rst:386
 msgid ""
@@ -1312,6 +1441,11 @@ msgid ""
 "<cli_twofactor_suspend>` from the command line, for the whole instance. "
 "Second factors are kept, and asked for again once the suspension ends."
 msgstr ""
+"Cuando nadie puede proporcionar un código -- por ejemplo, si el reloj del "
+"servidor se ha desviado -- el segundo factor puede suspenderse durante unas "
+"pocas horas <cli_twofactor_suspend> desde la línea de comandos para toda la "
+"instancia. Se mantienen los segundo factores y se solicitan de nuevo una vez "
+"finalizada la suspensión."
 
 #: ../usermanual/preferences.rst:388
 msgid ""
@@ -1319,6 +1453,9 @@ msgid ""
 "not a member, it has no recovery codes; see :ref:`what to do should you lose "
 "it <faq_2fa>`."
 msgstr ""
+"El superadministrador también está cubierto, como cualquier otra cuenta. "
+"Como no es un socio, no tiene códigos de recuperación; véase :ref:`qué hacer "
+"si lo pierdes <faq_2fa>`."
 
 #: ../usermanual/preferences.rst:390
 msgid ""
@@ -1327,6 +1464,10 @@ msgid ""
 "Administrators and staff members can :ref:`reset the second factor of a "
 "member <member_2fa_reset>` who lost it."
 msgstr ""
+"Los socios habilitan y gestionan su propio segundo factor desde su cuenta; "
+"esto se describe en :ref:`la sección de socios de este manual <man_2fa>`. "
+"Los administradores y miembros del personal pueden :ref:`restablecer el "
+"segundo factor de un socio que lo haya perdido <member_2fa_reset>`."
 
 #: ../usermanual/preferences.rst:395
 msgid "Authentication attempts"
@@ -1339,32 +1480,43 @@ msgid ""
 "are refused for a while, even with the right password. The same applies to "
 "password recovery requests and to self registrations."
 msgstr ""
+"Para proteger las cuentas de personas que prueben contraseñas una tras otra, "
+"Galette cuenta los intentos fallidos. Después de demasiados fallos, los "
+"intentos posteriores se rechazan durante un tiempo, incluso con la "
+"contraseña correcta. Lo mismo se aplica a las solicitudes de recuperación de "
+"contraseña y a los registros de usuario por cuenta propia."
 
 #: ../usermanual/preferences.rst:401
 msgid "By default:"
-msgstr ""
+msgstr "Por defecto:"
 
 #: ../usermanual/preferences.rst:403
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
-msgstr ""
+msgstr "5 intentos fallidos en una cuenta, desde una dirección, en 15 minutos,"
 
 #: ../usermanual/preferences.rst:404
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
+"30 intentos fallidos desde una dirección, en cualquier cuenta, en 15 minutos,"
 
 #: ../usermanual/preferences.rst:405
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr ""
+"100 fallos de inicio de sesión en una cuenta, desde cualquier lugar, en un "
+"día,"
 
 #: ../usermanual/preferences.rst:406
 msgid "3 password recovery requests within an hour,"
-msgstr ""
+msgstr "3 solicitudes de recuperación de contraseña en una hora,"
 
 #: ../usermanual/preferences.rst:408
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
 msgstr ""
+"se negarán los intentos adicionales durante 15 minutos. Estos umbrales y "
+"duraciones se pueden cambiar desde la :ref:`configuración avanzada "
+"<advanced_config>`."
 
 #: ../usermanual/preferences.rst:410
 msgid ""
@@ -1372,6 +1524,9 @@ msgid ""
 "right now: what is counted, the account, the address, the number of failures "
 "and until when attempts are refused."
 msgstr ""
+"**Configuración**, luego **Intentos de inicio de sesión** lista lo que se "
+"niega actualmente: lo que se cuenta, la cuenta, la dirección, el número de "
+"fallos y hasta cuándo se niegan los intentos."
 
 #: ../usermanual/preferences.rst:412
 msgid "Authentication attempts currently refused"
@@ -1382,10 +1537,13 @@ msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
 msgstr ""
+"Cuando un socio te dice que ya no puede iniciar sesión, mira aquí: **Sube** "
+"les permite intentarlo de nuevo de inmediato, y **Sube a todos** limpia toda "
+"la lista."
 
 #: ../usermanual/preferences.rst:420
 msgid "Super administrator credentials"
-msgstr ""
+msgstr "Credenciales de superadministrador"
 
 #: ../usermanual/preferences.rst:424
 msgid ""
@@ -1393,12 +1551,18 @@ msgid ""
 "Once logged in as super administrator, go to **My account**, then **My "
 "information**. Galette asks for the current password before saving a new one."
 msgstr ""
+"Las credenciales de superadministrador ya no están en las preferencias. Una "
+"vez iniciado sesión como superadministrador, vaya a **Mi cuenta**, luego a "
+"**Mis datos personales**. Galette solicita la contraseña actual antes de "
+"guardar una nueva."
 
 #: ../usermanual/preferences.rst:426
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."
 msgstr ""
+"Si se pierde esa contraseña, se puede cambiar desde la línea de comandos "
+"<cli_superadmin_password>."
 
 #~ msgid "Define few extra rights:"
 #~ msgstr "Define pocos permisos adicionales:"
