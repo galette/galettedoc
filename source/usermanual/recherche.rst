@@ -106,8 +106,7 @@ Members of a membership period
 
 The **membership over a period** part of the advanced search finds members from their membership history: who was a member during a given season, for a grant application for example, or who has been a member for long enough to vote at a general meeting.
 
-* **Membership period**: pick a period from the list to fill in both dates of the next criterion. Periods go from one **Beginning of membership** date to the day before the next one, and are named after their years (``2024/2025``, or ``2025`` when they begin on January 1st). When memberships are extended for a number of months from the contribution instead, periods are calendar years.
-* **Had a membership**: finds members with a membership contribution overlapping the two dates. Any period can be used, not only the ones of the list; one of the dates can be left empty, and both can be :ref:`relative dates <relative_dates>`.
+* **Had a membership**: finds members with a membership contribution overlapping a period. Pick it from the list, which fills in both dates, or enter the dates. Periods of the list go from one **Beginning of membership** date to the day before the next one, and are named after their years (``2024/2025``, or ``2025`` when they begin on January 1st); when memberships are extended for a number of months from the contribution instead, they are calendar years. One of the dates can be left empty, and both can be :ref:`relative dates <relative_dates>`.
 * **First membership**: finds members whose very first membership contribution began between the two dates.
 
 Only membership contributions count; donations are ignored. Some limits are to be kept in mind:
