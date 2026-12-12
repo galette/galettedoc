@@ -97,6 +97,32 @@ Some examples:
 
 A relative date is computed again each time the search is run: a :ref:`saved search <saved_searches>` using *today + 30 days* always lists what is due within 30 days, whatever the day it is executed. Months and years are added calendar-wise: one month after January 31st is the last day of February.
 
+.. _membership_periods:
+
+Members of a membership period
+------------------------------
+
+.. versionadded:: 1.4.0
+
+The **membership over a period** part of the advanced search finds members from their membership history: who was a member during a given season, for a grant application for example, or who has been a member for long enough to vote at a general meeting.
+
+* **Membership period**: pick a period from the list to fill in both dates of the next criterion. Periods go from one **Beginning of membership** date to the day before the next one, and are named after their years (``2024/2025``, or ``2025`` when they begin on January 1st). When memberships are extended for a number of months from the contribution instead, periods are calendar years.
+* **Had a membership**: finds members with a membership contribution overlapping the two dates. Any period can be used, not only the ones of the list; one of the dates can be left empty, and both can be :ref:`relative dates <relative_dates>`.
+* **First membership**: finds members whose very first membership contribution began between the two dates.
+
+Only membership contributions count; donations are ignored. Some limits are to be kept in mind:
+
+* members exempted from dues have no membership contribution, they are never found,
+* removing a member also removes their contributions: figures of a past period decrease when members are removed afterwards,
+* **First membership** only looks at the first contribution: it does not check memberships have been renewed every year since.
+
+Some examples:
+
+* **Members of the current season**: *start of the membership period* and *end of the membership period* as membership dates, stored as a :ref:`saved search <saved_searches>` to be run again each season,
+* **Members allowed to vote at the general meeting**, when the statutes require one year of membership: the current period as membership dates, and a first membership before *today - 1 year*; then select the whole list and print an :ref:`attendance sheet <attendance_sheet>`.
+
+The :ref:`charts <charts>` page shows the number of members of each period, counted the same way.
+
 .. _saved_searches:
 
 Saved searches

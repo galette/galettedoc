@@ -278,7 +278,7 @@ msgstr ""
 "prolongées d'un nombre de mois à partir de la contribution, il n'existe pas "
 "de période commune, et ces deux dates de référence ne sont pas proposées."
 
-#: ../usermanual/recherche.rst:92
+#: ../usermanual/recherche.rst:92 ../usermanual/recherche.rst:119
 msgid "Some examples:"
 msgstr "Quelques exemples :"
 
@@ -320,10 +320,124 @@ msgstr ""
 "février."
 
 #: ../usermanual/recherche.rst:103
+msgid "Members of a membership period"
+msgstr "Adhérents d'une période d'adhésion"
+
+#: ../usermanual/recherche.rst:107
+msgid ""
+"The **membership over a period** part of the advanced search finds members "
+"from their membership history: who was a member during a given season, for a "
+"grant application for example, or who has been a member for long enough to "
+"vote at a general meeting."
+msgstr ""
+"La partie **adhésion sur une période** de la recherche avancée retrouve les "
+"adhérents d'après leur historique d'adhésion : qui était adhérent pendant "
+"une saison donnée, pour une demande de subvention par exemple, ou qui est "
+"adhérent depuis assez longtemps pour voter en assemblée générale."
+
+#: ../usermanual/recherche.rst:109
+msgid ""
+"**Membership period**: pick a period from the list to fill in both dates of "
+"the next criterion. Periods go from one **Beginning of membership** date to "
+"the day before the next one, and are named after their years (``2024/2025``, "
+"or ``2025`` when they begin on January 1st). When memberships are extended "
+"for a number of months from the contribution instead, periods are calendar "
+"years."
+msgstr ""
+"**Période d'adhésion** : choisissez une période dans la liste pour remplir "
+"les deux dates du critère suivant. Les périodes vont d'une **date de début "
+"d'exercice** à la veille de la suivante, et portent le nom de leurs années "
+"(``2024/2025``, ou ``2025`` quand elles commencent le 1er janvier). Quand "
+"les adhésions sont prolongées d'un nombre de mois à partir de la "
+"contribution, les périodes sont des années civiles."
+
+#: ../usermanual/recherche.rst:110
+msgid ""
+"**Had a membership**: finds members with a membership contribution "
+"overlapping the two dates. Any period can be used, not only the ones of the "
+"list; one of the dates can be left empty, and both can be :ref:`relative "
+"dates <relative_dates>`."
+msgstr ""
+"**A adhéré** : retrouve les adhérents dont une contribution d'adhésion "
+"chevauche les deux dates. N'importe quelle période peut être utilisée, pas "
+"seulement celles de la liste ; l'une des dates peut rester vide, et toutes "
+"deux peuvent être des :ref:`dates relatives <relative_dates>`."
+
+#: ../usermanual/recherche.rst:111
+msgid ""
+"**First membership**: finds members whose very first membership contribution "
+"began between the two dates."
+msgstr ""
+"**Première adhésion** : retrouve les adhérents dont la toute première "
+"contribution d'adhésion a commencé entre les deux dates."
+
+#: ../usermanual/recherche.rst:113
+msgid ""
+"Only membership contributions count; donations are ignored. Some limits are "
+"to be kept in mind:"
+msgstr ""
+"Seules les contributions d'adhésion comptent ; les dons sont ignorés. "
+"Quelques limites sont à garder en tête :"
+
+#: ../usermanual/recherche.rst:115
+msgid ""
+"members exempted from dues have no membership contribution, they are never "
+"found,"
+msgstr ""
+"les adhérents exemptés de cotisation n'ont pas de contribution d'adhésion, "
+"ils ne sont jamais retrouvés,"
+
+#: ../usermanual/recherche.rst:116
+msgid ""
+"removing a member also removes their contributions: figures of a past period "
+"decrease when members are removed afterwards,"
+msgstr ""
+"supprimer un adhérent supprime aussi ses contributions : les effectifs d'une "
+"période passée baissent quand des adhérents sont supprimés par la suite,"
+
+#: ../usermanual/recherche.rst:117
+msgid ""
+"**First membership** only looks at the first contribution: it does not check "
+"memberships have been renewed every year since."
+msgstr ""
+"**Première adhésion** ne regarde que la première contribution : elle ne "
+"vérifie pas que l'adhésion a été renouvelée chaque année depuis."
+
+#: ../usermanual/recherche.rst:121
+msgid ""
+"**Members of the current season**: *start of the membership period* and *end "
+"of the membership period* as membership dates, stored as a :ref:`saved "
+"search <saved_searches>` to be run again each season,"
+msgstr ""
+"**Adhérents de la saison en cours** : *début de la période d'adhésion* et "
+"*fin de la période d'adhésion* comme dates d'adhésion, enregistrées dans "
+"une :ref:`recherche sauvegardée <saved_searches>` à relancer à chaque saison,"
+
+#: ../usermanual/recherche.rst:122
+msgid ""
+"**Members allowed to vote at the general meeting**, when the statutes "
+"require one year of membership: the current period as membership dates, and "
+"a first membership before *today - 1 year*; then select the whole list and "
+"print an :ref:`attendance sheet <attendance_sheet>`."
+msgstr ""
+"**Adhérents autorisés à voter en assemblée générale**, quand les statuts "
+"demandent un an d'adhésion : la période en cours comme dates d'adhésion, et "
+"une première adhésion avant *aujourd'hui - 1 an* ; sélectionnez ensuite "
+"toute la liste et imprimez une :ref:`liste d'émargement <attendance_sheet>`."
+
+#: ../usermanual/recherche.rst:124
+msgid ""
+"The :ref:`charts <charts>` page shows the number of members of each period, "
+"counted the same way."
+msgstr ""
+"La page des :ref:`graphiques <charts>` affiche le nombre d'adhérents de "
+"chaque période, comptés de la même façon."
+
+#: ../usermanual/recherche.rst:129
 msgid "Saved searches"
 msgstr "Recherches enregistrées"
 
-#: ../usermanual/recherche.rst:107
+#: ../usermanual/recherche.rst:133
 msgid ""
 "Every search on members can be stored (with a name) in order to be executed "
 "again later. They are accessible only for their author."
@@ -332,7 +446,7 @@ msgstr ""
 "être exécutée à nouveau par la suite. Elles ne sont accessibles que par leur "
 "propre auteur."
 
-#: ../usermanual/recherche.rst:109
+#: ../usermanual/recherche.rst:135
 msgid ""
 "After you proceed a search (\"simple\" or \"advanced\"), just click on the "
 "\"Save\" button, and pick up a name."
@@ -340,19 +454,19 @@ msgstr ""
 "Après avoir effectué une recherche (\"simple\" ou \"avancée\"), cliquez "
 "juste sur le bouton « Enregistrer » et choisissez un nom."
 
-#: ../usermanual/recherche.rst:111
+#: ../usermanual/recherche.rst:137
 msgid "Save a search"
 msgstr "Enregistrer une recherche"
 
-#: ../usermanual/recherche.rst:116
+#: ../usermanual/recherche.rst:142
 msgid "You can find saved searches in the list:"
 msgstr "Vous pouvez trouver les recherches sauvegardées dans la liste :"
 
-#: ../usermanual/recherche.rst:118
+#: ../usermanual/recherche.rst:144
 msgid "Searches list"
 msgstr "Liste des recherches"
 
-#: ../usermanual/recherche.rst:123
+#: ../usermanual/recherche.rst:149
 msgid ""
 "From this list, you will be able to remove or execute again searches, and "
 "also see a detail of used criteria. :ref:`Relative dates <relative_dates>` "
@@ -364,7 +478,7 @@ msgstr ""
 "toutes lettres, suivies de la date à laquelle elles correspondent "
 "actuellement."
 
-#: ../usermanual/recherche.rst:127
+#: ../usermanual/recherche.rst:153
 msgid ""
 "A saved search can be edited from the list: you can rename it, and replace "
 "its criteria with the advanced search you are currently using on the members "
@@ -374,7 +488,7 @@ msgstr ""
 "la renommer, et remplacer ses critères par la recherche avancée que vous "
 "utilisez actuellement sur la liste des adhérents."
 
-#: ../usermanual/recherche.rst:129
+#: ../usermanual/recherche.rst:155
 msgid ""
 "When a saved search is executed, criteria referring to something that no "
 "longer exists, such as a removed group, status, contribution type, payment "
@@ -389,7 +503,7 @@ msgstr ""
 "l'utiliser, par exemple pour envoyer un mailing : sans ces critères, elle "
 "peut sélectionner plus d'adhérents que prévu."
 
-#: ../usermanual/recherche.rst:131
+#: ../usermanual/recherche.rst:157
 msgid ""
 "Dates of saved searches are stored independently of the language, a search "
 "saved in one language can be executed in another one."
