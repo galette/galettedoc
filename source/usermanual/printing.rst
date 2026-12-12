@@ -41,6 +41,8 @@ Labels
 
 The size of the labels, the number of columns and lines on a page, the margins and the spacing are set in the **Labels** tab of the settings. Measure your sheets of labels, set the values, and make a first try on plain paper before printing on the labels themselves.
 
+.. _attendance_sheet:
+
 Attendance sheet
 ================
 
@@ -75,6 +77,8 @@ Export to a spreadsheet
 
 Other exports, of the contributions for example, are available from **Management**, then **Exports**; see :ref:`CSV exports <csv_exports>`.
 
+.. _charts:
+
 Charts
 ======
 
@@ -84,3 +88,7 @@ Charts
    :scale: 50%
    :align: center
    :alt: Charts
+
+.. versionadded:: 1.4.0
+
+A last chart shows the number of members for each membership period, since the oldest membership contribution; see :ref:`members of a membership period <membership_periods>` for how they are counted.
