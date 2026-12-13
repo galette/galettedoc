@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.1\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-10-22 06:15+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -28,10 +28,15 @@ msgid "PDF models"
 msgstr "PDF மாதிரிகள்"
 
 #: ../usermanual/pdf_models.rst:7
+#, fuzzy
+#| msgid ""
+#| "PDF models are provided for several outputs : an invoice model, a receipt "
+#| "model and a membership from model are currently available. All of them "
+#| "inherits from a `Global` model."
 msgid ""
-"PDF models are provided for several outputs : an invoice model, a receipt "
-"model and a membership from model are currently available. All of them "
-"inherits from a `Global` model."
+"PDF models are provided for several outputs: an invoice model, a receipt "
+"model and a membership form model are currently available. All of them "
+"inherit from a `Main` model."
 msgstr ""
 "பல வெளியீடுகளுக்கு PDF மாதிரிகள் வழங்கப்படுகின்றன: ஒரு விலைப்பட்டியல் மாதிரி, ரசீது "
 "மாதிரி மற்றும் மாதிரியிலிருந்து உறுப்பினர் தற்போது கிடைக்கிறது. அவை அனைத்தும் "
@@ -46,7 +51,9 @@ msgid "Models inheritance"
 msgstr "மாதிரிகள் பரம்பரை"
 
 #: ../usermanual/pdf_models.rst:17
-msgid "The global model defines three distinct parts:"
+#, fuzzy
+#| msgid "The global model defines three distinct parts:"
+msgid "The `Main` model defines three distinct parts:"
 msgstr "உலகளாவிய மாதிரி மூன்று தனித்துவமான பகுதிகளை வரையறுக்கிறது:"
 
 #: ../usermanual/pdf_models.rst:19
@@ -62,9 +69,14 @@ msgid "CSS styles."
 msgstr "சிஎச்எச் ச்டைல்கள்."
 
 #: ../usermanual/pdf_models.rst:23
+#, fuzzy
+#| msgid ""
+#| "Each model which inherits from `Global` will automatically obtain same "
+#| "header and footer except if the new model redefines them, in which case "
+#| "only specific values will be applied."
 msgid ""
-"Each model which inherits from `Global` will automatically obtain same "
-"header and footer except if the new model redefines them, in which case only "
+"Each model which inherits from `Main` will automatically obtain same header "
+"and footer except if the new model redefines them, in which case only "
 "specific values will be applied."
 msgstr ""
 "புதிய மாதிரி அவற்றை மறுவரையறை செய்தால் தவிர, `குளோபல்` இலிருந்து பெறும் ஒவ்வொரு "
@@ -72,8 +84,13 @@ msgstr ""
 "குறிப்பிட்ட மதிப்புகள் மட்டுமே பயன்படுத்தப்படும்."
 
 #: ../usermanual/pdf_models.rst:25
+#, fuzzy
+#| msgid ""
+#| "For CSS properties it is a bit different: `Global` model properties will "
+#| "always be applied, and specific model properties will be appended (just "
+#| "like real CSS stylesheets)."
 msgid ""
-"For CSS properties it is a bit different: `Global` model properties will "
+"For CSS properties it is a bit different: `Main` model properties will "
 "always be applied, and specific model properties will be appended (just like "
 "real CSS stylesheets)."
 msgstr ""
@@ -128,32 +145,79 @@ msgstr ""
 "உருவாக்குகிறோம் என்பதை நினைவில் கொள்ளுங்கள், அண்மைக் கால உலாவியில் ஒரு பக்கத்தைக் "
 "காட்டவில்லை; பல வரம்புகள் உள்ளன."
 
-#: ../usermanual/pdf_models.rst:41
+#: ../usermanual/pdf_models.rst:42
+msgid ""
+"PDF files are generated with another library. Default models use standard "
+"HTML; models from a previous version are kept as they are on update. Check "
+"they still render as expected, or start again from the defaults with "
+"**Reinitialize PDF models** from the :ref:`administration tools "
+"<admintools>` - this drops the changes made to every model."
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:44
+msgid "Some limitations to keep in mind:"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:46
+msgid "text is written with one font only, DejaVu Sans,"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:47
+msgid ""
+"pictures stored on the server cannot be used from a model: insert the logo "
+"with ``{ASSO_LOGO}`` or ``{ASSO_PRINT_LOGO}``, and any other picture as a "
+"``data:`` URI,"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:48
+msgid ""
+"a ``hr`` element styled with a ``border`` hides everything that follows it,"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:49
+msgid ""
+"widths given to ``th`` cells of a ``<thead>`` are ignored: set them with a "
+"``<colgroup>`` instead,"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:50
+msgid "``max-width`` and ``max-height`` are ignored on pictures,"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:51
+msgid "tables are not mirrored in right-to-left languages."
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:54
 msgid "Invoices and receipts"
 msgstr "விலைப்பட்டியல் மற்றும் ரசீதுகள்"
 
-#: ../usermanual/pdf_models.rst:43
+#: ../usermanual/pdf_models.rst:56
 msgid "Invoice and receipt models are the same, except for their titles."
 msgstr "விலைப்பட்டியல் மற்றும் ரசீது மாதிரிகள் அவற்றின் தலைப்புகளைத் தவிர்த்து ஒன்றே."
 
-#: ../usermanual/pdf_models.rst:45
+#: ../usermanual/pdf_models.rst:58
 msgid "Invoice PDF model"
 msgstr "விலைப்பட்டியல் PDF மாதிரி"
 
-#: ../usermanual/pdf_models.rst:50
+#: ../usermanual/pdf_models.rst:63
+#, fuzzy
+#| msgid ""
+#| "As you can see in the above screenshot, invoice model does not define any "
+#| "header, footer or CSS styles, the ones form the `Global` model are used."
 msgid ""
 "As you can see in the above screenshot, invoice model does not define any "
-"header, footer or CSS styles, the ones form the `Global` model are used."
+"header, footer or CSS styles, the ones from the `Main` model are used."
 msgstr ""
 "மேலே உள்ள ச்கிரீன்சாட்டில் நீங்கள் காணக்கூடியது போல, விலைப்பட்டியல் மாதிரி எந்த தலைப்பு, "
 "அடிக்குறிப்பு அல்லது சிஎச்எச் பாணிகளை வரையறுக்காது, அவை `உலகளாவிய` மாதிரியை "
 "உருவாக்குகின்றன."
 
-#: ../usermanual/pdf_models.rst:53
+#: ../usermanual/pdf_models.rst:66
 msgid "Adhesion form"
 msgstr "ஒட்டுதல் வடிவம்"
 
-#: ../usermanual/pdf_models.rst:55
+#: ../usermanual/pdf_models.rst:68
 msgid ""
 "It is a model that can be used to print a membership form. It can be empty "
 "(to print some of them for any event for example) or filled with one member "

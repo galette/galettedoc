@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.3\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-10-22 06:15+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -25,9 +25,9 @@ msgstr "Modèles PDF"
 
 #: ../usermanual/pdf_models.rst:7
 msgid ""
-"PDF models are provided for several outputs : an invoice model, a receipt "
-"model and a membership from model are currently available. All of them "
-"inherits from a `Global` model."
+"PDF models are provided for several outputs: an invoice model, a receipt "
+"model and a membership form model are currently available. All of them "
+"inherit from a `Main` model."
 msgstr ""
 "Des modèles PDF sont fournis pour différentes sorties : un modèle de "
 "facture, un modèle de reçu et une fiche d'adhésion sont actuellement "
@@ -42,8 +42,8 @@ msgid "Models inheritance"
 msgstr "Héritage des modèles"
 
 #: ../usermanual/pdf_models.rst:17
-msgid "The global model defines three distinct parts:"
-msgstr "Le modèle global définit trois parties distinctes :"
+msgid "The `Main` model defines three distinct parts:"
+msgstr "Le modèle `Global` définit trois parties distinctes :"
 
 #: ../usermanual/pdf_models.rst:19
 msgid "header,"
@@ -59,8 +59,8 @@ msgstr "styles CSS."
 
 #: ../usermanual/pdf_models.rst:23
 msgid ""
-"Each model which inherits from `Global` will automatically obtain same "
-"header and footer except if the new model redefines them, in which case only "
+"Each model which inherits from `Main` will automatically obtain same header "
+"and footer except if the new model redefines them, in which case only "
 "specific values will be applied."
 msgstr ""
 "Chaque modèle qui hérite de `Global` obtiendra automatiquement les en-tête "
@@ -69,12 +69,12 @@ msgstr ""
 
 #: ../usermanual/pdf_models.rst:25
 msgid ""
-"For CSS properties it is a bit different: `Global` model properties will "
+"For CSS properties it is a bit different: `Main` model properties will "
 "always be applied, and specific model properties will be appended (just like "
 "real CSS stylesheets)."
 msgstr ""
 "Pour les propriétés CSS, c'est un peu différent : les propriétés du modèle "
-"`Global` seront toujours appliquées,et les propriétés spécifiques au modèle "
+"`Global` seront toujours appliquées, et les propriétés spécifiques au modèle "
 "seront ajoutées (comme dans une feuille de style CSS)."
 
 #: ../usermanual/pdf_models.rst:28
@@ -130,34 +130,92 @@ msgstr ""
 "que nous construisons un PDF, pas une page pour un navigateur récent ; il y "
 "a de nombreuses limitations."
 
-#: ../usermanual/pdf_models.rst:41
+#: ../usermanual/pdf_models.rst:42
+msgid ""
+"PDF files are generated with another library. Default models use standard "
+"HTML; models from a previous version are kept as they are on update. Check "
+"they still render as expected, or start again from the defaults with "
+"**Reinitialize PDF models** from the :ref:`administration tools "
+"<admintools>` - this drops the changes made to every model."
+msgstr ""
+"Les fichiers PDF sont générés avec une autre bibliothèque. Les modèles par "
+"défaut utilisent du HTML standard ; les modèles d'une version précédente "
+"sont conservés tels quels lors de la mise à jour. Vérifiez que leur rendu "
+"est toujours celui attendu, ou repartez des valeurs par défaut avec "
+"**Réinitialise les modèles PDF** depuis les :ref:`outils d'administration "
+"<admintools>` - ce qui supprime les modifications faites sur chacun des "
+"modèles."
+
+#: ../usermanual/pdf_models.rst:44
+msgid "Some limitations to keep in mind:"
+msgstr "Quelques limitations sont à garder en tête :"
+
+#: ../usermanual/pdf_models.rst:46
+msgid "text is written with one font only, DejaVu Sans,"
+msgstr "le texte est écrit avec une seule police, DejaVu Sans,"
+
+#: ../usermanual/pdf_models.rst:47
+msgid ""
+"pictures stored on the server cannot be used from a model: insert the logo "
+"with ``{ASSO_LOGO}`` or ``{ASSO_PRINT_LOGO}``, and any other picture as a "
+"``data:`` URI,"
+msgstr ""
+"les images stockées sur le serveur ne peuvent pas être utilisées depuis un "
+"modèle : insérez le logo avec ``{ASSO_LOGO}`` ou ``{ASSO_PRINT_LOGO}``, et "
+"toute autre image sous forme d'URI ``data:``,"
+
+#: ../usermanual/pdf_models.rst:48
+msgid ""
+"a ``hr`` element styled with a ``border`` hides everything that follows it,"
+msgstr ""
+"un élément ``hr`` stylé avec une ``border`` masque tout ce qui le suit,"
+
+#: ../usermanual/pdf_models.rst:49
+msgid ""
+"widths given to ``th`` cells of a ``<thead>`` are ignored: set them with a "
+"``<colgroup>`` instead,"
+msgstr ""
+"les largeurs données aux cellules ``th`` d'un ``<thead>`` sont ignorées : "
+"définissez-les plutôt avec un ``<colgroup>``,"
+
+#: ../usermanual/pdf_models.rst:50
+msgid "``max-width`` and ``max-height`` are ignored on pictures,"
+msgstr "``max-width`` et ``max-height`` sont ignorés sur les images,"
+
+#: ../usermanual/pdf_models.rst:51
+msgid "tables are not mirrored in right-to-left languages."
+msgstr ""
+"les tableaux ne sont pas inversés dans les langues qui s'écrivent de droite "
+"à gauche."
+
+#: ../usermanual/pdf_models.rst:54
 msgid "Invoices and receipts"
 msgstr "Factures et reçus"
 
-#: ../usermanual/pdf_models.rst:43
+#: ../usermanual/pdf_models.rst:56
 msgid "Invoice and receipt models are the same, except for their titles."
 msgstr ""
 "Les modèles de factures et de reçus sont identiques, à l'exception de leurs "
 "titres."
 
-#: ../usermanual/pdf_models.rst:45
+#: ../usermanual/pdf_models.rst:58
 msgid "Invoice PDF model"
 msgstr "Modèle PDF facture"
 
-#: ../usermanual/pdf_models.rst:50
+#: ../usermanual/pdf_models.rst:63
 msgid ""
 "As you can see in the above screenshot, invoice model does not define any "
-"header, footer or CSS styles, the ones form the `Global` model are used."
+"header, footer or CSS styles, the ones from the `Main` model are used."
 msgstr ""
-"Comme vous pouvez le voir dans la capture écran ci-dessous, le modèle de "
+"Comme vous pouvez le voir dans la capture écran ci-dessus, le modèle de "
 "facture ne définit pas d'en-tête, pied de page ou style CSS, ceux du modèle "
 "`Global` sont utilisés."
 
-#: ../usermanual/pdf_models.rst:53
+#: ../usermanual/pdf_models.rst:66
 msgid "Adhesion form"
 msgstr "Formulaire d'adhésion"
 
-#: ../usermanual/pdf_models.rst:55
+#: ../usermanual/pdf_models.rst:68
 msgid ""
 "It is a model that can be used to print a membership form. It can be empty "
 "(to print some of them for any event for example) or filled with one member "
@@ -168,19 +226,19 @@ msgstr ""
 "avec les informations d'un adhérent."
 
 #~ msgid ""
-#~ "PDF models are provided for several outputs: an invoice model, a receipt "
-#~ "model and a membership form model are currently available. All of them "
-#~ "inherit from a `Main` model."
+#~ "PDF models are provided for several outputs : an invoice model, a receipt "
+#~ "model and a membership from model are currently available. All of them "
+#~ "inherits from a `Global` model."
 #~ msgstr ""
 #~ "Des modèles PDF sont fournis pour différentes sorties : un modèle de "
 #~ "facture, un modèle de reçu et une fiche d'adhésion sont actuellement "
 #~ "disponibles. Tous héritent du modèle `Global`."
 
-#~ msgid "The `Main` model defines three distinct parts:"
-#~ msgstr "Le modèle `Global` définit trois parties distinctes :"
+#~ msgid "The global model defines three distinct parts:"
+#~ msgstr "Le modèle global définit trois parties distinctes :"
 
 #~ msgid ""
-#~ "Each model which inherits from `Main` will automatically obtain same "
+#~ "Each model which inherits from `Global` will automatically obtain same "
 #~ "header and footer except if the new model redefines them, in which case "
 #~ "only specific values will be applied."
 #~ msgstr ""
@@ -189,70 +247,19 @@ msgstr ""
 #~ "seules les valeurs spécifiques seront appliquées."
 
 #~ msgid ""
-#~ "For CSS properties it is a bit different: `Main` model properties will "
+#~ "For CSS properties it is a bit different: `Global` model properties will "
 #~ "always be applied, and specific model properties will be appended (just "
 #~ "like real CSS stylesheets)."
 #~ msgstr ""
 #~ "Pour les propriétés CSS, c'est un peu différent : les propriétés du "
-#~ "modèle `Global` seront toujours appliquées, et les propriétés spécifiques "
+#~ "modèle `Global` seront toujours appliquées,et les propriétés spécifiques "
 #~ "au modèle seront ajoutées (comme dans une feuille de style CSS)."
 
 #~ msgid ""
-#~ "PDF files are generated with another library. Default models use standard "
-#~ "HTML; models from a previous version are kept as they are on update. "
-#~ "Check they still render as expected, or start again from the defaults "
-#~ "with **Reinitialize PDF models** from the :ref:`administration tools "
-#~ "<admintools>` - this drops the changes made to every model."
-#~ msgstr ""
-#~ "Les fichiers PDF sont générés avec une autre bibliothèque. Les modèles "
-#~ "par défaut utilisent du HTML standard ; les modèles d'une version "
-#~ "précédente sont conservés tels quels lors de la mise à jour. Vérifiez que "
-#~ "leur rendu est toujours celui attendu, ou repartez des valeurs par défaut "
-#~ "avec **Réinitialise les modèles PDF** depuis les :ref:`outils "
-#~ "d'administration <admintools>` - ce qui supprime les modifications faites "
-#~ "sur chacun des modèles."
-
-#~ msgid "Some limitations to keep in mind:"
-#~ msgstr "Quelques limitations sont à garder en tête :"
-
-#~ msgid "text is written with one font only, DejaVu Sans,"
-#~ msgstr "le texte est écrit avec une seule police, DejaVu Sans,"
-
-#~ msgid ""
-#~ "pictures stored on the server cannot be used from a model: insert the "
-#~ "logo with ``{ASSO_LOGO}`` or ``{ASSO_PRINT_LOGO}``, and any other picture "
-#~ "as a ``data:`` URI,"
-#~ msgstr ""
-#~ "les images stockées sur le serveur ne peuvent pas être utilisées depuis "
-#~ "un modèle : insérez le logo avec ``{ASSO_LOGO}`` ou ``{ASSO_PRINT_LOGO}"
-#~ "``, et toute autre image sous forme d'URI ``data:``,"
-
-#~ msgid ""
-#~ "a ``hr`` element styled with a ``border`` hides everything that follows "
-#~ "it,"
-#~ msgstr ""
-#~ "un élément ``hr`` stylé avec une ``border`` masque tout ce qui le suit,"
-
-#~ msgid ""
-#~ "widths given to ``th`` cells of a ``<thead>`` are ignored: set them with "
-#~ "a ``<colgroup>`` instead,"
-#~ msgstr ""
-#~ "les largeurs données aux cellules ``th`` d'un ``<thead>`` sont ignorées : "
-#~ "définissez-les plutôt avec un ``<colgroup>``,"
-
-#~ msgid "``max-width`` and ``max-height`` are ignored on pictures,"
-#~ msgstr "``max-width`` et ``max-height`` sont ignorés sur les images,"
-
-#~ msgid "tables are not mirrored in right-to-left languages."
-#~ msgstr ""
-#~ "les tableaux ne sont pas inversés dans les langues qui s'écrivent de "
-#~ "droite à gauche."
-
-#~ msgid ""
 #~ "As you can see in the above screenshot, invoice model does not define any "
-#~ "header, footer or CSS styles, the ones from the `Main` model are used."
+#~ "header, footer or CSS styles, the ones form the `Global` model are used."
 #~ msgstr ""
-#~ "Comme vous pouvez le voir dans la capture écran ci-dessus, le modèle de "
+#~ "Comme vous pouvez le voir dans la capture écran ci-dessous, le modèle de "
 #~ "facture ne définit pas d'en-tête, pied de page ou style CSS, ceux du "
 #~ "modèle `Global` sont utilisés."
 
