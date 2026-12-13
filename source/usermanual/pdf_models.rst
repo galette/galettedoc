@@ -4,7 +4,7 @@
 PDF models
 ***********
 
-PDF models are provided for several outputs : an invoice model, a receipt model and a membership from model are currently available. All of them inherits from a `Global` model.
+PDF models are provided for several outputs: an invoice model, a receipt model and a membership form model are currently available. All of them inherit from a `Main` model.
 
 .. image:: ../_styles/static/images/usermanual/pdf_models.png
    :scale: 50%
@@ -14,15 +14,15 @@ PDF models are provided for several outputs : an invoice model, a receipt model 
 Models inheritance
 ==================
 
-The global model defines three distinct parts:
+The `Main` model defines three distinct parts:
 
 * header,
 * footer,
 * CSS styles.
 
-Each model which inherits from `Global` will automatically obtain same header and footer except if the new model redefines them, in which case only specific values will be applied.
+Each model which inherits from `Main` will automatically obtain same header and footer except if the new model redefines them, in which case only specific values will be applied.
 
-For CSS properties it is a bit different: `Global` model properties will always be applied, and specific model properties will be appended (just like real CSS stylesheets).
+For CSS properties it is a bit different: `Main` model properties will always be applied, and specific model properties will be appended (just like real CSS stylesheets).
 
 Generalities
 ============
@@ -37,6 +37,19 @@ Links to download :ref:`documents <documents>` can be inserted as well; see :ref
 
 Models rely on HTML and CSS styles, but keep in mind we are building a PDF file, and not displaying a page in a recent browser; there are many limitations.
 
+.. versionchanged:: 1.4.0
+
+   PDF files are generated with another library. Default models use standard HTML; models from a previous version are kept as they are on update. Check they still render as expected, or start again from the defaults with **Reinitialize PDF models** from the :ref:`administration tools <admintools>` - this drops the changes made to every model.
+
+Some limitations to keep in mind:
+
+* text is written with one font only, DejaVu Sans,
+* pictures stored on the server cannot be used from a model: insert the logo with ``{ASSO_LOGO}`` or ``{ASSO_PRINT_LOGO}``, and any other picture as a ``data:`` URI,
+* a ``hr`` element styled with a ``border`` hides everything that follows it,
+* widths given to ``th`` cells of a ``<thead>`` are ignored: set them with a ``<colgroup>`` instead,
+* ``max-width`` and ``max-height`` are ignored on pictures,
+* tables are not mirrored in right-to-left languages.
+
 Invoices and receipts
 =====================
 
@@ -47,7 +60,7 @@ Invoice and receipt models are the same, excepting their titles.
    :align: center
    :alt: Invoice PDF model
 
-As you can see in the above screenshot, invoice model does not define any header, footer or CSS styles, the ones form the `Global` model are used.
+As you can see in the above screenshot, invoice model does not define any header, footer or CSS styles, the ones from the `Main` model are used.
 
 Adhesion form
 =============

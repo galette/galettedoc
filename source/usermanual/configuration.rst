@@ -116,6 +116,7 @@ Some field types like separators, dates and booleans, does not need any extra in
 * `file`:
 
   * `size`: maximum file size, in KiB (this size is limited to the one for the PHP configuration).
+  * stored files must have one of the :ref:`allowed extensions <upload_extensions>`.
 
 Fields that hold a value also accept:
 

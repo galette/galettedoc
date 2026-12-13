@@ -94,13 +94,24 @@ msgstr ""
 
 #: ../usermanual/documents.rst:43
 msgid ""
+"The file cannot exceed the :ref:`maximum size for documents <upload_sizes>`, "
+"and its extension must be one of the :ref:`allowed extensions "
+"<upload_extensions>`; both are given by the tooltip next to the field label."
+msgstr ""
+"Le fichier ne peut pas dépasser la :ref:`taille maximale des documents "
+"<upload_sizes>`, et son extension doit faire partie des :ref:`extensions "
+"autorisées <upload_extensions>` ; l'infobulle à côté du libellé du champ "
+"donne les deux."
+
+#: ../usermanual/documents.rst:45
+msgid ""
 "Several possible documents types are available from the list, you add a new "
 "one by just entering your text in the field."
 msgstr ""
 "Plusieurs types de documents sont disponibles dans la liste, vous ajoutez un "
 "nouveau en entrant simplement votre texte dans le champ."
 
-#: ../usermanual/documents.rst:45
+#: ../usermanual/documents.rst:47
 msgid ""
 "Permissions will determine which documents will be displayed on public page; "
 "according to the user's rights."
@@ -108,26 +119,28 @@ msgstr ""
 "Les autorisations détermineront quels documents seront affichés sur la page "
 "publique ; selon les droits de l'utilisateur."
 
-#: ../usermanual/documents.rst:48
+#: ../usermanual/documents.rst:50
 msgid "Public list"
 msgstr "Liste publique"
 
-#: ../usermanual/documents.rst:50
+#: ../usermanual/documents.rst:52
 msgid ""
-"Documents public list is, as all public pages in Galette, related to \"Show "
-"public pages\" parameter from settings; but it's also related to specific "
-"access rights which has been set on each one."
+"Documents public list is, as all public pages in Galette, related to the "
+"**Public pages enabled?** setting and to the **Documents** visibility of "
+"the :ref:`public pages <man_public_pages>` settings; but it is also related "
+"to specific access rights which have been set on each one."
 msgstr ""
 "La liste publique des documents est, comme toutes les pages publiques de "
-"Galette, liée au paramètre « Afficher les pages publiques » de la "
-"configuration ; mais elle est également liée à des droits d'accès "
-"spécifiques qui ont été définis sur chacun."
+"Galette, liée au réglage **Pages publiques actives ?** et à la visibilité "
+"**Documents** des réglages des :ref:`pages publiques <man_public_pages>` ; "
+"mais elle est également liée à des droits d'accès spécifiques qui ont été "
+"définis sur chacun."
 
-#: ../usermanual/documents.rst:52
+#: ../usermanual/documents.rst:54
 msgid "Documents list from a simple member"
 msgstr "Liste des documents d'un simple adhérent"
 
-#: ../usermanual/documents.rst:57
+#: ../usermanual/documents.rst:59
 msgid ""
 "On the above screenshot, a simple member is logged and can only see "
 "documents which are public and which are allowed for users. The internal "
@@ -138,11 +151,11 @@ msgstr ""
 "les utilisateurs. Le document interne est limité aux membres du bureau et ne "
 "figure donc pas ici."
 
-#: ../usermanual/documents.rst:62
+#: ../usermanual/documents.rst:64
 msgid "Links in emails and PDF"
 msgstr "Liens dans les courriels et les PDF"
 
-#: ../usermanual/documents.rst:66
+#: ../usermanual/documents.rst:68
 msgid ""
 "Links to download documents can be added to :ref:`emails contents "
 "<emails_contents>`, to the :ref:`email signature <pref_email>` and "
@@ -159,18 +172,18 @@ msgstr ""
 "exemple. Inutile de copier-coller une adresse, qui ne fonctionnerait plus "
 "dès qu'une nouvelle version du document serait déposée."
 
-#: ../usermanual/documents.rst:68
+#: ../usermanual/documents.rst:70
 msgid "Three kinds of variables are available:"
 msgstr "Trois sortes de variables sont disponibles :"
 
-#: ../usermanual/documents.rst:70
+#: ../usermanual/documents.rst:72
 msgid ""
 "``{DOCUMENT_x}``: a link to one document, where ``x`` is the document number;"
 msgstr ""
 "``{DOCUMENT_x}`` : un lien vers un document, où ``x`` est le numéro du "
 "document ;"
 
-#: ../usermanual/documents.rst:71
+#: ../usermanual/documents.rst:73
 msgid ""
 "``{DOCUMENTS_STATUS}``, ``{DOCUMENTS_RULES}``, ``{DOCUMENTS_ADHESION}``, "
 "``{DOCUMENTS_MINUTES}`` and ``{DOCUMENTS_VOTES}``: links to all the "
@@ -185,11 +198,11 @@ msgstr ""
 "votes. La variable n'est remplacée par rien s'il n'existe aucun document de "
 "ce type ;"
 
-#: ../usermanual/documents.rst:72
+#: ../usermanual/documents.rst:74
 msgid "``{DOCUMENTS_URI}``: the address of the documents public list."
 msgstr "``{DOCUMENTS_URI}`` : l'adresse de la liste publique des documents."
 
-#: ../usermanual/documents.rst:74
+#: ../usermanual/documents.rst:76
 msgid ""
 "You do not have to look for documents numbers: all those variables are "
 "listed in the **Documents** section of the inline help, next to the text you "
@@ -202,11 +215,11 @@ msgstr ""
 "document. Les documents d'un type que vous avez ajouté vous-même n'ont "
 "qu'une variable ``{DOCUMENT_x}``."
 
-#: ../usermanual/documents.rst:76
+#: ../usermanual/documents.rst:78
 msgid "Documents variables in the inline help"
 msgstr "Variables des documents dans l'aide en ligne"
 
-#: ../usermanual/documents.rst:81
+#: ../usermanual/documents.rst:83
 msgid ""
 "In PDF files, the link shows the file name and can be clicked. In emails, "
 "the file name is followed by the address of the document."
@@ -215,7 +228,7 @@ msgstr ""
 "cliqué. Dans les courriels, le nom du fichier est suivi de l'adresse du "
 "document."
 
-#: ../usermanual/documents.rst:85
+#: ../usermanual/documents.rst:87
 msgid ""
 "Documents with the **Inaccessible** visibility are never proposed. Any other "
 "document is, whatever its visibility: check it before you send a link to "
@@ -227,3 +240,13 @@ msgstr ""
 "vérifiez-la avant d'envoyer un lien à des personnes qui ne pourraient pas "
 "l'ouvrir. Un visiteur qui n'a pas accès au document est renvoyé vers la page "
 "d'accueil avec un message d'erreur."
+
+#~ msgid ""
+#~ "Documents public list is, as all public pages in Galette, related to "
+#~ "\"Show public pages\" parameter from settings; but it's also related to "
+#~ "specific access rights which has been set on each one."
+#~ msgstr ""
+#~ "La liste publique des documents est, comme toutes les pages publiques de "
+#~ "Galette, liée au paramètre « Afficher les pages publiques » de la "
+#~ "configuration ; mais elle est également liée à des droits d'accès "
+#~ "spécifiques qui ont été définis sur chacun."

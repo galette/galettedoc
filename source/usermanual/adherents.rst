@@ -161,6 +161,8 @@ All attachements are stored on disk, under a directory named with the mailing id
 
 Each attachment has a maximum size of its own, which you can :ref:`change from the advanced configuration <upload_sizes>` page.
 
+Only files whose extension is in the list of :ref:`allowed extensions <upload_extensions>` can be attached.
+
 `Preview` button let you preview your message before sending it.
 
 .. image:: ../_styles/static/images/usermanual/mailing_preview.png
