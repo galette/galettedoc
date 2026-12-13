@@ -56,7 +56,7 @@ All filters can be combined, giving you the ability to search among your active 
 Advanced search
 ===============
 
-Advanced search can be found in the main menu and propose an certain amount of fields types, related to members or their membership. The screen is separated into six parts (you can reduce individually):
+Advanced search can be found in the main menu and proposes a certain amount of fields types, related to members or their membership. The screen is separated into six parts (you can reduce individually):
 
 * **simple search** which recall all filters present in the members list,
 * **advanced search** which proposes extra fields on members that can be of use,
