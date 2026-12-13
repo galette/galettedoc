@@ -8,6 +8,8 @@ Groups gather members who share something: the board, a team, a section of your 
 
 Each group can also have **managers**. A manager is a member who looks after the members of the group; what a manager is allowed to do is decided by the association, see :ref:`roles <roles>`.
 
+Other roles can be given for one group as well: their permissions then apply to the members of that group only, see :ref:`roles for one group <roles_groups>`.
+
 Groups are managed from **Management**, then **Groups**.
 
 Groups list

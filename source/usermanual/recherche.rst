@@ -21,11 +21,13 @@ You can filter on:
 * a full text search on one of the following information:
 
   * name (first name, last name and nickname),
+  * member number,
+  * member identifier,
   * company name,
   * address (address, address continuation, zipcode, town and country),
   * email and instant messaging addresses (email address, website URL, and all direct messaging addresses),
   * job position,
-  * information (public information and - for administrators only - private information).
+  * information (public information and - for administrators and staff members only - private information).
 
 * a member status:
 
@@ -35,7 +37,8 @@ You can filter on:
   * latecomers,
   * members whose never had a membership,
   * staff members,
-  * administrators.
+  * administrators,
+  * non members (members whose status is *Non-member*).
 
 * a status of the account:
 
@@ -53,12 +56,13 @@ All filters can be combined, giving you the ability to search among your active 
 Advanced search
 ===============
 
-Advanced search can be found in the main menu and propose an certain amount of fields types, related to members or their membership. The screen is separated into five parts (you can reduce individually):
+Advanced search can be found in the main menu and propose an certain amount of fields types, related to members or their membership. The screen is separated into six parts (you can reduce individually):
 
 * **simple search** which recall all filters present in the members list,
 * **advanced search** which proposes extra fields on members that can be of use,
 * **advanced groups search** (experimental) which allow to search members belonging to all, or to any, of several selected groups,
 * **within contributions** allowing search on members contributions,
+* **membership over a period**, which finds members from their membership history,
 * **free search** (experimental) which allow to select any member field possible, including dynamic fields, and which will automatically adapt to selected field; a field can also be searched as empty, or not empty. You can add and remove lines to refine search.
 
 .. image:: ../_styles/static/images/usermanual/advanced_search.png

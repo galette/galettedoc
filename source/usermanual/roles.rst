@@ -111,6 +111,8 @@ When editing an existing member, the **Roles** block lists the same roles, and w
    :align: center
    :alt: Roles when editing a member
 
+.. _roles_groups:
+
 Roles for one group
 -------------------
 

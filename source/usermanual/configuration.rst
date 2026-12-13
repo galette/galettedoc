@@ -13,7 +13,7 @@ You can choose which fields will appears on Galette members list and the order t
 
 .. note::
 
-    Two fields are mandatory and cannot be moved: member number and name.
+    The list must keep at least one field. The menu entry is **Core lists**.
 
     It is not possible to set access rights on id column, and parent will be accessible for staff members only.
 
@@ -44,12 +44,12 @@ When you create or edit a member, some fields are mandatory. Default configurati
 
 From the `Configuration`, `Core fields` menu, you will get access to all fields available for members, and choose for each one if it is mandatory or not, as well as associated access rights:
 
-* `inaccessible` will make the field inaccessible for everyone,
-* `administrator` will make the field readable and writeable for administrators only,
-* `staff members` will make the field readable and writable for staff members and administrators,
-* `groups managers` will make the field readable and writable for groups managers on the members of groups they own, and for staff members and administrators,
-* `read/write` will make the field readable and writeable for member, groups managers, staff members and administrators,
-* `read only` will make the field read only for the members, but writable for groups managers, staff members and administrators.
+* `Inaccessible` will make the field inaccessible for everyone,
+* `Administrator` will make the field readable and writable for administrators only,
+* `Staff member` will make the field readable and writable for staff members and administrators,
+* `Group manager` will make the field readable and writable for groups managers on the members of groups they own, and for staff members and administrators,
+* `User, read/write` will make the field readable and writable for member, groups managers, staff members and administrators,
+* `User, read only` will make the field read only for the members, but writable for groups managers, staff members and administrators.
 
 .. image:: ../_styles/static/images/usermanual/fields_config.png
    :scale: 50%
@@ -145,6 +145,10 @@ Single line, choice, date and file fields can hold several values; several phone
    :alt: A repeatable dynamic field
 
 On the form, the field is displayed once, with an **Add** button and the number of values that can still be added. Each click adds one more value.
+
+.. versionchanged:: 1.4.0
+
+   A repeatable choice field is a single list in which several values can be picked, rather than one list per value. Its option is named **Values that can be picked**: ``0`` lets as many values as wanted be picked.
 
 .. image:: ../_styles/static/images/usermanual/dynamic_field_repeat_form.png
    :scale: 50%
