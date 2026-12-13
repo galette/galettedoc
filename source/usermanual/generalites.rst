@@ -14,10 +14,10 @@ What each level is allowed to do is set with :ref:`roles <roles>`; therefore you
 We can see several rights levels in Galette, allowing access to different parts and features of the application. Levels are:
 
 * **super administrator** is a special user (the only one that is not a member) created at installation,
-* **administrators** are members for who the "administrator" checkbox has been checked,
+* **administrators** are members for whom the "administrator" checkbox has been checked,
 * **staff members** have a specific status (President, Treasurer, Secretary, ...),
 * **groups managers** have only rights on the groups they manage,
-* **up to date members** are members whose account are active, and whose subscription are up to date,
+* **up to date members** are members whose account is active, and whose subscription is up to date,
 * **members** are members whose membership is not up to date,
 * simple **visitors**.
 
@@ -40,17 +40,17 @@ Visitors can - if this is set in the preferences - access public pages (trombino
 Management rules
 ================
 
-Due dates are calculated by day. If a member pay into before the end of his membership, duration of this membership will be added to remaining days. Example:
+Due dates are calculated by day. If a member pays before the end of his membership, duration of this membership will be added to remaining days. Example:
 
  | Roger subscribed on 2004-01-01 for one year,
- | if he pays into for a year on 2004-12-13,
+ | if he pays for a year on 2004-12-13,
  | his due date will become 2006-01-01.
- | No day will be forget.
+ | No day will be forgotten.
 
-At the contrary, if a member renew his membership late, we evaluate again his membership duration:
+On the contrary, if a member renews his membership late, we evaluate again his membership duration:
 
  | Roger subscribed on 2004-01-01 for one year,
- | if he pays into for a year on 2006-01-13,
+ | if he pays for a year on 2006-01-13,
  | his due date will become 2006-01-13.
 
 He is not an up to date member from 2006-01-01 to 2006-01-13... On paper at least :)
@@ -176,7 +176,7 @@ Telemetry
 
 .. versionadded:: 0.9
 
-Galette propose to send some telemetry information:
+Galette proposes to send some telemetry information:
 
 * **entirely anonymous**: no information about your association or your members is sent,
 * **deliberately blurred**: we retrieve an estimation of members count, never a real count,
@@ -184,7 +184,7 @@ Galette propose to send some telemetry information:
 
 The installer offers to send telemetry data, and the option is checked by default: uncheck it if you do not want to. Once data has been sent, Galette sends it again on its own every week. With those information, we can have a better knowledge of different usages of Galette, their number of member or contributions, plugins used, ...
 
-Those information are useful for the project development and promotion. When you send those information, you can review data that would be sent.
+This information is useful for the project development and promotion. When you send this information, you can review data that would be sent.
 
 .. image:: ../_styles/static/images/usermanual/telemetry_data.png
    :scale: 50%
@@ -205,7 +205,7 @@ You can update your registration information from Galette preferences. The form 
    :align: center
    :alt: Telemetry from preferences
 
-A new panel has been added on Galette dashboard to send telemetry information and/or register your instance. Once those steps has been completed, the panel will disappear. You also can choose to just disable it.
+A new panel has been added on Galette dashboard to send telemetry information and/or register your instance. Once those steps have been completed, the panel will disappear. You also can choose to just disable it.
 
 .. image:: ../_styles/static/images/usermanual/telemetry_dashboard.png
    :scale: 70%

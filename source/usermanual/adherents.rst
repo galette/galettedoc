@@ -4,7 +4,7 @@
 Members management
 ******************
 
-One of the first contact with Galette interface after the installation, login and dashboard will be members list, main part of the system. Of course, this list will be empty for now :)
+One of the first contacts with Galette interface after the installation, login and dashboard will be members list, main part of the system. Of course, this list will be empty for now :)
 
 Let's start by creating a new member. As everywhere in Galette, mandatory fields are displayed with a red border; all other are optional. Different parts of the page (`Identity`, `Contact information`, `Galette related data` and maybe `Dynamic fields`) can be retracted clicking on their respective title.
 
@@ -136,7 +136,7 @@ E-Mailing
 
 From Galette, you can send mailings to a selection of members. Each sent mailing is stored in order to be reused, so you can select a stored mailing to be used as a template, retrieving selected members list, mailing subject and contents.
 
-To send a new mailing, select members from the list and then choose **Mail** in the **For the selection:** menu above the list. If some of selected members does not have an email address, Galette will propose you to print corresponding labels.
+To send a new mailing, select members from the list and then choose **Mail** in the **For the selection:** menu above the list. If some of selected members do not have an email address, Galette will propose you to print corresponding labels.
 
 .. image:: ../_styles/static/images/usermanual/mailing_selected_members.png
    :scale: 50%
@@ -162,8 +162,8 @@ Once the HTML editor is enabled, the checkbox to handle HTML tags is automatical
 
 .. warning:: Even if Galette is able to send HTML emails, this is discouraged. Messages length will be way larger (for almost nothing), and some (like me!) read their emails as text only. That is why Galette will **always** provide a text version of HTML emails.
 
-It is also possible to add attachements, just click on the `Browse` button in that attachements section. If your browser is compatible, you can add several files at once (using `Shift` and `Ctrl` keys).
-All attachements are stored on disk, under a directory named with the mailing identifier (automatically defined from database).
+It is also possible to add attachments, just click on the `Browse` button in that attachments section. If your browser is compatible, you can add several files at once (using `Shift` and `Ctrl` keys).
+All attachments are stored on disk, under a directory named with the mailing identifier (automatically defined from database).
 
 Each attachment has a maximum size of its own, which you can :ref:`change from the advanced configuration <upload_sizes>` page.
 
@@ -176,7 +176,7 @@ Only files whose extension is in the list of :ref:`allowed extensions <upload_ex
    :align: center
    :alt: Preview message
 
-Any started emailings will be stored in your session to be retrieved in the future. An icon will be displayed in pages titles when a mailing is progress and will provide a link to go to it.
+Any started emailings will be stored in your session to be retrieved in the future. An icon will be displayed in pages titles when a mailing is in progress and will provide a link to go to it.
 
 If you want, you can cancel this mailing using the `Cancel mailing` button, it will be deleted from your session. If you want to store it for a longer time, you can add the `Save` button. It will then be stored in the mailings list, and you will be able to grab it later.
 
@@ -211,7 +211,7 @@ Nothing is lost if you close it, or if the quota runs out before the end: the qu
 
 .. note::
 
-   The progress page is the only thing a queued mailing *needs*. Galette proposes alternative methods to :ref:`drain the mail queue <mailing_queue_cron>` we really recommends ;-)
+   The progress page is the only thing a queued mailing *needs*. Galette proposes alternative methods to :ref:`drain the mail queue <mailing_queue_cron>` we really recommend ;-)
 
 A queued mailing is stored in the history right away, and only counts as **sent** once its last recipient has left the queue.
 
@@ -227,7 +227,7 @@ Mailings can be stored before they are sent. In this case, it is possible to con
 When you use an existing history entry, here are the information that will be used:
 
 * recipients,
-* attachements,
+* attachments,
 * subject,
 * message,
 * html/text flag.
@@ -237,7 +237,7 @@ When you use an existing history entry, here are the information that will be us
 CSV imports
 ===========
 
-It is possible to import member data from a predefined model. A default model is provided, but you can configure it to suits your needs, using the `Imports` menu entry.
+It is possible to import member data from a predefined model. A default model is provided, but you can configure it to suit your needs, using the `Imports` menu entry.
 
 Contributions can be imported from the same page; see :ref:`contributions CSV import <contributions_csv_import>`.
 
@@ -324,15 +324,15 @@ Links between members
 
 .. versionadded:: 0.8.2
 
-You can link several members to a "parent" one. This may be used to store families for exemple, or members of a same company. You can access children members from the parent, and parent from the children.
+You can link several members to a "parent" one. This may be used to store families for example, or members of a same company. You can access children members from the parent, and parent from the children.
 
-You can add as many child as you want for a member, but a child cannot become a parent.
+You can add as many children as you want for a member, but a child cannot become a parent.
 
 Attaching a member to a parent, or detaching it, requires the *Manage members administrative information* permission, see :ref:`roles <roles>`.
 
 The other interesting point of this system is you can retrieve some information from the parent when sending mailings or labels. In the children members, email and postal addresses automatically become optional, whatever the configuration says. If any of those information is missing, it will be retrieved from the parent.
 
-.. note:: Members without email adresses cannot use the "retrieve password" feature. This does not affect the uniqueness email constraint in the database.
+.. note:: Members without email addresses cannot use the "retrieve password" feature. This does not affect the uniqueness email constraint in the database.
 
 .. _member_2fa_reset:
 
@@ -354,6 +354,6 @@ Impersonating
 
 .. versionadded:: 0.9
 
-Some issues may be related to a particular account, because of its ACLs, groups, ... In this case, it is unfortunately frequent to see some credentials sent by insecure emails; which should really be avoid.
+Some issues may be related to a particular account, because of its ACLs, groups, ... In this case, it is unfortunately frequent to see some credentials sent by insecure emails; which should really be avoided.
 
 As super administrator user, you will see an extra icon in the members list, allowing you to log in as selected user without his credentials. Once you've impersonated the user, you can reproduce the issue and fix it or get all required information to report the issue upstream.

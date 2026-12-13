@@ -118,7 +118,7 @@ Web server directory exposition
 
 .. versionadded:: 0.9
 
-Galette installation may consists in copying a complete directory to a location the web server can read. This method may work, but this exposes from the web files and directories that should not be available this way.
+Galette installation may consist in copying a complete directory to a location the web server can read. This method may work, but this exposes from the web files and directories that should not be available this way.
 
 It is possible to limit that by exposing only the ``webroot`` directory. All other directories are more safe: it is not possible to reach them from the web server!
 

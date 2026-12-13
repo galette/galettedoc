@@ -29,7 +29,7 @@ Generalities
 
 In addition of header, footer and CSS styles, a model defines a title, a sub title and a body.
 
-Each of those fields can take some replacement values, refer to the inline help from the user interface to get details. They also can contains internationalized texts like `_T("My text")` that relies on Galette standard translation capacities.
+Each of those fields can take some replacement values, refer to the inline help from the user interface to get details. They also can contain internationalized texts like `_T("My text")` that rely on Galette standard translation capacities.
 
 ``{ASSO_LOGO}`` inserts the logo of the association, and ``{ASSO_PRINT_LOGO}`` the logo for printing set in the **Cards** tab of the preferences, which is often better suited to paper.
 
@@ -53,7 +53,7 @@ Some limitations to keep in mind:
 Invoices and receipts
 =====================
 
-Invoice and receipt models are the same, excepting their titles.
+Invoice and receipt models are the same, except for their titles.
 
 .. image:: ../_styles/static/images/usermanual/pdf_model_invoice.png
    :scale: 50%

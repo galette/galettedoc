@@ -28,7 +28,7 @@ You also can override the print stylesheet, just create a ``galette_print_local.
 Add and change strings
 ======================
 
-It is possible if needed to customize translated strings in Galette - without editing any Galette source file. Just create a ``galette_{mylang}_local_lang.php`` file (where `{mylang}` must be replaced with the language, like `fr_FR.utf8` or `en_US`) in the ``lang`` directory. This file must contains a simple PHP array with the original string (the one in Galette source code) as index.
+It is possible if needed to customize translated strings in Galette - without editing any Galette source file. Just create a ``galette_{mylang}_local_lang.php`` file (where `{mylang}` must be replaced with the language, like `fr_FR.utf8` or `en_US`) in the ``lang`` directory. This file must contain a simple PHP array with the original string (the one in Galette source code) as index.
 
 As example,  we want to change the "Password" string on the login page in french, translated as `Mot de passe :`. The original string is `Password:` (see ``galette/templates/default/pages/index.html.twig``), its french translation is `Mot de passe :` and we want to replace it with `Secret :`; so we will create the ``galette_fr_FR.utf8_local_lang.php`` with the following contents:
 
@@ -240,7 +240,7 @@ Let's examine existing "cotisations" parameted export:
 * each array entry is a unique identifier, lowercase without spaces or special character
 * `name` and `description` are mandatory as used to display each parameted export in the user interface
 * `filename` sets the filename for output file
-* `query` is the query to execute, it's mandatory. There is no other limitation than the SQL engine ones, expect you cannot send them any parameters
+* `query` is the query to execute, it's mandatory. There is no other limitation than the SQL engine ones, except you cannot send them any parameters
 * `headers` manages columns titles:
 
   * like in the above example, an array of columns titles of your own

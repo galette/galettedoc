@@ -9,7 +9,7 @@ List fields
 
 .. versionadded:: 0.9.4
 
-You can choose which fields will appears on Galette members list and the order they will appear with a drag & drop interface. Related access rights can be set from core fields configuration (see below).
+You can choose which fields will appear on Galette members list and the order they will appear with a drag & drop interface. Related access rights can be set from core fields configuration (see below).
 
 .. note::
 
@@ -61,7 +61,7 @@ From the `Configuration`, `Core fields` menu, you will get access to all fields 
 Dynamic fields
 ==============
 
-Galette comes per default with many fields for members, contributions and transactions. Some of them will be useless, but you may need fields that does not exists...
+Galette comes per default with many fields for members, contributions and transactions. Some of them will be useless, but you may need fields that do not exist...
 
 In this case, that is quite simple : just add a new dynamic field with a label, define if it is mandatory or not, and that's all : Galette will handle them automatically, just show the result ;)
 
@@ -96,7 +96,7 @@ While creating a new field (or editing an existing one); you also can:
    :align: center
    :alt: A dynamic field
 
-Some field types like separators, dates and booleans, does not need any extra information; for others:
+Some field types like separators, dates and booleans, do not need any extra information; for others:
 
 * `free text`:
 
@@ -231,7 +231,7 @@ Defaults are provided, but you can change them.
    :align: center
    :alt: Edit mail send to a new member in french
 
-An email will be send to member when:
+An email will be sent to member when:
 
 * they register on their own. This mail contains authentication information,
 * their card is added or edited by someone else (if the corresponding box is checked),
@@ -243,7 +243,7 @@ An email will be send to administrators when:
 * a new member is added or registers on their own,
 * a new contribution is attached to a member account.
 
-Of course, emails will be sent only if Galette configuration allows it (and the setup is correct). Sending messages to administrators is configured globally from the preferences, while sending emails to members is conditioned on a checkbox from the user interface, excepting for self registration messages that will always be send.
+Of course, emails will be sent only if Galette configuration allows it (and the setup is correct). Sending messages to administrators is configured globally from the preferences, while sending emails to members is conditioned on a checkbox from the user interface, excepting for self registration messages that will always be sent.
 
 Several variables - automatically replaced on sending - are available for both subject and contents. Some of them may be used in all messages, but others will be only on some conditions. Refer to the inline help on Galette interface to know more.
 
