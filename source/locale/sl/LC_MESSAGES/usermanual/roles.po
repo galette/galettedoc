@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-07 07:36+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-12-09 17:47+0000\n"
 "Last-Translator: Jože Felicijan "
 "<felicijan@users.noreply.hosted.weblate.org>\n"
@@ -75,7 +75,7 @@ msgstr ""
 "Na podlagi podatkov o članih je določenih pet vlog; teh ni mogoče "
 "preimenovati, odstraniti ali dodeliti ročno:"
 
-#: ../usermanual/roles.rst:24 ../usermanual/roles.rst:160
+#: ../usermanual/roles.rst:24 ../usermanual/roles.rst:162
 msgid "Role"
 msgstr "Vloga"
 
@@ -104,7 +104,7 @@ msgid "members whose account is active and whose membership is up to date"
 msgstr "člani, katerih račun je aktiven in katerih članstvo je urejeno"
 
 #: ../usermanual/roles.rst:32 ../usermanual/roles.rst:35
-#: ../usermanual/roles.rst:38 ../usermanual/roles.rst:163
+#: ../usermanual/roles.rst:38 ../usermanual/roles.rst:165
 msgid "Member"
 msgstr "Član"
 
@@ -394,11 +394,11 @@ msgstr ""
 msgid "Roles when editing a member"
 msgstr "Vloge pri urejanju člana"
 
-#: ../usermanual/roles.rst:115
+#: ../usermanual/roles.rst:117
 msgid "Roles for one group"
 msgstr "Vloge za eno skupino"
 
-#: ../usermanual/roles.rst:117
+#: ../usermanual/roles.rst:119
 msgid ""
 "A role given for one group grants its permissions on the members of that "
 "group only, as for group managers: on their information, their contributions "
@@ -412,7 +412,7 @@ msgstr ""
 "prikazujejo le te člane. Lastnosti skupin se ne prenašajo: vloga, dodeljena "
 "skupini, ne velja tudi za njene podskupine."
 
-#: ../usermanual/roles.rst:121
+#: ../usermanual/roles.rst:123
 msgid ""
 "Some permissions do not apply to members: creating groups, browsing sent "
 "mailings, managing documents, settings, fields configuration, references "
@@ -431,7 +431,7 @@ msgstr ""
 "opombo **Ni na voljo za skupino**. Tovrstna dovoljenja vključite v vloge, ki "
 "jih dodelite za vse skupine."
 
-#: ../usermanual/roles.rst:123
+#: ../usermanual/roles.rst:125
 msgid ""
 "Managing :ref:`webhooks <webhooks>` does not apply to members either, and is "
 "not granted for one group."
@@ -439,7 +439,7 @@ msgstr ""
 "Upravljanje :ref:`spletnih kljukic <webhooks>` prav tako ne velja za člane "
 "in ni dodeljeno nobeni skupini."
 
-#: ../usermanual/roles.rst:125
+#: ../usermanual/roles.rst:127
 msgid ""
 "Some others would reach beyond the group, and are not granted for one group "
 "either: granting administrator rights, sending reminders to late members, "
@@ -450,7 +450,7 @@ msgstr ""
 "opomnikov članom, ki zamujajo, uvoz članov ter izvoz podatkov. Na strani z "
 "vlogami so te funkcije označene na enak način."
 
-#: ../usermanual/roles.rst:127
+#: ../usermanual/roles.rst:129
 msgid ""
 "The lists also display the user and their children, as their own information "
 "is always reachable."
@@ -458,7 +458,7 @@ msgstr ""
 "Seznami prikazujejo tudi uporabnika in njegove otroke, saj so njihovi "
 "podatki vedno dostopni."
 
-#: ../usermanual/roles.rst:129
+#: ../usermanual/roles.rst:131
 msgid ""
 "With *Manage members administrative information* for a group, the status of "
 "its members can be changed, but staff statuses (President, Treasurer, "
@@ -473,7 +473,7 @@ msgstr ""
 "člana je mogoče upravljana članstva v skupinah spreminjati le za tiste "
 "skupine, za katere ima uporabnik dodeljeno ustrezno vlogo."
 
-#: ../usermanual/roles.rst:131
+#: ../usermanual/roles.rst:133
 msgid ""
 "A contribution of a group member may be part of a transaction of someone "
 "outside the group. Such a transaction is not displayed: the contribution "
@@ -483,15 +483,15 @@ msgstr ""
 "Takšna transakcija ni prikazana: prispevek ostane ob shranjevanju povezan z "
 "njo, njegovega zneska pa ni mogoče spremeniti."
 
-#: ../usermanual/roles.rst:134
+#: ../usermanual/roles.rst:136
 msgid "Examples"
 msgstr "Primeri"
 
-#: ../usermanual/roles.rst:136
+#: ../usermanual/roles.rst:138
 msgid "A treasurer"
 msgstr "Blagajnik"
 
-#: ../usermanual/roles.rst:137
+#: ../usermanual/roles.rst:139
 msgid ""
 "Create a *Treasurer* role with all the permissions of the **Contributions** "
 "and **Transactions** domains, and *Display members* so the members can be "
@@ -503,11 +503,11 @@ msgstr ""
 "v obrazcih. To vlogo dodelite pristojnemu članu za vse skupine. Ta oseba ne "
 "bo mogla urejati podatkov o članih."
 
-#: ../usermanual/roles.rst:139
+#: ../usermanual/roles.rst:141
 msgid "A secretary for a section"
 msgstr "Tajnik oddelka"
 
-#: ../usermanual/roles.rst:140
+#: ../usermanual/roles.rst:142
 msgid ""
 "Create a *Section secretary* role with *Display members*, *Edit members*, "
 "*Display groups* and *Send mailings*. Give it for the section group: the "
@@ -519,11 +519,11 @@ msgstr ""
 "sekcije: član lahko posodablja podatke o članih sekcije in jim piše, nihče "
 "drug pa tega ne more storiti."
 
-#: ../usermanual/roles.rst:142
+#: ../usermanual/roles.rst:144
 msgid "Members who register their children"
 msgstr "Člani, ki prijavijo svoje otroke"
 
-#: ../usermanual/roles.rst:143
+#: ../usermanual/roles.rst:145
 msgid ""
 "Check *Create child members* in the **Member** role: every logged in member "
 "gets an **Add a child member** entry; created members are attached to them "
@@ -533,11 +533,11 @@ msgstr ""
 "član dobi vnos **Dodaj podrejenega člana**; ustvarjeni člani so mu dodeljeni "
 "kot podrejeni."
 
-#: ../usermanual/roles.rst:145
+#: ../usermanual/roles.rst:147
 msgid "Group managers who update their members"
 msgstr "Vodje skupin, ki posodabljajo svoje člane"
 
-#: ../usermanual/roles.rst:146
+#: ../usermanual/roles.rst:148
 msgid ""
 "Check *Edit members* in the **Group manager** role: every group manager can "
 "then edit the members of the groups they manage."
@@ -545,11 +545,11 @@ msgstr ""
 "V vlogi **upravitelja skupine** označite možnost *Uredi člane* – tako lahko "
 "vsak upravitelj skupine ureja člane skupin, ki jih upravlja."
 
-#: ../usermanual/roles.rst:151
+#: ../usermanual/roles.rst:153
 msgid "Upgrading from 1.3"
 msgstr "Nadgradnja z različice 1.3"
 
-#: ../usermanual/roles.rst:153
+#: ../usermanual/roles.rst:155
 msgid ""
 "Before 1.4, a few settings in the :ref:`rights tab of preferences "
 "<pref_rights>` gave group managers and members extra rights. When upgrading, "
@@ -561,67 +561,67 @@ msgstr ""
 "nadgradnji se vsaka omogočena nastavitev pretvori v dovoljenja ustrezne "
 "sistemske vloge, nato pa se sama nastavitev odstrani:"
 
-#: ../usermanual/roles.rst:159
+#: ../usermanual/roles.rst:161
 msgid "Former setting"
 msgstr "Prejšnja nastavitev"
 
-#: ../usermanual/roles.rst:161
+#: ../usermanual/roles.rst:163
 msgid "Permissions"
 msgstr "Dovoljenja"
 
-#: ../usermanual/roles.rst:162
+#: ../usermanual/roles.rst:164
 msgid "Can members create child members?"
 msgstr "Ali lahko člani ustvarijo podrejene člane?"
 
-#: ../usermanual/roles.rst:164
+#: ../usermanual/roles.rst:166
 msgid "Create child members"
 msgstr "Ustvari podrejene člane"
 
-#: ../usermanual/roles.rst:165
+#: ../usermanual/roles.rst:167
 msgid "Can group managers edit their groups?"
 msgstr "Ali lahko upravitelji skupin urejajo svoje skupine?"
 
-#: ../usermanual/roles.rst:166 ../usermanual/roles.rst:169
-#: ../usermanual/roles.rst:172 ../usermanual/roles.rst:175
-#: ../usermanual/roles.rst:178 ../usermanual/roles.rst:181
-#: ../usermanual/roles.rst:184 ../usermanual/roles.rst:187
-#: ../usermanual/roles.rst:190
+#: ../usermanual/roles.rst:168 ../usermanual/roles.rst:171
+#: ../usermanual/roles.rst:174 ../usermanual/roles.rst:177
+#: ../usermanual/roles.rst:180 ../usermanual/roles.rst:183
+#: ../usermanual/roles.rst:186 ../usermanual/roles.rst:189
+#: ../usermanual/roles.rst:192
 msgid "Group manager"
 msgstr "Vodja skupine"
 
-#: ../usermanual/roles.rst:167
+#: ../usermanual/roles.rst:169
 msgid "Edit groups"
 msgstr "Uredi skupine"
 
-#: ../usermanual/roles.rst:168
+#: ../usermanual/roles.rst:170
 msgid "Can group managers create members?"
 msgstr "Ali lahko upravitelji skupin ustvarjajo člane?"
 
-#: ../usermanual/roles.rst:170
+#: ../usermanual/roles.rst:172
 msgid "Create members"
 msgstr "Ustvari člane"
 
-#: ../usermanual/roles.rst:171
+#: ../usermanual/roles.rst:173
 msgid "Can group managers edit members?"
 msgstr "Ali lahko upravitelji skupin urejajo člane?"
 
-#: ../usermanual/roles.rst:173
+#: ../usermanual/roles.rst:175
 msgid "Edit members"
 msgstr "Uredi člane"
 
-#: ../usermanual/roles.rst:174
+#: ../usermanual/roles.rst:176
 msgid "Can group managers send mailings?"
 msgstr "Ali lahko upravitelji skupin pošiljajo poštna sporočila?"
 
-#: ../usermanual/roles.rst:176
+#: ../usermanual/roles.rst:178
 msgid "Send mailings"
 msgstr "Pošlji sporočila"
 
-#: ../usermanual/roles.rst:177
+#: ../usermanual/roles.rst:179
 msgid "Can group managers do exports?"
 msgstr "Ali lahko vodje skupin izvajajo izvoz?"
 
-#: ../usermanual/roles.rst:179
+#: ../usermanual/roles.rst:181
 msgid ""
 "Export members as CSV; print members cards, labels and attendance sheets; "
 "export groups as PDF"
@@ -629,39 +629,39 @@ msgstr ""
 "Izvoz članov v formatu CSV; tiskanje članskih izkaznic, nalepk in seznamov "
 "prisotnosti; izvoz skupin v formatu PDF"
 
-#: ../usermanual/roles.rst:180
+#: ../usermanual/roles.rst:182
 msgid "Can group managers see contributions?"
 msgstr "Ali lahko upravitelji skupin vidijo prispevke?"
 
-#: ../usermanual/roles.rst:182
+#: ../usermanual/roles.rst:184
 msgid "Display contributions; attach contributions to transactions"
 msgstr "Prikaži prispevke; dodeli prispevke transakcijam"
 
-#: ../usermanual/roles.rst:183
+#: ../usermanual/roles.rst:185
 msgid "Can group managers create contributions?"
 msgstr "Ali lahko upravitelji skupine vidijo prispevke?"
 
-#: ../usermanual/roles.rst:185
+#: ../usermanual/roles.rst:187
 msgid "Create contributions; attach contributions to transactions"
 msgstr "Ustvarite prispevke; dodajte prispevke transakcijam"
 
-#: ../usermanual/roles.rst:186
+#: ../usermanual/roles.rst:188
 msgid "Can group managers see transactions?"
 msgstr "Ali lahko upravitelji skupin vidijo transakcije?"
 
-#: ../usermanual/roles.rst:188
+#: ../usermanual/roles.rst:190
 msgid "Display transactions"
 msgstr "Prikaži transakcije"
 
-#: ../usermanual/roles.rst:189
+#: ../usermanual/roles.rst:191
 msgid "Can group managers create transactions?"
 msgstr "Ali lahko upravitelji skupin ustvarjajo transakcije?"
 
-#: ../usermanual/roles.rst:191
+#: ../usermanual/roles.rst:193
 msgid "Create transactions"
 msgstr "Ustvari transakcije"
 
-#: ../usermanual/roles.rst:193
+#: ../usermanual/roles.rst:195
 msgid ""
 "Nothing changes for users: everyone keeps what they were allowed to do. "
 "After the upgrade, open **Configuration**, then **Roles**, and check that "
@@ -672,11 +672,11 @@ msgstr ""
 "**Vloge** (Roles) in preverite, ali vlogi **Vodja skupine** (Group manager) "
 "in **Član** (Member) ustrezata vašim pričakovanjem."
 
-#: ../usermanual/roles.rst:195
+#: ../usermanual/roles.rst:197
 msgid "A few differences with previous versions:"
 msgstr "Nekaj razlik v primerjavi s prejšnjimi različicami:"
 
-#: ../usermanual/roles.rst:197
+#: ../usermanual/roles.rst:199
 msgid ""
 "staff members now see the **Configuration** menu, with the references lists "
 "and the emails and PDF models they could already reach,"
@@ -685,7 +685,7 @@ msgstr ""
 "ter e-poštna sporočila in predloge v formatu PDF, do katerih so že imeli "
 "dostop,"
 
-#: ../usermanual/roles.rst:198
+#: ../usermanual/roles.rst:200
 msgid ""
 "*Create members* and *Create child members* are two permissions: a member "
 "allowed to register their children no longer sees **Add a member**."
@@ -693,11 +693,11 @@ msgstr ""
 "*Ustvarjanje članov* in *Ustvarjanje podrejenih članov* sta dve dovoljenji: "
 "član, ki sme registrirati svoje otroke, ne vidi več možnosti **Dodaj člana**."
 
-#: ../usermanual/roles.rst:201
+#: ../usermanual/roles.rst:203
 msgid "What roles do not cover"
 msgstr "Česa vloge ne zajemajo"
 
-#: ../usermanual/roles.rst:203
+#: ../usermanual/roles.rst:205
 msgid ""
 "which fields of member cards each level can see or change, still set "
 "in :ref:`fields configuration <fields_acls>`,"
@@ -705,15 +705,15 @@ msgstr ""
 "katera polja na članskih izkaznicah lahko posamezna raven vidi ali "
 "spreminja, se še vedno določa v :ref:`konfiguraciji polj <fields_acls>`,"
 
-#: ../usermanual/roles.rst:204
+#: ../usermanual/roles.rst:206
 msgid "documents visibility, set on each document,"
 msgstr "vidnost dokumentov, nastavljena za vsak dokument,"
 
-#: ../usermanual/roles.rst:205
+#: ../usermanual/roles.rst:207
 msgid "public pages, set in preferences,"
 msgstr "javne strani, nastavljene v nastavitvah,"
 
-#: ../usermanual/roles.rst:206
+#: ../usermanual/roles.rst:208
 msgid ""
 "pages reserved to the super administrator, such as the advanced "
 "configuration,"
@@ -721,7 +721,7 @@ msgstr ""
 "strani, rezervirane za super administratorja, kot je na primer napredna "
 "konfiguracija,"
 
-#: ../usermanual/roles.rst:207
+#: ../usermanual/roles.rst:209
 msgid ""
 "plugins that have not been updated yet: they keep working with access levels."
 msgstr ""
