@@ -10,7 +10,7 @@ Webhooks
 
    This is an **experimental** feature.
 
-   Try it on a test instance before your production one, watch carefully, and `report what you find <https://bugs.galette.eu>`_.
+   Try it on a test instance before your production one, watch carefully, and `report what you find <https://github.com/galette/galette/issues/new/choose>`_.
 
 Webhooks let Galette notify other services - an automation tool, the association website, an accounting software... - when members, contributions, transactions or groups change. Rather than asking Galette again and again whether something happened, the service gives an address, and Galette sends it a request each time one of the chosen events occurs.
 

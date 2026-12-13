@@ -116,11 +116,7 @@ Members who had enabled one keep it; they are simply no longer asked for a code 
 How to report a bug or ask for a feature?
 *****************************************
 
-Bugs reports as well as RFE (Request For Enhancement) must be done on the `Galette tracker <https://bugs.galette.eu/projects/galette>`_, for Galette itself, all official plugins and also documentation.
-
-.. note::
-
-   Unless you are sure you know, please do not attribute the ticket and do not set target version. It will be done when it is taken into account.
+Bugs are reported in the `Galette issues on GitHub <https://github.com/galette/galette/issues/new/choose>`_, ideas and feature requests on `ideas.galette.eu <https://ideas.galette.eu>`_. The `bug or idea page <https://galette.eu/site/feedback/>`_ of the website explains both, step by step.
 
 If you have doubts, feel free to ask your questions on mailing lists ;)
 
@@ -137,10 +133,7 @@ Please, do not forget to:
 Request For Enhancement
 -----------------------
 
-Make sure to be precise as well on RFEs. Developers may not guess what you have in mind, you have to explain them, event if this seems obvious to you ;)
-Requested enhancements are tagged as "Souhaits" (wishes, in french), and moved by developers when work begins most of the time.
-
-Once you made your wishes, you can `submit it to a vote <https://vote.galette.eu/>`_, most wanted features may catch devs attention.
+Describe the need of your association rather than a solution: developers may not guess what you have in mind. Other users can vote for your idea; the most wanted ones catch developers attention.
 
 ********************************
 How to search in lists archives?
