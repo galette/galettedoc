@@ -55,6 +55,55 @@ The member, the amount, the contribution type, the period and the transaction ca
 
 Members can be changed in mass from the members list as well; see :ref:`members mass changes <mass_changes>`.
 
+.. _contributions_csv_import:
+
+CSV import
+^^^^^^^^^^
+
+.. versionadded:: 1.4
+
+Contributions can be imported from a CSV file, rather than entered one by one: a list of payments sent by a federation, a bank statement or the export of a payment platform, for example. This is done from the `Imports` menu entry, also used to :ref:`import members <csv_imports>`, and requires the **Import contributions** permission.
+
+Download the model with the `Contributions model` button: it is an empty CSV file whose first line names every column the import knows. Remove the columns you do not need; the remaining ones can come in any order. Columns are separated with a semicolon, and the file must be encoded in UTF-8.
+
+Each line must tell which member the contribution is for, from at least one of these columns:
+
+* ``id_adh``: the identifier of the member in Galette,
+* ``num_adh``: the member number,
+* ``email_adh``: the email address,
+* ``nom_adh`` and ``prenom_adh``: the last name and the first name, which come together.
+
+When several of them are filled on a line, all must be those of the same member. A line that matches no member, or several members with the same name, is in error.
+
+The other columns are:
+
+* ``id_type_cotis`` (required): the contribution type, by its identifier or its label,
+* ``montant_cotis``: the amount, required for a membership fee,
+* ``type_paiement_cotis``: the payment type, by its identifier or its label; the default payment type of the preferences is used when empty,
+* ``date_enreg``: the record date, today when empty,
+* ``date_debut_cotis``: the start date; when empty, it is the one the contribution form would propose,
+* ``date_fin_cotis``: the end date of a membership; when empty, it is calculated from the start date,
+* ``duree_mois_cotis``: the membership extension in months, only when memberships are extended by a number of months,
+* ``info_cotis``: a comment.
+
+Dates are entered as in Galette forms, or as ``YYYY-MM-DD``.
+
+Send the file and select it in the `Existing files` section, then use the `Import contributions` button. As for members, the `dry run` checkbox is checked per default: the file is entirely checked, the number of contributions that would be created is displayed, and nothing is stored.
+
+A file is imported as a whole, or not at all. Every error is listed with its line number; nothing is stored until all of them are fixed.
+
+Contributions that already exist are errors as well, so the same file cannot be imported twice:
+
+* a membership fee whose period overlaps another membership of the member,
+* a membership fee without start date, when the member already has one of the same type and amount recorded the same day,
+* a donation of the same type, amount and date for the same member.
+
+.. note::
+
+   Filling the dates in the file is the safest way to have duplicates detected: a membership fee without dates begins when the current membership of the member ends.
+
+Imported contributions behave as the ones entered from the form, :ref:`webhooks <webhooks>` included, but members are not sent the new contribution email. Transactions, scheduled payments and dynamic fields of contributions cannot be imported.
+
 Contributions types
 ^^^^^^^^^^^^^^^^^^^
 

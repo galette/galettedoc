@@ -231,6 +231,8 @@ CSV imports
 
 It is possible to import member data from a predefined model. A default model is provided, but you can configure it to suits your needs, using the `Imports` menu entry.
 
+Contributions can be imported from the same page; see :ref:`contributions CSV import <contributions_csv_import>`.
+
 Model
 ^^^^^
 
