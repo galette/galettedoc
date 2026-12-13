@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-10-17 06:11+0000\n"
 "Last-Translator: Jože Felicijan "
 "<felicijan@users.noreply.hosted.weblate.org>\n"
@@ -62,12 +62,19 @@ msgstr ""
 "kot so izvozi, fotografije itd"
 
 #: ../installation/postinstall.rst:22
+#, fuzzy
+#| msgid ""
+#| "By default, Galette provides all those directories inside installation "
+#| "directory. That way, if installation is located at ``/var/www/galette``, "
+#| "exports will be in ``/var/www/galette/data/exports``, photos in ``/var/"
+#| "www/galette/data/photos/``, and so on. Default configuration is done in "
+#| "``config/paths.inc.php`` file that should not be changed."
 msgid ""
 "By default, Galette provides all those directories inside installation "
 "directory. That way, if installation is located at ``/var/www/galette``, "
 "exports will be in ``/var/www/galette/data/exports``, photos in ``/var/www/"
-"galette/data/photos/``, and so on. Default configuration is done in ``config/"
-"paths.inc.php`` file that should not be changed."
+"galette/data/photos/``, and so on. Default configuration is done in "
+"``includes/sys_config/paths.inc.php`` file that should not be changed."
 msgstr ""
 "Galette privzeto ponuja vse te imenike znotraj namestitvenega imenika. Če se "
 "namestitev nahaja v mapi ``/var/www/galette``, bodo izvozi v mapi ``/var/www/"
@@ -145,15 +152,61 @@ msgstr ""
 "dinamičnih polj),"
 
 #: ../installation/postinstall.rst:44
-msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos."
+#, fuzzy
+#| msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos."
+msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos,"
 msgstr ""
 "`GALETTE_PHOTOS_PATH`: pot do shranjevanja fotografij in logotipov članov."
 
+#: ../installation/postinstall.rst:45
+#, fuzzy
+#| msgid "`GALETTE_EXPORTS_PATH` : path to the directory to store CSV exports,"
+msgid "`GALETTE_TEMPIMAGES_PATH` : path to temporary images, such as captchas,"
+msgstr "`GALETTE_EXPORTS_PATH`: pot do imenika za shranjevanje izvozov CSV,"
+
+#: ../installation/postinstall.rst:46
+#, fuzzy
+#| msgid "`GALETTE_CONFIG_PATH` : path to Galette configuration files,"
+msgid "`GALETTE_PLUGINS_PATH` : path to the plugins,"
+msgstr "`GALETTE_CONFIG_PATH`: pot do konfiguracijskih datotek Galette,"
+
 #: ../installation/postinstall.rst:47
+msgid ""
+"`GALETTE_PLUGINS_DATA_PATH` : path where Galette remembers which plugins "
+"have been disabled."
+msgstr ""
+
+#: ../installation/postinstall.rst:52
+msgid "Scheduled tasks"
+msgstr ""
+
+#: ../installation/postinstall.rst:54
+msgid ""
+"Some features need a script to run regularly, from your server's ``cron`` "
+"for instance:"
+msgstr ""
+
+#: ../installation/postinstall.rst:56
+msgid "``cron/reminder.php`` sends the :ref:`reminders <reminders>`,"
+msgstr ""
+
+#: ../installation/postinstall.rst:57
+msgid ""
+"``cron/mailing_queue.php`` sends :ref:`mailings spread over time "
+"<mailing_queue_cron>`,"
+msgstr ""
+
+#: ../installation/postinstall.rst:58
+msgid ""
+"``cron/webhooks.php`` sends the :ref:`webhooks notifications "
+"<webhooks_cron>`, when they are not sent at the end of the requests."
+msgstr ""
+
+#: ../installation/postinstall.rst:61
 msgid "Data security"
 msgstr "Varnost podatkov"
 
-#: ../installation/postinstall.rst:49
+#: ../installation/postinstall.rst:63
 msgid ""
 "You and your members will login to Galette, using a login and a password. "
 "You must be aware that those information are transmitted as is to the "
@@ -164,7 +217,7 @@ msgstr ""
 "takšne, kot so, in da jih lahko nekdo prestreže in prebere z vohanjem vaših "
 "izmenjav."
 
-#: ../installation/postinstall.rst:51
+#: ../installation/postinstall.rst:65
 msgid ""
 "This problem is recurrent when you have to send data over the internet, and "
 "this is why you must check if you are on a HTTPS secured page (your browser "
@@ -176,7 +229,7 @@ msgstr ""
 "povedal), ko vnašate občutljive podatke, kot so prijava, gesla, številka "
 "kreditne kartice itd."
 
-#: ../installation/postinstall.rst:53
+#: ../installation/postinstall.rst:67
 msgid ""
 "And this is the same for Galette, you can use it along with SSL, no problem. "
 "All data that will be transmitted to the server will be a bit more "
@@ -186,7 +239,7 @@ msgstr ""
 "Vsi podatki, ki bodo poslani na strežnik, bodo nekoliko bolj zanesljivi in "
 "zaščiteni :)"
 
-#: ../installation/postinstall.rst:55
+#: ../installation/postinstall.rst:69
 msgid ""
 "Since Galette 1.3.0, you can also ask for :ref:`a second factor at login "
 "<pref_2fa>`, so that a password that leaked is not enough on its own."
@@ -194,7 +247,7 @@ msgstr ""
 "Od Galette 1.3.0 naprej lahko zahtevate tudi :ref:`drugi dejavnik pri "
 "prijavi <pref_2fa>`, tako da geslo, ki je ušlo, samo po sebi ni dovolj."
 
-#: ../installation/postinstall.rst:59
+#: ../installation/postinstall.rst:73
 msgid ""
 "Codes are computed from the current time: make sure your server clock is "
 "right, and kept right (NTP). A server drifting away refuses every code, "
@@ -204,7 +257,7 @@ msgstr ""
 "pravilna in da je pravilna (NTP). Oddaljeni strežnik zavrne vsako kodo, ne "
 "da bi povedal, zakaj."
 
-#: ../installation/postinstall.rst:61
+#: ../installation/postinstall.rst:75
 msgid ""
 "Before enabling a second factor on the super administrator account, check "
 "you can reach the :ref:`command line <cli_twofactor_reset>` or the database "
@@ -216,7 +269,7 @@ msgstr ""
 "vašega strežnika. Ta račun nima obnovitvenih kod in :ref:`izbris drugega "
 "faktorja <faq_2fa>` se opravi tam."
 
-#: ../installation/postinstall.rst:63
+#: ../installation/postinstall.rst:77
 msgid ""
 "Which also means: a second factor protects the login form, not the server. "
 "Whoever can write in your database or in your configuration file can turn it "

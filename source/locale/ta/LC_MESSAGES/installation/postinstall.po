@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.1\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-05-02 12:10+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/galette/doc-"
@@ -61,12 +61,19 @@ msgstr ""
 "ஏற்றுமதி, புகைப்படங்கள் போன்ற உள்ளமைவு அளவுருவில் இருந்து சில கேலட் பாதைகள் மாற்றப்படலாம்"
 
 #: ../installation/postinstall.rst:22
+#, fuzzy
+#| msgid ""
+#| "By default, Galette provides all those directories inside installation "
+#| "directory. That way, if installation is located at ``/var/www/galette``, "
+#| "exports will be in ``/var/www/galette/data/exports``, photos in ``/var/"
+#| "www/galette/data/photos/``, and so on. Default configuration is done in "
+#| "``config/paths.inc.php`` file that should not be changed."
 msgid ""
 "By default, Galette provides all those directories inside installation "
 "directory. That way, if installation is located at ``/var/www/galette``, "
 "exports will be in ``/var/www/galette/data/exports``, photos in ``/var/www/"
-"galette/data/photos/``, and so on. Default configuration is done in ``config/"
-"paths.inc.php`` file that should not be changed."
+"galette/data/photos/``, and so on. Default configuration is done in "
+"``includes/sys_config/paths.inc.php`` file that should not be changed."
 msgstr ""
 "இயல்பாக, கேலட் நிறுவல் கோப்பகத்திற்குள் அந்த அனைத்து கோப்பகங்களையும் வழங்குகிறது. அந்த "
 "வகையில், நிறுவல் ``/var/www/கேலட்`` இல் அமைந்திருந்தால், ஏற்றுமதி ``/var/www/கேலட்/"
@@ -145,16 +152,62 @@ msgstr ""
 "புலங்களிலிருந்து),"
 
 #: ../installation/postinstall.rst:44
-msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos."
+#, fuzzy
+#| msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos."
+msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos,"
 msgstr ""
 "`Galett_photos_path`: உறுப்பினர்களின் புகைப்படங்கள் மற்றும் லோகோக்களை சேமிப்பதற்கான "
 "பாதை."
 
+#: ../installation/postinstall.rst:45
+#, fuzzy
+#| msgid "`GALETTE_EXPORTS_PATH` : path to the directory to store CSV exports,"
+msgid "`GALETTE_TEMPIMAGES_PATH` : path to temporary images, such as captchas,"
+msgstr "`கேலட் ஏற்றுமதி பாதை`: சி.எச்.வி ஏற்றுமதியை சேமிக்க கோப்பகத்திற்கான பாதை,"
+
+#: ../installation/postinstall.rst:46
+#, fuzzy
+#| msgid "`GALETTE_CONFIG_PATH` : path to Galette configuration files,"
+msgid "`GALETTE_PLUGINS_PATH` : path to the plugins,"
+msgstr "`கலெட் config_path`: உள்ளமைவு கோப்புகளுக்கான பாதை,"
+
 #: ../installation/postinstall.rst:47
+msgid ""
+"`GALETTE_PLUGINS_DATA_PATH` : path where Galette remembers which plugins "
+"have been disabled."
+msgstr ""
+
+#: ../installation/postinstall.rst:52
+msgid "Scheduled tasks"
+msgstr ""
+
+#: ../installation/postinstall.rst:54
+msgid ""
+"Some features need a script to run regularly, from your server's ``cron`` "
+"for instance:"
+msgstr ""
+
+#: ../installation/postinstall.rst:56
+msgid "``cron/reminder.php`` sends the :ref:`reminders <reminders>`,"
+msgstr ""
+
+#: ../installation/postinstall.rst:57
+msgid ""
+"``cron/mailing_queue.php`` sends :ref:`mailings spread over time "
+"<mailing_queue_cron>`,"
+msgstr ""
+
+#: ../installation/postinstall.rst:58
+msgid ""
+"``cron/webhooks.php`` sends the :ref:`webhooks notifications "
+"<webhooks_cron>`, when they are not sent at the end of the requests."
+msgstr ""
+
+#: ../installation/postinstall.rst:61
 msgid "Data security"
 msgstr "தரவு பாதுகாப்பு"
 
-#: ../installation/postinstall.rst:49
+#: ../installation/postinstall.rst:63
 msgid ""
 "You and your members will login to Galette, using a login and a password. "
 "You must be aware that those information are transmitted as is to the "
@@ -164,7 +217,7 @@ msgstr ""
 "உள்நுழைவீர்கள். அந்த தகவல்கள் சேவையகத்திற்கு அனுப்பப்படுகின்றன என்பதை நீங்கள் அறிந்திருக்க "
 "வேண்டும்; உங்கள் பரிமாற்றங்களை யாராவது தடுத்து, அவற்றைப் படிக்கலாம்."
 
-#: ../installation/postinstall.rst:51
+#: ../installation/postinstall.rst:65
 msgid ""
 "This problem is recurrent when you have to send data over the internet, and "
 "this is why you must check if you are on a HTTPS secured page (your browser "
@@ -176,7 +229,7 @@ msgstr ""
 "உள்நுழைவு, கடவுச்சொற்கள், கடன் போன்ற எந்தவொரு முக்கியமான தகவலையும் உள்ளிடும்போது நீங்கள் "
 "சரிபார்க்க வேண்டும் அட்டை எண், ..."
 
-#: ../installation/postinstall.rst:53
+#: ../installation/postinstall.rst:67
 msgid ""
 "And this is the same for Galette, you can use it along with SSL, no problem. "
 "All data that will be transmitted to the server will be a bit more "
@@ -186,20 +239,20 @@ msgstr ""
 "சேவையகத்திற்கு அனுப்பப்படும் அனைத்து தரவும் சற்று நம்பிக்கையுடனும் பாதுகாப்பாகவும் "
 "இருக்கும் :)"
 
-#: ../installation/postinstall.rst:55
+#: ../installation/postinstall.rst:69
 msgid ""
 "Since Galette 1.3.0, you can also ask for :ref:`a second factor at login "
 "<pref_2fa>`, so that a password that leaked is not enough on its own."
 msgstr ""
 
-#: ../installation/postinstall.rst:59
+#: ../installation/postinstall.rst:73
 msgid ""
 "Codes are computed from the current time: make sure your server clock is "
 "right, and kept right (NTP). A server drifting away refuses every code, "
 "without saying why."
 msgstr ""
 
-#: ../installation/postinstall.rst:61
+#: ../installation/postinstall.rst:75
 msgid ""
 "Before enabling a second factor on the super administrator account, check "
 "you can reach the :ref:`command line <cli_twofactor_reset>` or the database "
@@ -207,7 +260,7 @@ msgid ""
 "second factor <faq_2fa>` is done there."
 msgstr ""
 
-#: ../installation/postinstall.rst:63
+#: ../installation/postinstall.rst:77
 msgid ""
 "Which also means: a second factor protects the login form, not the server. "
 "Whoever can write in your database or in your configuration file can turn it "

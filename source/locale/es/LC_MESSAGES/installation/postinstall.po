@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2024-01-16 06:20+0000\n"
 "Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/galette/doc-"
@@ -70,12 +70,19 @@ msgstr ""
 
 # 915b59a4be0c41ab979c82307b6ead4e
 #: ../installation/postinstall.rst:22
+#, fuzzy
+#| msgid ""
+#| "By default, Galette provides all those directories inside installation "
+#| "directory. That way, if installation is located at ``/var/www/galette``, "
+#| "exports will be in ``/var/www/galette/data/exports``, photos in ``/var/"
+#| "www/galette/data/photos/``, and so on. Default configuration is done in "
+#| "``config/paths.inc.php`` file that should not be changed."
 msgid ""
 "By default, Galette provides all those directories inside installation "
 "directory. That way, if installation is located at ``/var/www/galette``, "
 "exports will be in ``/var/www/galette/data/exports``, photos in ``/var/www/"
-"galette/data/photos/``, and so on. Default configuration is done in ``config/"
-"paths.inc.php`` file that should not be changed."
+"galette/data/photos/``, and so on. Default configuration is done in "
+"``includes/sys_config/paths.inc.php`` file that should not be changed."
 msgstr ""
 "Por defecto, Galette proporciona todos esos directorios dentro del "
 "directorio de instalación. Así, si la instalación se encuentra en ``/var/www/"
@@ -177,17 +184,67 @@ msgstr ""
 
 # e144dd24d6c84345aa020da94f00f002
 #: ../installation/postinstall.rst:44
-msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos."
+#, fuzzy
+#| msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos."
+msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos,"
 msgstr ""
 "`GALETTE_PHOTOS_PATH`: ruta para almacenar fotos y logotipos de los miembros."
 
-# 12af61e48d4d47cf80df6b2b019cf02e
+# 84e8f4be8acb4553bfd49a9b6311957d
+#: ../installation/postinstall.rst:45
+#, fuzzy
+#| msgid "`GALETTE_EXPORTS_PATH` : path to the directory to store CSV exports,"
+msgid "`GALETTE_TEMPIMAGES_PATH` : path to temporary images, such as captchas,"
+msgstr ""
+"`GALETTE_EXPORTS_PATH`: ruta al directorio para almacenar exportaciones CSV,"
+
+# 6432ba3da92c493db780460e0c4fae88
+#: ../installation/postinstall.rst:46
+#, fuzzy
+#| msgid "`GALETTE_CONFIG_PATH` : path to Galette configuration files,"
+msgid "`GALETTE_PLUGINS_PATH` : path to the plugins,"
+msgstr ""
+"`GALETTE_CONFIG_PATH`: ruta a los archivos de configuración de Galette,"
+
 #: ../installation/postinstall.rst:47
+msgid ""
+"`GALETTE_PLUGINS_DATA_PATH` : path where Galette remembers which plugins "
+"have been disabled."
+msgstr ""
+
+#: ../installation/postinstall.rst:52
+msgid "Scheduled tasks"
+msgstr ""
+
+#: ../installation/postinstall.rst:54
+msgid ""
+"Some features need a script to run regularly, from your server's ``cron`` "
+"for instance:"
+msgstr ""
+
+#: ../installation/postinstall.rst:56
+msgid "``cron/reminder.php`` sends the :ref:`reminders <reminders>`,"
+msgstr ""
+
+#: ../installation/postinstall.rst:57
+msgid ""
+"``cron/mailing_queue.php`` sends :ref:`mailings spread over time "
+"<mailing_queue_cron>`,"
+msgstr ""
+
+#: ../installation/postinstall.rst:58
+msgid ""
+"``cron/webhooks.php`` sends the :ref:`webhooks notifications "
+"<webhooks_cron>`, when they are not sent at the end of the requests."
+msgstr ""
+
+# 12af61e48d4d47cf80df6b2b019cf02e
+#: ../installation/postinstall.rst:61
 msgid "Data security"
 msgstr "Seguridad de los datos"
 
 # c9320dcabd7b4e1a921106a729deced6
-#: ../installation/postinstall.rst:49
+#: ../installation/postinstall.rst:63
 msgid ""
 "You and your members will login to Galette, using a login and a password. "
 "You must be aware that those information are transmitted as is to the "
@@ -199,7 +256,7 @@ msgstr ""
 "olfateando sus intercambios."
 
 # 696788f9c1a34305be512665338d5b66
-#: ../installation/postinstall.rst:51
+#: ../installation/postinstall.rst:65
 msgid ""
 "This problem is recurrent when you have to send data over the internet, and "
 "this is why you must check if you are on a HTTPS secured page (your browser "
@@ -213,7 +270,7 @@ msgstr ""
 "tarjeta, ..."
 
 # b74ceb4f088f4427baeb090fa018018b
-#: ../installation/postinstall.rst:53
+#: ../installation/postinstall.rst:67
 msgid ""
 "And this is the same for Galette, you can use it along with SSL, no problem. "
 "All data that will be transmitted to the server will be a bit more "
@@ -223,20 +280,20 @@ msgstr ""
 "problema. Todos los datos que se transmitirán al servidor serán un poco más "
 "seguros y seguros :)"
 
-#: ../installation/postinstall.rst:55
+#: ../installation/postinstall.rst:69
 msgid ""
 "Since Galette 1.3.0, you can also ask for :ref:`a second factor at login "
 "<pref_2fa>`, so that a password that leaked is not enough on its own."
 msgstr ""
 
-#: ../installation/postinstall.rst:59
+#: ../installation/postinstall.rst:73
 msgid ""
 "Codes are computed from the current time: make sure your server clock is "
 "right, and kept right (NTP). A server drifting away refuses every code, "
 "without saying why."
 msgstr ""
 
-#: ../installation/postinstall.rst:61
+#: ../installation/postinstall.rst:75
 msgid ""
 "Before enabling a second factor on the super administrator account, check "
 "you can reach the :ref:`command line <cli_twofactor_reset>` or the database "
@@ -244,7 +301,7 @@ msgid ""
 "second factor <faq_2fa>` is done there."
 msgstr ""
 
-#: ../installation/postinstall.rst:63
+#: ../installation/postinstall.rst:77
 msgid ""
 "Which also means: a second factor protects the login form, not the server. "
 "Whoever can write in your database or in your configuration file can turn it "
