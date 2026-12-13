@@ -181,38 +181,34 @@ msgid "|folder| `data/cache`,"
 msgstr "|folder| `data/cache`,"
 
 #: ../installation/preparation.rst:70
-msgid "|folder| `data/documents`,"
-msgstr "|folder| `data/documents`,"
-
-#: ../installation/preparation.rst:71
 msgid "|folder| `data/exports`,"
 msgstr "|folder| `data/exports`,"
 
-#: ../installation/preparation.rst:72
+#: ../installation/preparation.rst:71
 msgid "|folder| `data/files`,"
 msgstr "|folder| `data/files`,"
 
-#: ../installation/preparation.rst:73
+#: ../installation/preparation.rst:72
 msgid "|folder| `data/imports`,"
 msgstr "|folder| `data/imports`,"
 
-#: ../installation/preparation.rst:74
+#: ../installation/preparation.rst:73
 msgid "|folder| `data/logs`,"
 msgstr "|folder| `data/logs`,"
 
-#: ../installation/preparation.rst:75
+#: ../installation/preparation.rst:74
 msgid "|folder| `data/photos`,"
 msgstr "|folder| `data/photos`,"
 
+#: ../installation/preparation.rst:75
+msgid "|folder| `data/tempimages`,"
+msgstr "|folder| `data/tempimages`,"
+
 #: ../installation/preparation.rst:76
-msgid "|folder| `data/plugins`,"
-msgstr "|folder| `data/plugins`,"
+msgid "|folder| `data/templates_c`"
+msgstr "|folder| `data/templates_c`"
 
-#: ../installation/preparation.rst:77
-msgid "|folder| `data/tempimages`"
-msgstr "|folder| `data/tempimages`"
-
-#: ../installation/preparation.rst:79
+#: ../installation/preparation.rst:78
 msgid ""
 "write access on ``config`` directory is only needed for Galette "
 "installation, we advice you to remove the write access once Galette has been "
@@ -222,15 +218,15 @@ msgstr ""
 "l'installation de Galette. Il est fortement conseillé de les enlever une "
 "fois l'installation terminée :)"
 
-#: ../installation/preparation.rst:82
+#: ../installation/preparation.rst:81
 msgid "Create database"
 msgstr "Créer la base de données"
 
-#: ../installation/preparation.rst:86
+#: ../installation/preparation.rst:85
 msgid "**Never use database root user!**"
 msgstr "**N'utilisez jamais l'utilisateur root !**"
 
-#: ../installation/preparation.rst:88
+#: ../installation/preparation.rst:87
 msgid ""
 "For security reasons, it is strongly advised to rely on a specific user for "
 "Galette database, and give him only requested access on the single Galette "
@@ -240,7 +236,7 @@ msgstr ""
 "utilisateur spécifique à la base de données de Galette, et de ne lui donner "
 "que les droits requis sur la base de données de Galette."
 
-#: ../installation/preparation.rst:90
+#: ../installation/preparation.rst:89
 msgid ""
 "For the example, we will use a database named `mygalette` with a user "
 "`mygaletteuser` with `mypass` as password."
@@ -248,15 +244,15 @@ msgstr ""
 "Par exemple, nous utiliserons une base de données nommée `mygalette` avec un "
 "utilisateur `mygaletteuser` ayant pour mot de passe `mypass`."
 
-#: ../installation/preparation.rst:92
+#: ../installation/preparation.rst:91
 msgid "MariaDB"
 msgstr "MariaDB"
 
-#: ../installation/preparation.rst:101
+#: ../installation/preparation.rst:100
 msgid "PostgreSQL"
 msgstr "PostgreSQL"
 
-#: ../installation/preparation.rst:109
+#: ../installation/preparation.rst:108
 msgid ""
 "Those commands may vary, please refer to `MariaDB <https://mariadb.com/kb/en/"
 "library/documentation/>`_ or `PostgreSQL <https://docs.postgresqlfr.org>`_ "
@@ -266,19 +262,23 @@ msgstr ""
 "<https://mariadb.com/kb/en/library/documentation/>`_ ou `PostgreSQL <https://"
 "docs.postgresqlfr.org>`_, ou utilisez un outil graphique :"
 
-#: ../installation/preparation.rst:111
+#: ../installation/preparation.rst:110
 msgid "`phpMyAdmin <https://www.phpmyadmin.net>`_ for MariaDB ;"
 msgstr "`phpMyAdmin <https://www.phpmyadmin.net>`_ pour MariaDB ;"
 
-#: ../installation/preparation.rst:112
-msgid "`pgAdmin <https://www.pgadmin.org/>`_ for PostgreSQL."
-msgstr "`pgAdmin <https://www.pgadmin.org/>`_ pour PostgreSQL."
+#: ../installation/preparation.rst:111
+msgid ""
+"`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ or `PgAdmin <https://"
+"www.pgadmin.org/download/?lang=fr_FR>`_ for PostgreSQL."
+msgstr ""
+"`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ ou `PgAdmin <https://"
+"www.pgadmin.org/download/?lang=fr_FR>`_ pour PostgreSQL."
 
-#: ../installation/preparation.rst:117
+#: ../installation/preparation.rst:116
 msgid "Web server directory exposition"
 msgstr "Exposition des dossiers sur le serveur web"
 
-#: ../installation/preparation.rst:121
+#: ../installation/preparation.rst:120
 msgid ""
 "Galette installation may consist in copying a complete directory to a "
 "location the web server can read. This method may work, but this exposes "
@@ -289,7 +289,7 @@ msgstr ""
 "elle expose des fichiers et dossiers sur les web alors qu'ils ne devraient "
 "pas forcément être accessibles de cette manière."
 
-#: ../installation/preparation.rst:123
+#: ../installation/preparation.rst:122
 msgid ""
 "It is possible to limit that by exposing only the ``webroot`` directory. All "
 "other directories are more safe: it is not possible to reach them from the "
@@ -299,7 +299,7 @@ msgstr ""
 "Tous les autres dossiers seront ainsi davantage en sécurité puisque non "
 "accessibles depuis le web !"
 
-#: ../installation/preparation.rst:125
+#: ../installation/preparation.rst:124
 msgid ""
 "The examples below use ``/var/www/galette-1.3.1`` as :ref:`installation "
 "directory <installationdir>`."
@@ -307,18 +307,18 @@ msgstr ""
 "Les exemples ci-dessous utilisent ``/var/www/galette-1.3.1`` "
 "comme :ref:`dossier d'installation <installationdir>`."
 
-#: ../installation/preparation.rst:129
+#: ../installation/preparation.rst:128
 msgid ""
 "Exposing only ``webroot`` directory is the recommended, and only secured way."
 msgstr ""
 "L'exposition du seul dossier ``webroot`` est la manière recommandée, et la "
 "seule qui soit sécurisée."
 
-#: ../installation/preparation.rst:132
+#: ../installation/preparation.rst:131
 msgid "Using a subdomain"
 msgstr "Utiliser un sous-domaine"
 
-#: ../installation/preparation.rst:134
+#: ../installation/preparation.rst:133
 msgid ""
 "Here is a virtual host configuration example, including the hide of "
 "`index.php`:"
@@ -326,15 +326,15 @@ msgstr ""
 "Voici un exemple de configuration d'un hôte virtuel, y compris le masquage "
 "de `index.php` :"
 
-#: ../installation/preparation.rst:161
+#: ../installation/preparation.rst:160
 msgid "Nginx would be:"
 msgstr "Pour Nginx, ce serait :"
 
-#: ../installation/preparation.rst:202
+#: ../installation/preparation.rst:201
 msgid "Using an alias"
 msgstr "Utiliser un alias"
 
-#: ../installation/preparation.rst:204
+#: ../installation/preparation.rst:203
 msgid ""
 "An alternative secured configuration, if you do not have a specific "
 "subdomain for Galette is to use an ``alias`` in your existing virtual host:"
@@ -343,7 +343,7 @@ msgstr ""
 "spécifique pour Galette est d'utiliser un ``alias`` dans votre hôte virtuel "
 "existant :"
 
-#: ../installation/preparation.rst:223
+#: ../installation/preparation.rst:222
 msgid ""
 "Do not forget with that solution you have to setup correctly your "
 "``RewriteBase`` directive."
@@ -351,11 +351,11 @@ msgstr ""
 "N'oubliez pas avec cette solution que vous devez définir correctement votre "
 "directive ``RewriteBase``."
 
-#: ../installation/preparation.rst:228
+#: ../installation/preparation.rst:227
 msgid "Linux/Unix"
 msgstr "Linux/Unix"
 
-#: ../installation/preparation.rst:230
+#: ../installation/preparation.rst:229
 msgid ""
 "Installing Galette on Linux implies you have an access to the terminal on "
 "the server and required ACLs on directories."
@@ -363,15 +363,13 @@ msgstr ""
 "Installer Galette sous Linux implique que vous ayez accès à une console sur "
 "le serveur, et les droits requis sur les répertoires."
 
-#: ../installation/preparation.rst:232
+#: ../installation/preparation.rst:231
 msgid ""
-"As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as "
-"root):"
+"As an example, on `Fedora <https://fedora.org>`_, you will run (as root):"
 msgstr ""
-"Par exemple, sur `Fedora <https://fedoraproject.org>`_, vous lancerez (en "
-"root) :"
+"Par exemple, sur `Fedora <https ://fedora.org>`_, vous lancerez (en root) :"
 
-#: ../installation/preparation.rst:239
+#: ../installation/preparation.rst:238
 msgid ""
 "Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with "
 "``www-data:www-data``."
@@ -379,11 +377,11 @@ msgstr ""
 "Sous `Debian <https://debian.org/>`_, on remplacera ``apache:apache`` par "
 "``www-data:www-data``."
 
-#: ../installation/preparation.rst:241
+#: ../installation/preparation.rst:240
 msgid "On SELinux enabled systems, we'll also add:"
 msgstr "Sur les systèmes avec SELinux activé, on ajoutera :"
 
-#: ../installation/preparation.rst:249
+#: ../installation/preparation.rst:248
 msgid ""
 "You will also have to authorize webserver to connect to the network, with a "
 "SELinux boolean:"
@@ -391,22 +389,22 @@ msgstr ""
 "Vous devrez aussi autoriser le serveur web à se connecter au réseau, avec un "
 "booléen SELinux :"
 
-#: ../installation/preparation.rst:258
+#: ../installation/preparation.rst:257
 msgid "FTP"
 msgstr "FTP"
 
-#: ../installation/preparation.rst:262
+#: ../installation/preparation.rst:261
 msgid ""
 "Some archive or FTP software may corrupt files... It is strongly advised if "
-"you use windows that you use `7zip <https://www.7-zip.org/>`_ to uncompress "
+"you use windows that you use `7zip <https://www.7-zip.fr>`_ to uncompress "
 "and `FileZilla <https://filezilla-project.org/>`_ for FTP transfers."
 msgstr ""
 "Certains logiciels d'archives ou de transfert FTP peuvent corrompre les "
 "fichiers... Il est fortement conseillé si vous êtes sous Windows d'utiliser "
-"`7zip <https://www.7-zip.org/>`_ pour décompresser les archives et "
-"`FileZilla <https://filezilla-project.org/>`_ pour les transferts FTP."
+"`7zip <https://www.7-zip.fr>`_ pour décompresser les archives et `FileZilla "
+"<https://filezilla-project.org/>`_ pour les transferts FTP."
 
-#: ../installation/preparation.rst:264
+#: ../installation/preparation.rst:263
 msgid ""
 "Once source code has been retrieved locally, use :samp:`tar xjvf "
 "{galette.tar.bz2}` command under Linux/Unix/MacOS or a graphical tool under "
@@ -416,7 +414,7 @@ msgstr ""
 "{galette.tar.bz2}` sous Linux/Unix/MacOS ou un outil de gestion graphique "
 "sous Windows."
 
-#: ../installation/preparation.rst:266
+#: ../installation/preparation.rst:265
 msgid ""
 "Just copy the |folder| ``galette`` directory of the uncompressed directory "
 "obtained, and all its sub directories and files, with your FTP client."
@@ -425,7 +423,7 @@ msgstr ""
 "décompression, ainsi que tous les fichiers et dossiers qu'ils contient, à "
 "l'aide de votre client FTP."
 
-#: ../installation/preparation.rst:268
+#: ../installation/preparation.rst:267
 msgid ""
 "The |folder| ``bin`` directory is only useful if you have a shell access on "
 "your host; if so, copy it next to ``galette``. Other files are not needed, "
@@ -436,7 +434,7 @@ msgstr ""
 "Les autres fichiers ne sont pas nécessaires, voir :ref:`archive contents "
 "<archivecontents>`."
 
-#: ../installation/preparation.rst:274
+#: ../installation/preparation.rst:273
 msgid ""
 "Where to copy it on your host is explained in the :ref:`installation "
 "directory <installationdir>` section."
@@ -444,17 +442,17 @@ msgstr ""
 "Où le copier sur votre hôte est expliqué dans la section :ref:`dossier "
 "d'installation <installationdir>`."
 
-#: ../installation/preparation.rst:277
+#: ../installation/preparation.rst:276
 msgid "Specific cases"
 msgstr "Cas particuliers"
 
 # a2fd9686759248da9ce7554211e4c5e4
-#: ../installation/preparation.rst:280
+#: ../installation/preparation.rst:279
 msgid "Ionos"
 msgstr "Ionos"
 
 # 314c1642d1934fcbb3f9c9acb97299e9
-#: ../installation/preparation.rst:282
+#: ../installation/preparation.rst:281
 msgid ""
 "If you're hosted on Ionos; and want to use a specific subdomain for Galette, "
 "you must create your subdomain from their UI, and make it points to the "
@@ -467,21 +465,30 @@ msgstr ""
 "également modifier le fichier ``.htaccess`` qu'il contient, et décommenter "
 "la directive ``RewriteBase /``."
 
-#: ../installation/preparation.rst:285
+#: ../installation/preparation.rst:284
 msgid "OVH"
 msgstr "OVH"
 
-#: ../installation/preparation.rst:287
+#: ../installation/preparation.rst:286
 msgid ""
 "This hosting company offers to `change PHP version you use from your "
-"customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/"
-"configure-your-web-hosting>`_."
+"customer account <https://docs.ovh.com/fr/hosting/configurer-le-php-sur-son-"
+"hebergement-web-mutu-2014/>`_."
 msgstr ""
 "Cette société d'hébergement offre de `changer la version de PHP utilisée "
-"depuis l'interface client <https://docs.ovhcloud.com/fr/guides/web-cloud/web-"
-"hosting/configure-your-web-hosting>`_."
+"depuis l'interface client <https://docs.ovh.com/fr/hosting/configurer-le-php-"
+"sur-son-hebergement-web-mutu-2014/>`_."
 
-#: ../installation/preparation.rst:291
+#: ../installation/preparation.rst:288
+msgid ""
+"Additional information are available at: https://docs.ovh.com/fr/fr/web/"
+"hosting/configurer-le-php-sur-son-hebergement-web-mutu-2014/"
+msgstr ""
+"Des informations complémentaires sont également disponibles : https://"
+"docs.ovh.com/fr/fr/web/hosting/configurer-le-php-sur-son-hebergement-web-"
+"mutu-2014/"
+
+#: ../installation/preparation.rst:292
 msgid ""
 "Many users have display images or attendance sheet issues on OVH hosts. The "
 "solution to this issue is to create a ``.ovhconfig`` file at your hosting "
@@ -492,22 +499,23 @@ msgstr ""
 "un fichier ``.ovhconfig`` à la racine de votre hébergement avec le contenu "
 "suivant :"
 
-#: ../installation/preparation.rst:298
+#: ../installation/preparation.rst:299
 msgid "Nginx"
 msgstr "Nginx"
 
-#: ../installation/preparation.rst:300
+#: ../installation/preparation.rst:301
 msgid ""
-"`Nginx webserver <https://nginx.org>`_ configuration is different from "
+"`Nginx webserver <https://nginx.com>`_ configuration is different from "
 "Apache one (see `Nginx documentation for a more complete explanation "
-"<https://nginx.org/en/docs/http/converting_rewrite_rules.html>`_)."
+"<https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-"
+"htaccess/>`_)."
 msgstr ""
-"La configuration du `serveur web Nginx <https://nginx.org>`_ est différente "
+"La configuration du `serveur web Nginx <https://nginx.com>`_ es différente "
 "de celle d'Apache (voir `la documentation de Nginx pour de plus amples "
-"informations <https://nginx.org/en/docs/http/"
-"converting_rewrite_rules.html>`_)."
+"informations <https://www.nginx.com/resources/wiki/start/topics/examples/"
+"likeapache-htaccess/>`_)."
 
-#: ../installation/preparation.rst:302
+#: ../installation/preparation.rst:303
 msgid ""
 "So you have to convert restriction access files in Nginx configuration, as "
 "for example:"
@@ -515,19 +523,21 @@ msgstr ""
 "Donc vous devrez convertir les fichiers de restriction d'accès dans la "
 "configuration Nginx, comme par exemple :"
 
-#: ../installation/preparation.rst:313
+#: ../installation/preparation.rst:314
 msgid "Windows"
 msgstr "Windows"
 
-#: ../installation/preparation.rst:315
+#: ../installation/preparation.rst:316
 msgid ""
 "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
-">`_; other installation methods exist but are not listed here."
+"xampp-windows.html>`_; other installation methods exist but are not listed "
+"here."
 msgstr ""
 "L'installation décrite ici repose sur `XAMPP <https://www.apachefriends.org/"
-">`_ ; d'autres méthodes existent mais ne sont pas listées ici."
+"fr/xampp-windows.html>`_ ; d'autres méthodes existent mais ne sont pas "
+"listées ici."
 
-#: ../installation/preparation.rst:317
+#: ../installation/preparation.rst:318
 msgid ""
 "First of all, download XAMPP on your computer. Let's install it under ``C:"
 "\\xampp``."
@@ -535,7 +545,7 @@ msgstr ""
 "Tout d'abord, téléchargez XAMPP sur votre ordinateur. installons le dans ``C:"
 "\\xampp``."
 
-#: ../installation/preparation.rst:323
+#: ../installation/preparation.rst:324
 msgid ""
 "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), "
 "so you can start Apache and MySQL services."
@@ -543,7 +553,7 @@ msgstr ""
 "Lancez le programme ``xampp-control`` (vous le trouverez dans ``C:"
 "\\xampp``), vous pourrez ainsi lancer les services Apache et MySQL."
 
-#: ../installation/preparation.rst:329
+#: ../installation/preparation.rst:330
 msgid ""
 "Once those steps done, download Galette, uncompress it and move the |folder| "
 "``galette`` directory it contains to ``C:\\xampp\\htdocs\\galette``; web "
@@ -556,7 +566,7 @@ msgstr ""
 "127.0.0.1/galette/. Ouvrez simplement cette URL pour que le processus "
 "d'installation démarre."
 
-#: ../installation/preparation.rst:333
+#: ../installation/preparation.rst:334
 msgid ""
 "Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of "
 "the required extensions are already present, but commented (line begins with "
@@ -567,7 +577,7 @@ msgstr ""
 "(la ligne commence par un « ; »), dé-commentez les simplement et relancez "
 "XAMPP."
 
-#: ../installation/preparation.rst:335
+#: ../installation/preparation.rst:336
 msgid ""
 "`openssl` extension is missing in the file, to activate it just add the "
 "following to your `php.ini`: ``extension=php_openssl.dll``"
@@ -575,72 +585,63 @@ msgstr ""
 "L'extension `openssl` est absente du fichier, pour l'activer, ajoutez "
 "simplement ceci à votre `php.ini` : ``extension=php_openssl.dll``"
 
-#~ msgid ""
-#~ "`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ or `PgAdmin <https://"
-#~ "www.pgadmin.org/download/?lang=fr_FR>`_ for PostgreSQL."
-#~ msgstr ""
-#~ "`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ ou `PgAdmin <https://"
-#~ "www.pgadmin.org/download/?lang=fr_FR>`_ pour PostgreSQL."
+#~ msgid "|folder| `data/documents`,"
+#~ msgstr "|folder| `data/documents`,"
+
+#~ msgid "|folder| `data/plugins`,"
+#~ msgstr "|folder| `data/plugins`,"
+
+#~ msgid "|folder| `data/tempimages`"
+#~ msgstr "|folder| `data/tempimages`"
+
+#~ msgid "`pgAdmin <https://www.pgadmin.org/>`_ for PostgreSQL."
+#~ msgstr "`pgAdmin <https://www.pgadmin.org/>`_ pour PostgreSQL."
 
 #~ msgid ""
-#~ "As an example, on `Fedora <https://fedora.org>`_, you will run (as root):"
+#~ "As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as "
+#~ "root):"
 #~ msgstr ""
-#~ "Par exemple, sur `Fedora <https ://fedora.org>`_, vous lancerez (en "
-#~ "root) :"
+#~ "Par exemple, sur `Fedora <https://fedoraproject.org>`_, vous lancerez (en "
+#~ "root) :"
 
 #~ msgid ""
 #~ "Some archive or FTP software may corrupt files... It is strongly advised "
-#~ "if you use windows that you use `7zip <https://www.7-zip.fr>`_ to "
+#~ "if you use windows that you use `7zip <https://www.7-zip.org/>`_ to "
 #~ "uncompress and `FileZilla <https://filezilla-project.org/>`_ for FTP "
 #~ "transfers."
 #~ msgstr ""
 #~ "Certains logiciels d'archives ou de transfert FTP peuvent corrompre les "
 #~ "fichiers... Il est fortement conseillé si vous êtes sous Windows "
-#~ "d'utiliser `7zip <https://www.7-zip.fr>`_ pour décompresser les archives "
-#~ "et `FileZilla <https://filezilla-project.org/>`_ pour les transferts FTP."
+#~ "d'utiliser `7zip <https://www.7-zip.org/>`_ pour décompresser les "
+#~ "archives et `FileZilla <https://filezilla-project.org/>`_ pour les "
+#~ "transferts FTP."
 
 #~ msgid ""
 #~ "This hosting company offers to `change PHP version you use from your "
-#~ "customer account <https://docs.ovh.com/fr/hosting/configurer-le-php-sur-"
-#~ "son-hebergement-web-mutu-2014/>`_."
+#~ "customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-"
+#~ "hosting/configure-your-web-hosting>`_."
 #~ msgstr ""
 #~ "Cette société d'hébergement offre de `changer la version de PHP utilisée "
-#~ "depuis l'interface client <https://docs.ovh.com/fr/hosting/configurer-le-"
-#~ "php-sur-son-hebergement-web-mutu-2014/>`_."
+#~ "depuis l'interface client <https://docs.ovhcloud.com/fr/guides/web-cloud/"
+#~ "web-hosting/configure-your-web-hosting>`_."
 
 #~ msgid ""
-#~ "Additional information are available at: https://docs.ovh.com/fr/fr/web/"
-#~ "hosting/configurer-le-php-sur-son-hebergement-web-mutu-2014/"
-#~ msgstr ""
-#~ "Des informations complémentaires sont également disponibles : https://"
-#~ "docs.ovh.com/fr/fr/web/hosting/configurer-le-php-sur-son-hebergement-web-"
-#~ "mutu-2014/"
-
-#~ msgid ""
-#~ "`Nginx webserver <https://nginx.com>`_ configuration is different from "
+#~ "`Nginx webserver <https://nginx.org>`_ configuration is different from "
 #~ "Apache one (see `Nginx documentation for a more complete explanation "
-#~ "<https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-"
-#~ "htaccess/>`_)."
+#~ "<https://nginx.org/en/docs/http/converting_rewrite_rules.html>`_)."
 #~ msgstr ""
-#~ "La configuration du `serveur web Nginx <https://nginx.com>`_ es "
+#~ "La configuration du `serveur web Nginx <https://nginx.org>`_ est "
 #~ "différente de celle d'Apache (voir `la documentation de Nginx pour de "
-#~ "plus amples informations <https://www.nginx.com/resources/wiki/start/"
-#~ "topics/examples/likeapache-htaccess/>`_)."
+#~ "plus amples informations <https://nginx.org/en/docs/http/"
+#~ "converting_rewrite_rules.html>`_)."
 
 #~ msgid ""
 #~ "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
-#~ "xampp-windows.html>`_; other installation methods exist but are not "
-#~ "listed here."
+#~ ">`_; other installation methods exist but are not listed here."
 #~ msgstr ""
 #~ "L'installation décrite ici repose sur `XAMPP <https://"
-#~ "www.apachefriends.org/fr/xampp-windows.html>`_ ; d'autres méthodes "
-#~ "existent mais ne sont pas listées ici."
-
-#~ msgid "|folder| `data/tempimages`,"
-#~ msgstr "|folder| `data/tempimages`,"
-
-#~ msgid "|folder| `data/templates_c`"
-#~ msgstr "|folder| `data/templates_c`"
+#~ "www.apachefriends.org/>`_ ; d'autres méthodes existent mais ne sont pas "
+#~ "listées ici."
 
 #~ msgid "And that will certainly not be possible for many free hostings."
 #~ msgstr ""
