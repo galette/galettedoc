@@ -24,6 +24,8 @@ For daily work, it is better to use the member accounts of the people who run th
 * a member whose status is a board status (president, treasurer, secretary by default) is a **staff member**,
 * checking **Galette Admin** on a member card makes this member an **administrator**.
 
+Other :ref:`roles <roles>` can be created and given from **Configuration**, then **Roles**, for the whole association or for some groups only: a treasurer who only manages contributions, for example.
+
 See :ref:`rights <man_generalites>` to know what each one can do.
 
 2. Fill in your association information

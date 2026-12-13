@@ -31,6 +31,11 @@ Picture
 
 A picture can be added to each member card, in JPEG, PNG, GIF or WebP format. When **Force member picture ratio** is checked in the :ref:`preferences <man_preferences>`, pictures are resized and cropped to the chosen ratio; the **Cropping focus** option of the form tells which part of the picture to keep.
 
+Member card
+^^^^^^^^^^^
+
+Besides the information of the form, the member card lists the groups the member belongs to or manages and, to those who can manage roles, the :ref:`roles <roles>` given to them. Their :ref:`position <maps_positions>` is displayed beside the card when maps are enabled.
+
 Duplicate, remove
 ^^^^^^^^^^^^^^^^^
 
@@ -55,7 +60,8 @@ Members list allows you to:
 * generate PDF attendance sheets,
 * generate PDF members cards,
 * CSV exports,
-* mass changes.
+* mass changes,
+* mass add contributions.
 
 Each possible action per member is grouped at the end of the line, actions designed to be applied on a selection are in the **For the selection:** menu above the list. Plugins may add entries in both cases.
 
@@ -240,14 +246,14 @@ Model
 
 Import model defines fields and their order in a CSV file. When importing, current model will be used to check your CSV file integrity.
 
-To configure the model, click on the `Configure` button from the UI.
+To configure the model, click on the `Configure import model` button from the UI.
 
 .. image:: ../_styles/static/images/usermanual/csv_import_default_model.png
    :scale: 50%
    :align: center
    :alt: Default import model
 
-If proposed model is not ok for you, click on `Edit model` and choose your fields:
+If proposed model is not ok for you, open the `Change model` tab and choose your fields:
 
 .. image:: ../_styles/static/images/usermanual/csv_import_selection_model.png
    :scale: 50%
@@ -258,7 +264,7 @@ Once you have selected your fields, click on the `Store new model` button.
 
 Dynamic fields of the members can be imported as well, except file fields. A :ref:`repeatable field <dynamic_fields_repeat>` gets one column per value; a field with no limit gets 10 columns.
 
-When in the current model tab, you can download an empty model from the `Generate an empty CSV file` button. Of course, you can change model if you want, or remove it to get the default model back.
+When in the current model tab, you can download an empty model from the `Generate empty CSV file` button. Of course, you can change model if you want, or remove it to get the default model back.
 
 .. _csv_imports_groups:
 
@@ -286,7 +292,7 @@ An unknown group, or a name several groups share, stops the import; the error me
 Import
 ^^^^^^
 
-Once you have retrieved and fill the empty file, you have to send it using the form `Send a new file`. At this step, Galette will check your file extension is ``csv`` (or ``txt``) and its size does not exceed the :ref:`maximum size allowed for imports <upload_sizes>` (2 Mo by default).
+Once you have retrieved and filled the empty file, you have to send it using the form `Upload new file`. At this step, Galette will check your file extension is ``csv`` (or ``txt``) and its size does not exceed the :ref:`maximum size allowed for imports <upload_sizes>` (2 Mo by default).
 
 .. note::
 
@@ -321,6 +327,8 @@ Links between members
 You can link several members to a "parent" one. This may be used to store families for exemple, or members of a same company. You can access children members from the parent, and parent from the children.
 
 You can add as many child as you want for a member, but a child cannot become a parent.
+
+Attaching a member to a parent, or detaching it, requires the *Manage members administrative information* permission, see :ref:`roles <roles>`.
 
 The other interesting point of this system is you can retrieve some information from the parent when sending mailings or labels. In the children members, email and postal addresses automatically become optional, whatever the configuration says. If any of those information is missing, it will be retrieved from the parent.
 

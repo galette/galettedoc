@@ -33,6 +33,8 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       galette:check-routes           Check Galette routes naming conventions
       galette:checks                 Check Galette requirements
       galette:compile-locales        Compile translation files (PO) into MO files, for the core and plugins
+      galette:feature:disable        Turn off experimental features
+      galette:feature:enable         Turn on an experimental feature
       galette:feature:status         List all feature flags and their status
       galette:headers:check          Check Galette files headers
       galette:install                Install Galette
@@ -49,7 +51,9 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       galette:twig-pot-references    Point POT file references to Twig templates instead of compiled ones
       galette:webhooks:process       Send pending webhooks deliveries, and retry failed ones that are due
 
-Some of those commands are meant for developers only (``galette:check-routes``, ``galette:headers:check``, ``galette:seed-fixtures``, ``galette:twig-pot-references``), and are not described here.
+The script finds Galette from its own location, not from the current directory: it can be run from anywhere, from a scheduled task for example, as ``php /var/www/galette/bin/console``. If the ``galette`` directory has been renamed and several directories next to it hold Galette, set the ``GALETTE_DIR`` environment variable to the one to use.
+
+Some of those commands are meant for developers only (``galette:check-routes``, ``galette:headers:check``, ``galette:seed-fixtures``, ``galette:twig-cache``, ``galette:twig-pot-references``), and are not described here.
 
 You can obtain help for a specific command by using the ``help`` command:
 
@@ -91,6 +95,7 @@ This command obviously installs Galette :)
           --admin=ADMIN          Administrator username
           --password=PASSWORD    Administrator password
           --ignore-config        Ignore existing configuration file
+      -w, --write-config         Write configuration file (incompatible with --ignore-config)
       -h, --help                 Display help for the given command. When no command is given display help for the list command
       -q, --quiet                Do not output any message
       -V, --version              Display this application version
@@ -99,6 +104,8 @@ This command obviously installs Galette :)
       -v|vv|vvv, --verbose       Increase the verbosity of messages: 1 for normal output, 2 for more verbose output and 3 for debug
 
 By default, the script will check for an existing configuration file, you can ignore that using the ``--ignore-config`` option.
+
+The configuration file is only written with the ``--write-config`` option. Use it for a new installation, unless you write ``config/config.inc.php`` yourself; it cannot be combined with ``--ignore-config``.
 
 Required options that have not been provided on script call will be asked interactively.
 
@@ -114,9 +121,7 @@ Required options that have not been provided on script call will be asked intera
     Using existing configuration for database host
     Using existing configuration for database port
     Using existing configuration for database user
-
-     Database password:
-     >
+    Using existing configuration for database password
 
      Superadmin name [admin]:
      >
@@ -288,6 +293,35 @@ While it runs, everybody logs in with their password alone, the super administra
 
 The suspension ends on its own: codes are asked for again without anybody having to do anything, so it cannot be forgotten. ``--resume`` ends it sooner, once the cause is fixed. It never changes the policy of the instance, and both the suspension and its end are recorded in the history.
 
+.. _cli_features:
+
+Experimental features
+=====================
+
+.. versionadded:: 1.4.0
+
+:ref:`Experimental features <experimental_features>` can be turned on and off from the command line as well as from the advanced configuration page. ``galette:feature:status`` lists them with their status, ``galette:feature:enable`` turns one on, along with the features it requires, and ``galette:feature:disable`` turns one off, along with the features that require it; ``--all`` turns them all off:
+
+::
+
+    $ php bin/console galette:feature:enable two-factor-required
+    $ php bin/console galette:feature:disable --all
+
+A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant cannot be changed from there.
+
+.. _cli_locales:
+
+Translations
+============
+
+Translations are compiled into files Galette reads. Release archives ship them compiled; from a Git checkout, or after changing a translation file, compile them with:
+
+::
+
+    $ php bin/console galette:compile-locales
+
+Only outdated files are compiled again, unless ``--force`` is passed. A plugin directory can be given to compile the translations of that plugin only.
+
 .. _cli_mailing_queue:
 
 Mailing queue
@@ -398,24 +432,24 @@ You can list existing plugins using the ``galette:plugins:list`` command:
     Galette plugins
     ===============
 
-     * Galette Activities (1.0.3)
-     * Galette Auto (2.1.1)
-     * Galette Events (2.1.2)
-     * Galette Maps (2.1.0)
-     * Galette OAuth2 (3.0.0)
-     * plugin-fullcard (disabled)
-     * plugin-paypal (disabled)
-     * plugin-objectslend (disabled)
+     * Galette Activities 1.2.1 (plugin-activities)
+     * Galette Auto 2.2.0 (plugin-auto)
+     * Galette Events 2.2.0 (plugin-events)
+     * Galette OAuth2 3.1.0 (plugin-oauth2)
+     * Galette Objects Lend 2.3.0 (plugin-objectslend) Need update
+     * Galette Maps 2.1.0 (plugin-maps) Part of Galette now, can be removed
+
+``--enabled`` and ``--disabled`` only list enabled or disabled plugins; ``--complete`` displays everything about each plugin, such as its description, its author, whether it has a database, and why it is disabled.
 
 Available commands are:
 
 * ``galette:plugins:disable``: disable a plugin
 * ``galette:plugins:enable``: enable a plugin
-* ``galette:plugins:install-db``: install a plugin database
+* ``galette:plugins:install-db``: install a plugin database, or update it when the plugin needs it
 
 .. warning::
 
-    Plugin database installation will remove any existing plugin tables!
+    Plugin database installation will remove any existing plugin tables! A plugin that needs an update keeps its data: only its update scripts are run.
 
 For every plugin related command, you can precise which plugin(s) you want to act on, use the ``--all`` flag or either rely on interactive mode:
 
@@ -431,5 +465,4 @@ For every plugin related command, you can precise which plugin(s) you want to ac
       [plugin-activities] Galette Activities
       [plugin-auto      ] Galette Auto
       [plugin-events    ] Galette Events
-      [plugin-maps      ] Galette Maps
       [plugin-oauth2    ] Galette OAuth2

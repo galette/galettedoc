@@ -63,6 +63,8 @@ The same pages are listed in the **My Account** menu, on the left:
 
 **Two-factor authentication** is listed there as well. **Add a child member** may also be, when your :ref:`roles <roles>` allow it.
 
+When your association uses :ref:`maps <maps>`, **My localization** lets you set your position on the members map; see :ref:`members positions <maps_positions>`.
+
 .. _my_account_information:
 
 My information
@@ -101,7 +103,7 @@ The small arrow next to the **Modification** button opens more actions:
    :alt: Actions available on the member card
 
 * **Generate Member Card**: download your member card as a PDF file. It is only available when your membership is up to date, and when your association allows members to print their card,
-* **Adhesion form**: download your adhesion form as a PDF file, filled in with your information,
+* **Adhesion form**: download your adhesion form as a PDF file, filled in with your information. It is only available when your association allows members to print their card,
 * **View contributions**: the list of your contributions.
 
 The small card icon next to your name downloads your contact information as a vCard file, that most address books can import.

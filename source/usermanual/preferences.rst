@@ -6,6 +6,8 @@ Galette preferences
 
 You can configure several aspects of Galette from the preferences.
 
+Preferences are reached from **Configuration**, then **Settings**, with the *Change settings* permission - administrators by default, see :ref:`roles <roles>`. The **Security parameters** tab is only displayed to administrators.
+
 General
 =======
 
@@ -43,6 +45,8 @@ Social networks
 ===============
 
 Manage social networks of your association. This may be used in PDF or emails as variables (see inline doc on related parts).
+
+**Disable social networks on member form** hides the social networks part of the member form.
 
 .. image:: ../_styles/static/images/usermanual/prefs_social.png
    :scale: 50%
@@ -127,19 +131,19 @@ Sending email parameters:
    :alt: Galette settings, e-mail tab
 
 * **Sender name**: name of the sender,
-* **Sender email**: email address of the sender,
-* **Reply-to email**: reply email address. If empty, sender email will be used,
-* **Members administrator email**: email address on which inscription notifications will be send, you can set several addresses separated with comas,
-* **Send emails to administrators**: whether to send emails to administrators on subscription,
-* **Wrap text emails**: automatically wraps long lines in emails. If you disable this options, make sure to wrap yourself,
-* **Send emails to members**: whether to send emails to members when their information are updated or a contribution is created on their behalf,
-* **Activate HTML editor**: activate HTML format when sending emails (discouraged),
+* **Sender Email**: email address of the sender,
+* **Reply-To Email**: reply email address. If empty, sender email will be used,
+* **Members administrator's Email**: email address on which inscription notifications will be sent, you can set several addresses separated with commas,
+* **Send email to administrators?**: whether to send emails to administrators on subscription,
+* **Wrap emails text?**: automatically wraps long lines in emails. If you disable this option, make sure to wrap yourself,
+* **Send email to members?**: whether to send emails to members when their information are updated or a contribution is created on their behalf,
+* **Activate HTML editor?**: activate HTML format when sending emails (discouraged),
 * **Emailing method**: method used to send emails:
 
-  * **Emailing disabled**: no email will be send from Galette,
-  * **PHP mail function**: uses the PHP ``mail()`` fonctions and related parameters (recommended when possible),
-  * **Using a SMTP server**: uses an external SMTP server to configure (will be slower than PHP ``mail()`` function),
-  * **Using sendmail server**: uses local server sendmail,
+  * **Emailing disabled**: no email will be sent from Galette,
+  * **PHP mail() function**: uses the PHP ``mail()`` function and related parameters (recommended when possible),
+  * **Using a SMTP server (slower)**: uses an external SMTP server to configure (will be slower than PHP ``mail()`` function),
+  * **Using Sendmail server**: uses local server sendmail,
 
 * **Mail signature**: signature added to all sent emails. Available variables are displayed in the inline help from the application.
 
@@ -156,10 +160,10 @@ SMTP configuration is a bit more complex :
 
 * **SMTP server**: server address, required,
 * **SMTP port**: server port, required,
-* **Use SMTP authentication**: if your server requires an authentication. In this case, you will also have to set username and password,
+* **Use SMTP authentication?**: if your server requires an authentication. In this case, you will also have to set username and password,
 * **SMTP user** and **SMTP password**: the credentials given by your mail provider. Leave the password empty to keep the current one,
-* **Use TLS for SMTP**: enable SSL support,
-* **Allow unsecure TLS**: on some cases, SSL certificate may be invalid (self signed for example).
+* **Use TLS for SMTP?**: enable SSL support,
+* **Allow unsecure TLS?**: on some cases, SSL certificate may be invalid (self signed for example).
 
 .. _mail_tests:
 

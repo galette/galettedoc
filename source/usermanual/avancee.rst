@@ -13,11 +13,11 @@ Adapt to your graphical chart
 
 If you are comfortable with CSS stylesheets, you can adapt Galette CSS to fit your own colors. To achieve that, it is strongly discouraged to edit Galette CSS files, but rather the specific mechanism designed for that. Create a ``galette_local.css`` file in your ``webroot/themes/default`` directory with your styles, it will be automatically included.
 
-Try to keep things as simple as possible. For example, if you want to change association name color (displayed under pages titles), you will find in Galette the CSS rule `#asso_name` that defines several parameters including the color. Then, in your stylesheet, you will just need the following:
+Try to keep things as simple as possible. For example, if you want to change association name color (displayed under its logo, in the menu and on top of public pages), you will find in Galette the CSS rule `.ui.block.brand.header` that defines several parameters. Then, in your stylesheet, you will just need the following:
 
 .. code-block:: css
 
-   #asso_name {
+   .ui.block.brand.header {
        color: red;
    }
 
@@ -339,7 +339,7 @@ Settings are saved **one at a time**: each row has its own **Save** button, and 
 
 A value goes through the very same checks as the settings form, and is refused with the same messages: a number outside its bounds, a malformed email address, but also a change that would break a rule *between* settings, such as setting both a membership extension and a fixed beginning of membership.
 
-A search field above the table filters the rows on the setting name. It needs Javascript; without it the whole list is displayed.
+A search field above the table filters the rows on the setting name.
 
 Each row carries a status, also recalled in the page legend:
 
@@ -349,6 +349,7 @@ Each row carries a status, also recalled in the page legend:
 * **secret**: a password or a token. Its value is never displayed, only whether one is set, and it is changed from the settings form,
 * **locked**: a constant declared in :ref:`behavior.inc.php <behavior>` takes precedence over the stored value. Remove it from that file to manage the setting from here,
 * **unknown**: a row found in database that Galette does not describe. It may come from an older version or from a plugin. It is displayed, never edited.
+* a plugin name: the setting is declared by that plugin rather than by Galette. Once the plugin is deactivated, the setting becomes **unknown** again, and keeps its value until the plugin comes back.
 
 A setting can also carry an **alpha** label, on top of its status. It drives a feature that has not been through a release yet: it works, but it has seen little use. Try it on a test instance before your production one, and `report what you find <https://github.com/galette/galette/issues/new/choose>`_.
 
@@ -466,6 +467,7 @@ The following settings can be set:
 * ``GALETTE_LOG_LVL``: verbosity of the logs, as an `Analog <https://github.com/jbroadway/analog>`_ level. Defaults to ``WARNING``, or ``DEBUG`` in debug mode,
 * ``GALETTE_SQL_DEBUG``: dump every SQL query to ``data/logs/galette_sql.log``,
 * ``GALETTE_FEATURE_FLAGS``: :ref:`experimental features <experimental_features>` to enable, as an array. Declaring it takes precedence over what is set from the advanced configuration or the command line.
+* ``GALETTE_DEMO_ACCOUNTS``: in ``DEMO`` :ref:`mode <galettemodes>` only, accounts offered on the login page, each with its login, its password and an optional label; each one gets a button logging in with it.
 
 Settings that moved
 ===================
