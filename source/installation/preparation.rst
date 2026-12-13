@@ -67,13 +67,14 @@ Some Galette directories need specific rights. The application will need to writ
 * |folder| `config` [#configdirperms]_,
 * |folder| `data/attachments`,
 * |folder| `data/cache`,
+* |folder| `data/documents`,
 * |folder| `data/exports`,
 * |folder| `data/files`,
 * |folder| `data/imports`,
 * |folder| `data/logs`,
 * |folder| `data/photos`,
-* |folder| `data/tempimages`,
-* |folder| `data/templates_c`
+* |folder| `data/plugins`,
+* |folder| `data/tempimages`
 
 .. [#configdirperms] write access on ``config`` directory is only needed for Galette installation, we advice you to remove the write access once Galette has been installed :)
 
@@ -94,8 +95,8 @@ For the example, we will use a database named `mygalette` with a user `mygalette
 
      $ mysql -u root -p
      mysql> CREATE DATABASE mygalette;
-     mysql> GRANT ALL ON mygalette.* to
-         ->'mygaletteuser'@'localhost' IDENTIFIED BY 'mypass';
+     mysql> CREATE USER 'mygaletteuser'@'localhost' IDENTIFIED BY 'mypass';
+     mysql> GRANT ALL ON mygalette.* TO 'mygaletteuser'@'localhost';
 
 * PostgreSQL
 
@@ -249,7 +250,7 @@ You will also have to authorize webserver to connect to the network, with a SELi
 
 ::
 
-   # setsebool httpd_can_network_connect on
+   # setsebool -P httpd_can_network_connect on
 
 .. _installationftp:
 

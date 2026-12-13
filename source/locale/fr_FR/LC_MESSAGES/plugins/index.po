@@ -122,11 +122,12 @@ msgstr "Gestion des plugins"
 
 #: ../plugins/index.rst:55
 msgid ""
-"If web server has read access to your plugins directory, then you can enable "
-"or disable any plugin from the related icon."
+"If web server has write access to the ``data/plugins`` directory, then you "
+"can enable or disable any plugin from the related icon."
 msgstr ""
-"Si le serveur web possède le droit en écriture dans le dossier du plugin, "
-"vous pourrez activer ou désactiver chaque plugin depuis l'icône en question."
+"Si le serveur web possède le droit en écriture dans le dossier ``data/"
+"plugins``, vous pourrez activer ou désactiver chaque plugin depuis l'icône "
+"en question."
 
 #: ../plugins/index.rst:57
 msgid ""
@@ -210,12 +211,29 @@ msgstr ""
 #: ../plugins/index.rst:72
 msgid ""
 "**Database version missing**: Galette cannot tell which version of the "
-"plugin database is installed."
+"plugin database is installed,"
 msgstr ""
 "**Version de base de données manquante** : Galette ne sait pas quelle "
-"version de la base de données du plugin est installée."
+"version de la base de données du plugin est installée,"
+
+#: ../plugins/index.rst:73
+msgid ""
+"**Invalid plugin definition**: the ``_define.php`` file of the plugin is not "
+"valid; look for a more recent version of the plugin,"
+msgstr ""
+"**Définition de plugin invalide** : le fichier ``_define.php`` du plugin "
+"n'est pas valide ; cherchez une version plus récente du plugin,"
 
 #: ../plugins/index.rst:74
+msgid ""
+"**Part of Galette now, can be removed**: the feature is now provided by "
+"Galette itself, as :ref:`maps <maps>` are; remove the plugin directory."
+msgstr ""
+"**Fait désormais partie de Galette, peut être supprimé** : la fonctionnalité "
+"est désormais fournie par Galette elle-même, comme les :ref:`cartes "
+"<maps>` ; supprimez le dossier du plugin."
+
+#: ../plugins/index.rst:76
 msgid ""
 "The name of an active plugin opens a window with information about it: "
 "version, author, routes and access rights."
@@ -223,13 +241,28 @@ msgstr ""
 "Le nom d'un plugin actif ouvre une fenêtre d'informations : version, auteur, "
 "routes et droits d'accès."
 
-#: ../plugins/index.rst:78
+#: ../plugins/index.rst:80
 msgid ""
 "Back up your database before installing or updating a plugin database, as "
 "you would before updating Galette itself."
 msgstr ""
 "Sauvegardez votre base de données avant d'installer ou de mettre à jour la "
 "base de données d'un plugin, comme avant une mise à jour de Galette lui-même."
+
+#~ msgid ""
+#~ "If web server has read access to your plugins directory, then you can "
+#~ "enable or disable any plugin from the related icon."
+#~ msgstr ""
+#~ "Si le serveur web possède le droit en écriture dans le dossier du plugin, "
+#~ "vous pourrez activer ou désactiver chaque plugin depuis l'icône en "
+#~ "question."
+
+#~ msgid ""
+#~ "**Database version missing**: Galette cannot tell which version of the "
+#~ "plugin database is installed."
+#~ msgstr ""
+#~ "**Version de base de données manquante** : Galette ne sait pas quelle "
+#~ "version de la base de données du plugin est installée."
 
 #~ msgid "`Maps <https://galette-plugins.github.io/plugin-maps/>`_"
 #~ msgstr "`Maps <https://galette-plugins.github.io/plugin-maps/>`_"

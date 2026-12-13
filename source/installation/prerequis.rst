@@ -12,7 +12,7 @@ To install Galette, you will need to meet the following requirements :
 * a web server (like Apache),
 * PHP 8.3 or more recent,
 
-  * `ctype`, `dom`, `fileinfo`, `filter`, `gd`, `gettext`, `iconv`, `intl`, `mbstring` and `session`,
+  * `ctype`, `dom`, `fileinfo`, `filter`, `gd`, `gettext`, `iconv`, `intl`, `mbstring`, `session` and `SimpleXML`,
   * `PDO`, with `pdo_mysql` or `pdo_pgsql` depending on your database,
   * `curl` and `openssl` are recommended, but not required.
 
