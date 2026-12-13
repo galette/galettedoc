@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.0\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-05-26 16:11+0000\n"
 "Last-Translator: ssantos <ssantos@web.de>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/galette/doc-"
@@ -44,10 +44,9 @@ msgstr ""
 "da configuração dos campos principais (ver abaixo)."
 
 #: ../usermanual/configuration.rst:16
-msgid "Two fields are mandatory and cannot be moved: member number and name."
+msgid ""
+"The list must keep at least one field. The menu entry is **Core lists**."
 msgstr ""
-"Dois campos são obrigatórios e não podem ser movidos : número do membro e "
-"nome."
 
 #: ../usermanual/configuration.rst:18
 msgid ""
@@ -121,27 +120,42 @@ msgstr ""
 "obrigatório ou não, bem como os direitos de acesso associados:"
 
 #: ../usermanual/configuration.rst:47
-msgid "`inaccessible` will make the field inaccessible for everyone,"
+#, fuzzy
+#| msgid "`inaccessible` will make the field inaccessible for everyone,"
+msgid "`Inaccessible` will make the field inaccessible for everyone,"
 msgstr "`inacessível` fará o campo inacessível para todos,"
 
 #: ../usermanual/configuration.rst:48
+#, fuzzy
+#| msgid ""
+#| "`administrator` will make the field readable and writeable for "
+#| "administrators only,"
 msgid ""
-"`administrator` will make the field readable and writeable for "
-"administrators only,"
+"`Administrator` will make the field readable and writable for administrators "
+"only,"
 msgstr ""
 "`administrator` fará o campo legível e editável apenas para administradores,"
 
 #: ../usermanual/configuration.rst:49
+#, fuzzy
+#| msgid ""
+#| "`staff members` will make the field readable and writable for staff "
+#| "members and administrators,"
 msgid ""
-"`staff members` will make the field readable and writable for staff members "
+"`Staff member` will make the field readable and writable for staff members "
 "and administrators,"
 msgstr ""
 "Os membros da equipa farão o campo legível e editável para funcionários e "
 "administradores,"
 
 #: ../usermanual/configuration.rst:50
+#, fuzzy
+#| msgid ""
+#| "`groups managers` will make the field readable and writable for groups "
+#| "managers on the members of groups they own, and for staff members and "
+#| "administrators,"
 msgid ""
-"`groups managers` will make the field readable and writable for groups "
+"`Group manager` will make the field readable and writable for groups "
 "managers on the members of groups they own, and for staff members and "
 "administrators,"
 msgstr ""
@@ -150,17 +164,25 @@ msgstr ""
 "membros da equipa e administradores,"
 
 #: ../usermanual/configuration.rst:51
+#, fuzzy
+#| msgid ""
+#| "`read/write` will make the field readable and writeable for member, "
+#| "groups managers, staff members and administrators,"
 msgid ""
-"`read/write` will make the field readable and writeable for member, groups "
-"managers, staff members and administrators,"
+"`User, read/write` will make the field readable and writable for member, "
+"groups managers, staff members and administrators,"
 msgstr ""
 "A opção `read/write` fará o campo legível e editável para membros, gestores "
 "de grupos, funcionários e administradores,"
 
 #: ../usermanual/configuration.rst:52
+#, fuzzy
+#| msgid ""
+#| "`read only` will make the field read only for the members, but writable "
+#| "for groups managers, staff members and administrators."
 msgid ""
-"`read only` will make the field read only for the members, but writable for "
-"groups managers, staff members and administrators."
+"`User, read only` will make the field read only for the members, but "
+"writable for groups managers, staff members and administrators."
 msgstr ""
 "`read only` fará com que o campo seja somente leitura para os membros, mas "
 "editável para gerentes de grupo, funcionários e administradores."
@@ -330,27 +352,33 @@ msgstr ""
 "`size`: tamanho máximo do ficheiro, em Kio (este tamanho é limitado ao da "
 "configuração do PHP)."
 
-#: ../usermanual/configuration.rst:120
+#: ../usermanual/configuration.rst:119
+msgid ""
+"stored files must have one of the :ref:`allowed extensions "
+"<upload_extensions>`."
+msgstr ""
+
+#: ../usermanual/configuration.rst:121
 msgid "Fields that hold a value also accept:"
 msgstr ""
 
-#: ../usermanual/configuration.rst:122
+#: ../usermanual/configuration.rst:123
 msgid "**Min Size**: for single line fields, the minimum number of characters,"
 msgstr ""
 
-#: ../usermanual/configuration.rst:123
+#: ../usermanual/configuration.rst:124
 msgid ""
 "**Information**: a help text displayed along with the field; check **Display "
 "information above input** to display it above the field rather than under it,"
 msgstr ""
 
-#: ../usermanual/configuration.rst:124
+#: ../usermanual/configuration.rst:125
 msgid ""
 "**Width in forms**: whether the field takes the full width of the form, or "
 "half of it."
 msgstr ""
 
-#: ../usermanual/configuration.rst:128
+#: ../usermanual/configuration.rst:129
 #, fuzzy
 #| msgid ""
 #| "`read/write` will make the field readable and writeable for member, "
@@ -363,17 +391,17 @@ msgstr ""
 "A opção `read/write` fará o campo legível e editável para membros, gestores "
 "de grupos, funcionários e administradores,"
 
-#: ../usermanual/configuration.rst:133
+#: ../usermanual/configuration.rst:134
 msgid "Repeatable fields"
 msgstr ""
 
-#: ../usermanual/configuration.rst:137
+#: ../usermanual/configuration.rst:138
 msgid ""
 "Choice, date and file fields can be repeated too, not only single line "
 "fields."
 msgstr ""
 
-#: ../usermanual/configuration.rst:139
+#: ../usermanual/configuration.rst:140
 msgid ""
 "Single line, choice, date and file fields can hold several values; several "
 "phone numbers, for example. Set the **Repeat** option to the maximum number "
@@ -381,27 +409,34 @@ msgid ""
 "a field that holds a single value."
 msgstr ""
 
-#: ../usermanual/configuration.rst:141
+#: ../usermanual/configuration.rst:142
 #, fuzzy
 #| msgid "A dynamic field"
 msgid "A repeatable dynamic field"
 msgstr "Um campo dinâmico"
 
-#: ../usermanual/configuration.rst:146
+#: ../usermanual/configuration.rst:147
 msgid ""
 "On the form, the field is displayed once, with an **Add** button and the "
 "number of values that can still be added. Each click adds one more value."
 msgstr ""
 
-#: ../usermanual/configuration.rst:148
+#: ../usermanual/configuration.rst:151
+msgid ""
+"A repeatable choice field is a single list in which several values can be "
+"picked, rather than one list per value. Its option is named **Values that "
+"can be picked**: ``0`` lets as many values as wanted be picked."
+msgstr ""
+
+#: ../usermanual/configuration.rst:153
 msgid "A repeatable dynamic field on the member form"
 msgstr ""
 
-#: ../usermanual/configuration.rst:154
+#: ../usermanual/configuration.rst:159
 msgid "Labels translation"
 msgstr "Tradução de rótulos"
 
-#: ../usermanual/configuration.rst:156
+#: ../usermanual/configuration.rst:161
 #, fuzzy
 #| msgid ""
 #| "Galette handle several languages, but when you add a new dynamic field, "
@@ -418,14 +453,14 @@ msgstr ""
 "dinâmico, só existe um valor possível. O Galette propõe uma interface para "
 "traduzir esses rótulos em cada idioma disponível."
 
-#: ../usermanual/configuration.rst:158
+#: ../usermanual/configuration.rst:163
 msgid ""
 "A new label is considered as written in the current language of Galette: its "
 "translation for this language is filled in, the others are empty. When a "
 "translation is empty, the original text is displayed."
 msgstr ""
 
-#: ../usermanual/configuration.rst:160
+#: ../usermanual/configuration.rst:165
 msgid ""
 "Go to **Configuration**, then **Labels translation**, select the label, and "
 "type its translation in each language. The **Translate** icon of the "
@@ -434,21 +469,21 @@ msgid ""
 "only."
 msgstr ""
 
-#: ../usermanual/configuration.rst:162
+#: ../usermanual/configuration.rst:167
 msgid "Translating a label typed in French"
 msgstr ""
 
-#: ../usermanual/configuration.rst:170
+#: ../usermanual/configuration.rst:175
 msgid "Labels provided by Galette"
 msgstr ""
 
-#: ../usermanual/configuration.rst:174
+#: ../usermanual/configuration.rst:179
 msgid ""
 "Translations of the labels provided by Galette are displayed, instead of an "
 "empty form whose values were not used."
 msgstr ""
 
-#: ../usermanual/configuration.rst:176
+#: ../usermanual/configuration.rst:181
 msgid ""
 "Default statuses, contribution types and payment types are provided by "
 "Galette, and are translated along with the software. Their translation form "
@@ -457,70 +492,70 @@ msgid ""
 "galette/>`_."
 msgstr ""
 
-#: ../usermanual/configuration.rst:178
+#: ../usermanual/configuration.rst:183
 msgid "Read-only translations of a label provided by Galette"
 msgstr ""
 
-#: ../usermanual/configuration.rst:183
+#: ../usermanual/configuration.rst:188
 msgid ""
 "Their edit form reminds that changing such a label replaces its automatic "
 "translations: the new label is then a text of your own, to be translated "
 "like any other."
 msgstr ""
 
-#: ../usermanual/configuration.rst:185
+#: ../usermanual/configuration.rst:190
 msgid "Editing a contribution type"
 msgstr ""
 
-#: ../usermanual/configuration.rst:193
+#: ../usermanual/configuration.rst:198
 msgid "Changing a label"
 msgstr ""
 
-#: ../usermanual/configuration.rst:197
+#: ../usermanual/configuration.rst:202
 msgid ""
 "Translations can be kept when a label is changed. They used to be reset."
 msgstr ""
 
-#: ../usermanual/configuration.rst:199
+#: ../usermanual/configuration.rst:204
 msgid ""
 "When you change one of your own labels, its edit form proposes to **keep its "
 "translations in other languages**, checked by default:"
 msgstr ""
 
-#: ../usermanual/configuration.rst:201
+#: ../usermanual/configuration.rst:206
 msgid ""
 "**Checked**: translations in other languages are copied to the new label. "
 "Keep it checked to fix a typo, or for a change that does not alter the "
 "meaning,"
 msgstr ""
 
-#: ../usermanual/configuration.rst:202
+#: ../usermanual/configuration.rst:207
 msgid ""
 "**Unchecked**: translations are reset, as for a new label. Uncheck it when "
 "the meaning changes, since existing translations would no longer be right."
 msgstr ""
 
-#: ../usermanual/configuration.rst:204
+#: ../usermanual/configuration.rst:209
 msgid ""
 "In both cases, the translation in the current language becomes the new label."
 msgstr ""
 
-#: ../usermanual/configuration.rst:206
+#: ../usermanual/configuration.rst:211
 msgid "Keeping translations when changing a dynamic field name"
 msgstr ""
 
-#: ../usermanual/configuration.rst:211
+#: ../usermanual/configuration.rst:216
 msgid ""
 "The same label can be used by several objects, a status and a contribution "
 "type for example: they share the same translations, which are kept as long "
 "as one of them still uses the label."
 msgstr ""
 
-#: ../usermanual/configuration.rst:216
+#: ../usermanual/configuration.rst:221
 msgid "Emails contents"
 msgstr "Conteúdo dos e-mails"
 
-#: ../usermanual/configuration.rst:218
+#: ../usermanual/configuration.rst:223
 #, fuzzy
 #| msgid ""
 #| "Depending on your configuration (see preferences), administrative emails "
@@ -537,11 +572,11 @@ msgstr ""
 "quando adiciona um novo membro ou uma nova contribuição, ou a partir do "
 "recurso de palavra-passe perdida, por exemplo."
 
-#: ../usermanual/configuration.rst:220
+#: ../usermanual/configuration.rst:225
 msgid "Defaults are provided, but you can change them."
 msgstr "As configurações padrão são fornecidas, mas pode alterá-las."
 
-#: ../usermanual/configuration.rst:222
+#: ../usermanual/configuration.rst:227
 msgid ""
 "It is important to note that those texts contain variables - of the "
 "``{VARIABLE}`` form - that will be replaced automatically on sending. Be "
@@ -552,15 +587,15 @@ msgstr ""
 "cuidado para não esquecer nenhuma delas, pois isso pode causar problemas no "
 "envio."
 
-#: ../usermanual/configuration.rst:224
+#: ../usermanual/configuration.rst:229
 msgid "Edit mail send to a new member in french"
 msgstr "Editar e-mail enviado a um novo membro em francês"
 
-#: ../usermanual/configuration.rst:229
+#: ../usermanual/configuration.rst:234
 msgid "An email will be sent to member when:"
 msgstr "Um e-mail será enviado ao membro quando:"
 
-#: ../usermanual/configuration.rst:231
+#: ../usermanual/configuration.rst:236
 #, fuzzy
 #| msgid "he self subscribes. This mail contains authentication information,"
 msgid ""
@@ -569,7 +604,7 @@ msgstr ""
 "Ele inscreveu-se por conta própria. Este e-mail contém informações de "
 "autenticação,"
 
-#: ../usermanual/configuration.rst:232
+#: ../usermanual/configuration.rst:237
 #, fuzzy
 #| msgid ""
 #| "his card is added or edited by someone else (if the corresponding box is "
@@ -581,13 +616,13 @@ msgstr ""
 "O cartão dele foi adicionado ou editado por outra pessoa (se a caixa "
 "correspondente estiver marcada),"
 
-#: ../usermanual/configuration.rst:233
+#: ../usermanual/configuration.rst:238
 #, fuzzy
 #| msgid "he uses lost password feature,"
 msgid "they use the lost password feature,"
 msgstr "Ele usa a função de palavra-passe esquecida,"
 
-#: ../usermanual/configuration.rst:234
+#: ../usermanual/configuration.rst:239
 #, fuzzy
 #| msgid ""
 #| "a new contribution is attache to his account (if the corresponding box is "
@@ -599,23 +634,23 @@ msgstr ""
 "Uma nova contribuição é adicionada à sua conta (se a caixa correspondente "
 "estiver marcada)."
 
-#: ../usermanual/configuration.rst:236
+#: ../usermanual/configuration.rst:241
 msgid "An email will be send to administrators when:"
 msgstr "Um e-mail será enviado aos administradores quando:"
 
-#: ../usermanual/configuration.rst:238
+#: ../usermanual/configuration.rst:243
 #, fuzzy
 #| msgid "a new member is added or self subscribes,"
 msgid "a new member is added or registers on their own,"
 msgstr "Um novo membro é adicionado ou inscreve-se por conta própria,"
 
-#: ../usermanual/configuration.rst:239
+#: ../usermanual/configuration.rst:244
 #, fuzzy
 #| msgid "a new contribution is attached to his account."
 msgid "a new contribution is attached to a member account."
 msgstr "Uma nova contribuição foi adicionada à sua conta."
 
-#: ../usermanual/configuration.rst:241
+#: ../usermanual/configuration.rst:246
 #, fuzzy
 #| msgid ""
 #| "Of course, emails will be sent only if Galette configuration allows it "
@@ -637,7 +672,7 @@ msgstr ""
 "utilizador, com exceção das mensagens de auto-inscrição, que serão sempre "
 "enviadas."
 
-#: ../usermanual/configuration.rst:243
+#: ../usermanual/configuration.rst:248
 msgid ""
 "Several variables - automatically replaced on sending - are available for "
 "both subject and contents. Some of them may be used in all messages, but "
@@ -650,11 +685,17 @@ msgstr ""
 "determinadas condições. Consulte a ajuda integrada na interface do Galette "
 "para obter mais informações."
 
-#: ../usermanual/configuration.rst:245
+#: ../usermanual/configuration.rst:250
 msgid ""
 "Links to download :ref:`documents <documents>` can be inserted as well; "
 "see :ref:`links in emails and PDF <documents_replacements>`."
 msgstr ""
+
+#~ msgid ""
+#~ "Two fields are mandatory and cannot be moved: member number and name."
+#~ msgstr ""
+#~ "Dois campos são obrigatórios e não podem ser movidos : número do membro e "
+#~ "nome."
 
 #~ msgid "Note that each new label will be added with current Galette lang."
 #~ msgstr ""

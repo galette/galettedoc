@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.3\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-10-01 20:02+0000\n"
 "Last-Translator: Johan Cwiklinski <trasher@x-tnd.be>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/galette/doc-user-"
@@ -37,10 +37,11 @@ msgstr ""
 "ci-dessous)."
 
 #: ../usermanual/configuration.rst:16
-msgid "Two fields are mandatory and cannot be moved: member number and name."
+msgid ""
+"The list must keep at least one field. The menu entry is **Core lists**."
 msgstr ""
-"Deux champs sont requis et ne peuvent être déplacés : le numéro de "
-"l'adhérent et le nom."
+"La liste doit garder au moins un champ. L'entrée de menu est **Listes du "
+"cœur**."
 
 #: ../usermanual/configuration.rst:18
 msgid ""
@@ -122,52 +123,52 @@ msgstr ""
 "eux s'il est requis ou non, ainsi que les droits qui y sont associés :"
 
 #: ../usermanual/configuration.rst:47
-msgid "`inaccessible` will make the field inaccessible for everyone,"
-msgstr "`inaccessible` rendra le champ inaccessible à tous,"
+msgid "`Inaccessible` will make the field inaccessible for everyone,"
+msgstr "`Inaccessible` rendra le champ inaccessible à tous,"
 
 #: ../usermanual/configuration.rst:48
 msgid ""
-"`administrator` will make the field readable and writeable for "
-"administrators only,"
+"`Administrator` will make the field readable and writable for administrators "
+"only,"
 msgstr ""
-"`administrateur` rendra le champ accessible en lecture et écriture aux seuls "
+"`Administrateur` rendra le champ accessible en lecture et écriture aux seuls "
 "administrateurs,"
 
 #: ../usermanual/configuration.rst:49
 msgid ""
-"`staff members` will make the field readable and writable for staff members "
+"`Staff member` will make the field readable and writable for staff members "
 "and administrators,"
 msgstr ""
-"`membres du bureau` rendra le champ accessible en lecture et écriture aux "
+"`Membre du bureau` rendra le champ accessible en lecture et écriture aux "
 "membres du bureau ainsi qu'aux administrateurs,"
 
 #: ../usermanual/configuration.rst:50
 msgid ""
-"`groups managers` will make the field readable and writable for groups "
+"`Group manager` will make the field readable and writable for groups "
 "managers on the members of groups they own, and for staff members and "
 "administrators,"
 msgstr ""
-"`responsables de groupes` rendra le champ accessible en lecture et écriture "
+"`Responsable de groupe` rendra le champ accessible en lecture et écriture "
 "aux responsables de groupes pour les adhérents des groupes qu'ils gèrent "
 "ainsi qu'aux membres du bureau et administrateurs,"
 
 #: ../usermanual/configuration.rst:51
 msgid ""
-"`read/write` will make the field readable and writeable for member, groups "
-"managers, staff members and administrators,"
+"`User, read/write` will make the field readable and writable for member, "
+"groups managers, staff members and administrators,"
 msgstr ""
-"`lecture/ecriture` rendra le champs rendra le champ accessible en lecture et "
+"`Utilisateur, lecture/écriture` rendra le champ accessible en lecture et "
 "écriture aux adhérents, responsables de groupes, membres du bureau et "
 "administrateurs,"
 
 #: ../usermanual/configuration.rst:52
 msgid ""
-"`read only` will make the field read only for the members, but writable for "
-"groups managers, staff members and administrators."
+"`User, read only` will make the field read only for the members, but "
+"writable for groups managers, staff members and administrators."
 msgstr ""
-"`lecture seule` rendra le champ accessible en lecture seule aux adhérents, "
-"mais en écriture aux responsables de groupes, membres du bureau et "
-"administrateurs."
+"`Utilisateur, lecture seule` rendra le champ accessible en lecture seule aux "
+"adhérents, mais en écriture aux responsables de groupes, membres du bureau "
+"et administrateurs."
 
 #: ../usermanual/configuration.rst:54
 msgid "Core fields management"
@@ -342,17 +343,25 @@ msgstr ""
 "`taille` : taille maximale du fichier en Kio (cette taille est limitée à "
 "celle de la configuration de PHP)."
 
-#: ../usermanual/configuration.rst:120
+#: ../usermanual/configuration.rst:119
+msgid ""
+"stored files must have one of the :ref:`allowed extensions "
+"<upload_extensions>`."
+msgstr ""
+"les fichiers stockés doivent avoir l'une des :ref:`extensions autorisées "
+"<upload_extensions>`."
+
+#: ../usermanual/configuration.rst:121
 msgid "Fields that hold a value also accept:"
 msgstr "Les champs qui contiennent une valeur acceptent aussi :"
 
-#: ../usermanual/configuration.rst:122
+#: ../usermanual/configuration.rst:123
 msgid "**Min Size**: for single line fields, the minimum number of characters,"
 msgstr ""
 "**Taille mini** : pour les champs d'une ligne, le nombre minimal de "
 "caractères,"
 
-#: ../usermanual/configuration.rst:123
+#: ../usermanual/configuration.rst:124
 msgid ""
 "**Information**: a help text displayed along with the field; check **Display "
 "information above input** to display it above the field rather than under it,"
@@ -361,7 +370,7 @@ msgstr ""
 "les informations au dessus de la saisie** pour l'afficher au-dessus du champ "
 "plutôt qu'en dessous,"
 
-#: ../usermanual/configuration.rst:124
+#: ../usermanual/configuration.rst:125
 msgid ""
 "**Width in forms**: whether the field takes the full width of the form, or "
 "half of it."
@@ -369,7 +378,7 @@ msgstr ""
 "**Largeur dans les formulaires** : le champ occupe toute la largeur du "
 "formulaire, ou la moitié."
 
-#: ../usermanual/configuration.rst:128
+#: ../usermanual/configuration.rst:129
 msgid ""
 "The **Permissions** of a new field are set to **Inaccessible**: choose who "
 "can see or fill in the field, members, group managers, staff members or "
@@ -379,11 +388,11 @@ msgstr ""
 "choisissez qui peut voir ou remplir le champ, adhérents, responsables de "
 "groupe, membres du bureau ou administrateurs."
 
-#: ../usermanual/configuration.rst:133
+#: ../usermanual/configuration.rst:134
 msgid "Repeatable fields"
 msgstr "Champs répétables"
 
-#: ../usermanual/configuration.rst:137
+#: ../usermanual/configuration.rst:138
 msgid ""
 "Choice, date and file fields can be repeated too, not only single line "
 "fields."
@@ -391,7 +400,7 @@ msgstr ""
 "Les champs choix, date et fichier peuvent eux aussi être répétés, et plus "
 "seulement les champs d'une ligne."
 
-#: ../usermanual/configuration.rst:139
+#: ../usermanual/configuration.rst:140
 msgid ""
 "Single line, choice, date and file fields can hold several values; several "
 "phone numbers, for example. Set the **Repeat** option to the maximum number "
@@ -404,11 +413,11 @@ msgstr ""
 "mettre de limite. Laissez-la vide, ou à ``1``, pour un champ qui ne contient "
 "qu'une valeur."
 
-#: ../usermanual/configuration.rst:141
+#: ../usermanual/configuration.rst:142
 msgid "A repeatable dynamic field"
 msgstr "Un champ dynamique répétable"
 
-#: ../usermanual/configuration.rst:146
+#: ../usermanual/configuration.rst:147
 msgid ""
 "On the form, the field is displayed once, with an **Add** button and the "
 "number of values that can still be added. Each click adds one more value."
@@ -417,15 +426,26 @@ msgstr ""
 "et le nombre de valeurs qu'il est encore possible d'ajouter. Chaque clic "
 "ajoute une valeur."
 
-#: ../usermanual/configuration.rst:148
+#: ../usermanual/configuration.rst:151
+msgid ""
+"A repeatable choice field is a single list in which several values can be "
+"picked, rather than one list per value. Its option is named **Values that "
+"can be picked**: ``0`` lets as many values as wanted be picked."
+msgstr ""
+"Un champ choix répétable est une seule liste dans laquelle plusieurs valeurs "
+"peuvent être choisies, plutôt qu'une liste par valeur. Son option s'appelle "
+"**Valeurs pouvant être choisies** : ``0`` permet d'en choisir autant que "
+"voulu."
+
+#: ../usermanual/configuration.rst:153
 msgid "A repeatable dynamic field on the member form"
 msgstr "Un champ dynamique répétable sur le formulaire d'adhérent"
 
-#: ../usermanual/configuration.rst:154
+#: ../usermanual/configuration.rst:159
 msgid "Labels translation"
 msgstr "Traduction des libellés"
 
-#: ../usermanual/configuration.rst:156
+#: ../usermanual/configuration.rst:161
 msgid ""
 "Galette handles several languages, but some texts are typed by yourself, in "
 "one language only: names of dynamic fields, statuses, contribution types, "
@@ -440,7 +460,7 @@ msgstr ""
 "membre. Galette propose une interface pour traduire ces libellés dans "
 "chacune des langues disponibles."
 
-#: ../usermanual/configuration.rst:158
+#: ../usermanual/configuration.rst:163
 msgid ""
 "A new label is considered as written in the current language of Galette: its "
 "translation for this language is filled in, the others are empty. When a "
@@ -450,7 +470,7 @@ msgstr ""
 "Galette : sa traduction pour cette langue est remplie, les autres sont "
 "vides. Lorsqu'une traduction est vide, le texte original est affiché."
 
-#: ../usermanual/configuration.rst:160
+#: ../usermanual/configuration.rst:165
 msgid ""
 "Go to **Configuration**, then **Labels translation**, select the label, and "
 "type its translation in each language. The **Translate** icon of the "
@@ -465,15 +485,15 @@ msgstr ""
 "**Traduire** des préférences, ouvrent le même formulaire pour un seul "
 "libellé."
 
-#: ../usermanual/configuration.rst:162
+#: ../usermanual/configuration.rst:167
 msgid "Translating a label typed in French"
 msgstr "Traduire un libellé saisi en français"
 
-#: ../usermanual/configuration.rst:170
+#: ../usermanual/configuration.rst:175
 msgid "Labels provided by Galette"
 msgstr "Libellés fournis par Galette"
 
-#: ../usermanual/configuration.rst:174
+#: ../usermanual/configuration.rst:179
 msgid ""
 "Translations of the labels provided by Galette are displayed, instead of an "
 "empty form whose values were not used."
@@ -481,7 +501,7 @@ msgstr ""
 "Les traductions des libellés fournis par Galette sont affichées, au lieu "
 "d'un formulaire vide dont les valeurs n'étaient pas utilisées."
 
-#: ../usermanual/configuration.rst:176
+#: ../usermanual/configuration.rst:181
 msgid ""
 "Default statuses, contribution types and payment types are provided by "
 "Galette, and are translated along with the software. Their translation form "
@@ -495,11 +515,11 @@ msgstr ""
 "contribuez à la `traduction de Galette sur Weblate <https://"
 "hosted.weblate.org/projects/galette/>`_."
 
-#: ../usermanual/configuration.rst:178
+#: ../usermanual/configuration.rst:183
 msgid "Read-only translations of a label provided by Galette"
 msgstr "Traductions en lecture seule d'un libellé fourni par Galette"
 
-#: ../usermanual/configuration.rst:183
+#: ../usermanual/configuration.rst:188
 msgid ""
 "Their edit form reminds that changing such a label replaces its automatic "
 "translations: the new label is then a text of your own, to be translated "
@@ -509,22 +529,22 @@ msgstr ""
 "ses traductions automatiques : le nouveau libellé devient alors un texte qui "
 "vous est propre, à traduire comme n'importe quel autre."
 
-#: ../usermanual/configuration.rst:185
+#: ../usermanual/configuration.rst:190
 msgid "Editing a contribution type"
 msgstr "Modifier un type de contribution"
 
-#: ../usermanual/configuration.rst:193
+#: ../usermanual/configuration.rst:198
 msgid "Changing a label"
 msgstr "Modifier un libellé"
 
-#: ../usermanual/configuration.rst:197
+#: ../usermanual/configuration.rst:202
 msgid ""
 "Translations can be kept when a label is changed. They used to be reset."
 msgstr ""
 "Les traductions peuvent être conservées lorsqu'un libellé est modifié. Elles "
 "étaient auparavant réinitialisées."
 
-#: ../usermanual/configuration.rst:199
+#: ../usermanual/configuration.rst:204
 msgid ""
 "When you change one of your own labels, its edit form proposes to **keep its "
 "translations in other languages**, checked by default:"
@@ -533,7 +553,7 @@ msgstr ""
 "propose de **conserver ses traductions dans les autres langues**, coché par "
 "défaut :"
 
-#: ../usermanual/configuration.rst:201
+#: ../usermanual/configuration.rst:206
 msgid ""
 "**Checked**: translations in other languages are copied to the new label. "
 "Keep it checked to fix a typo, or for a change that does not alter the "
@@ -543,7 +563,7 @@ msgstr ""
 "nouveau libellé. Laissez-le coché pour corriger une coquille, ou pour une "
 "modification qui ne change pas le sens,"
 
-#: ../usermanual/configuration.rst:202
+#: ../usermanual/configuration.rst:207
 msgid ""
 "**Unchecked**: translations are reset, as for a new label. Uncheck it when "
 "the meaning changes, since existing translations would no longer be right."
@@ -552,19 +572,19 @@ msgstr ""
 "libellé. Décochez-le quand le sens change, les traductions existantes ne "
 "seraient plus justes."
 
-#: ../usermanual/configuration.rst:204
+#: ../usermanual/configuration.rst:209
 msgid ""
 "In both cases, the translation in the current language becomes the new label."
 msgstr ""
 "Dans les deux cas, la traduction dans la langue courante devient le nouveau "
 "libellé."
 
-#: ../usermanual/configuration.rst:206
+#: ../usermanual/configuration.rst:211
 msgid "Keeping translations when changing a dynamic field name"
 msgstr ""
 "Conserver les traductions lors du changement de nom d'un champ dynamique"
 
-#: ../usermanual/configuration.rst:211
+#: ../usermanual/configuration.rst:216
 msgid ""
 "The same label can be used by several objects, a status and a contribution "
 "type for example: they share the same translations, which are kept as long "
@@ -574,11 +594,11 @@ msgstr ""
 "de contribution par exemple : ils partagent les mêmes traductions, "
 "conservées tant que l'un d'eux utilise encore le libellé."
 
-#: ../usermanual/configuration.rst:216
+#: ../usermanual/configuration.rst:221
 msgid "Emails contents"
 msgstr "Contenus des courriels"
 
-#: ../usermanual/configuration.rst:218
+#: ../usermanual/configuration.rst:223
 msgid ""
 "Depending on your configuration (see :ref:`preferences <pref_email>`), "
 "administrative emails can be sent to users and/or administrators, when you "
@@ -591,11 +611,11 @@ msgstr ""
 "ou une nouvelle contribution, ou encore pour la fonctionnalité mot de passe "
 "perdu, par exemple."
 
-#: ../usermanual/configuration.rst:220
+#: ../usermanual/configuration.rst:225
 msgid "Defaults are provided, but you can change them."
 msgstr "Des valeurs par défaut sont fournies, mais vous pouvez les changer."
 
-#: ../usermanual/configuration.rst:222
+#: ../usermanual/configuration.rst:227
 msgid ""
 "It is important to note that those texts contain variables - of the "
 "``{VARIABLE}`` form - that will be replaced automatically on sending. Be "
@@ -606,22 +626,22 @@ msgstr ""
 "l'envoi. Prenez garde à n'en oublier aucune, cela pourrait causer des "
 "problèmes à l'envoi."
 
-#: ../usermanual/configuration.rst:224
+#: ../usermanual/configuration.rst:229
 msgid "Edit mail send to a new member in french"
 msgstr "Édition du courriel envoyé à un nouvel adhérent en français"
 
-#: ../usermanual/configuration.rst:229
+#: ../usermanual/configuration.rst:234
 msgid "An email will be sent to member when:"
 msgstr "Un courriel sera envoyé à l'adhérent lorsque :"
 
-#: ../usermanual/configuration.rst:231
+#: ../usermanual/configuration.rst:236
 msgid ""
 "they register on their own. This mail contains authentication information,"
 msgstr ""
 "il s'inscrivent eux-mêmes. Ce courriel contient des informations "
 "d'authentification,"
 
-#: ../usermanual/configuration.rst:232
+#: ../usermanual/configuration.rst:237
 msgid ""
 "their card is added or edited by someone else (if the corresponding box is "
 "checked),"
@@ -629,11 +649,11 @@ msgstr ""
 "leur fiche est modifiée par une tierce personne (si la case correspondante "
 "est cochée),"
 
-#: ../usermanual/configuration.rst:233
+#: ../usermanual/configuration.rst:238
 msgid "they use the lost password feature,"
 msgstr "ils utilisent la fonctionnalité mot de passe perdu,"
 
-#: ../usermanual/configuration.rst:234
+#: ../usermanual/configuration.rst:239
 msgid ""
 "a new contribution is attached to their account (if the corresponding box is "
 "checked)."
@@ -641,19 +661,19 @@ msgstr ""
 "une nouvelle contribution est attachée à leur compte (si la case "
 "correspondante est cochée)."
 
-#: ../usermanual/configuration.rst:236
+#: ../usermanual/configuration.rst:241
 msgid "An email will be send to administrators when:"
 msgstr "Un courriel sera envoyé aux administrateurs lorsque :"
 
-#: ../usermanual/configuration.rst:238
+#: ../usermanual/configuration.rst:243
 msgid "a new member is added or registers on their own,"
 msgstr "un nouvel adhérent est ajouté ou s'est inscrit lui même,"
 
-#: ../usermanual/configuration.rst:239
+#: ../usermanual/configuration.rst:244
 msgid "a new contribution is attached to a member account."
 msgstr "une nouvelle contribution à un compte adhérent."
 
-#: ../usermanual/configuration.rst:241
+#: ../usermanual/configuration.rst:246
 msgid ""
 "Of course, emails will be sent only if Galette configuration allows it (and "
 "the setup is correct). Sending messages to administrators is configured "
@@ -668,7 +688,7 @@ msgstr ""
 "cocher dans l'interface utilisateur, sauf pour les messages de souscription "
 "par l'utilisateur qui seront toujours envoyés."
 
-#: ../usermanual/configuration.rst:243
+#: ../usermanual/configuration.rst:248
 msgid ""
 "Several variables - automatically replaced on sending - are available for "
 "both subject and contents. Some of them may be used in all messages, but "
@@ -681,7 +701,7 @@ msgstr ""
 "certaines conditions. Référez-vous à l'aide en ligne depuis l'interface de "
 "Galette pour en savoir plus."
 
-#: ../usermanual/configuration.rst:245
+#: ../usermanual/configuration.rst:250
 msgid ""
 "Links to download :ref:`documents <documents>` can be inserted as well; "
 "see :ref:`links in emails and PDF <documents_replacements>`."
@@ -691,66 +711,49 @@ msgstr ""
 "<documents_replacements>`."
 
 #~ msgid ""
-#~ "The list must keep at least one field. The menu entry is **Core lists**."
+#~ "Two fields are mandatory and cannot be moved: member number and name."
 #~ msgstr ""
-#~ "La liste doit garder au moins un champ. L'entrée de menu est **Listes du "
-#~ "cœur**."
+#~ "Deux champs sont requis et ne peuvent être déplacés : le numéro de "
+#~ "l'adhérent et le nom."
 
-#~ msgid "`Inaccessible` will make the field inaccessible for everyone,"
-#~ msgstr "`Inaccessible` rendra le champ inaccessible à tous,"
+#~ msgid "`inaccessible` will make the field inaccessible for everyone,"
+#~ msgstr "`inaccessible` rendra le champ inaccessible à tous,"
 
 #~ msgid ""
-#~ "`Administrator` will make the field readable and writable for "
+#~ "`administrator` will make the field readable and writeable for "
 #~ "administrators only,"
 #~ msgstr ""
-#~ "`Administrateur` rendra le champ accessible en lecture et écriture aux "
+#~ "`administrateur` rendra le champ accessible en lecture et écriture aux "
 #~ "seuls administrateurs,"
 
 #~ msgid ""
-#~ "`Staff member` will make the field readable and writable for staff "
+#~ "`staff members` will make the field readable and writable for staff "
 #~ "members and administrators,"
 #~ msgstr ""
-#~ "`Membre du bureau` rendra le champ accessible en lecture et écriture aux "
+#~ "`membres du bureau` rendra le champ accessible en lecture et écriture aux "
 #~ "membres du bureau ainsi qu'aux administrateurs,"
 
 #~ msgid ""
-#~ "`Group manager` will make the field readable and writable for groups "
+#~ "`groups managers` will make the field readable and writable for groups "
 #~ "managers on the members of groups they own, and for staff members and "
 #~ "administrators,"
 #~ msgstr ""
-#~ "`Responsable de groupe` rendra le champ accessible en lecture et écriture "
-#~ "aux responsables de groupes pour les adhérents des groupes qu'ils gèrent "
-#~ "ainsi qu'aux membres du bureau et administrateurs,"
+#~ "`responsables de groupes` rendra le champ accessible en lecture et "
+#~ "écriture aux responsables de groupes pour les adhérents des groupes "
+#~ "qu'ils gèrent ainsi qu'aux membres du bureau et administrateurs,"
 
 #~ msgid ""
-#~ "`User, read/write` will make the field readable and writable for member, "
+#~ "`read/write` will make the field readable and writeable for member, "
 #~ "groups managers, staff members and administrators,"
 #~ msgstr ""
-#~ "`Utilisateur, lecture/écriture` rendra le champ accessible en lecture et "
-#~ "écriture aux adhérents, responsables de groupes, membres du bureau et "
+#~ "`lecture/ecriture` rendra le champs rendra le champ accessible en lecture "
+#~ "et écriture aux adhérents, responsables de groupes, membres du bureau et "
 #~ "administrateurs,"
 
 #~ msgid ""
-#~ "`User, read only` will make the field read only for the members, but "
-#~ "writable for groups managers, staff members and administrators."
+#~ "`read only` will make the field read only for the members, but writable "
+#~ "for groups managers, staff members and administrators."
 #~ msgstr ""
-#~ "`Utilisateur, lecture seule` rendra le champ accessible en lecture seule "
-#~ "aux adhérents, mais en écriture aux responsables de groupes, membres du "
+#~ "`lecture seule` rendra le champ accessible en lecture seule aux "
+#~ "adhérents, mais en écriture aux responsables de groupes, membres du "
 #~ "bureau et administrateurs."
-
-#~ msgid ""
-#~ "stored files must have one of the :ref:`allowed extensions "
-#~ "<upload_extensions>`."
-#~ msgstr ""
-#~ "les fichiers stockés doivent avoir l'une des :ref:`extensions autorisées "
-#~ "<upload_extensions>`."
-
-#~ msgid ""
-#~ "A repeatable choice field is a single list in which several values can be "
-#~ "picked, rather than one list per value. Its option is named **Values that "
-#~ "can be picked**: ``0`` lets as many values as wanted be picked."
-#~ msgstr ""
-#~ "Un champ choix répétable est une seule liste dans laquelle plusieurs "
-#~ "valeurs peuvent être choisies, plutôt qu'une liste par valeur. Son option "
-#~ "s'appelle **Valeurs pouvant être choisies** : ``0`` permet d'en choisir "
-#~ "autant que voulu."
