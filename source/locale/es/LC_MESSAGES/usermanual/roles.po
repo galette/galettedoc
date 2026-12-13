@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the Galette package.
 # Languages add-on <noreply-addon-languages@weblate.org>, 2026.
 # Brayan Rincon <brayan262@gmail.com>, 2026.
+# bracodev <brayan262@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-07 07:36+0100\n"
-"PO-Revision-Date: 2026-12-10 01:27+0000\n"
-"Last-Translator: Brayan Rincon <brayan262@gmail.com>\n"
+"PO-Revision-Date: 2026-12-13 02:51+0000\n"
+"Last-Translator: bracodev <brayan262@gmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/galette/doc-user-"
 "roles/es/>\n"
 "Language: es\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.2.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../usermanual/roles.rst:5
 msgid "Roles"
@@ -30,6 +31,10 @@ msgid ""
 "Permissions are not given one by one to users: they are gathered in "
 "**roles**, and roles are given to members."
 msgstr ""
+"Lo que un usuario puede hacer en Galette se describe mediante **permisos**, "
+"como *Mostrar socios*, *Crear cotizaciones* o *Enviar envíos de correo*. Los "
+"permisos no se otorgan uno por uno a los usuarios: se agrupan en **roles**, "
+"y estos roles se otorgan a los socios."
 
 #: ../usermanual/roles.rst:11
 msgid ""
@@ -39,6 +44,12 @@ msgid ""
 "own roles, for a treasurer or a secretary for instance, to give to whom you "
 "choose, for all the groups or for one group only."
 msgstr ""
+"Algunos roles se otorgan automáticamente, a partir de la información de los "
+"socios: reproducen los niveles de acceso de las versiones anteriores "
+"(socios, gestores de grupos, miembros del personal, administradores). Puedes "
+"cambiar sus permisos y crear tus propios roles, como para un tesorero o un "
+"secretario, para otorgárselos a quien quieras, para todos los grupos o para "
+"uno solo."
 
 #: ../usermanual/roles.rst:13
 msgid ""
@@ -46,16 +57,21 @@ msgid ""
 "the *Manage roles and their permissions* permission, which only "
 "administrators have by default."
 msgstr ""
+"Los roles se gestionan desde **Configuración**, luego **Roles**. Esta página "
+"requiere el permiso *Administrar roles y sus permisos*, que solo los "
+"administradores tienen por defecto."
 
 #: ../usermanual/roles.rst:16
 msgid "System roles"
-msgstr ""
+msgstr "Roles del sistema"
 
 #: ../usermanual/roles.rst:18
 msgid ""
 "Five roles are given from members information; they cannot be renamed, "
 "removed nor given by hand:"
 msgstr ""
+"Cinco roles se otorgan a partir de la información de los socios; no se "
+"pueden renombrar, eliminar ni otorgar manualmente:"
 
 #: ../usermanual/roles.rst:24 ../usermanual/roles.rst:160
 msgid "Role"
@@ -63,7 +79,7 @@ msgstr "Rol"
 
 #: ../usermanual/roles.rst:25
 msgid "Given to"
-msgstr ""
+msgstr "Dado a"
 
 #: ../usermanual/roles.rst:26
 msgid "Inherits from"
@@ -71,36 +87,36 @@ msgstr "Hereda de"
 
 #: ../usermanual/roles.rst:27
 msgid "**Member**"
-msgstr ""
+msgstr "socio"
 
 #: ../usermanual/roles.rst:28
 msgid "any logged in member"
-msgstr ""
+msgstr "cualquier socio conectado"
 
 #: ../usermanual/roles.rst:30
 msgid "**Up to date member**"
-msgstr ""
+msgstr "socio actualizado"
 
 #: ../usermanual/roles.rst:31
 msgid "members whose account is active and whose membership is up to date"
-msgstr ""
+msgstr "socios cuya cuenta está activa y cuya membresía está actualizada"
 
 #: ../usermanual/roles.rst:32 ../usermanual/roles.rst:35
 #: ../usermanual/roles.rst:38 ../usermanual/roles.rst:163
 msgid "Member"
-msgstr ""
+msgstr "Socio"
 
 #: ../usermanual/roles.rst:33
 msgid "**Group manager**"
-msgstr ""
+msgstr "**Gestor de grupo**"
 
 #: ../usermanual/roles.rst:34
 msgid "managers of a group, on the groups they manage only"
-msgstr ""
+msgstr "gestores de un grupo, solo en el grupo que gestionan"
 
 #: ../usermanual/roles.rst:36
 msgid "**Staff member**"
-msgstr ""
+msgstr "**Miembro del personal**"
 
 #: ../usermanual/roles.rst:37
 msgid "members with a staff status (President, Treasurer, Secretary...)"
@@ -108,11 +124,11 @@ msgstr ""
 
 #: ../usermanual/roles.rst:39
 msgid "**Administrator**"
-msgstr ""
+msgstr "**Administrador**"
 
 #: ../usermanual/roles.rst:40
 msgid "members for who the *administrator* checkbox has been checked"
-msgstr ""
+msgstr "socios para los cuales se ha marcado la casilla **administrador**"
 
 #: ../usermanual/roles.rst:41
 msgid "Staff member"
@@ -127,11 +143,18 @@ msgid ""
 "groups they manage. **Member** and **Up to date member** are given to nearly "
 "every member: their page only tells how many have them."
 msgstr ""
+"Un rol **hereda** los permisos de su padre: un administrador obtiene todos "
+"los permisos de los miembros del personal, y los suyos. La página de un rol "
+"del sistema indica de dónde proviene y lista los administradores, miembros "
+"del personal o gestores de grupos que lo tienen, cada gestor de grupo una "
+"vez con todos los grupos que gestiona."
 
 #: ../usermanual/roles.rst:45
 msgid ""
 "On a new installation, system roles get what access levels allowed before:"
 msgstr ""
+"En una nueva instalación, los roles del sistema obtienen los niveles de "
+"acceso permitidos antes:"
 
 #: ../usermanual/roles.rst:47
 msgid ""
@@ -139,6 +162,9 @@ msgid ""
 "edit their own information, and see their own contributions and "
 "transactions, see :ref:`below <roles_own>`,"
 msgstr ""
+"**Socio** y **Socio actualizado**: sin permisos. Los socios siguen viendo y "
+"editando sus propias informaciones, y ven sus propias cotizaciones y "
+"transacciones, véase :ref:`debajo <roles_own>`,"
 
 #: ../usermanual/roles.rst:48
 msgid ""
@@ -162,28 +188,37 @@ msgid ""
 "settings, fields configuration, authentication restrictions, plugins and "
 "roles."
 msgstr ""
+"**Administrador**: además, otorgar derechos administrativos a los socios, "
+"configuración de ajustes, definición de campos, restricciones de "
+"autenticación, complementos y roles."
 
 #: ../usermanual/roles.rst:52
 msgid ""
 "*Manage webhooks* is given to administrators only too: :ref:`webhooks "
 "<webhooks>` send members data out of Galette."
 msgstr ""
+"*Administrar webhooks* también está limitado a los administradores: "
+":ref:`webhooks <webhooks>` envían datos de socios fuera de Galette."
 
 #: ../usermanual/roles.rst:54
 msgid ""
 "When upgrading, they get what your former settings allowed, "
 "see :ref:`roles_upgrade`."
 msgstr ""
+"Al actualizar, obtienen lo que sus antiguos ajustes permitían, ver "
+":ref:`roles_upgrade`."
 
 #: ../usermanual/roles.rst:56
 msgid ""
 "The **super administrator** is not a member, and has no role: it is always "
 "granted everything."
 msgstr ""
+"El **super administrador** no es un socio y no tiene rol: siempre se le "
+"otorga todo."
 
 #: ../usermanual/roles.rst:61
 msgid "What members own"
-msgstr ""
+msgstr "¿Qué socios poseen"
 
 #: ../usermanual/roles.rst:63
 msgid ""
@@ -194,10 +229,17 @@ msgid ""
 "has no permission at all. Printing their own membership card still depends "
 "on the **Allow members to print card ?** preference."
 msgstr ""
+"Algunos permisos siempre se conceden sobre lo que posee un socio: su "
+"información personal, sus cotizaciones y transacciones, y las de sus hijos. "
+"Se marcan **Siempre en propio** en la lista de permisos. Esto no puede "
+"cambiar: un socio siempre puede ver su propia tarjeta, incluso si el rol "
+"**Socio** no tiene ningún permiso. La impresión de su propia tarjeta de "
+"socio aún depende de la preferencia **¿Permitir a los socios imprimir la "
+"tarjeta?**."
 
 #: ../usermanual/roles.rst:66
 msgid "Roles list and edition"
-msgstr ""
+msgstr "Lista y edición de roles"
 
 #: ../usermanual/roles.rst:68
 msgid ""
@@ -205,10 +247,13 @@ msgid ""
 "permissions it grants (inherited ones are not counted) and how many members "
 "have it. System roles are flagged as such."
 msgstr ""
+"La lista de roles muestra cada uno de ellos, el rol de donde hereda, el "
+"número de permisos que concede (los heredados no se cuentan) y cuántos "
+"socios lo tienen. Los roles del sistema se marcan como tales."
 
 #: ../usermanual/roles.rst:70
 msgid "Roles list"
-msgstr ""
+msgstr "Lista de roles"
 
 #: ../usermanual/roles.rst:75
 msgid ""
@@ -217,6 +262,10 @@ msgid ""
 "or from another role you have created; a parent that would make the role "
 "inherit from itself is refused."
 msgstr ""
+"Escribe un nombre al final de la lista y usa **Añadir** para crear un rol; "
+"puedes elegir de qué rol hereda. Un rol puede heredar de un rol del sistema "
+"o de otro rol que hayas creado; un padre que haría que el rol heredara de sí "
+"mismo se rechaza."
 
 #: ../usermanual/roles.rst:77
 msgid ""
@@ -231,10 +280,19 @@ msgid ""
 "here: change the parent role instead. For a system role, only its "
 "permissions can be changed."
 msgstr ""
+"Editando un rol se muestra su nombre, cuántos permisos concede (incluidos "
+"los heredados), cuántos hereda de su rol padre y cuántos miembros lo tienen; "
+"los iconos de lápiz renombran el rol y cambian su padre. Los permisos se "
+"agrupan por dominio (miembros, cotizaciones, transacciones, grupos, envíos "
+"de correo, configuración...), cada uno en una sección que indica cuántos de "
+"sus permisos se conceden; las secciones con permisos concedidos están "
+"abiertas. Activa los permisos que concede el rol y usa **Guardar**. Los "
+"permisos que el rol hereda de su padre están activados y no se pueden "
+"desactivar aquí: cambia el rol padre en su lugar."
 
 #: ../usermanual/roles.rst:79
 msgid "Role edition, permissions by domain"
-msgstr ""
+msgstr "Edición de roles, permisos por dominio"
 
 #: ../usermanual/roles.rst:84
 msgid ""
@@ -242,6 +300,9 @@ msgid ""
 "of a plugin you disable are kept, and come back when the plugin is enabled "
 "again."
 msgstr ""
+"Los complementos pueden añadir sus propios permisos, en un dominio propio. "
+"Los permisos de un complemento que desactivas se mantienen y vuelven cuando "
+"el complemento se vuelve a activar."
 
 #: ../usermanual/roles.rst:86
 msgid ""
@@ -249,10 +310,14 @@ msgid ""
 "version of Galette, system roles get it once, as their default permissions "
 "would. If you remove it from a role afterwards, it is not given back."
 msgstr ""
+"Cuando aparece un nuevo permiso, desde un complemento activado "
+"posteriormente o desde una versión más reciente de Galette, los roles del "
+"sistema lo obtienen una vez, como sus permisos por defecto. Si lo quitas de "
+"un rol después, no se devuelve."
 
 #: ../usermanual/roles.rst:89
 msgid "Giving a role"
-msgstr ""
+msgstr "Asignando un rol"
 
 #: ../usermanual/roles.rst:91
 msgid ""
@@ -262,14 +327,21 @@ msgid ""
 "groups. The trash icon takes a role back. Roles can also be given when "
 "editing a member, see below."
 msgstr ""
+"Los roles que has creado se asignan desde su página de edición, en el bloque "
+"**Miembros** junto a los permisos: elige un socio, un grupo o **Todos los "
+"grupos**, y usa **Asignar rol**. El mismo rol puede asignarse a un socio "
+"para varios grupos. El icono de papelera recoge el rol. También se pueden "
+"asignar roles al editar un socio, ve abajo."
 
 #: ../usermanual/roles.rst:93
 msgid "Members a role has been given to"
-msgstr ""
+msgstr "Socios a los que se les ha asignado un rol"
 
 #: ../usermanual/roles.rst:98
 msgid "Changes apply at once: there is no need for the member to log in again."
 msgstr ""
+"Los cambios se aplican de inmediato: no es necesario que el socio se inicie "
+"de nuevo."
 
 #: ../usermanual/roles.rst:100
 msgid ""
@@ -277,10 +349,14 @@ msgid ""
 "computed from member information, with a cog icon, and those you have given, "
 "in blue. Each one links to the role page."
 msgstr ""
+"Los usuarios que pueden gestionar roles ven los roles de un socio en su "
+"tarjeta: los calculados a partir de la información del socio, con un icono "
+"de engranaje, y los que les has asignado, en azul. Cada uno lleva a la "
+"página del rol."
 
 #: ../usermanual/roles.rst:102
 msgid "Roles on a member card"
-msgstr ""
+msgstr "Roles en una tarjeta de socio"
 
 #: ../usermanual/roles.rst:107
 msgid ""
@@ -292,14 +368,21 @@ msgid ""
 "stored when the member is saved. The block is not displayed when creating a "
 "member: give roles once the member has been saved."
 msgstr ""
+"Al editar un socio existente, el bloque **Roles** muestra los mismos roles, "
+"y de dónde provienen los calculados: estos no pueden modificarse allí: "
+"**Administrador** sigue el campo *Galette Admin* del formulario. Elige uno "
+"de los roles que hayas creado, un grupo o **Todos los grupos**, y usa "
+"**Añadir**; la cruz elimina un rol, y **Cancelar** lo mantiene. Los cambios "
+"se guardan cuando se guarda el socio. El bloque no se muestra al crear un "
+"socio: da los roles una vez guardado el socio."
 
 #: ../usermanual/roles.rst:109
 msgid "Roles when editing a member"
-msgstr ""
+msgstr "Roles al editar un socio"
 
 #: ../usermanual/roles.rst:115
 msgid "Roles for one group"
-msgstr ""
+msgstr "Roles para un grupo"
 
 #: ../usermanual/roles.rst:117
 msgid ""
@@ -309,6 +392,11 @@ msgid ""
 "only display those members. Groups are not inherited: a role for a group "
 "does not cover its subgroups."
 msgstr ""
+"Un rol asignado a un grupo otorga sus permisos solo a los socios de ese "
+"grupo, como para los gestores de grupo: en sus datos, sus cotizaciones y sus "
+"transacciones. Las listas de socios, cotizaciones y transacciones solo "
+"muestran a esos socios. Los grupos no se heredan: un rol para un grupo no "
+"cubre sus subgrupos."
 
 #: ../usermanual/roles.rst:121
 msgid ""
@@ -320,12 +408,21 @@ msgid ""
 "flags them **Not on a group**. Give such permissions in roles you give for "
 "all groups."
 msgstr ""
+"Algunos permisos no se aplican a los socios: crear grupos, navegar por los "
+"envíos enviados, gestionar documentos, configuraciones, campos, listas de "
+"referencias, contenidos de correos y modelos PDF, registros, información del "
+"sistema, restricciones de autenticación, complementos y roles. No tienen "
+"sentido en un grupo, y no se conceden con un rol otorgado para un grupo; la "
+"página del rol los marca como **No en un grupo**. Conceda estos permisos en "
+"los roles que se otorguen para todos los grupos."
 
 #: ../usermanual/roles.rst:123
 msgid ""
 "Managing :ref:`webhooks <webhooks>` does not apply to members either, and is "
 "not granted for one group."
 msgstr ""
+"Administrar :ref:`webhooks <webhooks>` tampoco se aplica a los socios y no "
+"se concede a un grupo."
 
 #: ../usermanual/roles.rst:125
 msgid ""
@@ -333,12 +430,18 @@ msgid ""
 "either: granting administrator rights, sending reminders to late members, "
 "importing members and exporting data. The role page flags them the same way."
 msgstr ""
+"Otros permisos alcanzarían más allá del grupo y no se conceden para un grupo "
+"en particular: otorgar derechos de administrador, enviar recordatorios a "
+"socios tardíos, importar socios y exportar datos. La página del rol los "
+"marca de la misma manera."
 
 #: ../usermanual/roles.rst:127
 msgid ""
 "The lists also display the user and their children, as their own information "
 "is always reachable."
 msgstr ""
+"Las listas también muestran al usuario y sus hijos, ya que su información "
+"siempre es accesible."
 
 #: ../usermanual/roles.rst:129
 msgid ""
@@ -348,6 +451,12 @@ msgid ""
 "groups. When editing a member, the groups they manage can only be changed "
 "for the groups the role is given for."
 msgstr ""
+"Con *Gestionar información administrativa de socios* para un grupo, el "
+"estado de sus socios puede ser cambiado, pero los estados de personal "
+"(Presidente, Tesorero, Secretario...) solo pueden ser otorgados o retirados "
+"por un rol otorgado para todos los grupos. Al editar un socio, los grupos "
+"que gestionan solo pueden ser cambiados para los grupos para los que se "
+"otorga el rol."
 
 #: ../usermanual/roles.rst:131
 msgid ""
@@ -355,14 +464,18 @@ msgid ""
 "outside the group. Such a transaction is not displayed: the contribution "
 "stays attached to it when saved, and its amount cannot be changed."
 msgstr ""
+"Una cotización de un socio del grupo puede formar parte de una transacción "
+"de alguien fuera del grupo. Tal transacción no se muestra: la cotización "
+"permanece adjunta a ella cuando se guarda, y su importe no puede ser "
+"cambiado."
 
 #: ../usermanual/roles.rst:134
 msgid "Examples"
-msgstr ""
+msgstr "Ejemplos"
 
 #: ../usermanual/roles.rst:136
 msgid "A treasurer"
-msgstr ""
+msgstr "Un tesorero"
 
 #: ../usermanual/roles.rst:137
 msgid ""
@@ -371,10 +484,14 @@ msgid ""
 "chosen in forms. Give this to the member in charge, onto all groups. They "
 "will not be able to edit members."
 msgstr ""
+"Crea un rol de *Tesorero* con todas las permisiones de los dominios "
+"**Cotizaciones** y **Transacciones**, y *Mostrar miembros* para que se "
+"puedan seleccionar en los formularios. Dáselo al miembro encargado, a todos "
+"los grupos. No podrán editar a los miembros."
 
 #: ../usermanual/roles.rst:139
 msgid "A secretary for a section"
-msgstr ""
+msgstr "Un secretario para una sección"
 
 #: ../usermanual/roles.rst:140
 msgid ""
@@ -383,10 +500,14 @@ msgid ""
 "member can update the information of the section members and write to them, "
 "and nobody else."
 msgstr ""
+"Crea un rol de *Secretario de sección* con *Mostrar miembros*, *Editar "
+"miembros*, *Mostrar grupos* y *Enviar envíos de correo*. Dáselo al grupo de "
+"la sección: el miembro puede actualizar la información de los miembros de la "
+"sección y escribirles, y nadie más."
 
 #: ../usermanual/roles.rst:142
 msgid "Members who register their children"
-msgstr ""
+msgstr "Socios que registren a sus hijos"
 
 #: ../usermanual/roles.rst:143
 msgid ""
@@ -394,20 +515,25 @@ msgid ""
 "gets an **Add a child member** entry; created members are attached to them "
 "as children."
 msgstr ""
+"Marque *Crear socios hijos* en el rol **Socio**: cada socio registrado "
+"obtiene una entrada para **Añadir un socio hijo**; los socios creados están "
+"asociados a ellos como hijos."
 
 #: ../usermanual/roles.rst:145
 msgid "Group managers who update their members"
-msgstr ""
+msgstr "Responsables de grupos que actualicen a sus socios"
 
 #: ../usermanual/roles.rst:146
 msgid ""
 "Check *Edit members* in the **Group manager** role: every group manager can "
 "then edit the members of the groups they manage."
 msgstr ""
+"Marque *Editar socios* en el rol **Responsable de grupo**: entonces, cada "
+"responsable de grupo puede editar a los socios de los grupos que administra."
 
 #: ../usermanual/roles.rst:151
 msgid "Upgrading from 1.3"
-msgstr ""
+msgstr "Actualización desde la versión 1.3"
 
 #: ../usermanual/roles.rst:153
 msgid ""
@@ -416,10 +542,15 @@ msgid ""
 "each setting that was enabled is turned into permissions of the matching "
 "system role, then the setting is removed:"
 msgstr ""
+"Antes de 1.4, algunos ajustes en la pestaña :ref:`derechos de preferencias "
+"<pref_rights>` otorgaban a los administradores de grupos y a los socios "
+"derechos adicionales. Al actualizar, cada ajuste que estaba habilitado se "
+"convierte en permisos del rol de sistema correspondiente, luego el ajuste se "
+"elimina:"
 
 #: ../usermanual/roles.rst:159
 msgid "Former setting"
-msgstr ""
+msgstr "Anterior ajuste"
 
 #: ../usermanual/roles.rst:161
 msgid "Permissions"
@@ -427,7 +558,7 @@ msgstr "Permisos"
 
 #: ../usermanual/roles.rst:162
 msgid "Can members create child members?"
-msgstr ""
+msgstr "¿Pueden los socios crear socios hijos?"
 
 #: ../usermanual/roles.rst:164
 msgid "Create child members"
@@ -435,7 +566,7 @@ msgstr "Crear miembros hijo"
 
 #: ../usermanual/roles.rst:165
 msgid "Can group managers edit their groups?"
-msgstr ""
+msgstr "¿Pueden los administradores de grupos editar sus grupos?"
 
 #: ../usermanual/roles.rst:166 ../usermanual/roles.rst:169
 #: ../usermanual/roles.rst:172 ../usermanual/roles.rst:175
@@ -443,7 +574,7 @@ msgstr ""
 #: ../usermanual/roles.rst:184 ../usermanual/roles.rst:187
 #: ../usermanual/roles.rst:190
 msgid "Group manager"
-msgstr ""
+msgstr "Administrador de grupo"
 
 #: ../usermanual/roles.rst:167
 msgid "Edit groups"
@@ -451,7 +582,7 @@ msgstr "Editar grupos"
 
 #: ../usermanual/roles.rst:168
 msgid "Can group managers create members?"
-msgstr ""
+msgstr "¿Pueden los administradores de grupo crear socios?"
 
 #: ../usermanual/roles.rst:170
 msgid "Create members"
@@ -459,7 +590,7 @@ msgstr "Crear miembro"
 
 #: ../usermanual/roles.rst:171
 msgid "Can group managers edit members?"
-msgstr ""
+msgstr "¿Pueden los administradores de grupo editar socios?"
 
 #: ../usermanual/roles.rst:173
 msgid "Edit members"
@@ -467,7 +598,7 @@ msgstr "Editar miembros"
 
 #: ../usermanual/roles.rst:174
 msgid "Can group managers send mailings?"
-msgstr ""
+msgstr "¿Pueden los administradores de grupo enviar envíos de correo?"
 
 #: ../usermanual/roles.rst:176
 msgid "Send mailings"
@@ -475,33 +606,35 @@ msgstr "Enviar envíos de correo"
 
 #: ../usermanual/roles.rst:177
 msgid "Can group managers do exports?"
-msgstr ""
+msgstr "¿Pueden los administradores de grupo realizar exportaciones?"
 
 #: ../usermanual/roles.rst:179
 msgid ""
 "Export members as CSV; print members cards, labels and attendance sheets; "
 "export groups as PDF"
 msgstr ""
+"Exportar socios como CSV; imprimir tarjetas y etiquetas de socios; exportar "
+"grupos como PDF"
 
 #: ../usermanual/roles.rst:180
 msgid "Can group managers see contributions?"
-msgstr ""
+msgstr "¿Pueden los administradores de grupo ver las cotizaciones?"
 
 #: ../usermanual/roles.rst:182
 msgid "Display contributions; attach contributions to transactions"
-msgstr ""
+msgstr "Mostrar cotizaciones; asociar cotizaciones a transacciones"
 
 #: ../usermanual/roles.rst:183
 msgid "Can group managers create contributions?"
-msgstr ""
+msgstr "¿Pueden los administradores de grupo crear cotizaciones?"
 
 #: ../usermanual/roles.rst:185
 msgid "Create contributions; attach contributions to transactions"
-msgstr ""
+msgstr "Crear cotizaciones; asociar cotizaciones a transacciones"
 
 #: ../usermanual/roles.rst:186
 msgid "Can group managers see transactions?"
-msgstr ""
+msgstr "¿Pueden los administradores de grupo ver las transacciones?"
 
 #: ../usermanual/roles.rst:188
 msgid "Display transactions"
@@ -509,7 +642,7 @@ msgstr "Mostrar transacciones"
 
 #: ../usermanual/roles.rst:189
 msgid "Can group managers create transactions?"
-msgstr ""
+msgstr "¿Pueden los administradores de grupo crear transacciones?"
 
 #: ../usermanual/roles.rst:191
 msgid "Create transactions"
@@ -521,10 +654,14 @@ msgid ""
 "After the upgrade, open **Configuration**, then **Roles**, and check that "
 "**Group manager** and **Member** roles match what you expect."
 msgstr ""
+"Nada cambia para los usuarios: todos siguen teniendo lo que tenían permiso "
+"para hacer. Después de la actualización, abre **Configuración**, luego "
+"**Roles**, y verifica que los roles **Administrador de grupo** y **Miembro** "
+"sean los que esperas."
 
 #: ../usermanual/roles.rst:195
 msgid "A few differences with previous versions:"
-msgstr ""
+msgstr "Algunas diferencias con las versiones anteriores:"
 
 #: ../usermanual/roles.rst:197
 msgid ""
@@ -537,32 +674,40 @@ msgid ""
 "*Create members* and *Create child members* are two permissions: a member "
 "allowed to register their children no longer sees **Add a member**."
 msgstr ""
+"*Crear miembros* y *Crear miembros hijos* son dos permisos: un miembro que "
+"esté permitido registrar a sus hijos ya no verá **Añadir un miembro**."
 
 #: ../usermanual/roles.rst:201
 msgid "What roles do not cover"
-msgstr ""
+msgstr "¿Qué roles no cubren"
 
 #: ../usermanual/roles.rst:203
 msgid ""
 "which fields of member cards each level can see or change, still set "
 "in :ref:`fields configuration <fields_acls>`,"
 msgstr ""
+"cuáles campos de las tarjetas de socio cada nivel puede ver o cambiar, aún "
+"configurados en :ref:`configuración de campos <fields_acls>`,"
 
 #: ../usermanual/roles.rst:204
 msgid "documents visibility, set on each document,"
-msgstr ""
+msgstr "la visibilidad de documentos, establecida en cada documento,"
 
 #: ../usermanual/roles.rst:205
 msgid "public pages, set in preferences,"
-msgstr ""
+msgstr "las páginas públicas, establecidas en preferencias,"
 
 #: ../usermanual/roles.rst:206
 msgid ""
 "pages reserved to the super administrator, such as the advanced "
 "configuration,"
 msgstr ""
+"las páginas reservadas para el superadministrador, como la configuración "
+"avanzada,"
 
 #: ../usermanual/roles.rst:207
 msgid ""
 "plugins that have not been updated yet: they keep working with access levels."
 msgstr ""
+"plugins que aún no han sido actualizados: siguen funcionando con niveles de "
+"acceso."
