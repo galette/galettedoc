@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-07 07:36+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-12-09 18:04+0000\n"
 "Last-Translator: Jože Felicijan "
 "<felicijan@users.noreply.hosted.weblate.org>\n"
@@ -380,10 +380,17 @@ msgstr ""
 "bilo predhodno neuspešno ali ne – z istim identifikatorjem ``webhook-id``."
 
 #: ../usermanual/webhooks.rst:140
+msgid ""
+"An inactive webhook does not receive new notifications. Those already "
+"waiting are kept, and sent once it is activated again. **Send a test event** "
+"and **Send again** work on an inactive webhook as well."
+msgstr ""
+
+#: ../usermanual/webhooks.rst:142
 msgid "Webhook deliveries"
 msgstr "Dostave spletnega kavlja"
 
-#: ../usermanual/webhooks.rst:145
+#: ../usermanual/webhooks.rst:147
 msgid ""
 "Delivered and failed notifications are removed 30 days after their last "
 "attempt, each time notifications are sent, at the end of a request "
@@ -393,11 +400,11 @@ msgstr ""
 "zadnjem poskusu; to se zgodi ob vsakem pošiljanju obvestil, ob zaključku "
 "zahteve ali :ref:`v ozadju <webhooks_cron>`."
 
-#: ../usermanual/webhooks.rst:150
+#: ../usermanual/webhooks.rst:152
 msgid "Sending in the background"
 msgstr "Pošiljanje v ozadju"
 
-#: ../usermanual/webhooks.rst:152
+#: ../usermanual/webhooks.rst:154
 msgid ""
 "Galette only stores notifications while it records a change, and sends them "
 "afterwards: a failing service never prevents a change from being recorded."
@@ -405,7 +412,7 @@ msgstr ""
 "Galette ob zabeležitvi spremembe obvestila le shrani in jih pošlje naknadno; "
 "morebitno nedelovanje storitve nikoli ne prepreči zabeležitve spremembe."
 
-#: ../usermanual/webhooks.rst:154
+#: ../usermanual/webhooks.rst:156
 msgid ""
 "Per default, notifications are sent at the end of the request that recorded "
 "the change:"
@@ -413,7 +420,7 @@ msgstr ""
 "Privzeto se obvestila pošljejo ob koncu zahteve, v okviru katere je bila "
 "zabeležena sprememba:"
 
-#: ../usermanual/webhooks.rst:156
+#: ../usermanual/webhooks.rst:158
 msgid ""
 "when PHP runs with PHP-FPM, the page goes to the browser first, then up to 5 "
 "notifications due are sent - those waiting for a new attempt included. "
@@ -423,7 +430,7 @@ msgstr ""
 "pošlje do 5 obvestil – vključno s tistimi, ki čakajo na nov poskus. Poskusi "
 "se torej izvedejo naslednjič, ko se kaj spremeni,"
 
-#: ../usermanual/webhooks.rst:157
+#: ../usermanual/webhooks.rst:159
 msgid ""
 "otherwise, the page waits until the notifications of that change are sent, "
 "and those waiting for a new attempt are never sent again."
@@ -431,7 +438,7 @@ msgstr ""
 "Sicer stran počaka, dokler niso poslana obvestila o tej spremembi, tista, ki "
 "čakajo na nov poskus, pa niso nikoli več poslana."
 
-#: ../usermanual/webhooks.rst:159
+#: ../usermanual/webhooks.rst:161
 msgid ""
 "In both cases, Galette starts no new notification after 10 seconds. Those "
 "left are sent by the next requests that record a change with PHP-FPM, and "
@@ -441,7 +448,7 @@ msgstr ""
 "Preostala obvestila se pošljejo ob naslednjih zahtevkih, ki v sistemu PHP-"
 "FPM zabeležijo spremembo, v nasprotnem primeru pa jih pošlje opravilo cron."
 
-#: ../usermanual/webhooks.rst:161
+#: ../usermanual/webhooks.rst:163
 msgid ""
 "When notifications should have been sent for more than 15 minutes, the "
 "webhooks list shows a warning: this usually means the cron task is needed, "
@@ -451,17 +458,17 @@ msgstr ""
 "seznamu spletnih kljukic (webhooks) prikaže opozorilo: to običajno pomeni, "
 "da je potrebna opravilo »cron«, ki pa ni načrtovano."
 
-#: ../usermanual/webhooks.rst:163
+#: ../usermanual/webhooks.rst:165
 msgid "For regular attempts, schedule a cron task:"
 msgstr "Za redne poskuse načrtujte opravilo cron:"
 
-#: ../usermanual/webhooks.rst:169
+#: ../usermanual/webhooks.rst:171
 msgid ""
 "Or use the console command, :doc:`from the command line </command-line>`:"
 msgstr ""
 "Ali pa uporabite ukaz konzole, :doc:`iz ukazne vrstice </command-line>`:"
 
-#: ../usermanual/webhooks.rst:175
+#: ../usermanual/webhooks.rst:177
 msgid ""
 "Then set ``pref_webhooks_cron`` from the :ref:`advanced configuration "
 "<advanced_config>`: Galette stops sending at the end of requests, and leaves "
@@ -471,7 +478,7 @@ msgstr ""
 "``pref_webhooks_cron``: Galette preneha s pošiljanjem ob koncu zahtevkov in "
 "celoten postopek prepusti opravilu cron."
 
-#: ../usermanual/webhooks.rst:177
+#: ../usermanual/webhooks.rst:179
 msgid ""
 "The command ends in error when it gave up on a notification during its run - "
 "after its last failed attempt - so that a monitored cron task reports it."
@@ -480,11 +487,11 @@ msgstr ""
 "neuspešnem poskusu – opustil pošiljanje obvestila, zaradi česar nadzorovano "
 "opravilo cron to prijavi."
 
-#: ../usermanual/webhooks.rst:182
+#: ../usermanual/webhooks.rst:184
 msgid "Local services"
 msgstr "Lokalne storitve"
 
-#: ../usermanual/webhooks.rst:184
+#: ../usermanual/webhooks.rst:186
 msgid ""
 "Galette refuses webhooks to loopback, private, link-local or reserved "
 "addresses, such as ``127.0.0.1``, ``localhost``, ``192.168.1.10`` or "
@@ -504,7 +511,7 @@ msgstr ""
 "odgovorov. Naslovi se preverijo ob shranjevanju spletne kljuke ter ponovno "
 "pred pošiljanjem vsakega obvestila."
 
-#: ../usermanual/webhooks.rst:186
+#: ../usermanual/webhooks.rst:188
 msgid ""
 "A webhook stored inactive with its address unchanged is not checked again: a "
 "webhook whose address is no longer accepted can still be deactivated."
@@ -513,7 +520,7 @@ msgstr ""
 "ne preveri ponovno: spletni kavelj, katerega naslov ni več sprejet, je še "
 "vedno mogoče deaktivirati."
 
-#: ../usermanual/webhooks.rst:188
+#: ../usermanual/webhooks.rst:190
 msgid ""
 "If the receiving service runs on the same server or the same private network "
 "- an automation tool installed next to Galette, for instance - set "
@@ -527,7 +534,7 @@ msgstr ""
 "konfiguracije <advanced_config>`. To storite le, če imajo vsi, ki lahko "
 "upravljajo spletne kljuke (webhooks), dostop tudi do teh storitev."
 
-#: ../usermanual/webhooks.rst:192
+#: ../usermanual/webhooks.rst:194
 msgid ""
 "Webhooks ignore proxies, such as those set with the ``HTTPS_PROXY`` or "
 "``HTTP_PROXY`` environment variables: a proxy resolves the address of the "
