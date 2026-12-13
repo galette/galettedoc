@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-16 07:12+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-05-08 21:15+0000\n"
 "Last-Translator: Edson Wolf <edsonwolf@vivaldi.net>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
@@ -147,9 +147,13 @@ msgid "Plugins management"
 msgstr "Gerenciamento de plugins"
 
 #: ../plugins/index.rst:55
+#, fuzzy
+#| msgid ""
+#| "If web server has read access to your plugins directory, then you can "
+#| "enable or disable any plugin from the related icon."
 msgid ""
-"If web server has read access to your plugins directory, then you can enable "
-"or disable any plugin from the related icon."
+"If web server has write access to the ``data/plugins`` directory, then you "
+"can enable or disable any plugin from the related icon."
 msgstr ""
 "Se o servidor web tiver permissão de leitura para acessar o diretório de "
 "plugins, você poderá ativar ou desativar qualquer plugin através do ícone "
@@ -219,16 +223,28 @@ msgstr ""
 #: ../plugins/index.rst:72
 msgid ""
 "**Database version missing**: Galette cannot tell which version of the "
-"plugin database is installed."
+"plugin database is installed,"
+msgstr ""
+
+#: ../plugins/index.rst:73
+msgid ""
+"**Invalid plugin definition**: the ``_define.php`` file of the plugin is not "
+"valid; look for a more recent version of the plugin,"
 msgstr ""
 
 #: ../plugins/index.rst:74
+msgid ""
+"**Part of Galette now, can be removed**: the feature is now provided by "
+"Galette itself, as :ref:`maps <maps>` are; remove the plugin directory."
+msgstr ""
+
+#: ../plugins/index.rst:76
 msgid ""
 "The name of an active plugin opens a window with information about it: "
 "version, author, routes and access rights."
 msgstr ""
 
-#: ../plugins/index.rst:78
+#: ../plugins/index.rst:80
 msgid ""
 "Back up your database before installing or updating a plugin database, as "
 "you would before updating Galette itself."
