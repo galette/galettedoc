@@ -14,7 +14,7 @@ To install Galette, you will need to meet the following requirements :
 
   * `ctype`, `dom`, `fileinfo`, `filter`, `gd`, `gettext`, `iconv`, `intl`, `mbstring` and `session`,
   * `PDO`, with `pdo_mysql` or `pdo_pgsql` depending on your database,
-  * `curl` and `openssl` are recommended, but not required (`curl` is for example used to call a :ref:`post contribution script <man_preferences>` over HTTP).
+  * `curl` and `openssl` are recommended, but not required.
 
 * A database server, `MariaDB <https://mariadb.org>`_ 10.5 minimum (or MySQL 8.0 minimum), or `PostgreSQL <https://postgresql.org>`_ 13 minimum.
 

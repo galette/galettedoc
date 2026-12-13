@@ -92,6 +92,10 @@ Galette related parameters:
   * **get://** or **post://**: use HTTP GET or POST method to call a web address, prefix will be replaced with ``http://``,
   * **file://**: call a file on the web server, full path must be provided. Destination script must be executable, and should define a shellbang if necessary. An email that contains contribution information and script return (if any) will be sent to the administrator if an error occurs. The behavior is the same as cron : if the script outputs something, a mail is sent.
 
+  .. deprecated:: 1.4.0
+
+     The post contribution script will be removed in Galette 1.5: use :ref:`webhooks <webhooks>` instead. The setting is only displayed when a script is already set, which can still be changed or removed; once removed, no new script can be set.
+
 .. warning::
 
    Using ``file://`` method can be dangerous, Galette just call the provided script, usage and security of the script is **under your own responsibility**.
