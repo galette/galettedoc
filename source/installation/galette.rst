@@ -5,7 +5,7 @@ Installation
 .. include:: /globals.rst
    :start-after: :orphan:
 
-Galette installation is a web based process (once :doc:`preparation steps <preparation>` are done). Go to http://localhost/galette. :doc:`Update process <update>` is documented separately.
+Galette installation is a web based process (once :doc:`preparation steps <preparation>` are done). Go to the ``/installer.php`` URL of your instance (ex: https://your.domain.name/installer.php), once the :ref:`installer is enabled <enableinstaller>`. :doc:`Update process <update>` is documented separately.
 
 You should rely on latest stable release, but it is also possible (if your know what you are doing, this is more complex for non developers!) grab it from :doc:`source code <../source_code>`
 
@@ -54,7 +54,7 @@ Requirements check
 
 .. note::
 
-   You can also open the `http://galette/compat_test.php` URL in your browser, or use the ``bin/console galette:checks`` command.
+   You can also open the ``/compat_test.php`` URL of your instance (ex: https://your.domain.name/compat_test.php) in your browser, or use the ``bin/console galette:checks`` command.
 
 Please check the following if you want Galette to install without problems:
 

@@ -34,6 +34,10 @@ Some directories keep data and/or configurations and should be copied back to th
 * ``data/exports`` contains CSv exports,
 * ``data/files`` contains files from dynamic fields of type file,
 * ``data/attachments`` contains mailing attached documents.
+* ``data/documents`` contains the :ref:`documents <documents>` of the association,
+* ``data/plugins`` remembers which plugins have been disabled,
+* ``config/behavior.inc.php``, ``config/local_paths.inc.php``, ``config/local_acls.inc.php``, ``config/local_export_fields.inc.php`` and ``config/exports.yaml``, if you created any of them,
+* ``lang/*_local_lang.php``, if you overrode some translations,
 * ``plugins`` your current plugins. It is a good idea to check if new plugins versions are available ;)
 
 Finally, change your web server configuration so it points to the ``galette/webroot`` directory of the new installation directory (see :ref:`web server directory exposition <installationsubdir>`), and reload it. Keep the previous installation directory until the update is over: along with your database backup, it is your way back.
@@ -50,6 +54,19 @@ If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/ENAB
 
 If it asks you nothing you're just done already ;)
 
+
+.. _update_14:
+
+Updating to Galette 1.4
+=======================
+
+Some changes are made on update to Galette 1.4:
+
+* **Roles**: the rights that were set from the preferences - members creation, and what groups managers can do on members, groups, mailings, exports, contributions and transactions - become :ref:`system roles <roles_upgrade>`, and are removed from the preferences,
+* **Maps**: maps are now part of Galette, and take over the positions the maps plugin stored. That plugin cannot be enabled anymore: do not copy it to the new installation directory. See :ref:`maps <maps>`,
+* **Two-factor authentication**: the *disabled* policy has been removed. Instances where it was selected switch to the *optional* one, see :ref:`two-factor authentication <pref_2fa>`,
+* **Uploaded files**: documents, mailing attachments and files of dynamic fields are restricted to a list of :ref:`allowed extensions <upload_extensions>`. Check it covers the files your association uses,
+* **PDF**: PDF files are generated with another library. PDF models from previous versions are kept as they are on update: check your :ref:`PDF models <pdf_models>` render as expected.
 
 Updating database
 =================

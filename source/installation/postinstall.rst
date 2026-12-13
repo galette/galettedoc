@@ -20,7 +20,7 @@ Configure paths
 Some galette paths may be changed from a configuration parameter, such as exports, photos, etc
 
 By default, Galette provides all those directories inside installation directory. That way, if installation is located at ``/var/www/galette``, exports will be in ``/var/www/galette/data/exports``, photos in ``/var/www/galette/data/photos/``, and so on.
-Default configuration is done in ``config/paths.inc.php`` file that should not be changed.
+Default configuration is done in ``includes/sys_config/paths.inc.php`` file that should not be changed.
 
 Instead, you may override some or all of the values in a ``config/local_paths.inc.php``, with paths you want declared as PHP constants. For exemple, to define a different path for photos:
 
@@ -41,7 +41,21 @@ All paths that originally resides in ``data`` directory must stay accessible rea
 * `GALETTE_ATTACHMENTS_PATH` : path to attached documents in mailing,
 * `GALETTE_DOCUMENTS_PATH` : path to the :ref:`documents <documents>` of the association,
 * `GALETTE_FILES_PATH` : path to the dynamic files directory storage (from dynamic fields),
-* `GALETTE_PHOTOS_PATH` : path to store members photos and logos.
+* `GALETTE_PHOTOS_PATH` : path to store members photos and logos,
+* `GALETTE_TEMPIMAGES_PATH` : path to temporary images, such as captchas,
+* `GALETTE_PLUGINS_PATH` : path to the plugins,
+* `GALETTE_PLUGINS_DATA_PATH` : path where Galette remembers which plugins have been disabled.
+
+.. _cron_tasks:
+
+Scheduled tasks
+===============
+
+Some features need a script to run regularly, from your server's ``cron`` for instance:
+
+* ``cron/reminder.php`` sends the :ref:`reminders <reminders>`,
+* ``cron/mailing_queue.php`` sends :ref:`mailings spread over time <mailing_queue_cron>`,
+* ``cron/webhooks.php`` sends the :ref:`webhooks notifications <webhooks_cron>`, when they are not sent at the end of the requests.
 
 Data security
 =============

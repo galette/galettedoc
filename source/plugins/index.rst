@@ -52,7 +52,7 @@ A plugins management interface is provided, you will find it from the dashboard 
    :align: center
    :alt: Plugins management
 
-If web server has read access to your plugins directory, then you can enable or disable any plugin from the related icon.
+If web server has write access to the ``data/plugins`` directory, then you can enable or disable any plugin from the related icon.
 
 If plugin requires a database to work, you can play installation and update scripts from the interface.
 
@@ -69,7 +69,9 @@ An icon next to the name of an inactive plugin tells why it is not active:
 * **Explicitly disabled**: the plugin has been disabled from this page, or from the :doc:`command line </command-line>`. Click on the activation icon to enable it again,
 * **Incompatible with current version**: the plugin is made for another version of Galette; look for a more recent version of the plugin,
 * **A required file is missing**: the plugin files are incomplete; download the plugin again,
-* **Database version missing**: Galette cannot tell which version of the plugin database is installed.
+* **Database version missing**: Galette cannot tell which version of the plugin database is installed,
+* **Invalid plugin definition**: the ``_define.php`` file of the plugin is not valid; look for a more recent version of the plugin,
+* **Part of Galette now, can be removed**: the feature is now provided by Galette itself, as :ref:`maps <maps>` are; remove the plugin directory.
 
 The name of an active plugin opens a window with information about it: version, author, routes and access rights.
 

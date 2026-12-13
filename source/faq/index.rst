@@ -16,7 +16,7 @@ Sometimes, after an update, a change on hosting, or a simple bug - even minor on
 
 In all cases, you **must check the logs**. Most of errors are stored in those files, it is a very good start point to understand the problem and potentially solve it.
 
-Galette logs are stored in the ``galette/data/log`` per default.
+Galette logs are stored in the ``galette/data/logs`` directory per default.
 
 :ref:`Enabling development mode <galettemodes>` will give you more information, and deactivate cache, that may help resolving your issue.
 
