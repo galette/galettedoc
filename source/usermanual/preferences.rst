@@ -69,6 +69,7 @@ Galette related parameters:
 * **Lines / page**: number of lines to display on lists for pagination,
 * **Default payment type**: the payment type selected by default when a contribution is added,
 * **Number of columns on the member form**: display the member form on one, two or three columns,
+* **Warn before storing a member with the same name as another one**: list :ref:`members with the same name <member_homonyms>` before a member is added or renamed, and in CSV imports. Checked by default,
 * **After member creation**: defines action to execute after a member has been added:
 
   * create a new contribution,
