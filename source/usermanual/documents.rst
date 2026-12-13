@@ -40,6 +40,8 @@ The list can be filtered on the creation date, the filename, the type and the vi
 
 When creating or editing a document, you will of course choose a file to upload, a document type and a permission.
 
+The file cannot exceed the :ref:`maximum size for documents <upload_sizes>`, and its extension must be one of the :ref:`allowed extensions <upload_extensions>`; both are given by the tooltip next to the field label.
+
 Several possible documents types are available from the list, you add a new one by just entering your text in the field.
 
 Permissions will determine which documents will be displayed on public page; according to the user's rights.
@@ -47,7 +49,7 @@ Permissions will determine which documents will be displayed on public page; acc
 Public list
 ===========
 
-Documents public list is, as all public pages in Galette, related to "Show public pages" parameter from settings; but it's also related to specific access rights which has been set on each one.
+Documents public list is, as all public pages in Galette, related to the **Public pages enabled?** setting and to the **Documents** visibility of the :ref:`public pages <man_public_pages>` settings; but it is also related to specific access rights which have been set on each one.
 
 .. image:: ../_styles/static/images/usermanual/documents_public_list_4member.png
    :scale: 50%

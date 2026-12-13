@@ -137,6 +137,8 @@ The **Deliveries** page of each webhook lists the last notifications, with their
 * **Send a test event**: sends a ``webhook.ping`` event right away, and tells whether it was delivered. Handy to check the address and the signature check of the receiver,
 * **Send again**: sends a notification again right away, failed or not, with the same ``webhook-id``.
 
+An inactive webhook does not receive new notifications. Those already waiting are kept, and sent once it is activated again. **Send a test event** and **Send again** work on an inactive webhook as well.
+
 .. image:: ../_styles/static/images/usermanual/webhook_deliveries.png
    :scale: 50%
    :align: center

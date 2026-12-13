@@ -41,6 +41,8 @@ The staff lists show the members whose status makes them :ref:`staff members <ma
 
 Only some information is displayed: the name, the nickname, the picture, and the text of the **Other information** field of the member card.
 
+On the list of members, the name also links to the member's website when they gave one, and staff members are displayed with their status. Logged in users see the email address of the members as well.
+
 Who can see them?
 ^^^^^^^^^^^^^^^^^
 
