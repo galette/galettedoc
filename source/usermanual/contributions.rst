@@ -83,7 +83,7 @@ The other columns are:
 * ``date_enreg``: the record date, today when empty,
 * ``date_debut_cotis``: the start date; when empty, it is the one the contribution form would propose,
 * ``date_fin_cotis``: the end date of a membership; when empty, it is calculated from the start date,
-* ``duree_mois_cotis``: the membership extension in months, only when memberships are extended by a number of months,
+* ``duree_mois_cotis``: the membership extension in months, only when memberships are extended by a number of months, and when no end date is given,
 * ``info_cotis``: a comment.
 
 Dates are entered as in Galette forms, or as ``YYYY-MM-DD``.
