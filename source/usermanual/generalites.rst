@@ -18,12 +18,12 @@ We can see several rights levels in Galette, allowing access to different parts 
 * **staff members** have a specific status (President, Treasurer, Secretary, ...),
 * **groups managers** have only rights on the groups they manage,
 * **up to date members** are members whose account are active, and whose subscription are up to date,
-* **members** are members whose account is inactive or whose subscriptions are not up to date,
+* **members** are members whose membership is not up to date,
 * simple **visitors**.
 
 Staff members, administrators as well as the super administrator can create, edit and remove members, contributions, transactions, send emailings, ...
 
-Administrators have also access to the application configuration, excepted super admin information.
+Administrators have also access to the application configuration, except the advanced configuration and the administration tools, which are kept for the super administrator.
 
 Staff members can also reach the **Configuration** menu, to manage references lists (statuses, titles, contributions and payment types) and emails contents and PDF models.
 
@@ -31,7 +31,9 @@ The super administrator has a full access to the application, but not to all fea
 
 Members can change their own information, and can see their contributions and transactions (as read only).
 
-Visitors can - if this is parameted in preferences - access to public pages (trombinoscope, public members list) but can also register :)
+Other roles can be created, and each role can be granted for the whole instance or for some groups only; see :ref:`roles <roles>`.
+
+Visitors can - if this is set in the preferences - access public pages (trombinoscope, public members list, documents, maps), and can also register :)
 
 .. _management_rules:
 
@@ -62,9 +64,13 @@ Two-factor authentication
 
 .. versionadded:: 1.3.0
 
+.. versionchanged:: 1.4.0
+
+   Every member is invited to set up a second factor, not only administrators and staff members.
+
 Every account can protect itself with a second factor: after the password, Galette asks for a six digits code that changes every thirty seconds. The :ref:`preferences <pref_2fa>` describe the policies an association can choose.
 
-If you are an administrator or a staff member and have not set one up, Galette invites you to when you log in. Nothing forces you to; **Later** keeps quiet for six months, **Do not ask again** for a year.
+If you have not set one up, Galette invites you to when you log in. Nothing forces you to; **Later** keeps quiet for six months, **No** for a year.
 
 You need an application to compute those codes. Any of them will do, they all follow the same standard; among the free ones:
 
@@ -85,7 +91,7 @@ Galette then displays **ten recovery codes**, and displays them only once.
 
    Print those recovery codes, or save them somewhere that is not the device computing your codes. They are the way back in if you lose your phone. Each one works once, and Galette never shows them again -- it does not keep them in a readable form.
 
-You can get ten new ones at any time from the same page; the previous ones are then void.
+You can get ten new ones at any time from the same page, by giving a current code; the previous ones are then void.
 
 Logging in
 ^^^^^^^^^^
@@ -110,7 +116,7 @@ If a policy makes it mandatory, you will be asked to enable it again at your nex
 Dashboard
 =========
 
-The dashboard is the page displayed after logging in. Its tiles give a quick access to the main features; each user only sees the tiles of the features they are allowed to use. Members see their own information, contributions and transactions; group managers also get shortcuts to the contributions and transactions of the members they manage, when the association allows it.
+The dashboard is the page displayed after logging in. Its tiles give a quick access to the main features; each user only sees the tiles of the features they are allowed to use. Members see their own information, contributions and transactions; group managers also get shortcuts to the contributions and transactions of the members they manage, when their :ref:`roles <roles>` allow it.
 
 Next to the tiles:
 
@@ -126,7 +132,7 @@ A few banners may also be displayed at the top of the pages:
 
 * **Maintenance**: the instance is in :ref:`maintenance mode <galettemodes>`; only the super administrator can log in, and is reminded of it,
 * **Demonstration**: the instance runs in demonstration mode, some features are disabled,
-* **Two-factor suspended**: the second factor has been :ref:`suspended <cli_twofactor_suspend>` for the whole instance, and nobody is asked for a code until the date its tooltip gives; displayed to administrators and staff members,
+* **Two-factor suspended**: the second factor has been :ref:`suspended <cli_twofactor_suspend>` for the whole instance, and nobody is asked for a code until the date its tooltip gives; displayed to the super administrator, administrators and staff members,
 * **Superadmin**: you are logged in as super administrator, who is not a member.
 
 When a new Galette release is available, an icon is displayed next to the version number at the bottom of the pages, for administrators and staff members.
@@ -176,7 +182,7 @@ Galette propose to send some telemetry information:
 * **deliberately blurred**: we retrieve an estimation of members count, never a real count,
 * sent by a **secured** way (`HTTPS`) on https://telemetry.galette.eu.
 
-Sending telemetry data is a manual process, nothing will be sent until you **explicitly** ask it. With those information, we can have a better knowledge of different usages of Galette, their number of member or contributions, plugins used, ...
+The installer offers to send telemetry data, and the option is checked by default: uncheck it if you do not want to. Once data has been sent, Galette sends it again on its own every week. With those information, we can have a better knowledge of different usages of Galette, their number of member or contributions, plugins used, ...
 
 Those information are useful for the project development and promotion. When you send those information, you can review data that would be sent.
 
@@ -185,7 +191,7 @@ Those information are useful for the project development and promotion. When you
    :align: center
    :alt: Preview Telemetry data
 
-After data has been sent once, Galette will propose to send an update from time to time. You can also send them from Galette preferences.
+If the last data sent is more than a year old, Galette also offers to send it again. You can also send it from Galette preferences.
 
 .. image:: ../_styles/static/images/usermanual/telemetry_reminder.png
    :align: center

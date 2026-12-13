@@ -61,7 +61,7 @@ The same pages are listed in the **My Account** menu, on the left:
 * **My transactions**,
 * **My information**.
 
-**Two-factor authentication** is listed there as well. **Add a child member** may also be, when your association has enabled it.
+**Two-factor authentication** is listed there as well. **Add a child member** may also be, when your :ref:`roles <roles>` allow it.
 
 .. _my_account_information:
 
@@ -134,7 +134,7 @@ Both lists are read only, as for contributions.
 Adding a child member
 =====================
 
-If your association allows it, **Add a child member** in the **My Account** menu lets you create the member card of a child, or of any person you are responsible for. That card is then attached to yours: you can see and change it, and see its contributions. See also :ref:`links between members <linkmembers>`.
+If your :ref:`roles <roles>` allow it (*Create child members* permission), **Add a child member** in the **My Account** menu lets you create the member card of a child, or of any person you are responsible for. That card is then attached to yours: you can see and change it, and see its contributions. See also :ref:`links between members <linkmembers>`.
 
 Two-factor authentication
 =========================

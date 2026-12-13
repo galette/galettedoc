@@ -364,12 +364,21 @@ A setting only shows an input when it can be edited from there. In the example b
    :align: center
    :alt: A locked setting, and an editable one
 
-A second table, below the settings, lists the constants ``behavior.inc.php`` understands, whether each one is currently declared, and what it is set to. It is there so you can see how the instance is configured without opening the file. A constant a setting now replaces only appears in that table while it is declared, along with a link to the setting it overrides.
+The **Constants** tab lists the constants ``behavior.inc.php`` understands, whether each one is currently declared, and what it is set to. It is there so you can see how the instance is configured without opening the file. A constant a setting now replaces only appears in that table while it is declared, along with a link to the setting it overrides.
 
 .. image:: ../_styles/static/images/usermanual/advanced_config_constants.png
    :scale: 50%
    :align: center
    :alt: Constants behavior.inc.php understands
+
+.. _experimental_features:
+
+Experimental features
+---------------------
+
+Some features are complete, but new enough to stay off until you decide to try them. The **Experimental features** tab lists them, with what each one requires: **Enable** turns one on for the whole instance, **Disable** turns it off again. The tab is only displayed when Galette offers such features; the only one for now is ``two-factor-required``, which offers the :ref:`compulsory two-factor authentication policies <pref_2fa>`.
+
+A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant (see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can only be changed there. The ``galette:feature:enable``, ``galette:feature:disable`` and ``galette:feature:status`` commands do the same from the command line.
 
 .. _advanced_config_cache:
 
@@ -422,11 +431,14 @@ Galette Debug
 
 A dedicated constant name ``GALETTE_DEBUG`` can be used to enable debug mode. With this mode on:
 
-- unstable/not finished parts will be activated,
 - some data will not be stored in session,
-- default log level is set to ``DEBUG``,
-- news won't be cached,
+- default log level is set to ``DEBUG``, and SQL queries are logged,
+- nothing is cached (news, reference data, ...),
+- error pages show the details of the error,
+- templates refuse undefined variables, instead of displaying nothing,
 - database version check will not be done.
+
+When development dependencies are installed, the super administrator can also turn on a debug bar from their user menu (**Enable debug bar**), which shows the requests, queries, logs and timings of each page.
 
 .. _behavior:
 
@@ -453,7 +465,7 @@ The following settings can be set:
 * ``GALETTE_MODE``: instance mode, :ref:`see Galette modes <galettemodes>`,
 * ``GALETTE_LOG_LVL``: verbosity of the logs, as an `Analog <https://github.com/jbroadway/analog>`_ level. Defaults to ``WARNING``, or ``DEBUG`` in debug mode,
 * ``GALETTE_SQL_DEBUG``: dump every SQL query to ``data/logs/galette_sql.log``,
-* ``GALETTE_FEATURE_FLAGS``: development features to activate, as an array. They only apply in debug mode.
+* ``GALETTE_FEATURE_FLAGS``: :ref:`experimental features <experimental_features>` to enable, as an array. Declaring it takes precedence over what is set from the advanced configuration or the command line.
 
 Settings that moved
 ===================

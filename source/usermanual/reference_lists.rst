@@ -31,9 +31,9 @@ Each status has a **name** and a **priority**. The priority orders the statuses 
 
 .. note::
 
-   Members with a status priority lower than 30 are **staff members**: they can manage members, contributions and mailings. With the default statuses, this is the case for the president, the vice-president, the treasurer and the secretary.
+   Members with a status priority lower than 30 are **staff members**: they get the **Staff member** role, which lets them manage members, contributions and mailings by default. With the default statuses, this is the case for the president, the vice-president, the treasurer and the secretary.
 
-   See :ref:`rights <man_generalites>` for what staff members can do.
+   See :ref:`roles <roles>` for what staff members can do.
 
 The **Non-member** status is given to new members unless another **Default membership status** is set in the :ref:`preferences <man_preferences>`; it cannot be deleted.
 

@@ -369,9 +369,9 @@ Two-factor authentication is always available: everybody may enable it from thei
 
    The **disabled** policy has been removed. Instances where it was selected switch to **optional** on update; second factors enabled before are asked for again.
 
-Making the second factor **compulsory** — for administrators and staff members, or for everyone — is written and tested, but it is not offered yet: under a compulsory policy, a server clock that drifts or an enrolment that goes wrong puts a whole association outside its own instance, and the only way back is a command in the database. It is planned for a later version, once the optional policy has been used in the field.
+Making the second factor **compulsory** — **Required for administrators and staff**, or **Required for everyone** — is an :ref:`experimental feature <experimental_features>`, off by default: under a compulsory policy, a server clock that drifts or an enrolment that goes wrong can lock a whole association out of its own instance. Once the ``two-factor-required`` feature is enabled, both policies are offered in the **Two-factor authentication** list. The second factor can then be :ref:`suspended <cli_twofactor_suspend>` or :ref:`reset <cli_twofactor_reset>` from the command line.
 
-Since nobody is forced to enrol, administrators and staff members — the accounts that can read the civil status, the addresses and the financial data of every member — are invited to set a second factor up when they log in, with a **Later** and a **Do not ask again** button. Declining is remembered in a cookie of the browser, so the invitation comes back on a new browser, or after a year.
+Since nobody is forced to enrol, every member who has no second factor is invited to set one up when they log in, with **Yes**, **No** and **Later** buttons. Declining is remembered in a cookie of the browser, so the invitation comes back on a new browser, after six months (**Later**) or after a year (**No**).
 
 When nobody can give a code the server accepts -- its clock drifted, for instance -- the second factor can be :ref:`suspended for a few hours <cli_twofactor_suspend>` from the command line, for the whole instance. Second factors are kept, and asked for again once the suspension ends.
 
@@ -394,10 +394,12 @@ By default:
 * 30 failed logins from one address, on any account, within 15 minutes,
 * 100 failed logins on one account, from anywhere, within a day,
 * 3 password recovery requests within an hour,
+* 5 self registrations from one address within an hour,
+* 5 wrong second factor codes on one account within 15 minutes,
 
 get further attempts refused for 15 minutes. Those thresholds and durations can be changed from the :ref:`advanced configuration <advanced_config>`.
 
-**Configuration**, then **Authentication attempts** lists what is refused right now: what is counted, the account, the address, the number of failures and until when attempts are refused.
+**Management**, then **Authentication attempts** lists what is refused right now: what is counted, the account, the address, the number of failures and until when attempts are refused.
 
 .. image:: ../_styles/static/images/usermanual/auth_attempts.png
    :scale: 50%

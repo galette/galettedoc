@@ -120,7 +120,7 @@ Per default, CSV export for a members selection will provide same fields as the 
 
 .. versionadded:: 1.3.1
 
-The export ends with two columns listing the groups of each member: `Groups` and `Managed groups`. Groups are written with their full name (``Parent / Child``) and separated with a pipe (``|``), the format the :ref:`import <csv_imports_groups>` expects. A group manager only sees the groups they manage. Use the ``groups`` and ``groups_managed`` keys to keep those columns in the ``local_export_fields.inc.php`` file.
+The export ends with two columns listing the groups of each member: `Groups` and `Managed groups`. Groups are written with their full name (``Parent / Child``) and separated with a pipe (``|``), the format the :ref:`import <csv_imports_groups>` expects. Users whose roles are granted for some groups only see those groups. Use the ``groups`` and ``groups_managed`` keys to keep those columns in the ``local_export_fields.inc.php`` file.
 
 .. _emailing:
 
@@ -331,9 +331,9 @@ Resetting a second factor
 
 .. versionadded:: 1.3.0
 
-A member who lost the device computing their codes, and has no :ref:`recovery code <man_2fa>` left either, cannot log in anymore. From the member page, administrators and staff members can reset their second factor: the secret and the remaining recovery codes are dropped, and the member logs in with their password alone until they enrol again.
+A member who lost the device computing their codes, and has no :ref:`recovery code <man_2fa>` left either, cannot log in anymore. From the member page, users granted the *Send members new password links, reset their two-factor authentication* permission - administrators and staff members by default, see :ref:`roles <roles>` - can reset their second factor: the secret and the remaining recovery codes are dropped, and the member logs in with their password alone until they enrol again.
 
-A reset only ever goes downwards. Your own second factor is not reset from here -- use your own page, which asks for a code first, so that a session somebody else found open cannot remove it. A staff member cannot reset an administrator's, and an administrator cannot reset another administrator's: only the super administrator can.
+A reset only ever goes downwards. Your own second factor is not reset from here -- use your own page, which asks for a code first, so that a session somebody else found open cannot remove it. Only an administrator can reset a staff member's, and only the super administrator can reset an administrator's.
 
 .. warning::
 

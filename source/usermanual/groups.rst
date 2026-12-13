@@ -47,9 +47,7 @@ To change who belongs to the group:
 
 Changed lines are labelled (*added*, *changed*, *will be removed*), and a message reminds you that nothing is stored yet: click on **Save** to keep your changes.
 
-Only administrators and staff members can change the members and managers from this page. Group managers see the list, but change the members of their groups from the member cards.
-
-Since Galette 1.4, this depends on :ref:`roles <roles>`: changing the members requires *Edit groups* on the group and *Display members* for all groups; changing the managers also requires *Manage members administrative information* on the group. By default, only administrators and staff members have them.
+Changing the members and managers from this page depends on :ref:`roles <roles>`: changing the members requires *Edit groups* on the group and *Display members* for all groups; changing the managers also requires *Manage members administrative information* on the group. By default, only administrators and staff members have them.
 
 .. versionchanged:: 1.3.1
    Members and managers are listed in a single table, instead of being selected in a separate window. Groups of a member card work the same way.
