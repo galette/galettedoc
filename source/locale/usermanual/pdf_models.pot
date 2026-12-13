@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,7 +21,7 @@ msgid "PDF models"
 msgstr ""
 
 #: ../usermanual/pdf_models.rst:7
-msgid "PDF models are provided for several outputs : an invoice model, a receipt model and a membership from model are currently available. All of them inherits from a `Global` model."
+msgid "PDF models are provided for several outputs: an invoice model, a receipt model and a membership form model are currently available. All of them inherit from a `Main` model."
 msgstr ""
 
 #: ../usermanual/pdf_models.rst:9
@@ -33,7 +33,7 @@ msgid "Models inheritance"
 msgstr ""
 
 #: ../usermanual/pdf_models.rst:17
-msgid "The global model defines three distinct parts:"
+msgid "The `Main` model defines three distinct parts:"
 msgstr ""
 
 #: ../usermanual/pdf_models.rst:19
@@ -49,11 +49,11 @@ msgid "CSS styles."
 msgstr ""
 
 #: ../usermanual/pdf_models.rst:23
-msgid "Each model which inherits from `Global` will automatically obtain same header and footer except if the new model redefines them, in which case only specific values will be applied."
+msgid "Each model which inherits from `Main` will automatically obtain same header and footer except if the new model redefines them, in which case only specific values will be applied."
 msgstr ""
 
 #: ../usermanual/pdf_models.rst:25
-msgid "For CSS properties it is a bit different: `Global` model properties will always be applied, and specific model properties will be appended (just like real CSS stylesheets)."
+msgid "For CSS properties it is a bit different: `Main` model properties will always be applied, and specific model properties will be appended (just like real CSS stylesheets)."
 msgstr ""
 
 #: ../usermanual/pdf_models.rst:28
@@ -80,26 +80,58 @@ msgstr ""
 msgid "Models rely on HTML and CSS styles, but keep in mind we are building a PDF file, and not displaying a page in a recent browser; there are many limitations."
 msgstr ""
 
-#: ../usermanual/pdf_models.rst:41
-msgid "Invoices and receipts"
+#: ../usermanual/pdf_models.rst:42
+msgid "PDF files are generated with another library. Default models use standard HTML; models from a previous version are kept as they are on update. Check they still render as expected, or start again from the defaults with **Reinitialize PDF models** from the :ref:`administration tools <admintools>` - this drops the changes made to every model."
 msgstr ""
 
-#: ../usermanual/pdf_models.rst:43
-msgid "Invoice and receipt models are the same, except for their titles."
+#: ../usermanual/pdf_models.rst:44
+msgid "Some limitations to keep in mind:"
 msgstr ""
 
-#: ../usermanual/pdf_models.rst:45
-msgid "Invoice PDF model"
+#: ../usermanual/pdf_models.rst:46
+msgid "text is written with one font only, DejaVu Sans,"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:47
+msgid "pictures stored on the server cannot be used from a model: insert the logo with ``{ASSO_LOGO}`` or ``{ASSO_PRINT_LOGO}``, and any other picture as a ``data:`` URI,"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:48
+msgid "a ``hr`` element styled with a ``border`` hides everything that follows it,"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:49
+msgid "widths given to ``th`` cells of a ``<thead>`` are ignored: set them with a ``<colgroup>`` instead,"
 msgstr ""
 
 #: ../usermanual/pdf_models.rst:50
-msgid "As you can see in the above screenshot, invoice model does not define any header, footer or CSS styles, the ones form the `Global` model are used."
+msgid "``max-width`` and ``max-height`` are ignored on pictures,"
 msgstr ""
 
-#: ../usermanual/pdf_models.rst:53
+#: ../usermanual/pdf_models.rst:51
+msgid "tables are not mirrored in right-to-left languages."
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:54
+msgid "Invoices and receipts"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:56
+msgid "Invoice and receipt models are the same, except for their titles."
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:58
+msgid "Invoice PDF model"
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:63
+msgid "As you can see in the above screenshot, invoice model does not define any header, footer or CSS styles, the ones from the `Main` model are used."
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:66
 msgid "Adhesion form"
 msgstr ""
 
-#: ../usermanual/pdf_models.rst:55
+#: ../usermanual/pdf_models.rst:68
 msgid "It is a model that can be used to print a membership form. It can be empty (to print some of them for any event for example) or filled with one member information."
 msgstr ""

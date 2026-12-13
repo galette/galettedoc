@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-07 07:33+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -45,7 +45,7 @@ msgid "In all cases, you **must check the logs**. Most of errors are stored in t
 msgstr ""
 
 #: ../faq/index.rst:19
-msgid "Galette logs are stored in the ``galette/data/log`` per default."
+msgid "Galette logs are stored in the ``galette/data/logs`` directory per default."
 msgstr ""
 
 #: ../faq/index.rst:21
@@ -150,177 +150,169 @@ msgid "How to report a bug or ask for a feature?"
 msgstr ""
 
 #: ../faq/index.rst:119
-msgid "Bugs reports as well as RFE (Request For Enhancement) must be done on the `Galette tracker <https://bugs.galette.eu/projects/galette>`_, for Galette itself, all official plugins and also documentation."
+msgid "Bugs are reported in the `Galette issues on GitHub <https://github.com/galette/galette/issues/new/choose>`_, ideas and feature requests on `ideas.galette.eu <https://ideas.galette.eu>`_. The `bug or idea page <https://galette.eu/site/feedback/>`_ of the website explains both, step by step."
 msgstr ""
 
-#: ../faq/index.rst:123
-msgid "Unless you are sure you know, please do not attribute the ticket and do not set target version. It will be done when it is taken into account."
+#: ../faq/index.rst:121
+msgid "If you have doubts, feel free to ask your questions in the `Q&A discussions <https://github.com/orgs/galette/discussions/categories/q-a>`_ ;)"
 msgstr ""
 
-#: ../faq/index.rst:125
-msgid "If you have doubts, feel free to ask your questions on mailing lists ;)"
-msgstr ""
-
-#: ../faq/index.rst:128
+#: ../faq/index.rst:124
 msgid "Report a bug"
 msgstr ""
 
-#: ../faq/index.rst:130
+#: ../faq/index.rst:126
 msgid "Please, do not forget to:"
 msgstr ""
 
-#: ../faq/index.rst:132
+#: ../faq/index.rst:128
 msgid "tell us the Galette version you are using,"
 msgstr ""
 
-#: ../faq/index.rst:133
+#: ../faq/index.rst:129
 msgid "be clear and concise,"
 msgstr ""
 
-#: ../faq/index.rst:134
+#: ../faq/index.rst:130
 msgid "to provide all required information in order to reproduce the issue"
 msgstr ""
 
-#: ../faq/index.rst:135
+#: ../faq/index.rst:131
 msgid "to provide related logs entries."
 msgstr ""
 
-#: ../faq/index.rst:138
+#: ../faq/index.rst:134
 msgid "Request For Enhancement"
 msgstr ""
 
+#: ../faq/index.rst:136
+msgid "Describe the need of your association rather than a solution: developers may not guess what you have in mind. Other users can vote for your idea; the most wanted ones catch developers attention."
+msgstr ""
+
 #: ../faq/index.rst:140
-msgid "Make sure to be precise as well on RFEs. Developers may not guess what you have in mind, you have to explain them, event if this seems obvious to you ;) Requested enhancements are tagged as \"Souhaits\" (wishes, in french), and moved by developers when work begins most of the time."
-msgstr ""
-
-#: ../faq/index.rst:143
-msgid "Once you made your wishes, you can `submit it to a vote <https://vote.galette.eu/>`_, most wanted features may catch devs attention."
-msgstr ""
-
-#: ../faq/index.rst:147
 msgid "How to search in lists archives?"
 msgstr ""
 
-#: ../faq/index.rst:149
-msgid "Mailing lists are the main communication channel for Galette, from its beginnings."
+#: ../faq/index.rst:142
+msgid "Mailing lists have been a communication channel for Galette since its beginnings. Questions are now mostly asked in the `Q&A discussions <https://github.com/orgs/galette/discussions/categories/q-a>`_, which can be searched as well."
 msgstr ""
 
-#: ../faq/index.rst:151
-msgid "See `contact page <https://galette.eu/site/contact#mailing-lists>`_ for more information."
+#: ../faq/index.rst:144
+msgid "See `contact page <https://galette.eu/site/contact/#mailing-lists>`_ for more information."
 msgstr ""
 
-#: ../faq/index.rst:153
-msgid "The most simple and reliable way to `search on past Galette related discussion <https://www.mail-archive.com/search?l=all&q=galette&a=1>`_ is to make a query on mail archive services."
+#: ../faq/index.rst:146
+msgid "Since March 2024, lists are archived online: `galette-users <https://lists.mailman3.com/hyperkitty/list/galette-users@mailman3.com/>`_ and `galette-devel <https://lists.mailman3.com/hyperkitty/list/galette-devel@mailman3.com/>`_. Older discussions can be searched on `The Mail Archive <https://www.mail-archive.com/search?l=all&q=galette&a=1>`_."
 msgstr ""
 
-#: ../faq/index.rst:157
+#: ../faq/index.rst:150
 msgid "How to use same email address for several members?"
 msgstr ""
 
-#: ../faq/index.rst:159
+#: ../faq/index.rst:152
 msgid "This is a very frequent question; many would love to do that..."
 msgstr ""
 
-#: ../faq/index.rst:161
+#: ../faq/index.rst:154
 msgid "**This is not possible.**"
 msgstr ""
 
-#: ../faq/index.rst:163
+#: ../faq/index.rst:156
 msgid "Indeed, mail addresses must be unique in the database. It is a choice for the project on which several features are built:"
 msgstr ""
 
-#: ../faq/index.rst:165
+#: ../faq/index.rst:158
 msgid "lost password,"
 msgstr ""
 
-#: ../faq/index.rst:166
+#: ../faq/index.rst:159
 msgid "login (since Galette 0.9)."
 msgstr ""
 
-#: ../faq/index.rst:168
+#: ../faq/index.rst:161
 msgid "Making them non unique is not a solution we want to rely on. This would be complicated, and should be source of many bugs."
 msgstr ""
 
-#: ../faq/index.rst:170
+#: ../faq/index.rst:163
 msgid "However, it is possible in Galette to :ref:`link several members <linkmembers>`. That way, some information such as email and postal addresses will be retrieved from the parent member if missing."
 msgstr ""
 
-#: ../faq/index.rst:172
+#: ../faq/index.rst:165
 msgid "This allows finally to use a unique email address for several members in database; but they are not duplicates in database."
 msgstr ""
 
-#: ../faq/index.rst:178
+#: ../faq/index.rst:171
 msgid "I forgot my password, what now?"
 msgstr ""
 
-#: ../faq/index.rst:180
+#: ../faq/index.rst:173
 msgid "On the login page, click on **Lost your password?**, type your username or your email address, and follow the link of the email you receive. The link works once, and for 24 hours. See :ref:`forgotten or new password <my_account_password>`."
 msgstr ""
 
-#: ../faq/index.rst:182
+#: ../faq/index.rst:175
 msgid "No email? Check your spam folder. If your member card has no email address, ask a staff member of your association to fix it, or to change your password for you."
 msgstr ""
 
-#: ../faq/index.rst:184
+#: ../faq/index.rst:177
 msgid "The **super administrator** is not a member and cannot use this form. Its password can be changed :ref:`from the command line <cli_superadmin_password>`, by the person who manages the server."
 msgstr ""
 
-#: ../faq/index.rst:190
+#: ../faq/index.rst:183
 msgid "A member cannot log in anymore"
 msgstr ""
 
-#: ../faq/index.rst:192
+#: ../faq/index.rst:185
 msgid "Check, in this order:"
 msgstr ""
 
-#: ../faq/index.rst:194
+#: ../faq/index.rst:187
 msgid "**Is the account active?** An inactive account cannot log in. Open the member card, and check the **Account** field in the **Galette-related data** part."
 msgstr ""
 
-#: ../faq/index.rst:195
-msgid "**Has the member been blocked after too many failures?** After several wrong passwords in a row, Galette refuses further attempts for 15 minutes, even with the right password. Go to **Configuration**, then **Authentication attempts**: the account is listed there if it is blocked, and **Lift** unblocks it at once. See :ref:`authentication attempts <auth_attempts>`."
+#: ../faq/index.rst:188
+msgid "**Has the member been blocked after too many failures?** After several wrong passwords in a row, Galette refuses further attempts for a while (15 minutes by default), even with the right password. Go to **Management**, then **Authentication attempts**: the account is listed there if it is blocked, and **Lift** unblocks it at once. See :ref:`authentication attempts <auth_attempts>`."
 msgstr ""
 
-#: ../faq/index.rst:196
+#: ../faq/index.rst:189
 msgid "**Is the password right?** If in doubt, the member can ask for a new one with **Lost your password?** on the login page."
 msgstr ""
 
-#: ../faq/index.rst:197
+#: ../faq/index.rst:190
 msgid "**Does the member use two-factor authentication?** See :ref:`my two-factor authentication codes are refused <faq_2fa>`."
 msgstr ""
 
-#: ../faq/index.rst:203
+#: ../faq/index.rst:196
 msgid "Emails sent by Galette never arrive"
 msgstr ""
 
-#: ../faq/index.rst:205
+#: ../faq/index.rst:198
 msgid "Go to **Configuration**, then **Settings**, **E-Mail** tab:"
 msgstr ""
 
-#: ../faq/index.rst:207
+#: ../faq/index.rst:200
 msgid "check that an **Emailing method** is selected, and that the **Sender Email** is an address of your association,"
 msgstr ""
 
-#: ../faq/index.rst:208
+#: ../faq/index.rst:201
 msgid "click on **Test connection**, then on **Send a test email**, to your own address; see :ref:`testing the settings <mail_tests>`."
 msgstr ""
 
-#: ../faq/index.rst:210
+#: ../faq/index.rst:203
 msgid "If the test email does not arrive either, check your spam folder, then ask your web host or your mail provider which settings to use: many of them require sending through their SMTP server, with a username and a password."
 msgstr ""
 
-#: ../faq/index.rst:212
+#: ../faq/index.rst:205
 msgid "If the test email arrives but mailings do not, your mail provider may limit how many messages you can send per hour or per day; see :ref:`sending limits <mail_throttling>`."
 msgstr ""
 
-#: ../faq/index.rst:218
+#: ../faq/index.rst:211
 msgid "How do I renew a membership?"
 msgstr ""
 
-#: ../faq/index.rst:220
+#: ../faq/index.rst:213
 msgid "Simply record the new membership fee: go to **Contributions**, then **Add a membership fee**, select the member, the contribution type and the amount. Galette calculates the new end of membership on its own, from the end of the previous one; no day is lost if the member renews early. See :ref:`management rules <man_generalites>`."
 msgstr ""
 
-#: ../faq/index.rst:222
+#: ../faq/index.rst:215
 msgid "To remind late members to renew, see :ref:`reminders <reminders>`."
 msgstr ""
