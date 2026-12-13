@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-user-"
@@ -146,70 +146,223 @@ msgid ""
 "see :ref:`members mass changes <mass_changes>`."
 msgstr ""
 
-#: ../usermanual/contributions.rst:59
+#: ../usermanual/contributions.rst:61
+msgid "CSV import"
+msgstr ""
+
+#: ../usermanual/contributions.rst:65
+msgid ""
+"Contributions can be imported from a CSV file, rather than entered one by "
+"one: a list of payments sent by a federation, a bank statement or the export "
+"of a payment platform, for example. This is done from the `Imports` menu "
+"entry, also used to :ref:`import members <csv_imports>`, and requires the "
+"**Import contributions** permission."
+msgstr ""
+
+#: ../usermanual/contributions.rst:67
+msgid ""
+"Download the model with the `Contributions model` button: it is an empty CSV "
+"file whose first line names every column the import knows. Remove the "
+"columns you do not need; the remaining ones can come in any order. Columns "
+"are separated with a semicolon, and the file must be encoded in UTF-8."
+msgstr ""
+
+#: ../usermanual/contributions.rst:69
+msgid ""
+"Each line must tell which member the contribution is for, from at least one "
+"of these columns:"
+msgstr ""
+
+#: ../usermanual/contributions.rst:71
+msgid "``id_adh``: the identifier of the member in Galette,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:72
+msgid "``num_adh``: the member number,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:73
+msgid "``email_adh``: the email address,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:74
+msgid ""
+"``nom_adh`` and ``prenom_adh``: the last name and the first name, which come "
+"together."
+msgstr ""
+
+#: ../usermanual/contributions.rst:76
+msgid ""
+"When several of them are filled on a line, all must be those of the same "
+"member. A line that matches no member, or several members with the same "
+"name, is in error."
+msgstr ""
+
+#: ../usermanual/contributions.rst:78
+msgid "The other columns are:"
+msgstr ""
+
+#: ../usermanual/contributions.rst:80
+msgid ""
+"``id_type_cotis`` (required): the contribution type, by its identifier or "
+"its label,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:81
+msgid "``montant_cotis``: the amount, required for a membership fee,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:82
+msgid ""
+"``type_paiement_cotis``: the payment type, by its identifier or its label; "
+"the default payment type of the preferences is used when empty,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:83
+msgid "``date_enreg``: the record date, today when empty,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:84
+msgid ""
+"``date_debut_cotis``: the start date; when empty, it is the one the "
+"contribution form would propose,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:85
+msgid ""
+"``date_fin_cotis``: the end date of a membership; when empty, it is "
+"calculated from the start date,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:86
+msgid ""
+"``duree_mois_cotis``: the membership extension in months, only when "
+"memberships are extended by a number of months, and when no end date is "
+"given,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:87
+msgid "``info_cotis``: a comment."
+msgstr ""
+
+#: ../usermanual/contributions.rst:89
+msgid "Dates are entered as in Galette forms, or as ``YYYY-MM-DD``."
+msgstr ""
+
+#: ../usermanual/contributions.rst:91
+msgid ""
+"Send the file and select it in the `Existing files` section, then use the "
+"`Import contributions` button. As for members, the `dry run` checkbox is "
+"checked per default: the file is entirely checked, the number of "
+"contributions that would be created is displayed, and nothing is stored."
+msgstr ""
+
+#: ../usermanual/contributions.rst:93
+msgid ""
+"A file is imported as a whole, or not at all. Every error is listed with its "
+"line number; nothing is stored until all of them are fixed."
+msgstr ""
+
+#: ../usermanual/contributions.rst:95
+msgid ""
+"Contributions that already exist are errors as well, so the same file cannot "
+"be imported twice:"
+msgstr ""
+
+#: ../usermanual/contributions.rst:97
+msgid ""
+"a membership fee whose period overlaps another membership of the member,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:98
+msgid ""
+"a membership fee without start date, when the member already has one of the "
+"same type and amount recorded the same day,"
+msgstr ""
+
+#: ../usermanual/contributions.rst:99
+msgid "a donation of the same type, amount and date for the same member."
+msgstr ""
+
+#: ../usermanual/contributions.rst:103
+msgid ""
+"Filling the dates in the file is the safest way to have duplicates detected: "
+"a membership fee without dates begins when the current membership of the "
+"member ends."
+msgstr ""
+
+#: ../usermanual/contributions.rst:105
+msgid ""
+"Imported contributions behave as the ones entered from the "
+"form, :ref:`webhooks <webhooks>` included, but members are not sent the new "
+"contribution email. Transactions, scheduled payments and dynamic fields of "
+"contributions cannot be imported."
+msgstr ""
+
+#: ../usermanual/contributions.rst:108
 msgid "Contributions types"
 msgstr ""
 
-#: ../usermanual/contributions.rst:61
+#: ../usermanual/contributions.rst:110
 msgid ""
 "Contributions are entirely configurable. There are two main types of "
 "contributions in Galette:"
 msgstr ""
 
-#: ../usermanual/contributions.rst:63
+#: ../usermanual/contributions.rst:112
 msgid ""
 "the ones that extend a membership (a monthly or yearly membership for "
 "example),"
 msgstr ""
 
-#: ../usermanual/contributions.rst:64
+#: ../usermanual/contributions.rst:113
 msgid "the ones that do not extend membership, like donations."
 msgstr ""
 
-#: ../usermanual/contributions.rst:66
+#: ../usermanual/contributions.rst:115
 msgid ""
 "Contribution types management allows you to define a label, and if it "
 "extends the membership or not."
 msgstr ""
 
-#: ../usermanual/contributions.rst:68
+#: ../usermanual/contributions.rst:117
 msgid ""
 "See :ref:`contributions types <contributions_types_list>` to manage them."
 msgstr ""
 
-#: ../usermanual/contributions.rst:73
+#: ../usermanual/contributions.rst:122
 msgid "Reminders"
 msgstr ""
 
-#: ../usermanual/contributions.rst:75
+#: ../usermanual/contributions.rst:124
 msgid ""
 "Emails models to remind due dates are available from the emails contents "
 "(\"Impending due date\" and \"Late due date\")."
 msgstr ""
 
-#: ../usermanual/contributions.rst:77
+#: ../usermanual/contributions.rst:126
 msgid ""
 "The reminder button from the dashboard or the reminders entry of the menu "
 "will give you access to the reminders management interface."
 msgstr ""
 
-#: ../usermanual/contributions.rst:79
+#: ../usermanual/contributions.rst:128
 msgid "Reminders management interface"
 msgstr ""
 
-#: ../usermanual/contributions.rst:84
+#: ../usermanual/contributions.rst:133
 msgid "Two categories can be selected:"
 msgstr ""
 
-#: ../usermanual/contributions.rst:86
+#: ../usermanual/contributions.rst:135
 msgid "members whose due date is close,"
 msgstr ""
 
-#: ../usermanual/contributions.rst:87
+#: ../usermanual/contributions.rst:136
 msgid "members whose due date is in the past."
 msgstr ""
 
-#: ../usermanual/contributions.rst:89
+#: ../usermanual/contributions.rst:138
 msgid ""
 "Per default (this is currently not configurable), reminders are sent one "
 "month, then seven days before the due date; and then one and two months "
@@ -217,13 +370,13 @@ msgid ""
 "never sent any reminder, all matching members will be reminded."
 msgstr ""
 
-#: ../usermanual/contributions.rst:91
+#: ../usermanual/contributions.rst:140
 msgid ""
 "Galette will tell you if some members do not have an email address, you can "
 "print labels for those ones."
 msgstr ""
 
-#: ../usermanual/contributions.rst:95
+#: ../usermanual/contributions.rst:144
 msgid ""
 "Reminders obey the :ref:`sending limits <mail_throttling>`, following the "
 "very same rule as :ref:`mass mailings <mailing_queue>`: as long as no hourly "
@@ -231,13 +384,13 @@ msgid ""
 "always were."
 msgstr ""
 
-#: ../usermanual/contributions.rst:97
+#: ../usermanual/contributions.rst:146
 msgid ""
 "Each reminder stays an individual message, written in the language of its "
 "recipient, either way. The quota counters are shared with mass mailings."
 msgstr ""
 
-#: ../usermanual/contributions.rst:99
+#: ../usermanual/contributions.rst:148
 msgid ""
 "Finally, it is possible to automate reminders with a cron task which will "
 "call the ``galette/cron/reminder.php`` file. If you want reminders to be "
@@ -246,32 +399,32 @@ msgid ""
 "a crontab) with the following content:"
 msgstr ""
 
-#: ../usermanual/contributions.rst:105
+#: ../usermanual/contributions.rst:154
 msgid ""
 "The script queues the reminders that are due, then drains the queue itself, "
 "respecting the same limits. It stays silent unless something failed, so cron "
 "only writes to you when there is a reason to."
 msgstr ""
 
-#: ../usermanual/contributions.rst:108
+#: ../usermanual/contributions.rst:157
 msgid "Invoices and receipts"
 msgstr ""
 
-#: ../usermanual/contributions.rst:110
+#: ../usermanual/contributions.rst:159
 msgid ""
 "In the contributions list, there is a PDF icon which is designed to generate "
 "invoice or receipt for one contribution."
 msgstr ""
 
-#: ../usermanual/contributions.rst:112
+#: ../usermanual/contributions.rst:161
 msgid "You can customize the PDF using :ref:`PDF models <pdf_models>`."
 msgstr ""
 
-#: ../usermanual/contributions.rst:117
+#: ../usermanual/contributions.rst:166
 msgid "Scheduled payments"
 msgstr ""
 
-#: ../usermanual/contributions.rst:121
+#: ../usermanual/contributions.rst:170
 msgid ""
 "It is possible to dispatch a contribution among one or several scheduled "
 "payments. All you have to do is to select \"Scheduled payment\" as payment "
@@ -279,82 +432,82 @@ msgid ""
 "scheduled payment."
 msgstr ""
 
-#: ../usermanual/contributions.rst:123
+#: ../usermanual/contributions.rst:172
 msgid "Add scheduled payment to a contribution"
 msgstr ""
 
-#: ../usermanual/contributions.rst:128
+#: ../usermanual/contributions.rst:177
 msgid ""
 "By default, the entire remaining amount will be set into scheduled payment, "
 "but you can enter whatever you want. You can also select any payment type "
 "(except scheduled payment)."
 msgstr ""
 
-#: ../usermanual/contributions.rst:130
+#: ../usermanual/contributions.rst:179
 msgid ""
 "When you edit a contribution that already has attached scheduled payments, "
 "you can see a summary, and you can also see list of entries."
 msgstr ""
 
-#: ../usermanual/contributions.rst:132
+#: ../usermanual/contributions.rst:181
 msgid "Summary of scheduled payments"
 msgstr ""
 
-#: ../usermanual/contributions.rst:137
+#: ../usermanual/contributions.rst:186
 msgid "List of attached scheduled payments"
 msgstr ""
 
-#: ../usermanual/contributions.rst:143
+#: ../usermanual/contributions.rst:192
 msgid "Transactions"
 msgstr ""
 
-#: ../usermanual/contributions.rst:145
+#: ../usermanual/contributions.rst:194
 msgid ""
 "As seen in the example from this chapter introduction, a transaction is a "
 "global payment for a member."
 msgstr ""
 
-#: ../usermanual/contributions.rst:147
+#: ../usermanual/contributions.rst:196
 msgid "Only a few information are required to add a new transaction:"
 msgstr ""
 
-#: ../usermanual/contributions.rst:149
+#: ../usermanual/contributions.rst:198
 msgid "a description,"
 msgstr ""
 
-#: ../usermanual/contributions.rst:150
+#: ../usermanual/contributions.rst:199
 msgid "the originator,"
 msgstr ""
 
-#: ../usermanual/contributions.rst:151
+#: ../usermanual/contributions.rst:200
 msgid "the date (current date per default),"
 msgstr ""
 
-#: ../usermanual/contributions.rst:152
+#: ../usermanual/contributions.rst:201
 msgid "the amount."
 msgstr ""
 
-#: ../usermanual/contributions.rst:154
+#: ../usermanual/contributions.rst:203
 msgid ""
 "A payment type can also be set on the transaction; the cash, check or "
 "transfer that paid it, for example."
 msgstr ""
 
-#: ../usermanual/contributions.rst:156
+#: ../usermanual/contributions.rst:205
 msgid "Transactions list"
 msgstr ""
 
-#: ../usermanual/contributions.rst:161
+#: ../usermanual/contributions.rst:210
 msgid ""
 "Each transaction is dispatched among contributions, in the limit of the "
 "transaction amount. A transaction has itself no effect on members due dates."
 msgstr ""
 
-#: ../usermanual/contributions.rst:163
+#: ../usermanual/contributions.rst:212
 msgid "Add a transaction"
 msgstr ""
 
-#: ../usermanual/contributions.rst:168
+#: ../usermanual/contributions.rst:217
 msgid ""
 "After adding a new transaction, you will be redirected to a new contribution "
 "creation. If this new contribution does not dispatch the remaining amount of "
@@ -363,43 +516,43 @@ msgid ""
 "remaining amount of the transaction."
 msgstr ""
 
-#: ../usermanual/contributions.rst:170
+#: ../usermanual/contributions.rst:219
 msgid "Add a contribution linked to a partially dispatched transaction"
 msgstr ""
 
-#: ../usermanual/contributions.rst:175
+#: ../usermanual/contributions.rst:224
 msgid "Of course, it is also possible to edit a transaction:"
 msgstr ""
 
-#: ../usermanual/contributions.rst:177
+#: ../usermanual/contributions.rst:226
 msgid "Transaction edition"
 msgstr ""
 
-#: ../usermanual/contributions.rst:182
+#: ../usermanual/contributions.rst:231
 msgid ""
 "You can also attach an existing contribution instead of creating a new one."
 msgstr ""
 
-#: ../usermanual/contributions.rst:184
+#: ../usermanual/contributions.rst:233
 msgid "Add an already existing contribution to a transaction"
 msgstr ""
 
-#: ../usermanual/contributions.rst:192
+#: ../usermanual/contributions.rst:241
 msgid "Members selection"
 msgstr ""
 
-#: ../usermanual/contributions.rst:196
+#: ../usermanual/contributions.rst:245
 msgid ""
 "The dropdown list to choose a member is available from contributions and "
 "transactions (as well as from several plugins) displays only a few members, "
 "for performances reasons."
 msgstr ""
 
-#: ../usermanual/contributions.rst:198
+#: ../usermanual/contributions.rst:247
 msgid "Dropdown members list"
 msgstr ""
 
-#: ../usermanual/contributions.rst:202
+#: ../usermanual/contributions.rst:251
 msgid ""
 "You can display more members using arrow buttons or entering any text (this "
 "will search in first name, last name and identifiers)."
