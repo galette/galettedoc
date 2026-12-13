@@ -21,7 +21,7 @@ Join community
 ==============
 
 Github organization system does not allow to request inclusion, you will have to contact Galette team from one of the channels of the `contact page <https://galette.eu/site/contact/>`_, giving them your Github account name.
-An invitation will then be send to you.
+An invitation will then be sent to you.
 
 Add a plugin
 ============
