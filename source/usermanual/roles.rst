@@ -37,7 +37,7 @@ Five roles are given from members information; they cannot be renamed, removed n
      - members with a staff status (President, Treasurer, Secretary...)
      - Member
    * - **Administrator**
-     - members for who the *administrator* checkbox has been checked
+     - members for whom the *administrator* checkbox has been checked
      - Staff member
 
 A role **inherits** the permissions of its parent: an administrator gets every permission of staff members, and those of members. The page of a system role tells where it comes from, and lists the administrators, staff members or group managers who have it, each group manager once with all the groups they manage. **Member** and **Up to date member** are given to nearly every member: their page only tells how many have them.

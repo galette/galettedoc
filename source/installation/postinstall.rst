@@ -7,7 +7,7 @@ Post installation
 Various tasks
 =============
 
-One Galette properly installed, you still have a couple of things to do:
+Once Galette is properly installed, you still have a couple of things to do:
 
 * remove write access to the ``config`` directory,
 * check the ``data/ENABLE_INSTALL`` file is gone. Galette removes it on its own at the end of the installation, but it warns you instead of failing silently when it cannot - see :ref:`enabling the installer <enableinstaller>`.
@@ -22,7 +22,7 @@ Some galette paths may be changed from a configuration parameter, such as export
 By default, Galette provides all those directories inside installation directory. That way, if installation is located at ``/var/www/galette``, exports will be in ``/var/www/galette/data/exports``, photos in ``/var/www/galette/data/photos/``, and so on.
 Default configuration is done in ``includes/sys_config/paths.inc.php`` file that should not be changed.
 
-Instead, you may override some or all of the values in a ``config/local_paths.inc.php``, with paths you want declared as PHP constants. For exemple, to define a different path for photos:
+Instead, you may override some or all of the values in a ``config/local_paths.inc.php``, with paths you want declared as PHP constants. For example, to define a different path for photos:
 
    .. code-block:: php
 
@@ -62,9 +62,9 @@ Data security
 
 You and your members will login to Galette, using a login and a password. You must be aware that those information are transmitted as is to the server; and someone may intercept and read them sniffing your exchanges.
 
-This problem is recurrent hen you have to send data over the internet, and this is why you must check if you are on a HTTPS secured page (your browser will tell you), when you enter any sensitive information such as login, passwords, credit card number, ...
+This problem is recurrent when you have to send data over the internet, and this is why you must check if you are on a HTTPS secured page (your browser will tell you), when you enter any sensitive information such as login, passwords, credit card number, ...
 
-And this is the same for Galette, you can use it along with SSL, no problem. All data that will be transmitted to the server will be a bit more confident and secured :)
+And this is the same for Galette, you can use it along with SSL, no problem. All data that will be transmitted to the server will be a bit more confidential and secured :)
 
 Since Galette 1.3.0, you can also ask for :ref:`a second factor at login <pref_2fa>`, so that a password that leaked is not enough on its own.
 

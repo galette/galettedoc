@@ -37,7 +37,7 @@ If you are using Linux, run the following commands (adapt the version if needed)
 
 What the archive contains and where to put it on your server is explained in the :ref:`archive contents <archivecontents>` and :ref:`installation directory <installationdir>` sections.
 
-The current stable version of Galette is |stable_version|. A `nightly archive <https://galette.eu/download/galette-dev.tar.bz2>`_ is build each night from the development branch, and you can also :doc:`retrieve Galette development version  <../source_code>`.
+The current stable version of Galette is |stable_version|. A `nightly archive <https://galette.eu/download/galette-dev.tar.bz2>`_ is built each night from the development branch, and you can also :doc:`retrieve Galette development version  <../source_code>`.
 
 Galette is also available as a Docker image and as a YunoHost application, see :doc:`other installation methods <other_methods>`.
 

@@ -35,7 +35,7 @@ You can filter on:
   * up to date members,
   * closes expiries (members whose membership expires in 30 days)
   * latecomers,
-  * members whose never had a membership,
+  * members who never had a membership,
   * staff members,
   * administrators,
   * non members (members whose status is *Non-member*).
@@ -49,7 +49,7 @@ You can filter on:
 * group affiliation, or members that do not belong to any group,
 * presence or absence of an email address.
 
-All filters can be combined, giving you the ability to search among your active members whose have an email address and whose name contains a "a" ;)
+All filters can be combined, giving you the ability to search among your active members who have an email address and whose name contains a "a" ;)
 
 .. _advsearch:
 
@@ -135,7 +135,7 @@ Saved searches
 
 Every search on members can be stored (with a name) in order to be executed again later. They are accessible only for their author.
 
-After you proceed a search ("simple" or "advanced"), just click on the "Save" button, and pick up a name.
+After you run a search ("simple" or "advanced"), just click on the "Save" button, and pick up a name.
 
 .. image:: ../_styles/static/images/usermanual/save_search.png
    :scale: 50%

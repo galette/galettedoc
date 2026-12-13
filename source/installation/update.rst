@@ -8,7 +8,7 @@ If you are using an old Galette release, it's time to update.
 
 .. warning::
 
-   An update is often not something lite, your data may be modified. So, please make sure you made **a backup of your current database**, or you may lost all or a part of your data.
+   An update is often not something light, your data may be modified. So, please make sure you made **a backup of your current database**, or you may lose all or a part of your data.
 
    A backup of all Galette files is also recommended it would be helpful if you find a bug that prevent you to migrate and have to restore an old version;
 
@@ -31,7 +31,7 @@ Some directories keep data and/or configurations and should be copied back to th
 
 * ``config/config.inc.php``. If the file is present, the update reads everything from it - database password included - and never asks you for a credential again. If it is missing, Galette cannot know it is an update: it would offer a brand new installation instead,
 * ``data/photos`` your members photos and logos,
-* ``data/exports`` contains CSv exports,
+* ``data/exports`` contains CSV exports,
 * ``data/files`` contains files from dynamic fields of type file,
 * ``data/attachments`` contains mailing attached documents.
 * ``data/documents`` contains the :ref:`documents <documents>` of the association,

@@ -61,7 +61,7 @@ Please check the following if you want Galette to install without problems:
 * your PHP version is high enough,
 * PHP timezone is set,
 * all required PHP extensions are installed and loaded,
-* some directories requires write access.
+* some directories require write access.
 
 If one of the mandatory extensions is missing or if the timezone is not set, please ask you system administrator. Galette does not require any "exotic" extension.
 
@@ -71,7 +71,7 @@ The very first installation step will check those points, and will warn you if s
    :scale: 50%
    :align: center
 
-If all :ref:`the installation steps <preparation>` has been properly followed, directories ACLs should be correct, please refer to :ref:`files ACLs section <droitsfichiers>` and refresh page in your browser.
+If all :ref:`the installation steps <preparation>` have been properly followed, directories ACLs should be correct, please refer to :ref:`files ACLs section <droitsfichiers>` and refresh page in your browser.
 
 Database
 ========
@@ -100,13 +100,13 @@ On that screen, select your database type, and enter hostname, database name, us
 Database checks
 ---------------
 
-Next screen will try to connect to the database using provided elements, than it will check database rights are correct (user can add/remove/alter tables, and can add/remove/edit rows, ...).
+Next screen will try to connect to the database using provided elements, then it will check database rights are correct (user can add/remove/alter tables, and can add/remove/edit rows, ...).
 
 .. image:: ../_styles/static/images/installation/4_bdd_rights.png
    :scale: 50%
    :align: center
 
-If there is a connexion error, go back to previous step, fix your setup and try again. If you see rights issues, get them fixed on your server and use the "Refresh" button.
+If there is a connection error, go back to previous step, fix your setup and try again. If you see rights issues, get them fixed on your server and use the "Refresh" button.
 
 Create tables
 -------------
@@ -157,7 +157,7 @@ To know more about Galette installed instances, we try to collect anonymous tele
 Initialize
 ==========
 
-The last step will write the configuration file if needed, remove the ``ENABLE_INSTALL`` file, and initialize some values in your fresh database, as exemple:
+The last step will write the configuration file if needed, remove the ``ENABLE_INSTALL`` file, and initialize some values in your fresh database, for example:
 
 * add Galette default preferences
 * add default contributions and status types,

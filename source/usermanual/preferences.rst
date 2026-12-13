@@ -78,7 +78,7 @@ Galette related parameters:
   * go to members list,
   * go to main page,
 
-* **Default membership status**: the status to affect to all new created users (can be changed on creation form if current user have rights),
+* **Default membership status**: the status to give to all newly created users (can be changed on creation form if current user has rights),
 * **Default account filter**: default account filter to apply on members list,
 * **Default membership extension**: membership extension in months,
 * **Beginning of membership**: beginning date of the financial period,
@@ -222,7 +222,7 @@ Refer to your mail provider's documentation for the values to use, along with th
 
 .. note::
 
-   Limits count **recipients**, not messages, and for all messages Galette send.
+   Limits count **recipients**, not messages, and for all messages Galette sends.
 
    The real limit of course depends on all usages of configured server.
 
@@ -312,7 +312,7 @@ Length is still the only rule that is active per default, just configure the num
 
    If you enable password checks, it is not possible to know if some of existing ones does not respect them. Galette will display a warning at login if checks are not respected, but login will still be possible!
 
-But wait... Password security is important, but Galette does not enforce nothing! Isn't that dumb? Well, not really. For tests or entirely private instances, security may be less important; and in some cases, being too restrictive may be an issue for your users; that's why this is up to you to secure as needed; just like using SSL or not :)
+But wait... Password security is important, but Galette does not enforce anything! Isn't that dumb? Well, not really. For tests or entirely private instances, security may be less important; and in some cases, being too restrictive may be an issue for your users; that's why this is up to you to secure as needed; just like using SSL or not :)
 
 Password strength
 ^^^^^^^^^^^^^^^^^
@@ -339,12 +339,12 @@ A default list of 500 common passwords is provided as a blacklist you can enable
 
 .. note::
 
-   The ``galette/data/blacklist.txt`` file is used to list blacklisted terms (one per line). You can provide your own file, we advice you to complete the existing one.
+   The ``galette/data/blacklist.txt`` file is used to list blacklisted terms (one per line). You can provide your own file, we advise you to complete the existing one.
 
 Personal information as password
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-This check rely on strength activation (all but **none** level). For the super-admin account, this will just ensure you are not using login as password. For standard accounts, there are several information involved:
+This check relies on strength activation (all but **none** level). For the super-admin account, this will just ensure you are not using login as password. For standard accounts, there are several information involved:
 
 * name,
 * surname,

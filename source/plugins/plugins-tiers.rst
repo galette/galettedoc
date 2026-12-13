@@ -33,6 +33,6 @@ If your plugin does not yet exist, just create it. If it already exist on github
 Website
 =======
 
-A website ala Github can be added to your project. Concretely, configuration and contents will be stored in a specific branch of the repository name ``gh-pages`` that will only be used for the website.
+A website à la GitHub can be added to your project. Concretely, configuration and contents will be stored in a specific branch of the repository named ``gh-pages`` that will only be used for the website.
 
 The goal is to have a certain consistency on all third party plugins website. Galette team may help you for the initial setup of the website; contents and updates are in charge of the author.

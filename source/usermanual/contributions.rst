@@ -4,11 +4,11 @@ Contributions management
 
 Galette allows you to manage contributions sent from your members. There are several types of contributions, and transactions are also proposed.
 
-A transaction? What's that? Well, a simple example is better than a long text... We will use three members of a same association: Marc, Julie and Zac. Each one is member, independently of which group or else they are affected to, that does not matters.
+A transaction? What's that? Well, a simple example is better than a long text... We will use three members of a same association: Marc, Julie and Zac. Each one is member, independently of which group or else they are affected to, that does not matter.
 
-Zac send you a check to pay his own membership, Marc and Julie ones and also a donation to the association. In this case, Zac's check will be handled in a transaction attached to his account, and which will be distributed in four contributions, each one attached to corresponding member.
+Zac sends you a check to pay his own membership, Marc and Julie ones and also a donation to the association. In this case, Zac's check will be handled in a transaction attached to his account, and which will be distributed in four contributions, each one attached to corresponding member.
 
-Another example: Pierre pays his own contribution, his transaction will only contains his membership and will be distributed in only one contribution.
+Another example: Pierre pays his own contribution, his transaction will only contain his membership and will be distributed in only one contribution.
 
 If Pierre, Zac, Julie or Marc are late, you can send them a :ref:`reminder <reminders>` :p
 
@@ -109,8 +109,8 @@ Contributions types
 
 Contributions are entirely configurable. There are two main types of contributions in Galette:
 
-* the ones that extends a membership (a monthly or yearly membership for example),
-* the ones that do not extends membership, like donations.
+* the ones that extend a membership (a monthly or yearly membership for example),
+* the ones that do not extend membership, like donations.
 
 Contribution types management allows you to define a label, and if it extends the membership or not.
 
@@ -156,7 +156,7 @@ The script queues the reminders that are due, then drains the queue itself, resp
 Invoices and receipts
 ^^^^^^^^^^^^^^^^^^^^^
 
-In the contributions list, there is a PDF icon which is designed to generate invoice ou receipt for one contribution.
+In the contributions list, there is a PDF icon which is designed to generate invoice or receipt for one contribution.
 
 You can customize the PDF using :ref:`PDF models <pdf_models>`.
 
@@ -214,7 +214,7 @@ Each transaction is dispatched among contributions, in the limit of the transact
    :align: center
    :alt: Add a transaction
 
-After adding a new transaction, you will be redirected to a new contribution creation. If this new contribution does not dispatch the remaining amount of the transaction, galette will propose you to create another one. Per default, the amount of a new contribution from a transaction will be the remaining amount of the transaction.
+After adding a new transaction, you will be redirected to a new contribution creation. If this new contribution does not dispatch the remaining amount of the transaction, Galette will propose you to create another one. Per default, the amount of a new contribution from a transaction will be the remaining amount of the transaction.
 
 .. image:: ../_styles/static/images/usermanual/transactions_add_cotisation.png
    :scale: 50%
