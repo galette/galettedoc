@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.3\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-07 07:33+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-10-20 08:54+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -148,13 +148,39 @@ msgstr "``data/attachments`` contient les pièces jointes aux mailings."
 
 #: ../installation/update.rst:37
 msgid ""
+"``data/documents`` contains the :ref:`documents <documents>` of the "
+"association,"
+msgstr ""
+"``data/documents`` contient les :ref:`documents <documents>` de "
+"l'association,"
+
+#: ../installation/update.rst:38
+msgid "``data/plugins`` remembers which plugins have been disabled,"
+msgstr "``data/plugins`` garde la trace des plugins désactivés,"
+
+#: ../installation/update.rst:39
+msgid ""
+"``config/behavior.inc.php``, ``config/local_paths.inc.php``, ``config/"
+"local_acls.inc.php``, ``config/local_export_fields.inc.php`` and ``config/"
+"exports.yaml``, if you created any of them,"
+msgstr ""
+"``config/behavior.inc.php``, ``config/local_paths.inc.php``, ``config/"
+"local_acls.inc.php``, ``config/local_export_fields.inc.php`` et ``config/"
+"exports.yaml``, si vous avez créé l'un d'eux,"
+
+#: ../installation/update.rst:40
+msgid "``lang/*_local_lang.php``, if you overrode some translations,"
+msgstr "``lang/*_local_lang.php``, si vous avez surchargé des traductions,"
+
+#: ../installation/update.rst:41
+msgid ""
 "``plugins`` your current plugins. It is a good idea to check if new plugins "
 "versions are available ;)"
 msgstr ""
 "``plugins`` vos actuels plugins. C'est une bonne idée d'en profiter pour "
 "vérifier si de nouvelles versions de vos plugins sont disponibles ;)"
 
-#: ../installation/update.rst:39
+#: ../installation/update.rst:43
 msgid ""
 "Finally, change your web server configuration so it points to the ``galette/"
 "webroot`` directory of the new installation directory (see :ref:`web server "
@@ -169,7 +195,7 @@ msgstr ""
 "jour soit terminée : avec votre sauvegarde de base de données, c'est votre "
 "ticket de retour."
 
-#: ../installation/update.rst:43
+#: ../installation/update.rst:47
 msgid ""
 "If the new files are reached through the same path as the old ones (a "
 "symbolic link, for example), PHP may keep running the previous version from "
@@ -179,14 +205,14 @@ msgstr ""
 "lien symbolique, par exemple), PHP peut continuer à exécuter la version "
 "précédente depuis son cache, et Galette demande une mise à jour déjà faite."
 
-#: ../installation/update.rst:45
+#: ../installation/update.rst:49
 msgid ""
 "Reload PHP (PHP-FPM, or your web server) once the new files are in place."
 msgstr ""
 "Rechargez PHP (PHP-FPM, ou votre serveur web) une fois les nouveaux fichiers "
 "en place."
 
-#: ../installation/update.rst:47
+#: ../installation/update.rst:51
 msgid ""
 "Once files are updated, go to your Galette instance. It will ask you if "
 "needed to proceed to the update of your database."
@@ -194,7 +220,7 @@ msgstr ""
 "Une fois les fichiers mis à jour, allez sur votre instance de Galette. Elle "
 "vous demandera si besoin de procéder à la mise à jour de la base de données."
 
-#: ../installation/update.rst:49
+#: ../installation/update.rst:53
 msgid ""
 "If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/"
 "ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: "
@@ -207,15 +233,80 @@ msgstr ""
 "votre fichier de configuration et exécute une mise à jour, vous n'avez rien "
 "à choisir."
 
-#: ../installation/update.rst:51
+#: ../installation/update.rst:55
 msgid "If it asks you nothing you're just done already ;)"
 msgstr "Si rien ne vous est demandé, c'est que c'est déjà bon ;)"
 
-#: ../installation/update.rst:55
+#: ../installation/update.rst:61
+msgid "Updating to Galette 1.4"
+msgstr "Mise à jour vers Galette 1.4"
+
+#: ../installation/update.rst:63
+msgid "Some changes are made on update to Galette 1.4:"
+msgstr ""
+"Certains changements sont faits lors de la mise à jour vers Galette 1.4 :"
+
+#: ../installation/update.rst:65
+msgid ""
+"**Roles**: the rights that were set from the preferences - members creation, "
+"and what groups managers can do on members, groups, mailings, exports, "
+"contributions and transactions - become :ref:`system roles <roles_upgrade>`, "
+"and are removed from the preferences,"
+msgstr ""
+"**Rôles** : les droits qui étaient définis dans les préférences - création "
+"d'adhérents, et ce que les responsables de groupes peuvent faire sur les "
+"adhérents, les groupes, les mailings, les exports, les contributions et les "
+"transactions - deviennent des :ref:`rôles système <roles_upgrade>`, et sont "
+"retirés des préférences,"
+
+#: ../installation/update.rst:66
+msgid ""
+"**Maps**: maps are now part of Galette, and take over the positions the maps "
+"plugin stored. That plugin cannot be enabled anymore: do not copy it to the "
+"new installation directory. See :ref:`maps <maps>`,"
+msgstr ""
+"**Cartes** : les cartes font désormais partie de Galette, et reprennent les "
+"positions enregistrées par le plugin cartes. Ce plugin ne peut plus être "
+"activé : ne le copiez pas dans le nouveau dossier d'installation. Voir "
+"les :ref:`cartes <maps>`,"
+
+#: ../installation/update.rst:67
+msgid ""
+"**Two-factor authentication**: the *disabled* policy has been removed. "
+"Instances where it was selected switch to the *optional* one, see :ref:`two-"
+"factor authentication <pref_2fa>`,"
+msgstr ""
+"**Authentification à deux facteurs** : la politique *désactivée* a été "
+"supprimée. Les instances où elle était choisie passent à la politique "
+"*facultative*, voir l':ref:`authentification à deux facteurs <pref_2fa>`,"
+
+#: ../installation/update.rst:68
+msgid ""
+"**Uploaded files**: documents, mailing attachments and files of dynamic "
+"fields are restricted to a list of :ref:`allowed extensions "
+"<upload_extensions>`. Check it covers the files your association uses,"
+msgstr ""
+"**Fichiers envoyés** : les documents, les pièces jointes des mailings et les "
+"fichiers des champs dynamiques sont limités à une liste d':ref:`extensions "
+"autorisées <upload_extensions>`. Vérifiez qu'elle couvre les fichiers "
+"qu'utilise votre association,"
+
+#: ../installation/update.rst:69
+msgid ""
+"**PDF**: PDF files are generated with another library. PDF models from "
+"previous versions are kept as they are on update: check your :ref:`PDF "
+"models <pdf_models>` render as expected."
+msgstr ""
+"**PDF** : les fichiers PDF sont générés avec une autre bibliothèque. Les "
+"modèles PDF des versions précédentes sont conservés tels quels lors de la "
+"mise à jour : vérifiez que vos :ref:`modèles PDF <pdf_models>` s'affichent "
+"comme prévu."
+
+#: ../installation/update.rst:72
 msgid "Updating database"
 msgstr "Mise à jour de la base de données"
 
-#: ../installation/update.rst:59
+#: ../installation/update.rst:76
 msgid ""
 "Installing a new Galette release does not strictly means a database update "
 "will be required! Sometimes, only updating the files will be enough; even "
@@ -225,14 +316,14 @@ msgstr ""
 "une mise à jour de la base de données. Quelquefois, la seule mise à jour des "
 "fichiers sera suffisante ; même pour une version majeure."
 
-#: ../installation/update.rst:61
+#: ../installation/update.rst:78
 msgid ""
 "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
 "Galette vous dira qu'une mise à jour est nécessaire, pas la peine d'essayer "
 "de « forcer » une mise à jour."
 
-#: ../installation/update.rst:63
+#: ../installation/update.rst:80
 msgid ""
 "Update process is very similar to :doc:`Galette installation process "
 "<galette>`, with some steps that change. All is mostly transparent, "
@@ -242,11 +333,11 @@ msgstr ""
 "d'installation de Galette <galette>`, avec quelques étapes qui changent. "
 "Tout est assez transparent, des informations sont fournies à chaque étape."
 
-#: ../installation/update.rst:66
+#: ../installation/update.rst:83
 msgid "Database information"
 msgstr "Informations de la base de données"
 
-#: ../installation/update.rst:70
+#: ../installation/update.rst:87
 msgid ""
 "Database information are not asked anymore, and neither is the installation "
 "type."
@@ -254,7 +345,7 @@ msgstr ""
 "Les informations de base de données ne sont plus demandées nulle part, ni le "
 "type d'installation."
 
-#: ../installation/update.rst:72
+#: ../installation/update.rst:89
 msgid ""
 "The update reads the database type, host, port, name, user, password and "
 "table prefix from your configuration file, and goes straight to the access "
@@ -268,17 +359,17 @@ msgstr ""
 "pas être lu ou est incomplet - pour le remplir avec les mêmes informations "
 "qu'avant, le préfixe de table inclus."
 
-#: ../installation/update.rst:75
+#: ../installation/update.rst:92
 msgid "Previous version selection"
 msgstr "Sélection de la version précédente"
 
-#: ../installation/update.rst:79
+#: ../installation/update.rst:96
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 "Lorsque la version peut être lue de la base de données, cette étape est "
 "ignorée."
 
-#: ../installation/update.rst:81
+#: ../installation/update.rst:98
 msgid ""
 "Galette reads the version its database holds and updates from there. The "
 "step below is only displayed when that reading is not conclusive - which is "
@@ -292,7 +383,7 @@ msgstr ""
 "tenant la version n'existait pas encore. Sélectionnez la version depuis "
 "laquelle vous venez, celle que Galette a devinée est affichée en texte gras :"
 
-#: ../installation/update.rst:87
+#: ../installation/update.rst:104
 msgid ""
 "The step is also displayed when your database is already up to date, so you "
 "get a chance to stop before running the scripts again:"
@@ -301,98 +392,18 @@ msgstr ""
 "jour, vous obtenez donc une chance de s'arrêter avant de lancer les scripts "
 "à nouveau :"
 
-#: ../installation/update.rst:93
+#: ../installation/update.rst:110
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr ""
 "Une fois que les scripts de mise à jour auront été exécutés, un "
 "récapitulatif sera affiché."
 
-#: ../installation/update.rst:97
+#: ../installation/update.rst:114
 msgid ""
 "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
 "Le fichier ``data/ENABLE_INSTALL`` est supprimé une fois la mise à jour "
 "terminée."
-
-#~ msgid ""
-#~ "``data/documents`` contains the :ref:`documents <documents>` of the "
-#~ "association,"
-#~ msgstr ""
-#~ "``data/documents`` contient les :ref:`documents <documents>` de "
-#~ "l'association,"
-
-#~ msgid "``data/plugins`` remembers which plugins have been disabled,"
-#~ msgstr "``data/plugins`` garde la trace des plugins désactivés,"
-
-#~ msgid ""
-#~ "``config/behavior.inc.php``, ``config/local_paths.inc.php``, ``config/"
-#~ "local_acls.inc.php``, ``config/local_export_fields.inc.php`` and ``config/"
-#~ "exports.yaml``, if you created any of them,"
-#~ msgstr ""
-#~ "``config/behavior.inc.php``, ``config/local_paths.inc.php``, ``config/"
-#~ "local_acls.inc.php``, ``config/local_export_fields.inc.php`` et ``config/"
-#~ "exports.yaml``, si vous avez créé l'un d'eux,"
-
-#~ msgid "``lang/*_local_lang.php``, if you overrode some translations,"
-#~ msgstr "``lang/*_local_lang.php``, si vous avez surchargé des traductions,"
-
-#~ msgid "Updating to Galette 1.4"
-#~ msgstr "Mise à jour vers Galette 1.4"
-
-#~ msgid "Some changes are made on update to Galette 1.4:"
-#~ msgstr ""
-#~ "Certains changements sont faits lors de la mise à jour vers Galette 1.4 :"
-
-#~ msgid ""
-#~ "**Roles**: the rights that were set from the preferences - members "
-#~ "creation, and what groups managers can do on members, groups, mailings, "
-#~ "exports, contributions and transactions - become :ref:`system roles "
-#~ "<roles_upgrade>`, and are removed from the preferences,"
-#~ msgstr ""
-#~ "**Rôles** : les droits qui étaient définis dans les préférences - "
-#~ "création d'adhérents, et ce que les responsables de groupes peuvent faire "
-#~ "sur les adhérents, les groupes, les mailings, les exports, les "
-#~ "contributions et les transactions - deviennent des :ref:`rôles système "
-#~ "<roles_upgrade>`, et sont retirés des préférences,"
-
-#~ msgid ""
-#~ "**Maps**: maps are now part of Galette, and take over the positions the "
-#~ "maps plugin stored. That plugin cannot be enabled anymore: do not copy it "
-#~ "to the new installation directory. See :ref:`maps <maps>`,"
-#~ msgstr ""
-#~ "**Cartes** : les cartes font désormais partie de Galette, et reprennent "
-#~ "les positions enregistrées par le plugin cartes. Ce plugin ne peut plus "
-#~ "être activé : ne le copiez pas dans le nouveau dossier d'installation. "
-#~ "Voir les :ref:`cartes <maps>`,"
-
-#~ msgid ""
-#~ "**Two-factor authentication**: the *disabled* policy has been removed. "
-#~ "Instances where it was selected switch to the *optional* one, "
-#~ "see :ref:`two-factor authentication <pref_2fa>`,"
-#~ msgstr ""
-#~ "**Authentification à deux facteurs** : la politique *désactivée* a été "
-#~ "supprimée. Les instances où elle était choisie passent à la politique "
-#~ "*facultative*, voir l':ref:`authentification à deux facteurs <pref_2fa>`,"
-
-#~ msgid ""
-#~ "**Uploaded files**: documents, mailing attachments and files of dynamic "
-#~ "fields are restricted to a list of :ref:`allowed extensions "
-#~ "<upload_extensions>`. Check it covers the files your association uses,"
-#~ msgstr ""
-#~ "**Fichiers envoyés** : les documents, les pièces jointes des mailings et "
-#~ "les fichiers des champs dynamiques sont limités à une liste "
-#~ "d':ref:`extensions autorisées <upload_extensions>`. Vérifiez qu'elle "
-#~ "couvre les fichiers qu'utilise votre association,"
-
-#~ msgid ""
-#~ "**PDF**: PDF files are generated with another library. PDF models from "
-#~ "previous versions are kept as they are on update: check your :ref:`PDF "
-#~ "models <pdf_models>` render as expected."
-#~ msgstr ""
-#~ "**PDF** : les fichiers PDF sont générés avec une autre bibliothèque. Les "
-#~ "modèles PDF des versions précédentes sont conservés tels quels lors de la "
-#~ "mise à jour : vérifiez que vos :ref:`modèles PDF <pdf_models>` "
-#~ "s'affichent comme prévu."
 
 #~ msgid ""
 #~ "``config/config.inc.php``. If this file is missing, Galette update "
