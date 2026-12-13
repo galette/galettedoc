@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-11-04 16:18+0000\n"
 "Last-Translator: Jože Felicijan "
 "<felicijan@users.noreply.hosted.weblate.org>\n"
@@ -95,13 +95,20 @@ msgstr ""
 
 #: ../usermanual/documents.rst:43
 msgid ""
+"The file cannot exceed the :ref:`maximum size for documents <upload_sizes>`, "
+"and its extension must be one of the :ref:`allowed extensions "
+"<upload_extensions>`; both are given by the tooltip next to the field label."
+msgstr ""
+
+#: ../usermanual/documents.rst:45
+msgid ""
 "Several possible documents types are available from the list, you add a new "
 "one by just entering your text in the field."
 msgstr ""
 "Na seznamu je na voljo več možnih vrst dokumentov, novega dodate tako, da "
 "preprosto vnesete besedilo v polje."
 
-#: ../usermanual/documents.rst:45
+#: ../usermanual/documents.rst:47
 msgid ""
 "Permissions will determine which documents will be displayed on public page; "
 "according to the user's rights."
@@ -109,25 +116,31 @@ msgstr ""
 "Dovoljenja bodo določila, kateri dokumenti bodo prikazani na javni strani; v "
 "skladu s pravicami uporabnika."
 
-#: ../usermanual/documents.rst:48
+#: ../usermanual/documents.rst:50
 msgid "Public list"
 msgstr "Javni seznam"
 
-#: ../usermanual/documents.rst:50
+#: ../usermanual/documents.rst:52
+#, fuzzy
+#| msgid ""
+#| "Documents public list is, as all public pages in Galette, related to "
+#| "\"Show public pages\" parameter from settings; but it's also related to "
+#| "specific access rights which has been set on each one."
 msgid ""
-"Documents public list is, as all public pages in Galette, related to \"Show "
-"public pages\" parameter from settings; but it's also related to specific "
-"access rights which has been set on each one."
+"Documents public list is, as all public pages in Galette, related to the "
+"**Public pages enabled?** setting and to the **Documents** visibility of "
+"the :ref:`public pages <man_public_pages>` settings; but it is also related "
+"to specific access rights which have been set on each one."
 msgstr ""
 "Javni seznam dokumentov je, kot vse javne strani v Galette, povezan s "
 "parametrom \"Prikaži javne strani\" iz nastavitev; vendar je povezano tudi s "
 "posebnimi pravicami dostopa, ki so bile nastavljene za vsakega."
 
-#: ../usermanual/documents.rst:52
+#: ../usermanual/documents.rst:54
 msgid "Documents list from a simple member"
 msgstr "Seznam dokumentov preprostega člana"
 
-#: ../usermanual/documents.rst:57
+#: ../usermanual/documents.rst:59
 msgid ""
 "On the above screenshot, a simple member is logged and can only see "
 "documents which are public and which are allowed for users. The internal "
@@ -137,11 +150,11 @@ msgstr ""
 "le javne dokumente, ki so dovoljeni uporabnikom. Interni dokument je omejen "
 "na člane osebja in zato tukaj ni prikazan."
 
-#: ../usermanual/documents.rst:62
+#: ../usermanual/documents.rst:64
 msgid "Links in emails and PDF"
 msgstr "Povezave v e-poštnih sporočilih in PDF-jih"
 
-#: ../usermanual/documents.rst:66
+#: ../usermanual/documents.rst:68
 msgid ""
 "Links to download documents can be added to :ref:`emails contents "
 "<emails_contents>`, to the :ref:`email signature <pref_email>` and "
@@ -157,18 +170,18 @@ msgstr ""
 "pristopni izjavi. Ni vam treba kopirati in prilepiti naslova, saj bi ta "
 "postal neveljaven, ko bi naložili novo različico dokumenta."
 
-#: ../usermanual/documents.rst:68
+#: ../usermanual/documents.rst:70
 msgid "Three kinds of variables are available:"
 msgstr "Na voljo so tri vrste spremenljivk:"
 
-#: ../usermanual/documents.rst:70
+#: ../usermanual/documents.rst:72
 msgid ""
 "``{DOCUMENT_x}``: a link to one document, where ``x`` is the document number;"
 msgstr ""
 "``{DOCUMENT_x}``: povezava do enega dokumenta, pri čemer je ``x`` številka "
 "dokumenta;"
 
-#: ../usermanual/documents.rst:71
+#: ../usermanual/documents.rst:73
 msgid ""
 "``{DOCUMENTS_STATUS}``, ``{DOCUMENTS_RULES}``, ``{DOCUMENTS_ADHESION}``, "
 "``{DOCUMENTS_MINUTES}`` and ``{DOCUMENTS_VOTES}``: links to all the "
@@ -182,11 +195,11 @@ msgstr ""
 "pristopna izjava, zapisniki sej in rezultati glasovanj. Če dokumenta "
 "določene vrste ni, se spremenljivka nadomesti z ničemer;"
 
-#: ../usermanual/documents.rst:72
+#: ../usermanual/documents.rst:74
 msgid "``{DOCUMENTS_URI}``: the address of the documents public list."
 msgstr "``{DOCUMENTS_URI}``: naslov javnega seznama dokumentov."
 
-#: ../usermanual/documents.rst:74
+#: ../usermanual/documents.rst:76
 msgid ""
 "You do not have to look for documents numbers: all those variables are "
 "listed in the **Documents** section of the inline help, next to the text you "
@@ -198,11 +211,11 @@ msgstr ""
 "sta navedena tudi ime datoteke in vidnost posameznega dokumenta. Dokumenti "
 "vrste, ki ste jo dodali sami, prejmejo le spremenljivko ``{DOCUMENT_x}``."
 
-#: ../usermanual/documents.rst:76
+#: ../usermanual/documents.rst:78
 msgid "Documents variables in the inline help"
 msgstr "Dokumentira spremenljivke v vgrajeni pomoči"
 
-#: ../usermanual/documents.rst:81
+#: ../usermanual/documents.rst:83
 msgid ""
 "In PDF files, the link shows the file name and can be clicked. In emails, "
 "the file name is followed by the address of the document."
@@ -210,7 +223,7 @@ msgstr ""
 "V datotekah PDF povezava prikazuje ime datoteke in je klikljiva. V e-poštnih "
 "sporočilih sledi imenu datoteke naslov dokumenta."
 
-#: ../usermanual/documents.rst:85
+#: ../usermanual/documents.rst:87
 msgid ""
 "Documents with the **Inaccessible** visibility are never proposed. Any other "
 "document is, whatever its visibility: check it before you send a link to "
