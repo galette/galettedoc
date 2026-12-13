@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-10-26 12:10+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -179,34 +179,44 @@ msgid "|folder| `data/cache`,"
 msgstr "|folder| `data/cache`,"
 
 #: ../installation/preparation.rst:70
+#, fuzzy
+#| msgid "|folder| `data/attachments`,"
+msgid "|folder| `data/documents`,"
+msgstr "|folder| `data/attachments`,"
+
+#: ../installation/preparation.rst:71
 msgid "|folder| `data/exports`,"
 msgstr "|folder| `data/exports`,"
 
-#: ../installation/preparation.rst:71
+#: ../installation/preparation.rst:72
 msgid "|folder| `data/files`,"
 msgstr "|folder| `data/files`,"
 
-#: ../installation/preparation.rst:72
+#: ../installation/preparation.rst:73
 msgid "|folder| `data/imports`,"
 msgstr "|folder| `data/imports`,"
 
-#: ../installation/preparation.rst:73
+#: ../installation/preparation.rst:74
 msgid "|folder| `data/logs`,"
 msgstr "|folder| `data/logs`,"
 
-#: ../installation/preparation.rst:74
+#: ../installation/preparation.rst:75
 msgid "|folder| `data/photos`,"
 msgstr "|folder| `data/photos`,"
 
-#: ../installation/preparation.rst:75
-msgid "|folder| `data/tempimages`,"
+#: ../installation/preparation.rst:76
+#, fuzzy
+#| msgid "|folder| `data/logs`,"
+msgid "|folder| `data/plugins`,"
+msgstr "|folder| `data/logs`,"
+
+#: ../installation/preparation.rst:77
+#, fuzzy
+#| msgid "|folder| `data/tempimages`,"
+msgid "|folder| `data/tempimages`"
 msgstr "|folder| `data/tempimages`,"
 
-#: ../installation/preparation.rst:76
-msgid "|folder| `data/templates_c`"
-msgstr "|folder| `data/templates_c`"
-
-#: ../installation/preparation.rst:78
+#: ../installation/preparation.rst:79
 msgid ""
 "write access on ``config`` directory is only needed for Galette "
 "installation, we advice you to remove the write access once Galette has been "
@@ -216,15 +226,15 @@ msgstr ""
 "Galette, svetujemo vam, da po namestitvi Galette dostop za pisanje "
 "odstranite :)"
 
-#: ../installation/preparation.rst:81
+#: ../installation/preparation.rst:82
 msgid "Create database"
 msgstr "Ustvari bazo podatkov"
 
-#: ../installation/preparation.rst:85
+#: ../installation/preparation.rst:86
 msgid "**Never use database root user!**"
 msgstr "**Nikoli ne uporabljajte uporabnika root baze podatkov!**"
 
-#: ../installation/preparation.rst:87
+#: ../installation/preparation.rst:88
 msgid ""
 "For security reasons, it is strongly advised to rely on a specific user for "
 "Galette database, and give him only requested access on the single Galette "
@@ -234,7 +244,7 @@ msgstr ""
 "Galette zanesete na določenega uporabnika in mu omogočite dostop le do ene "
 "same podatkovne zbirke Galette."
 
-#: ../installation/preparation.rst:89
+#: ../installation/preparation.rst:90
 msgid ""
 "For the example, we will use a database named `mygalette` with a user "
 "`mygaletteuser` with `mypass` as password."
@@ -242,15 +252,15 @@ msgstr ""
 "Za primer bomo uporabili bazo podatkov z imenom `mygalette` z uporabnikom "
 "`mygaletteuser` in geslom `mypass`."
 
-#: ../installation/preparation.rst:91
+#: ../installation/preparation.rst:92
 msgid "MariaDB"
 msgstr "MariaDB"
 
-#: ../installation/preparation.rst:100
+#: ../installation/preparation.rst:101
 msgid "PostgreSQL"
 msgstr "PostgreSQL"
 
-#: ../installation/preparation.rst:108
+#: ../installation/preparation.rst:109
 msgid ""
 "Those commands may vary, please refer to `MariaDB <https://mariadb.com/kb/en/"
 "library/documentation/>`_ or `PostgreSQL <https://docs.postgresqlfr.org>`_ "
@@ -260,23 +270,21 @@ msgstr ""
 "<https://mariadb.com/kb/en/library/documentation/>`_ ali `PostgreSQL "
 "<https://docs.postgresqlfr.org>`_ ali uporabite grafično orodje:"
 
-#: ../installation/preparation.rst:110
+#: ../installation/preparation.rst:111
 msgid "`phpMyAdmin <https://www.phpmyadmin.net>`_ for MariaDB ;"
 msgstr "`phpMyAdmin <https://www.phpmyadmin.net>`_ za MariaDB;"
 
-#: ../installation/preparation.rst:111
-msgid ""
-"`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ or `PgAdmin <https://"
-"www.pgadmin.org/download/?lang=fr_FR>`_ for PostgreSQL."
-msgstr ""
-"`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ ali `PgAdmin <https://"
-"www.pgadmin.org/download/?lang=fr_FR>`_ za PostgreSQL."
+#: ../installation/preparation.rst:112
+#, fuzzy
+#| msgid "`phpMyAdmin <https://www.phpmyadmin.net>`_ for MariaDB ;"
+msgid "`pgAdmin <https://www.pgadmin.org/>`_ for PostgreSQL."
+msgstr "`phpMyAdmin <https://www.phpmyadmin.net>`_ za MariaDB;"
 
-#: ../installation/preparation.rst:116
+#: ../installation/preparation.rst:117
 msgid "Web server directory exposition"
 msgstr "Izložba imenika spletnega strežnika"
 
-#: ../installation/preparation.rst:120
+#: ../installation/preparation.rst:121
 msgid ""
 "Galette installation may consist in copying a complete directory to a "
 "location the web server can read. This method may work, but this exposes "
@@ -287,7 +295,7 @@ msgstr ""
 "razkrije spletne datoteke in imenike, ki na ta način ne bi smeli biti na "
 "voljo."
 
-#: ../installation/preparation.rst:122
+#: ../installation/preparation.rst:123
 msgid ""
 "It is possible to limit that by exposing only the ``webroot`` directory. All "
 "other directories are more safe: it is not possible to reach them from the "
@@ -296,7 +304,7 @@ msgstr ""
 "To je mogoče omejiti tako, da se izpostavi samo imenik ``webroot``. Vsi "
 "drugi imeniki so varnejši: do njih ni mogoče dostopati s spletnega strežnika!"
 
-#: ../installation/preparation.rst:124
+#: ../installation/preparation.rst:125
 msgid ""
 "The examples below use ``/var/www/galette-1.3.1`` as :ref:`installation "
 "directory <installationdir>`."
@@ -304,17 +312,17 @@ msgstr ""
 "Spodnji primeri uporabljajo ``/var/www/galette-1.3.1`` "
 "kot :ref:`installation directory <installationdir>`."
 
-#: ../installation/preparation.rst:128
+#: ../installation/preparation.rst:129
 msgid ""
 "Exposing only ``webroot`` directory is the recommended, and only secured way."
 msgstr ""
 "Priporočen in edini varen način je, da se prikaže samo imenik ``webroot``."
 
-#: ../installation/preparation.rst:131
+#: ../installation/preparation.rst:132
 msgid "Using a subdomain"
 msgstr "Uporaba poddomene"
 
-#: ../installation/preparation.rst:133
+#: ../installation/preparation.rst:134
 msgid ""
 "Here is a virtual host configuration example, including the hide of "
 "`index.php`:"
@@ -322,15 +330,15 @@ msgstr ""
 "Tukaj je primer konfiguracije virtualnega gostitelja, vključno s skritim "
 "delom datoteke `index.php`:"
 
-#: ../installation/preparation.rst:160
+#: ../installation/preparation.rst:161
 msgid "Nginx would be:"
 msgstr "Nginx bi bil:"
 
-#: ../installation/preparation.rst:201
+#: ../installation/preparation.rst:202
 msgid "Using an alias"
 msgstr "Uporaba vzdevka"
 
-#: ../installation/preparation.rst:203
+#: ../installation/preparation.rst:204
 msgid ""
 "An alternative secured configuration, if you do not have a specific "
 "subdomain for Galette is to use an ``alias`` in your existing virtual host:"
@@ -338,7 +346,7 @@ msgstr ""
 "Alternativna varna konfiguracija – če za Galette nimate posebne poddomene – "
 "je uporaba vzdevka ``alias`` v obstoječem navideznem gostitelju:"
 
-#: ../installation/preparation.rst:222
+#: ../installation/preparation.rst:223
 msgid ""
 "Do not forget with that solution you have to setup correctly your "
 "``RewriteBase`` directive."
@@ -346,11 +354,11 @@ msgstr ""
 "Ne pozabite, da morate pri tej rešitvi pravilno nastaviti direktivo "
 "``RewriteBase``."
 
-#: ../installation/preparation.rst:227
+#: ../installation/preparation.rst:228
 msgid "Linux/Unix"
 msgstr "Linux/Unix"
 
-#: ../installation/preparation.rst:229
+#: ../installation/preparation.rst:230
 msgid ""
 "Installing Galette on Linux implies you have an access to the terminal on "
 "the server and required ACLs on directories."
@@ -358,12 +366,16 @@ msgstr ""
 "Namestitev Galette v Linux pomeni, da imate dostop do terminala na strežniku "
 "in zahtevane ACL-je v imenikih."
 
-#: ../installation/preparation.rst:231
+#: ../installation/preparation.rst:232
+#, fuzzy
+#| msgid ""
+#| "As an example, on `Fedora <https://fedora.org>`_, you will run (as root):"
 msgid ""
-"As an example, on `Fedora <https://fedora.org>`_, you will run (as root):"
+"As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as "
+"root):"
 msgstr "Na primer, v `Fedori <https://fedora.org>`_ boste zagnali (kot root):"
 
-#: ../installation/preparation.rst:238
+#: ../installation/preparation.rst:239
 msgid ""
 "Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with "
 "``www-data:www-data``."
@@ -371,11 +383,11 @@ msgstr ""
 "V imeniku `Debian <https://debian.org/>`_ bomo ``apache:apache`` zamenjali z "
 "``www-data:www-data``."
 
-#: ../installation/preparation.rst:240
+#: ../installation/preparation.rst:241
 msgid "On SELinux enabled systems, we'll also add:"
 msgstr "V sistemih, ki podpirajo SELinux, bomo dodali tudi:"
 
-#: ../installation/preparation.rst:248
+#: ../installation/preparation.rst:249
 msgid ""
 "You will also have to authorize webserver to connect to the network, with a "
 "SELinux boolean:"
@@ -383,14 +395,20 @@ msgstr ""
 "Prav tako boste morali pooblastiti spletni strežnik za povezavo z omrežjem z "
 "logično vrednostjo SELinux:"
 
-#: ../installation/preparation.rst:257
+#: ../installation/preparation.rst:258
 msgid "FTP"
 msgstr "FTP"
 
-#: ../installation/preparation.rst:261
+#: ../installation/preparation.rst:262
+#, fuzzy
+#| msgid ""
+#| "Some archive or FTP software may corrupt files... It is strongly advised "
+#| "if you use windows that you use `7zip <https://www.7-zip.fr>`_ to "
+#| "uncompress and `FileZilla <https://filezilla-project.org/>`_ for FTP "
+#| "transfers."
 msgid ""
 "Some archive or FTP software may corrupt files... It is strongly advised if "
-"you use windows that you use `7zip <https://www.7-zip.fr>`_ to uncompress "
+"you use windows that you use `7zip <https://www.7-zip.org/>`_ to uncompress "
 "and `FileZilla <https://filezilla-project.org/>`_ for FTP transfers."
 msgstr ""
 "Nekateri programi za arhiviranje ali FTP lahko poškodujejo datoteke ... Če "
@@ -398,7 +416,7 @@ msgstr ""
 "`7zip <https://www.7-zip.fr>`_ in `FileZilla <https://filezilla-project.org/"
 ">`_ za prenose TFP."
 
-#: ../installation/preparation.rst:263
+#: ../installation/preparation.rst:264
 msgid ""
 "Once source code has been retrieved locally, use :samp:`tar xjvf "
 "{galette.tar.bz2}` command under Linux/Unix/MacOS or a graphical tool under "
@@ -408,7 +426,7 @@ msgstr ""
 "{galette.tar.bz2}` v sistemih Linux/Unix/MacOS ali grafično orodje v sistemu "
 "Windows."
 
-#: ../installation/preparation.rst:265
+#: ../installation/preparation.rst:266
 msgid ""
 "Just copy the |folder| ``galette`` directory of the uncompressed directory "
 "obtained, and all its sub directories and files, with your FTP client."
@@ -416,7 +434,7 @@ msgstr ""
 "Samo kopirajte |folder| Imenik ``galette`` pridobljenega nestisnjenega "
 "imenika in vseh njegovih podimenikov in datotek z vašim odjemalcem FTP."
 
-#: ../installation/preparation.rst:267
+#: ../installation/preparation.rst:268
 msgid ""
 "The |folder| ``bin`` directory is only useful if you have a shell access on "
 "your host; if so, copy it next to ``galette``. Other files are not needed, "
@@ -426,7 +444,7 @@ msgstr ""
 "gostitelju; če je tako, ga kopirajte poleg ``galette``. Druge datoteke niso "
 "potrebne, glejte :ref:`archive contents <archivecontents>`."
 
-#: ../installation/preparation.rst:273
+#: ../installation/preparation.rst:274
 msgid ""
 "Where to copy it on your host is explained in the :ref:`installation "
 "directory <installationdir>` section."
@@ -434,15 +452,15 @@ msgstr ""
 "Kam ga kopirati na vašem gostitelju, je razloženo v "
 "razdelku :ref:`namestitveni imenik <installationdir>`."
 
-#: ../installation/preparation.rst:276
+#: ../installation/preparation.rst:277
 msgid "Specific cases"
 msgstr "Posebni primeri"
 
-#: ../installation/preparation.rst:279
+#: ../installation/preparation.rst:280
 msgid "Ionos"
 msgstr "Ionos"
 
-#: ../installation/preparation.rst:281
+#: ../installation/preparation.rst:282
 msgid ""
 "If you're hosted on Ionos; and want to use a specific subdomain for Galette, "
 "you must create your subdomain from their UI, and make it points to the "
@@ -454,29 +472,26 @@ msgstr ""
 "usmeriti na imenik ``webroot``. Urediti morate tudi datoteko ``.htaccess``, "
 "ki jo vsebuje, in odstraniti komentarje iz direktive ``RewriteBase /``."
 
-#: ../installation/preparation.rst:284
+#: ../installation/preparation.rst:285
 msgid "OVH"
 msgstr "OVH"
 
-#: ../installation/preparation.rst:286
+#: ../installation/preparation.rst:287
+#, fuzzy
+#| msgid ""
+#| "This hosting company offers to `change PHP version you use from your "
+#| "customer account <https://docs.ovh.com/fr/hosting/configurer-le-php-sur-"
+#| "son-hebergement-web-mutu-2014/>`_."
 msgid ""
 "This hosting company offers to `change PHP version you use from your "
-"customer account <https://docs.ovh.com/fr/hosting/configurer-le-php-sur-son-"
-"hebergement-web-mutu-2014/>`_."
+"customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/"
+"configure-your-web-hosting>`_."
 msgstr ""
 "To gostujoče podjetje ponuja `spremembo različice PHP, ki jo uporabljate v "
 "svojem računu stranke <https://docs.ovh.com/fr/hosting/configurer-le-php-sur-"
 "son-hebergement-web-mutu-2014/>`_."
 
-#: ../installation/preparation.rst:288
-msgid ""
-"Additional information are available at: https://docs.ovh.com/fr/fr/web/"
-"hosting/configurer-le-php-sur-son-hebergement-web-mutu-2014/"
-msgstr ""
-"Dodatne informacije so na voljo na: https://docs.ovh.com/fr/fr/web/hosting/"
-"configurer-le-php-sur-son-hebergement-web-mutu-2014/"
-
-#: ../installation/preparation.rst:292
+#: ../installation/preparation.rst:291
 msgid ""
 "Many users have display images or attendance sheet issues on OVH hosts. The "
 "solution to this issue is to create a ``.ovhconfig`` file at your hosting "
@@ -486,23 +501,28 @@ msgstr ""
 "gostiteljih OVH. Rešitev te težave je ustvariti datoteko ``.ovhconfig`` v "
 "korenskem imeniku vašega gostovanja z naslednjo vsebino:"
 
-#: ../installation/preparation.rst:299
+#: ../installation/preparation.rst:298
 msgid "Nginx"
 msgstr "Nginx"
 
-#: ../installation/preparation.rst:301
+#: ../installation/preparation.rst:300
+#, fuzzy
+#| msgid ""
+#| "`Nginx webserver <https://nginx.com>`_ configuration is different from "
+#| "Apache one (see `Nginx documentation for a more complete explanation "
+#| "<https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-"
+#| "htaccess/>`_)."
 msgid ""
-"`Nginx webserver <https://nginx.com>`_ configuration is different from "
+"`Nginx webserver <https://nginx.org>`_ configuration is different from "
 "Apache one (see `Nginx documentation for a more complete explanation "
-"<https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-"
-"htaccess/>`_)."
+"<https://nginx.org/en/docs/http/converting_rewrite_rules.html>`_)."
 msgstr ""
 "Konfiguracija `Spletnega strežnika Nginx <https://nginx.com>`_ se razlikuje "
 "od konfiguracije Apache (glejte `Dokumentacijo Nginx za popolnejšo razlago "
 "<https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-"
 "htaccess/>`_)."
 
-#: ../installation/preparation.rst:303
+#: ../installation/preparation.rst:302
 msgid ""
 "So you have to convert restriction access files in Nginx configuration, as "
 "for example:"
@@ -510,21 +530,25 @@ msgstr ""
 "Torej morate pretvoriti datoteke z omejitvami dostopa v konfiguraciji Nginx, "
 "na primer:"
 
-#: ../installation/preparation.rst:314
+#: ../installation/preparation.rst:313
 msgid "Windows"
 msgstr "Windows"
 
-#: ../installation/preparation.rst:316
+#: ../installation/preparation.rst:315
+#, fuzzy
+#| msgid ""
+#| "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
+#| "xampp-windows.html>`_; other installation methods exist but are not "
+#| "listed here."
 msgid ""
 "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
-"xampp-windows.html>`_; other installation methods exist but are not listed "
-"here."
+">`_; other installation methods exist but are not listed here."
 msgstr ""
 "Namestitev, opisana tukaj, temelji na `XAMPP <https://www.apachefriends.org/"
 "xampp-windows.html>`_; obstajajo tudi drugi načini namestitve, vendar tukaj "
 "niso navedeni."
 
-#: ../installation/preparation.rst:318
+#: ../installation/preparation.rst:317
 msgid ""
 "First of all, download XAMPP on your computer. Let's install it under ``C:"
 "\\xampp``."
@@ -532,7 +556,7 @@ msgstr ""
 "Najprej prenesite XAMPP na svoj računalnik. Namestimo ga v mapo ``C:"
 "\\xampp``."
 
-#: ../installation/preparation.rst:324
+#: ../installation/preparation.rst:323
 msgid ""
 "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), "
 "so you can start Apache and MySQL services."
@@ -540,7 +564,7 @@ msgstr ""
 "Zaženite izvedljivo datoteko ``xampp-control`` (najdete jo v mapi ``C:"
 "\\xampp``), da lahko zaženete storitve Apache in MySQL."
 
-#: ../installation/preparation.rst:330
+#: ../installation/preparation.rst:329
 msgid ""
 "Once those steps done, download Galette, uncompress it and move the |folder| "
 "``galette`` directory it contains to ``C:\\xampp\\htdocs\\galette``; web "
@@ -552,7 +576,7 @@ msgstr ""
 "spletna aplikacija bo na voljo na http://127.0.0.1/galette/. Preprosto "
 "obiščite ta URL, da se začne postopek namestitve."
 
-#: ../installation/preparation.rst:334
+#: ../installation/preparation.rst:333
 msgid ""
 "Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of "
 "the required extensions are already present, but commented (line begins with "
@@ -562,10 +586,27 @@ msgstr ""
 "Večina potrebnih razširitev je že prisotnih, vendar komentiranih (vrstica se "
 "začne z \";\"), zato jih preprosto odkomentirajte in znova zaženite XAMPP."
 
-#: ../installation/preparation.rst:336
+#: ../installation/preparation.rst:335
 msgid ""
 "`openssl` extension is missing in the file, to activate it just add the "
 "following to your `php.ini`: ``extension=php_openssl.dll``"
 msgstr ""
 "V datoteki manjka razširitev `openssl`. Za aktivacijo preprosto dodajte v "
 "datoteko `php.ini` naslednje: ``extension=php_openssl.dll``"
+
+#~ msgid "|folder| `data/templates_c`"
+#~ msgstr "|folder| `data/templates_c`"
+
+#~ msgid ""
+#~ "`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ or `PgAdmin <https://"
+#~ "www.pgadmin.org/download/?lang=fr_FR>`_ for PostgreSQL."
+#~ msgstr ""
+#~ "`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ ali `PgAdmin <https://"
+#~ "www.pgadmin.org/download/?lang=fr_FR>`_ za PostgreSQL."
+
+#~ msgid ""
+#~ "Additional information are available at: https://docs.ovh.com/fr/fr/web/"
+#~ "hosting/configurer-le-php-sur-son-hebergement-web-mutu-2014/"
+#~ msgstr ""
+#~ "Dodatne informacije so na voljo na: https://docs.ovh.com/fr/fr/web/"
+#~ "hosting/configurer-le-php-sur-son-hebergement-web-mutu-2014/"
