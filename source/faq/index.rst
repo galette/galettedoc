@@ -185,7 +185,7 @@ A member cannot log in anymore
 Check, in this order:
 
 #. **Is the account active?** An inactive account cannot log in. Open the member card, and check the **Account** field in the **Galette-related data** part.
-#. **Has the member been blocked after too many failures?** After several wrong passwords in a row, Galette refuses further attempts for 15 minutes, even with the right password. Go to **Configuration**, then **Authentication attempts**: the account is listed there if it is blocked, and **Lift** unblocks it at once. See :ref:`authentication attempts <auth_attempts>`.
+#. **Has the member been blocked after too many failures?** After several wrong passwords in a row, Galette refuses further attempts for a while (15 minutes by default), even with the right password. Go to **Management**, then **Authentication attempts**: the account is listed there if it is blocked, and **Lift** unblocks it at once. See :ref:`authentication attempts <auth_attempts>`.
 #. **Is the password right?** If in doubt, the member can ask for a new one with **Lost your password?** on the login page.
 #. **Does the member use two-factor authentication?** See :ref:`my two-factor authentication codes are refused <faq_2fa>`.
 
