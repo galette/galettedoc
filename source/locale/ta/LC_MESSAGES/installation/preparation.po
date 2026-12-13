@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.1\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-08 08:06+0100\n"
+"POT-Creation-Date: 2026-12-13 21:25+0100\n"
 "PO-Revision-Date: 2026-05-15 17:14+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/galette/doc-"
@@ -149,34 +149,44 @@ msgid "|folder| `data/cache`,"
 msgstr "|folder| `தரவு/கேச்`,"
 
 #: ../installation/preparation.rst:70
+#, fuzzy
+#| msgid "|folder| `data/attachments`,"
+msgid "|folder| `data/documents`,"
+msgstr "|folder| `தரவு/இணைப்புகள்`,"
+
+#: ../installation/preparation.rst:71
 msgid "|folder| `data/exports`,"
 msgstr "|folder| `தரவு/ஏற்றுமதி`,"
 
-#: ../installation/preparation.rst:71
+#: ../installation/preparation.rst:72
 msgid "|folder| `data/files`,"
 msgstr "|folder| `தரவு/கோப்புகள்`,"
 
-#: ../installation/preparation.rst:72
+#: ../installation/preparation.rst:73
 msgid "|folder| `data/imports`,"
 msgstr "|folder| `தரவு/இறக்குமதி`,"
 
-#: ../installation/preparation.rst:73
+#: ../installation/preparation.rst:74
 msgid "|folder| `data/logs`,"
 msgstr "|folder| `தரவு/பதிவுகள்`,"
 
-#: ../installation/preparation.rst:74
+#: ../installation/preparation.rst:75
 msgid "|folder| `data/photos`,"
 msgstr "|folder| `தரவு/புகைப்படங்கள்`,"
 
-#: ../installation/preparation.rst:75
-msgid "|folder| `data/tempimages`,"
+#: ../installation/preparation.rst:76
+#, fuzzy
+#| msgid "|folder| `data/logs`,"
+msgid "|folder| `data/plugins`,"
+msgstr "|folder| `தரவு/பதிவுகள்`,"
+
+#: ../installation/preparation.rst:77
+#, fuzzy
+#| msgid "|folder| `data/tempimages`,"
+msgid "|folder| `data/tempimages`"
 msgstr "|folder| `தரவு/தற்காலிகங்கள்`,"
 
-#: ../installation/preparation.rst:76
-msgid "|folder| `data/templates_c`"
-msgstr "|folder| `தரவு/வார்ப்புருக்கள்_சி`"
-
-#: ../installation/preparation.rst:78
+#: ../installation/preparation.rst:79
 msgid ""
 "write access on ``config`` directory is only needed for Galette "
 "installation, we advice you to remove the write access once Galette has been "
@@ -185,15 +195,15 @@ msgstr ""
 "`` config`` கோப்பகத்தில் அணுகல் எழுது கேலட் நிறுவலுக்கு மட்டுமே தேவைப்படுகிறது, கேலட் "
 "நிறுவப்பட்டவுடன் எழுதும் அணுகலை அகற்றுமாறு நாங்கள் உங்களுக்கு அறிவுறுத்துகிறோம் :)"
 
-#: ../installation/preparation.rst:81
+#: ../installation/preparation.rst:82
 msgid "Create database"
 msgstr "தரவுத்தளத்தை உருவாக்கவும்"
 
-#: ../installation/preparation.rst:85
+#: ../installation/preparation.rst:86
 msgid "**Never use database root user!**"
 msgstr "** தரவுத்தள ரூட் பயனரை ஒருபோதும் பயன்படுத்த வேண்டாம்! **"
 
-#: ../installation/preparation.rst:87
+#: ../installation/preparation.rst:88
 msgid ""
 "For security reasons, it is strongly advised to rely on a specific user for "
 "Galette database, and give him only requested access on the single Galette "
@@ -203,7 +213,7 @@ msgstr ""
 "கடுமையாக அறிவுறுத்தப்படுகிறது, மேலும் அவருக்கு ஒற்றை கேலட் தரவுத்தளத்தில் மட்டுமே "
 "அணுகல் வழங்கப்படுகிறது."
 
-#: ../installation/preparation.rst:89
+#: ../installation/preparation.rst:90
 msgid ""
 "For the example, we will use a database named `mygalette` with a user "
 "`mygaletteuser` with `mypass` as password."
@@ -211,15 +221,15 @@ msgstr ""
 "எடுத்துக்காட்டுக்கு, ஒரு பயனருடன் `MyGaletteuser` உடன்` MyGaletteUser` என்ற "
 "தரவுத்தளத்தைப் பயன்படுத்துவோம்."
 
-#: ../installation/preparation.rst:91
+#: ../installation/preparation.rst:92
 msgid "MariaDB"
 msgstr "மரியாட்ப்"
 
-#: ../installation/preparation.rst:100
+#: ../installation/preparation.rst:101
 msgid "PostgreSQL"
 msgstr "Postgresql"
 
-#: ../installation/preparation.rst:108
+#: ../installation/preparation.rst:109
 msgid ""
 "Those commands may vary, please refer to `MariaDB <https://mariadb.com/kb/en/"
 "library/documentation/>`_ or `PostgreSQL <https://docs.postgresqlfr.org>`_ "
@@ -229,23 +239,21 @@ msgstr ""
 "documentation/>` _ அல்லது `postgresql <https://docs.postgresqlfr.org>` _ "
 "ஆவணங்கள், அல்லது பயன்பாட்டைப் பார்க்கவும் ஒரு வரைகலை கருவி:"
 
-#: ../installation/preparation.rst:110
+#: ../installation/preparation.rst:111
 msgid "`phpMyAdmin <https://www.phpmyadmin.net>`_ for MariaDB ;"
 msgstr "`phpmyadmin <https://www.phpmyadmin.net>` _ மரியாட்பிற்கு;"
 
-#: ../installation/preparation.rst:111
-msgid ""
-"`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ or `PgAdmin <https://"
-"www.pgadmin.org/download/?lang=fr_FR>`_ for PostgreSQL."
-msgstr ""
-"`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ or `PgAdmin <https://"
-"www.pgadmin.org/download/?lang=fr_FR>`_ க்கு PostgreSQL."
+#: ../installation/preparation.rst:112
+#, fuzzy
+#| msgid "`phpMyAdmin <https://www.phpmyadmin.net>`_ for MariaDB ;"
+msgid "`pgAdmin <https://www.pgadmin.org/>`_ for PostgreSQL."
+msgstr "`phpmyadmin <https://www.phpmyadmin.net>` _ மரியாட்பிற்கு;"
 
-#: ../installation/preparation.rst:116
+#: ../installation/preparation.rst:117
 msgid "Web server directory exposition"
 msgstr "வலை சேவையக அடைவு வெளிப்பாடு"
 
-#: ../installation/preparation.rst:120
+#: ../installation/preparation.rst:121
 msgid ""
 "Galette installation may consist in copying a complete directory to a "
 "location the web server can read. This method may work, but this exposes "
@@ -255,7 +263,7 @@ msgstr ""
 "நிறுவல் இருக்கலாம். இந்த முறை செயல்படக்கூடும், ஆனால் இது வலை கோப்புகள் மற்றும் "
 "கோப்பகங்களிலிருந்து இந்த வழியில் கிடைக்கக்கூடாது."
 
-#: ../installation/preparation.rst:122
+#: ../installation/preparation.rst:123
 msgid ""
 "It is possible to limit that by exposing only the ``webroot`` directory. All "
 "other directories are more safe: it is not possible to reach them from the "
@@ -265,39 +273,39 @@ msgstr ""
 "அனைத்து கோப்பகங்களும் மிகவும் பாதுகாப்பானவை: வலை சேவையகத்திலிருந்து அவற்றை அடைய "
 "முடியாது!"
 
-#: ../installation/preparation.rst:124
+#: ../installation/preparation.rst:125
 msgid ""
 "The examples below use ``/var/www/galette-1.3.1`` as :ref:`installation "
 "directory <installationdir>`."
 msgstr ""
 
-#: ../installation/preparation.rst:128
+#: ../installation/preparation.rst:129
 msgid ""
 "Exposing only ``webroot`` directory is the recommended, and only secured way."
 msgstr ""
 "`` வெப்ரூட்`` கோப்பகத்தை மட்டுமே அம்பலப்படுத்துவது பரிந்துரைக்கப்படுகிறது, மேலும் "
 "பாதுகாப்பான வழி."
 
-#: ../installation/preparation.rst:131
+#: ../installation/preparation.rst:132
 msgid "Using a subdomain"
 msgstr "ஒரு துணை டொமைனைப் பயன்படுத்துதல்"
 
-#: ../installation/preparation.rst:133
+#: ../installation/preparation.rst:134
 msgid ""
 "Here is a virtual host configuration example, including the hide of "
 "`index.php`:"
 msgstr ""
 "`Index.php` இன் மறைவை உள்ளடக்கிய மெய்நிகர் புரவலன் உள்ளமைவு எடுத்துக்காட்டு இங்கே:"
 
-#: ../installation/preparation.rst:160
+#: ../installation/preparation.rst:161
 msgid "Nginx would be:"
 msgstr "Nginx இருக்கும்:"
 
-#: ../installation/preparation.rst:201
+#: ../installation/preparation.rst:202
 msgid "Using an alias"
 msgstr "ஒரு மாற்றுப்பெயரைப் பயன்படுத்துதல்"
 
-#: ../installation/preparation.rst:203
+#: ../installation/preparation.rst:204
 msgid ""
 "An alternative secured configuration, if you do not have a specific "
 "subdomain for Galette is to use an ``alias`` in your existing virtual host:"
@@ -305,7 +313,7 @@ msgstr ""
 "ஒரு மாற்று பாதுகாப்பான உள்ளமைவு, உங்களிடம் ஒரு குறிப்பிட்ட துணை டொமைன் இல்லையென்றால், "
 "உங்கள் இருக்கும் மெய்நிகர் ஓச்டில் `` மாற்றுப்பெயர்`` பயன்படுத்த வேண்டும்:"
 
-#: ../installation/preparation.rst:222
+#: ../installation/preparation.rst:223
 msgid ""
 "Do not forget with that solution you have to setup correctly your "
 "``RewriteBase`` directive."
@@ -313,11 +321,11 @@ msgstr ""
 "அந்த தீர்வை மறந்துவிடாதீர்கள், உங்கள் `` மீண்டும் எழுதப்பட்ட பேச்`` உத்தரவை நீங்கள் சரியாக "
 "அமைக்க வேண்டும்."
 
-#: ../installation/preparation.rst:227
+#: ../installation/preparation.rst:228
 msgid "Linux/Unix"
 msgstr "லினக்ச்/யுனிக்ச்"
 
-#: ../installation/preparation.rst:229
+#: ../installation/preparation.rst:230
 msgid ""
 "Installing Galette on Linux implies you have an access to the terminal on "
 "the server and required ACLs on directories."
@@ -325,12 +333,16 @@ msgstr ""
 "லினக்சில் கேலட் நிறுவுவது சேவையகத்தில் முனையத்திற்கு அணுகல் இருப்பதையும் கோப்பகங்களில் "
 "ACL கள் தேவை என்பதையும் குறிக்கிறது."
 
-#: ../installation/preparation.rst:231
+#: ../installation/preparation.rst:232
+#, fuzzy
+#| msgid ""
+#| "As an example, on `Fedora <https://fedora.org>`_, you will run (as root):"
 msgid ""
-"As an example, on `Fedora <https://fedora.org>`_, you will run (as root):"
+"As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as "
+"root):"
 msgstr "உதாரணமாக, `ஃபெடோரா <https://fedora.org> _ _ இல், நீங்கள் (ரூட் என) ஓடுவீர்கள்:"
 
-#: ../installation/preparation.rst:238
+#: ../installation/preparation.rst:239
 msgid ""
 "Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with "
 "``www-data:www-data``."
@@ -338,31 +350,37 @@ msgstr ""
 "`டெபியன் <https://debian.org/>` _ இன் கீழ், `` அப்பாச்சி`` `` www-data: www-data`` "
 "உடன் மாற்றுவோம்."
 
-#: ../installation/preparation.rst:240
+#: ../installation/preparation.rst:241
 msgid "On SELinux enabled systems, we'll also add:"
 msgstr "செலினக்ச் இயக்கப்பட்ட அமைப்புகளில், நாங்கள் சேர்ப்போம்:"
 
-#: ../installation/preparation.rst:248
+#: ../installation/preparation.rst:249
 msgid ""
 "You will also have to authorize webserver to connect to the network, with a "
 "SELinux boolean:"
 msgstr "செலினக்ச் பூலியன் மூலம் நெட்வொர்க்குடன் இணைக்க வெப்சர்வரை அங்கீகரிக்க வேண்டும்:"
 
-#: ../installation/preparation.rst:257
+#: ../installation/preparation.rst:258
 msgid "FTP"
 msgstr "Ftp"
 
-#: ../installation/preparation.rst:261
+#: ../installation/preparation.rst:262
+#, fuzzy
+#| msgid ""
+#| "Some archive or FTP software may corrupt files... It is strongly advised "
+#| "if you use windows that you use `7zip <https://www.7-zip.fr>`_ to "
+#| "uncompress and `FileZilla <https://filezilla-project.org/>`_ for FTP "
+#| "transfers."
 msgid ""
 "Some archive or FTP software may corrupt files... It is strongly advised if "
-"you use windows that you use `7zip <https://www.7-zip.fr>`_ to uncompress "
+"you use windows that you use `7zip <https://www.7-zip.org/>`_ to uncompress "
 "and `FileZilla <https://filezilla-project.org/>`_ for FTP transfers."
 msgstr ""
 "சில காப்பகம் அல்லது FTP மென்பொருள்கள் கோப்புகளை சிதைக்கக்கூடும் ... நீங்கள் `7zip "
 "<https://www.7-zip.fr> _ _ _ அவிழ்க்க மற்றும்` ஃபைல்சில்லா <https: // filezில்லா "
 "-project.org/>`_ TFP பரிமாற்றங்களுக்கு."
 
-#: ../installation/preparation.rst:263
+#: ../installation/preparation.rst:264
 msgid ""
 "Once source code has been retrieved locally, use :samp:`tar xjvf "
 "{galette.tar.bz2}` command under Linux/Unix/MacOS or a graphical tool under "
@@ -372,7 +390,7 @@ msgstr ""
 "{galette.tar.bz2}` லினக்ச்/யுனிக்ச்/மேகோச் அல்லது விண்டோசின் கீழ் ஒரு வரைகலை கருவி கீழ் "
 "கட்டளை."
 
-#: ../installation/preparation.rst:265
+#: ../installation/preparation.rst:266
 #, fuzzy
 #| msgid ""
 #| "Just copy the uncompressed directory obtained, and all its sub "
@@ -384,28 +402,28 @@ msgstr ""
 "பெறப்பட்ட சுருக்கப்படாத கோப்பகத்தையும், அதன் அனைத்து துணை கோப்பகங்களையும் கோப்புகளையும் "
 "உங்கள் FTP கிளையண்டுடன் நகலெடுக்கவும்."
 
-#: ../installation/preparation.rst:267
+#: ../installation/preparation.rst:268
 msgid ""
 "The |folder| ``bin`` directory is only useful if you have a shell access on "
 "your host; if so, copy it next to ``galette``. Other files are not needed, "
 "see :ref:`archive contents <archivecontents>`."
 msgstr ""
 
-#: ../installation/preparation.rst:273
+#: ../installation/preparation.rst:274
 msgid ""
 "Where to copy it on your host is explained in the :ref:`installation "
 "directory <installationdir>` section."
 msgstr ""
 
-#: ../installation/preparation.rst:276
+#: ../installation/preparation.rst:277
 msgid "Specific cases"
 msgstr "குறிப்பிட்ட வழக்குகள்"
 
-#: ../installation/preparation.rst:279
+#: ../installation/preparation.rst:280
 msgid "Ionos"
 msgstr "அயன்"
 
-#: ../installation/preparation.rst:281
+#: ../installation/preparation.rst:282
 msgid ""
 "If you're hosted on Ionos; and want to use a specific subdomain for Galette, "
 "you must create your subdomain from their UI, and make it points to the "
@@ -418,29 +436,26 @@ msgstr ""
 "`` .htaccess`` கோப்பையும் நீங்கள் திருத்த வேண்டும், மேலும் `` மீண்டும் எழுதப்பட்ட பேச் /`` "
 "கட்டளை."
 
-#: ../installation/preparation.rst:284
+#: ../installation/preparation.rst:285
 msgid "OVH"
 msgstr "OVH"
 
-#: ../installation/preparation.rst:286
+#: ../installation/preparation.rst:287
+#, fuzzy
+#| msgid ""
+#| "This hosting company offers to `change PHP version you use from your "
+#| "customer account <https://docs.ovh.com/fr/hosting/configurer-le-php-sur-"
+#| "son-hebergement-web-mutu-2014/>`_."
 msgid ""
 "This hosting company offers to `change PHP version you use from your "
-"customer account <https://docs.ovh.com/fr/hosting/configurer-le-php-sur-son-"
-"hebergement-web-mutu-2014/>`_."
+"customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/"
+"configure-your-web-hosting>`_."
 msgstr ""
 "இந்த ஓச்டிங் நிறுவனம் உங்கள் வாடிக்கையாளர் கணக்கிலிருந்து நீங்கள் பயன்படுத்தும் பிஎச்பி "
 "பதிப்பை மாற்றுகிறது <https://docs.ovh.com/fr/hosting/configurer-l-php-sur-son-"
 "hebergent-web-mutu-2014/> ` _."
 
-#: ../installation/preparation.rst:288
-msgid ""
-"Additional information are available at: https://docs.ovh.com/fr/fr/web/"
-"hosting/configurer-le-php-sur-son-hebergement-web-mutu-2014/"
-msgstr ""
-"கூடுதல் தகவல்கள் இங்கு கிடைக்கின்றன: https://docs.ovh.com/fr/fr/web/hosting/"
-"configurer-le-php-sur-son-hebergent-web-mutu-2014/"
-
-#: ../installation/preparation.rst:292
+#: ../installation/preparation.rst:291
 msgid ""
 "Many users have display images or attendance sheet issues on OVH hosts. The "
 "solution to this issue is to create a ``.ovhconfig`` file at your hosting "
@@ -450,19 +465,24 @@ msgstr ""
 "சிக்கலுக்கான தீர்வு பின்வரும் உள்ளடக்கங்களுடன் உங்கள் ஓச்டிங் ரூட்டில் `` .ovhconfig`` கோப்பை "
 "உருவாக்குவதாகும்:"
 
-#: ../installation/preparation.rst:299
+#: ../installation/preparation.rst:298
 msgid "Nginx"
 msgstr "Nginx"
 
-#: ../installation/preparation.rst:301
+#: ../installation/preparation.rst:300
+#, fuzzy
+#| msgid ""
+#| "`Nginx webserver <https://nginx.com>`_ configuration is different from "
+#| "Apache one (see `Nginx documentation for a more complete explanation "
+#| "<https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-"
+#| "htaccess/>`_)."
 msgid ""
-"`Nginx webserver <https://nginx.com>`_ configuration is different from "
+"`Nginx webserver <https://nginx.org>`_ configuration is different from "
 "Apache one (see `Nginx documentation for a more complete explanation "
-"<https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-"
-"htaccess/>`_)."
+"<https://nginx.org/en/docs/http/converting_rewrite_rules.html>`_)."
 msgstr ". /lieapeachache-htaccess/> `_)."
 
-#: ../installation/preparation.rst:303
+#: ../installation/preparation.rst:302
 msgid ""
 "So you have to convert restriction access files in Nginx configuration, as "
 "for example:"
@@ -470,20 +490,24 @@ msgstr ""
 "எனவே நீங்கள் கட்டுப்பாட்டு அணுகல் கோப்புகளை nginx உள்ளமைவில் மாற்ற வேண்டும், "
 "எடுத்துக்காட்டாக:"
 
-#: ../installation/preparation.rst:314
+#: ../installation/preparation.rst:313
 msgid "Windows"
 msgstr "சாளரங்கள்"
 
-#: ../installation/preparation.rst:316
+#: ../installation/preparation.rst:315
+#, fuzzy
+#| msgid ""
+#| "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
+#| "xampp-windows.html>`_; other installation methods exist but are not "
+#| "listed here."
 msgid ""
 "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
-"xampp-windows.html>`_; other installation methods exist but are not listed "
-"here."
+">`_; other installation methods exist but are not listed here."
 msgstr ""
 "இங்கே விவரிக்கப்பட்டுள்ள நிறுவல் `xampp <https://www.apachefriends.org/xampp-"
 "windows.html>` _; பிற நிறுவல் முறைகள் உள்ளன, ஆனால் அவை இங்கே பட்டியலிடப்படவில்லை."
 
-#: ../installation/preparation.rst:318
+#: ../installation/preparation.rst:317
 msgid ""
 "First of all, download XAMPP on your computer. Let's install it under ``C:"
 "\\xampp``."
@@ -491,7 +515,7 @@ msgstr ""
 "முதலில், உங்கள் கணினியில் XAMPP ஐ பதிவிறக்கவும். அதை `` சி: \\ xampp`` இன் கீழ் "
 "நிறுவுவோம்."
 
-#: ../installation/preparation.rst:324
+#: ../installation/preparation.rst:323
 msgid ""
 "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), "
 "so you can start Apache and MySQL services."
@@ -499,7 +523,7 @@ msgstr ""
 "`` Xampp-control`` இயங்கக்கூடியதைத் தொடங்கவும் (நீங்கள் அதை `` c: \\ xampp`` இல் "
 "காணலாம்), எனவே நீங்கள் அப்பாச்சி மற்றும் MySQL சேவைகளைத் தொடங்கலாம்."
 
-#: ../installation/preparation.rst:330
+#: ../installation/preparation.rst:329
 #, fuzzy
 #| msgid ""
 #| "Once those steps done, download galette and move it to ``C:"
@@ -515,7 +539,7 @@ msgstr ""
 "கேலட்`` க்கு நகர்த்தவும், வலை பயன்பாடு http://127.0.0.1/galette/ இலிருந்து "
 "கிடைக்கும். இந்த முகவரி ஐப் பார்வையிடவும், எனவே நிறுவல் செயல்முறை தொடங்குகிறது."
 
-#: ../installation/preparation.rst:334
+#: ../installation/preparation.rst:333
 msgid ""
 "Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of "
 "the required extensions are already present, but commented (line begins with "
@@ -526,10 +550,27 @@ msgstr ""
 "தெரிவிக்கின்றன (வரி ஒரு \";\" உடன் தொடங்குகிறது), அவற்றை அவிழ்த்து XAMPP ஐ "
 "மறுதொடக்கம் செய்யுங்கள்."
 
-#: ../installation/preparation.rst:336
+#: ../installation/preparation.rst:335
 msgid ""
 "`openssl` extension is missing in the file, to activate it just add the "
 "following to your `php.ini`: ``extension=php_openssl.dll``"
 msgstr ""
 "`OpenSsl` நீட்டிப்பு கோப்பில் இல்லை, அதை செயல்படுத்த, உங்கள்` php.ini` இல் "
 "பின்வருவனவற்றைச் சேர்க்கவும்: `` நீட்டிப்பு = php_openssl``"
+
+#~ msgid "|folder| `data/templates_c`"
+#~ msgstr "|folder| `தரவு/வார்ப்புருக்கள்_சி`"
+
+#~ msgid ""
+#~ "`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ or `PgAdmin <https://"
+#~ "www.pgadmin.org/download/?lang=fr_FR>`_ for PostgreSQL."
+#~ msgstr ""
+#~ "`phpPgAdmin <http://phppgadmin.sourceforge.net>`_ or `PgAdmin <https://"
+#~ "www.pgadmin.org/download/?lang=fr_FR>`_ க்கு PostgreSQL."
+
+#~ msgid ""
+#~ "Additional information are available at: https://docs.ovh.com/fr/fr/web/"
+#~ "hosting/configurer-le-php-sur-son-hebergement-web-mutu-2014/"
+#~ msgstr ""
+#~ "கூடுதல் தகவல்கள் இங்கு கிடைக்கின்றன: https://docs.ovh.com/fr/fr/web/hosting/"
+#~ "configurer-le-php-sur-son-hebergent-web-mutu-2014/"
