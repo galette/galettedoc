@@ -109,7 +109,7 @@ For the example, we will use a database named `mygalette` with a user `mygalette
 Those commands may vary, please refer to `MariaDB <https://mariadb.com/kb/en/library/documentation/>`_ or `PostgreSQL <https://docs.postgresqlfr.org>`_ documentations, or use a graphical tool:
 
 * `phpMyAdmin <https://www.phpmyadmin.net>`_ for MariaDB ;
-* `phpPgAdmin <http://phppgadmin.sourceforge.net>`_ or `PgAdmin <https://www.pgadmin.org/download/?lang=fr_FR>`_ for PostgreSQL.
+* `pgAdmin <https://www.pgadmin.org/>`_ for PostgreSQL.
 
 .. _installationsubdir:
 
@@ -229,7 +229,7 @@ Linux/Unix
 
 Installing Galette on Linux implies you have an access to the terminal on the server and required ACLs on directories.
 
-As an example, on `Fedora <https://fedora.org>`_, you will run (as root):
+As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as root):
 
 ::
 
@@ -259,7 +259,7 @@ FTP
 
 .. warning::
 
-   Some archive or FTP software may corrupt files... It is strongly advised if you use windows that you use `7zip <https://www.7-zip.fr>`_ to uncompress and `FileZilla <https://filezilla-project.org/>`_ for FTP transfers.
+   Some archive or FTP software may corrupt files... It is strongly advised if you use windows that you use `7zip <https://www.7-zip.org/>`_ to uncompress and `FileZilla <https://filezilla-project.org/>`_ for FTP transfers.
 
 Once source code has been retrieved locally, use :samp:`tar xjvf {galette.tar.bz2}` command under Linux/Unix/MacOS or a graphical tool under Windows.
 
@@ -284,9 +284,7 @@ If you're hosted on Ionos; and want to use a specific subdomain for Galette, you
 OVH
 ---
 
-This hosting company offers to `change PHP version you use from your customer account <https://docs.ovh.com/fr/hosting/configurer-le-php-sur-son-hebergement-web-mutu-2014/>`_.
-
-Additional information are available at: https://docs.ovh.com/fr/fr/web/hosting/configurer-le-php-sur-son-hebergement-web-mutu-2014/
+This hosting company offers to `change PHP version you use from your customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/configure-your-web-hosting>`_.
 
 .. warning::
 
@@ -299,7 +297,7 @@ Additional information are available at: https://docs.ovh.com/fr/fr/web/hosting/
 Nginx
 -----
 
-`Nginx webserver <https://nginx.com>`_ configuration is different from Apache one (see `Nginx documentation for a more complete explanation <https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-htaccess/>`_).
+`Nginx webserver <https://nginx.org>`_ configuration is different from Apache one (see `Nginx documentation for a more complete explanation <https://nginx.org/en/docs/http/converting_rewrite_rules.html>`_).
 
 So you have to convert restriction access files in Nginx configuration, as for example:
 
@@ -314,7 +312,7 @@ So you have to convert restriction access files in Nginx configuration, as for e
 Windows
 =======
 
-Installation described here rely on `XAMPP <https://www.apachefriends.org/xampp-windows.html>`_; other installation methods exist but are not listed here.
+Installation described here rely on `XAMPP <https://www.apachefriends.org/>`_; other installation methods exist but are not listed here.
 
 First of all, download XAMPP on your computer. Let's install it under ``C:\xampp``.
 

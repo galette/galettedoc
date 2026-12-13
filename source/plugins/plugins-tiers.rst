@@ -20,7 +20,7 @@ Plugins should (this is a strong recommendation, not an obligation) be localized
 Join community
 ==============
 
-Github organization system does not allow to request inclusion, you will have to contact Galette team from mailing lists, giving them your Github account name.
+Github organization system does not allow to request inclusion, you will have to contact Galette team from one of the channels of the `contact page <https://galette.eu/site/contact/>`_, giving them your Github account name.
 An invitation will then be send to you.
 
 Add a plugin
