@@ -399,7 +399,7 @@ The **Previous versions** card only shows when the cache sits in its default dir
 
    OPcache memory is shared by every application of the same PHP pool: resetting it applies to all of them, not only to Galette.
 
-Some caches are not cleared along with the others, since clearing them is not free: the towns located for the :ref:`maps <maps>`, the date telemetry data were last sent, the files handed to the post-contribution script, and the requests recorded by the debug bar. They can only be cleared one by one, with the :ref:`galette:cache:clear command <cli_cache_clear>`, which also lists what each cache holds.
+Some caches are not cleared along with the others, since clearing them is not free: the towns located for the :ref:`maps <maps>`, the date telemetry data were last sent, and the requests recorded by the debug bar. They can only be cleared one by one, with the :ref:`galette:cache:clear command <cli_cache_clear>`, which also lists what each cache holds.
 
 .. _galettemodes:
 
