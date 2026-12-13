@@ -36,6 +36,25 @@ Member card
 
 Besides the information of the form, the member card lists the groups the member belongs to or manages and, to those who can manage roles, the :ref:`roles <roles>` given to them. Their :ref:`position <maps_positions>` is displayed beside the card when maps are enabled.
 
+.. _member_homonyms:
+
+Members with the same name
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. versionadded:: 1.4.0
+
+Galette checks no other member has the same name before a member is added, or when the name or surname of a member changes. Names are compared whatever their case, accents, hyphens, apostrophes or spaces, and name and surname may be swapped: "Jean-Pierre Dupont" and "DUPONT jean pierre" have the same name.
+
+When such members exist, nothing is stored: the form is displayed again with what you entered, and lists them above the form:
+
+* each member links to their card, opened in a new tab, and shows their birth date when it is known; **Same birth date** flags the ones born on the same day,
+* members you are not allowed to see, out of the groups you manage for example, are only counted, without their name,
+* check **This is another person, store anyway** and store again to add the member.
+
+A member registering from the public pages, or adding one of their children, is never warned: the member is stored, and nothing tells them someone already has this name. Members with the same name are then written in the history, and listed in the email sent to the administrators.
+
+This check can be turned off from the :ref:`preferences <pref_parameters>`.
+
 Duplicate, remove
 ^^^^^^^^^^^^^^^^^
 
@@ -312,6 +331,16 @@ The `dry run` checkbox (checked per default) is designed to test your file data 
 When one line is incorrect, nothing from the file is stored in the database. Using the dry run first is still advised, to fix all errors before importing.
 
 Galette displays error messages if something went wrong, in dry-run mode or not. A successful dry run says nothing has been stored.
+
+.. versionadded:: 1.4.0
+
+Rows with the same name as an existing member, or as a previous row of the file, are listed as well, compared as on the :ref:`member form <member_homonyms>`. **Rows with the same name as a member** tells what to do with them:
+
+* **Stop and list them**, the default: nothing is imported; each row is listed with the members or rows having the same name,
+* **Skip them**: other rows are imported; skipped rows are listed, and counted,
+* **Import them anyway**: rows are imported as any other one, and still listed.
+
+A dry run behaves as the import would. Galette remembers your choice for the next imports. This choice is not offered when the check is turned off in the :ref:`preferences <pref_parameters>`.
 
 .. note::
 
