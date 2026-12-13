@@ -13,13 +13,14 @@
 # Francisco Serrador <fserrador@gmail.com>, 2025, 2026.
 # Brayan Rincon <brayan262@gmail.com>, 2026.
 # Johan Cwiklinski <trasher@users.noreply.hosted.weblate.org>, 2026.
+# bracodev <brayan262@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-07 07:33+0100\n"
-"PO-Revision-Date: 2026-12-11 01:51+0000\n"
-"Last-Translator: Brayan Rincon <brayan262@gmail.com>\n"
+"PO-Revision-Date: 2026-12-13 02:51+0000\n"
+"Last-Translator: bracodev <brayan262@gmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/galette/doc-user-"
 "preferences/es/>\n"
 "Language: es\n"
@@ -27,7 +28,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.2.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 # bb82d12690f041fe9ce17a4dafa77602
 #: ../usermanual/preferences.rst:5
@@ -130,6 +131,9 @@ msgid ""
 "be the one entered in the form, or the phone or mobile phone of a staff "
 "member,"
 msgstr ""
+"**Teléfono**: el número de teléfono de la asociación; como con la dirección, "
+"puede ser el introducido en el formulario o el teléfono o el móvil de un "
+"miembro del personal"
 
 # 5180f33b82fd4ba58e56dc6e727273a0
 #: ../usermanual/preferences.rst:34
@@ -148,6 +152,8 @@ msgid ""
 "**Prevent search engines indexation**: asks search engines not to list the "
 "pages of your Galette,"
 msgstr ""
+"**Prevenir la indexación por motores de búsqueda**: solicita a los motores "
+"de búsqueda que no incluyan las páginas de tu Galette en sus resultados"
 
 # 247f6002685e418d9f2a7cb95bc863a6
 #: ../usermanual/preferences.rst:37
@@ -240,6 +246,8 @@ msgid ""
 "**Number of columns on the member form**: display the member form on one, "
 "two or three columns,"
 msgstr ""
+"**Número de columnas en el formulario de socio**: muestra el formulario de "
+"socio en una, dos o tres columnas"
 
 # bd1b1fd725e941ba94687926542048b2
 #: ../usermanual/preferences.rst:68
@@ -318,12 +326,20 @@ msgid ""
 "December 31st, a member who pays in November is up to date until the end of "
 "the next year,"
 msgstr ""
+"**Número de meses ofrecidos**: cuando se establece el comienzo de la "
+"afiliación, las cotizaciones registradas durante los últimos meses del "
+"período son válidas para todo el próximo período. Con 2 meses ofrecidos y un "
+"período que termina el 31 de diciembre, un socio que pague en noviembre "
+"estará al día hasta el final del próximo año"
 
 #: ../usermanual/preferences.rst:82
 msgid ""
 "**Force member picture ratio**: resize and crop the pictures of the members "
 "to the selected ratio (square, portrait or landscape),"
 msgstr ""
+"**Fijar la proporción de la imagen del socio**: ajusta y recorta las "
+"imágenes de los socios a la proporción seleccionada (cuadrada, retrato o "
+"paisaje)"
 
 #: ../usermanual/preferences.rst:83
 msgid ""
@@ -331,6 +347,10 @@ msgid ""
 "the empty adhesion form on the public pages and on the registration form, "
 "for people who would rather fill it in on paper,"
 msgstr ""
+"**Mostrar el enlace para descargar el formulario de adhesión vacío**: "
+"muestra un enlace al formulario de adhesión vacío en las páginas públicas y "
+"en el formulario de registro, para las personas que prefieran completarlo en "
+"papel"
 
 # 6e1b10865ff44371a21c7b0615fab330
 #: ../usermanual/preferences.rst:84
@@ -346,12 +366,20 @@ msgid ""
 "members**, to **Admin and staff only**, be **Hidden**, or **Inherit** the "
 "default; see :ref:`public pages <man_public_pages>`,"
 msgstr ""
+"**Visibilidad de las páginas públicas**: quién puede ver cada página "
+"pública, o la **Visibilidad predeterminada** para las páginas que no se "
+"listan, incluyendo las de los complementos. Cada página puede mostrarse a "
+"**Todos**, a **Miembros actualizados**, a **Admin y personal solo**, estar "
+"** Oculta**, o **Heredar** la predeterminada; consulta :ref:`páginas "
+"públicas <man_public_pages>`,"
 
 #: ../usermanual/preferences.rst:86
 msgid ""
 "**Include groups managers with staff?**: list the group managers on the "
 "public staff pages,"
 msgstr ""
+"**Incluir a los gestores de grupos en el personal?**: listar a los gestores "
+"de grupos en las páginas de personal públicas"
 
 # 8bb200572da846a29bc1b1445c3ee1d9
 #: ../usermanual/preferences.rst:88
@@ -715,6 +743,8 @@ msgid ""
 "**SMTP user** and **SMTP password**: the credentials given by your mail "
 "provider. Leave the password empty to keep the current one,"
 msgstr ""
+"**Usuario SMTP** y **Contraseña SMTP**: las credenciales proporcionadas por "
+"tu proveedor de correo. Deja la contraseña en blanco para mantener la actual"
 
 # a096fb582d5d4e0ca73aae2ef21e5945
 #: ../usermanual/preferences.rst:171
@@ -814,24 +844,33 @@ msgid ""
 "the default, keeps the historical behavior: one single message carrying "
 "every recipient in blind copy,"
 msgstr ""
+"``pref_mail_batch_size``: número máximo de destinatarios por mensaje. ``0``, "
+"el valor predeterminado, mantiene el comportamiento histórico: un solo "
+"mensaje con todos los destinatarios en copia oculta"
 
 #: ../usermanual/preferences.rst:209
 msgid ""
 "``pref_mail_batch_delay``: pause, in seconds, between two messages. ``0`` by "
 "default, no pause,"
 msgstr ""
+"``pref_mail_batch_delay``: pausa, en segundos, entre dos mensajes. ``0`` por "
+"defecto, sin pausa"
 
 #: ../usermanual/preferences.rst:210
 msgid ""
 "``pref_mail_hourly_limit``: maximum number of recipients per hour. ``0``, "
 "the default, means no limit,"
 msgstr ""
+"``pref_mail_hourly_limit``: número máximo de destinatarios por hora. ``0``, "
+"el valor predeterminado, significa que no hay límite"
 
 #: ../usermanual/preferences.rst:211
 msgid ""
 "``pref_mail_daily_limit``: maximum number of recipients per day. ``0``, the "
 "default, means no limit,"
 msgstr ""
+"``pref_mail_daily_limit``: número máximo de destinatarios por día. ``0``, el "
+"valor predeterminado, significa que no hay límite"
 
 #: ../usermanual/preferences.rst:212
 msgid ""
