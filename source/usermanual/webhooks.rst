@@ -16,8 +16,6 @@ Webhooks let Galette notify other services - an automation tool, the association
 
 Each notification is an HTTP ``POST`` request with a JSON body, signed so the receiver can make sure it comes from your Galette instance. Notifications are sent in the background, and tried again for a while when the service does not answer.
 
-Webhooks replace the :ref:`post contribution script <man_preferences>`, deprecated in Galette 1.4 and removed in 1.5. To be told about new contributions, subscribe a webhook to the ``contribution.created`` event: its data holds the contribution and a summary of the member it belongs to. Unlike the script, it does not hand over the contribution PDF.
-
 .. image:: ../_styles/static/images/usermanual/webhooks_list.png
    :scale: 50%
    :align: center

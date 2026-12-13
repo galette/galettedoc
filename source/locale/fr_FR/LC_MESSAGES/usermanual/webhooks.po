@@ -59,29 +59,14 @@ msgstr ""
 "retentées pendant un certain temps quand le service ne répond pas."
 
 #: ../usermanual/webhooks.rst:19
-msgid ""
-"Webhooks replace the :ref:`post contribution script <man_preferences>`, "
-"deprecated in Galette 1.4 and removed in 1.5. To be told about new "
-"contributions, subscribe a webhook to the ``contribution.created`` event: "
-"its data holds the contribution and a summary of the member it belongs to. "
-"Unlike the script, it does not hand over the contribution PDF."
-msgstr ""
-"Les webhooks remplacent le :ref:`script post contribution "
-"<man_preferences>`, déprécié dans Galette 1.4 et supprimé en 1.5. Pour être "
-"prévenu des nouvelles contributions, abonnez un webhook à l'événement "
-"``contribution.created`` : ses données contiennent la contribution et un "
-"résumé du membre auquel elle appartient. Contrairement au script, il ne "
-"transmet pas le PDF de la contribution."
-
-#: ../usermanual/webhooks.rst:21
 msgid "Webhooks list"
 msgstr "Liste des webhooks"
 
-#: ../usermanual/webhooks.rst:27
+#: ../usermanual/webhooks.rst:25
 msgid "Managing webhooks"
 msgstr "Gérer les webhooks"
 
-#: ../usermanual/webhooks.rst:29
+#: ../usermanual/webhooks.rst:27
 msgid ""
 "Webhooks are managed from the **Configuration > Webhooks** menu, by those "
 "granted the **Manage webhooks** permission - administrators by default, "
@@ -91,11 +76,11 @@ msgstr ""
 "qui ont la permission **Gérer les webhooks** - les administrateurs par "
 "défaut, voir les :ref:`rôles <roles>`. Chaque webhook a :"
 
-#: ../usermanual/webhooks.rst:31
+#: ../usermanual/webhooks.rst:29
 msgid "**Name**: a label for you, never sent,"
 msgstr "**Nom** : un libellé pour vous, jamais envoyé,"
 
-#: ../usermanual/webhooks.rst:32
+#: ../usermanual/webhooks.rst:30
 msgid ""
 "**URL**: the address requests are sent to. Only ``http`` and ``https`` "
 "addresses are accepted, without any login or password in them. Prefer "
@@ -109,7 +94,7 @@ msgstr ""
 "et la liste affiche un avertissement à côté de ces adresses. L'adresse doit "
 "aussi être publique, voir les :ref:`services locaux <webhooks_local>`,"
 
-#: ../usermanual/webhooks.rst:33
+#: ../usermanual/webhooks.rst:31
 msgid ""
 "**Data access level**: staff member or administrator; members data is sent "
 "as a user with this role would see it - see :ref:`what is sent "
@@ -120,20 +105,20 @@ msgstr ""
 "les verrait - voir :ref:`ce qui est envoyé <webhooks_payload>`. Il ne peut "
 "pas être supérieur à votre propre niveau d'accès,"
 
-#: ../usermanual/webhooks.rst:34
+#: ../usermanual/webhooks.rst:32
 msgid "**Active**: an inactive webhook is kept, but nothing is sent to it,"
 msgstr ""
 "**Actif** : un webhook inactif est conservé, mais rien ne lui est envoyé,"
 
-#: ../usermanual/webhooks.rst:35
+#: ../usermanual/webhooks.rst:33
 msgid "**Events**: what the service is notified of."
 msgstr "**Événements** : ce dont le service est prévenu."
 
-#: ../usermanual/webhooks.rst:37
+#: ../usermanual/webhooks.rst:35
 msgid "Webhook form"
 msgstr "Formulaire d'un webhook"
 
-#: ../usermanual/webhooks.rst:42
+#: ../usermanual/webhooks.rst:40
 msgid ""
 "Once the webhook is stored, its form shows the **signing secret** the "
 "receiver needs to :ref:`check requests <webhooks_signature>`, with a button "
@@ -146,17 +131,17 @@ msgstr ""
 "secret** le remplace immédiatement : le destinataire refuse les requêtes "
 "tant qu'il n'a pas reçu le nouveau."
 
-#: ../usermanual/webhooks.rst:44
+#: ../usermanual/webhooks.rst:42
 msgid "Available events are:"
 msgstr "Les événements disponibles sont :"
 
-#: ../usermanual/webhooks.rst:46
+#: ../usermanual/webhooks.rst:44
 msgid ""
 "**Members**: ``member.created``, ``member.updated`` and ``member.deleted``,"
 msgstr ""
 "**Adhérents** : ``member.created``, ``member.updated`` et ``member.deleted``,"
 
-#: ../usermanual/webhooks.rst:47
+#: ../usermanual/webhooks.rst:45
 msgid ""
 "**Contributions**: ``contribution.created``, ``contribution.updated`` and "
 "``contribution.deleted``,"
@@ -164,7 +149,7 @@ msgstr ""
 "**Contributions** : ``contribution.created``, ``contribution.updated`` et "
 "``contribution.deleted``,"
 
-#: ../usermanual/webhooks.rst:48
+#: ../usermanual/webhooks.rst:46
 msgid ""
 "**Transactions**: ``transaction.created``, ``transaction.updated`` and "
 "``transaction.deleted``,"
@@ -172,12 +157,12 @@ msgstr ""
 "**Transactions** : ``transaction.created``, ``transaction.updated`` et "
 "``transaction.deleted``,"
 
-#: ../usermanual/webhooks.rst:49
+#: ../usermanual/webhooks.rst:47
 msgid "**Groups**: ``group.created``, ``group.updated`` and ``group.deleted``."
 msgstr ""
 "**Groupes** : ``group.created``, ``group.updated`` et ``group.deleted``."
 
-#: ../usermanual/webhooks.rst:51
+#: ../usermanual/webhooks.rst:49
 msgid ""
 "Removing a member also removes their contributions and transactions: a "
 "``contribution.deleted`` and a ``transaction.deleted`` event is sent for "
@@ -187,7 +172,7 @@ msgstr ""
 "événement ``contribution.deleted`` et ``transaction.deleted`` est envoyé "
 "pour chacune d'elles, avant ``member.deleted``."
 
-#: ../usermanual/webhooks.rst:55
+#: ../usermanual/webhooks.rst:53
 msgid ""
 "Group events carry neither the members nor the managers of the group, and "
 "adding or removing them is not reported as such."
@@ -195,11 +180,11 @@ msgstr ""
 "Les événements de groupe ne transportent ni les membres ni les responsables "
 "du groupe, et leur ajout ou retrait n'est pas signalé en tant que tel."
 
-#: ../usermanual/webhooks.rst:60
+#: ../usermanual/webhooks.rst:58
 msgid "What is sent"
 msgstr "Ce qui est envoyé"
 
-#: ../usermanual/webhooks.rst:62
+#: ../usermanual/webhooks.rst:60
 msgid ""
 "Every request carries a JSON body with the event type, the date it occurred "
 "on, and the data of the changed item:"
@@ -207,7 +192,7 @@ msgstr ""
 "Chaque requête transporte un corps JSON avec le type d'événement, la date à "
 "laquelle il s'est produit, et les données de l'élément modifié :"
 
-#: ../usermanual/webhooks.rst:83
+#: ../usermanual/webhooks.rst:81
 msgid ""
 "Members fields follow the :ref:`core fields access rights <fields_acls>`: a "
 "field is sent only if a user with the webhook **data access level** - staff "
@@ -221,7 +206,7 @@ msgstr ""
 "envoyé, quel que soit le niveau. Choisissez le niveau le plus bas dont le "
 "service a réellement besoin."
 
-#: ../usermanual/webhooks.rst:85
+#: ../usermanual/webhooks.rst:83
 msgid ""
 "Since a webhook gives access to the data it sends, through its address and "
 "its deliveries log, a webhook whose access level is higher than yours is not "
@@ -234,7 +219,7 @@ msgstr ""
 "permission **Gérer les webhooks** ne voit et ne gère que les webhooks de "
 "niveau membre du bureau."
 
-#: ../usermanual/webhooks.rst:87
+#: ../usermanual/webhooks.rst:85
 msgid ""
 "Data is filtered when the notification is queued. If the access level of a "
 "webhook is lowered afterwards, its notifications still waiting are given up "
@@ -246,7 +231,7 @@ msgstr ""
 "encore en attente sont abandonnées plutôt qu'envoyées avec des données qu'il "
 "n'a plus le droit de recevoir ; cela s'applique aussi à **Renvoyer**."
 
-#: ../usermanual/webhooks.rst:89
+#: ../usermanual/webhooks.rst:87
 msgid ""
 "Contributions and transactions carry their type and payment type labels as "
 "they are stored, not translated, and a short summary of the member they "
@@ -263,11 +248,11 @@ msgstr ""
 "de l'adhérent supprimé, puisque rien d'autre ne subsiste après sa "
 "suppression."
 
-#: ../usermanual/webhooks.rst:91
+#: ../usermanual/webhooks.rst:89
 msgid "Requests also have the following headers:"
 msgstr "Les requêtes ont aussi les en-têtes suivants :"
 
-#: ../usermanual/webhooks.rst:93
+#: ../usermanual/webhooks.rst:91
 msgid ""
 "**webhook-id**: an identifier of the notification. It stays the same when a "
 "notification is sent again, so the receiver can ignore one it already "
@@ -277,26 +262,26 @@ msgstr ""
 "une notification est renvoyée, afin que le destinataire puisse ignorer une "
 "notification déjà traitée,"
 
-#: ../usermanual/webhooks.rst:94
+#: ../usermanual/webhooks.rst:92
 msgid ""
 "**webhook-timestamp**: when the request was signed, as a Unix timestamp,"
 msgstr ""
 "**webhook-timestamp** : la date de signature de la requête, sous forme "
 "d'horodatage Unix,"
 
-#: ../usermanual/webhooks.rst:95
+#: ../usermanual/webhooks.rst:93
 msgid "**webhook-signature**: the signature of the request,"
 msgstr "**webhook-signature** : la signature de la requête,"
 
-#: ../usermanual/webhooks.rst:96
+#: ../usermanual/webhooks.rst:94
 msgid "**User-Agent**: ``Galette/`` followed by the Galette version."
 msgstr "**User-Agent** : ``Galette/`` suivi de la version de Galette."
 
-#: ../usermanual/webhooks.rst:101
+#: ../usermanual/webhooks.rst:99
 msgid "Checking signatures"
 msgstr "Vérifier les signatures"
 
-#: ../usermanual/webhooks.rst:103
+#: ../usermanual/webhooks.rst:101
 msgid ""
 "Requests are signed following the `Standard Webhooks <https://"
 "www.standardwebhooks.com/>`_ specification, and libraries checking them "
@@ -311,7 +296,7 @@ msgstr ""
 "correspond pas, ainsi que les requêtes signées il y a plus de quelques "
 "minutes."
 
-#: ../usermanual/webhooks.rst:105
+#: ../usermanual/webhooks.rst:103
 msgid ""
 "Without such a library, the check goes as follows: the secret is the part "
 "after ``whsec_``, base64 decoded. The signature is the base64 encoded HMAC-"
@@ -323,7 +308,7 @@ msgstr ""
 "SHA256 encodé en base64 des valeurs de ``webhook-id``, ``webhook-timestamp`` "
 "et du corps brut, jointes par des points, préfixé par ``v1,``. En PHP :"
 
-#: ../usermanual/webhooks.rst:128
+#: ../usermanual/webhooks.rst:126
 msgid ""
 "Use the raw body exactly as received: decoding then encoding JSON again "
 "changes it, and the signature no longer matches."
@@ -331,11 +316,11 @@ msgstr ""
 "Utilisez le corps brut exactement tel qu'il a été reçu : décoder puis "
 "réencoder le JSON le modifie, et la signature ne correspond plus."
 
-#: ../usermanual/webhooks.rst:131
+#: ../usermanual/webhooks.rst:129
 msgid "Deliveries and retries"
 msgstr "Envois et nouvelles tentatives"
 
-#: ../usermanual/webhooks.rst:133
+#: ../usermanual/webhooks.rst:131
 msgid ""
 "A notification is delivered when the service answers with a ``2xx`` status "
 "code. Any other answer, no answer within 5 seconds, or a redirection - "
@@ -350,7 +335,7 @@ msgstr ""
 "minutes, 2 heures, puis 8 heures après la tentative précédente. Après 6 "
 "tentatives en échec, Galette abandonne."
 
-#: ../usermanual/webhooks.rst:135
+#: ../usermanual/webhooks.rst:133
 msgid ""
 "A ``410 Gone`` answer means the service no longer wants notifications: "
 "Galette deactivates the webhook right away. Activate it again from its form "
@@ -360,7 +345,7 @@ msgstr ""
 "notifications : Galette désactive immédiatement le webhook. Réactivez-le "
 "depuis son formulaire si besoin."
 
-#: ../usermanual/webhooks.rst:137
+#: ../usermanual/webhooks.rst:135
 msgid ""
 "The **Deliveries** page of each webhook lists the last notifications, with "
 "their status, the last answer received, the number of attempts and the data "
@@ -370,7 +355,7 @@ msgstr ""
 "leur statut, la dernière réponse reçue, le nombre de tentatives et les "
 "données envoyées :"
 
-#: ../usermanual/webhooks.rst:139
+#: ../usermanual/webhooks.rst:137
 msgid ""
 "**Send a test event**: sends a ``webhook.ping`` event right away, and tells "
 "whether it was delivered. Handy to check the address and the signature check "
@@ -380,7 +365,7 @@ msgstr ""
 "``webhook.ping``, et indique s'il a été livré. Pratique pour vérifier "
 "l'adresse et la vérification de signature du destinataire,"
 
-#: ../usermanual/webhooks.rst:140
+#: ../usermanual/webhooks.rst:138
 msgid ""
 "**Send again**: sends a notification again right away, failed or not, with "
 "the same ``webhook-id``."
@@ -388,11 +373,11 @@ msgstr ""
 "**Renvoyer** : renvoie immédiatement une notification, en échec ou non, avec "
 "le même ``webhook-id``."
 
-#: ../usermanual/webhooks.rst:142
+#: ../usermanual/webhooks.rst:140
 msgid "Webhook deliveries"
 msgstr "Envois d'un webhook"
 
-#: ../usermanual/webhooks.rst:147
+#: ../usermanual/webhooks.rst:145
 msgid ""
 "Delivered and failed notifications are removed 30 days after their last "
 "attempt, each time notifications are sent, at the end of a request "
@@ -402,11 +387,11 @@ msgstr ""
 "dernière tentative, à chaque envoi de notifications, en fin de requête "
 "ou :ref:`en arrière-plan <webhooks_cron>`."
 
-#: ../usermanual/webhooks.rst:152
+#: ../usermanual/webhooks.rst:150
 msgid "Sending in the background"
 msgstr "Envoi en arrière-plan"
 
-#: ../usermanual/webhooks.rst:154
+#: ../usermanual/webhooks.rst:152
 msgid ""
 "Galette only stores notifications while it records a change, and sends them "
 "afterwards: a failing service never prevents a change from being recorded."
@@ -415,7 +400,7 @@ msgstr ""
 "modification, et les envoie ensuite : un service défaillant n'empêche jamais "
 "une modification d'être enregistrée."
 
-#: ../usermanual/webhooks.rst:156
+#: ../usermanual/webhooks.rst:154
 msgid ""
 "Per default, notifications are sent at the end of the request that recorded "
 "the change:"
@@ -423,7 +408,7 @@ msgstr ""
 "Par défaut, les notifications sont envoyées à la fin de la requête qui a "
 "enregistré la modification :"
 
-#: ../usermanual/webhooks.rst:158
+#: ../usermanual/webhooks.rst:156
 msgid ""
 "when PHP runs with PHP-FPM, the page goes to the browser first, then up to 5 "
 "notifications due are sent - those waiting for a new attempt included. "
@@ -434,7 +419,7 @@ msgstr ""
 "celles qui attendent une nouvelle tentative. Les tentatives ont donc lieu à "
 "la prochaine modification,"
 
-#: ../usermanual/webhooks.rst:159
+#: ../usermanual/webhooks.rst:157
 msgid ""
 "otherwise, the page waits until the notifications of that change are sent, "
 "and those waiting for a new attempt are never sent again."
@@ -443,7 +428,7 @@ msgstr ""
 "envoyées, et celles qui attendent une nouvelle tentative ne sont plus jamais "
 "envoyées."
 
-#: ../usermanual/webhooks.rst:161
+#: ../usermanual/webhooks.rst:159
 msgid ""
 "In both cases, Galette starts no new notification after 10 seconds. Those "
 "left are sent by the next requests that record a change with PHP-FPM, and "
@@ -454,7 +439,7 @@ msgstr ""
 "enregistrent une modification avec PHP-FPM, et uniquement par la tâche cron "
 "sinon."
 
-#: ../usermanual/webhooks.rst:163
+#: ../usermanual/webhooks.rst:161
 msgid ""
 "When notifications should have been sent for more than 15 minutes, the "
 "webhooks list shows a warning: this usually means the cron task is needed, "
@@ -464,18 +449,18 @@ msgstr ""
 "la liste des webhooks affiche un avertissement : cela signifie généralement "
 "que la tâche cron est nécessaire, et qu'elle n'est pas planifiée."
 
-#: ../usermanual/webhooks.rst:165
+#: ../usermanual/webhooks.rst:163
 msgid "For regular attempts, schedule a cron task:"
 msgstr "Pour des tentatives régulières, planifiez une tâche cron :"
 
-#: ../usermanual/webhooks.rst:171
+#: ../usermanual/webhooks.rst:169
 msgid ""
 "Or use the console command, :doc:`from the command line </command-line>`:"
 msgstr ""
 "Ou utilisez la commande console, :doc:`en ligne de commande </command-"
 "line>` :"
 
-#: ../usermanual/webhooks.rst:177
+#: ../usermanual/webhooks.rst:175
 msgid ""
 "Then set ``pref_webhooks_cron`` from the :ref:`advanced configuration "
 "<advanced_config>`: Galette stops sending at the end of requests, and leaves "
@@ -485,7 +470,7 @@ msgstr ""
 "<advanced_config>` : Galette cesse d'envoyer en fin de requête, et laisse "
 "tout à la tâche cron."
 
-#: ../usermanual/webhooks.rst:179
+#: ../usermanual/webhooks.rst:177
 msgid ""
 "The command ends in error when it gave up on a notification during its run - "
 "after its last failed attempt - so that a monitored cron task reports it."
@@ -494,11 +479,11 @@ msgstr ""
 "pendant son exécution - après sa dernière tentative en échec - afin qu'une "
 "tâche cron surveillée le signale."
 
-#: ../usermanual/webhooks.rst:184
+#: ../usermanual/webhooks.rst:182
 msgid "Local services"
 msgstr "Services locaux"
 
-#: ../usermanual/webhooks.rst:186
+#: ../usermanual/webhooks.rst:184
 msgid ""
 "Galette refuses webhooks to loopback, private, link-local or reserved "
 "addresses, such as ``127.0.0.1``, ``localhost``, ``192.168.1.10`` or "
@@ -517,7 +502,7 @@ msgstr ""
 "journal des envois. Les adresses sont vérifiées quand le webhook est "
 "enregistré, et à nouveau avant chaque envoi de notification."
 
-#: ../usermanual/webhooks.rst:188
+#: ../usermanual/webhooks.rst:186
 msgid ""
 "A webhook stored inactive with its address unchanged is not checked again: a "
 "webhook whose address is no longer accepted can still be deactivated."
@@ -526,7 +511,7 @@ msgstr ""
 "à nouveau : un webhook dont l'adresse n'est plus acceptée peut toujours être "
 "désactivé."
 
-#: ../usermanual/webhooks.rst:190
+#: ../usermanual/webhooks.rst:188
 msgid ""
 "If the receiving service runs on the same server or the same private network "
 "- an automation tool installed next to Galette, for instance - set "
@@ -540,7 +525,7 @@ msgstr ""
 "<advanced_config>`. Ne le faites que si tous ceux qui peuvent gérer les "
 "webhooks peuvent aussi atteindre ces services."
 
-#: ../usermanual/webhooks.rst:194
+#: ../usermanual/webhooks.rst:192
 msgid ""
 "Webhooks ignore proxies, such as those set with the ``HTTPS_PROXY`` or "
 "``HTTP_PROXY`` environment variables: a proxy resolves the address of the "
