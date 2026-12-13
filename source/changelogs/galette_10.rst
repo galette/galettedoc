@@ -1,5 +1,32 @@
 :orphan:
 
+.. _v1350:
+
+**************
+1.3.4 -> 1.3.5
+**************
+
+- Security related fixes
+- CSV exports showed broken accented characters when opened in Excel
+- Members CSV export failed with an error page when no member was selected
+- Full tables CSV exports are ordered on their primary key
+- A CSV import file with a quoted value left open could be imported, the following lines being read as part of that value
+- Moving a membership fee to another member left the due date of the previous one unchanged
+- A membership fee whose period was entirely within an existing one was not reported as overlapping
+- A contribution could be attached to a transaction while part of another one, or beyond the transaction amount
+- New ``{ADH_CREATION_DATE}`` replacement for the member creation date, in PDF models and emails
+- Member card failed to display for attached members when the parent field was set visible
+- Self subscription form showed the login even when it was not visible; a hidden login is generated again
+- No message was displayed when a member could not be removed because of its dependencies
+- Listing contributions logged an error for each one that is part of a transaction from another member
+- Reminders could be sent through the local mail server while emailing was disabled
+- Galette could still ask for an update once done, when the web server kept running the previous version (i.e. after switching a symlink)
+- Installer did not check documents and plugins data directories are writable
+- File sizes were always written in French units, whatever the language
+- Feature flags could not be turned on from environment variables for flags with hyphens, nor when PHP did not fill ``$_ENV``
+- "Reset fields configuration" tooltip described emails contents reset
+- Development files are no longer shipped in release archives
+
 .. _v1340:
 
 **************
