@@ -46,7 +46,7 @@ About Galette
 
 * `Galette website <https://galette.eu>`_,
 * :doc:`a GIT repository to manage Galette source code <source_code>`,
-* mailing lists,
+* `questions and answers <https://github.com/orgs/galette/discussions/categories/q-a>`_, live chat and mailing lists, listed on the `contact page <https://galette.eu/site/contact/>`_,
 * ...
 
 There are also a few external services:

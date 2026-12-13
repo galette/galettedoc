@@ -9,6 +9,8 @@ All repositories follow the same development model, therefore you will find two 
 * ``master``: this is always the latest stable release,
 * ``develop``: the development version, which may be unstable.
 
+Galette core and its documentation also have a maintenance branch, named after the stable version (``1.3.x`` for example), where fixes for the next bugfix release are gathered.
+
 
 .. table::
    :width: 100%
@@ -19,6 +21,7 @@ All repositories follow the same development model, therefore you will find two 
    Galette core        https://github.com/galette/galette
    Galette docker      https://github.com/galette/docker
    Documentation       https://github.com/galette/galettedoc
+   Official plugins    https://github.com/galette-plugins
    =================== =============================================
 
 .. _deps:
@@ -35,3 +38,5 @@ In order to install all third party dependencies, just go to the Galette source 
 
    $ cd galette.git
    $ ./bin/install_deps
+
+This script requires `Composer <https://getcomposer.org>`_ and `npm <https://npmjs.com>`_ (shipped with `Node.js <https://nodejs.org>`_) to be installed.

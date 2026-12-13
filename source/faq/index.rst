@@ -118,7 +118,7 @@ How to report a bug or ask for a feature?
 
 Bugs are reported in the `Galette issues on GitHub <https://github.com/galette/galette/issues/new/choose>`_, ideas and feature requests on `ideas.galette.eu <https://ideas.galette.eu>`_. The `bug or idea page <https://galette.eu/site/feedback/>`_ of the website explains both, step by step.
 
-If you have doubts, feel free to ask your questions on mailing lists ;)
+If you have doubts, feel free to ask your questions in the `Q&A discussions <https://github.com/orgs/galette/discussions/categories/q-a>`_ ;)
 
 Report a bug
 ------------
@@ -139,11 +139,11 @@ Describe the need of your association rather than a solution: developers may not
 How to search in lists archives?
 ********************************
 
-Mailing lists are the main communication channel for Galette, from its beginnings.
+Mailing lists have been a communication channel for Galette since its beginnings. Questions are now mostly asked in the `Q&A discussions <https://github.com/orgs/galette/discussions/categories/q-a>`_, which can be searched as well.
 
-See `contact page <https://galette.eu/site/contact#mailing-lists>`_ for more information.
+See `contact page <https://galette.eu/site/contact/#mailing-lists>`_ for more information.
 
-The most simple and reliable way to `search on past Galette related discussion <https://www.mail-archive.com/search?l=all&q=galette&a=1>`_ is to make a query on mail archive services.
+Since March 2024, lists are archived online: `galette-users <https://lists.mailman3.com/hyperkitty/list/galette-users@mailman3.com/>`_ and `galette-devel <https://lists.mailman3.com/hyperkitty/list/galette-devel@mailman3.com/>`_. Older discussions can be searched on `The Mail Archive <https://www.mail-archive.com/search?l=all&q=galette&a=1>`_.
 
 **************************************************
 How to use same email address for several members?

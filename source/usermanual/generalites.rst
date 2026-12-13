@@ -147,7 +147,7 @@ We do our best for the Galette interface to be:
 * HTML semantic respectful,
 * accessible (without any WCAG, WAI or equivalent tests run).
 
-If you find places where one of those points is incorrect, do not hesitate to tell us on the tracker or on the mailing list!
+If you find places where one of those points is incorrect, do not hesitate to `open an issue <https://github.com/galette/galette/issues>`_ or to tell us on one of the channels of the `contact page <https://galette.eu/site/contact/>`_!
 
 .. _history:
 
