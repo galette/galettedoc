@@ -26,6 +26,17 @@
 - Feature flags could not be turned on from environment variables for flags with hyphens, nor when PHP did not fill ``$_ENV``
 - "Reset fields configuration" tooltip described emails contents reset
 - Development files are no longer shipped in release archives
+- Requests with a malformed origin failed with an error instead of being refused
+- Saving a dynamic field removed in the meantime failed with an error page
+- Sending a new password link from a member page failed with an error page when the member had no email address
+- Scheduled payments list failed with an error when a scheduled payment had no valid date
+- Saving a membership fee with an extension but without a contribution type failed with an error instead of asking for the type
+- Attendance sheet failed with an error when its date was not typed in the expected format
+- Parameted exports set as inactive were still listed, while those explicitly set as active were not
+- A dynamic choice stored as text (i.e. by an import) was not recognized when it was the first one
+- Exporting contributions or scheduled payments as CSV without any selection failed with an error page
+- Updating an instance installed before Galette 0.7 failed at the database step of the installer
+- Third party libraries have been updated
 
 .. _v1340:
 
