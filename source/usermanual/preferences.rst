@@ -84,6 +84,7 @@ Galette related parameters:
 * **Default membership extension**: membership extension in months,
 * **Beginning of membership**: beginning date of the financial period,
 * **Number of months offered**: when a beginning of membership is set, the contributions recorded during the last months of the period are valid for the whole next period as well. With 2 months offered and a period ending on December 31st, a member who pays in November is up to date until the end of the next year,
+* **Membership continuity**: when memberships are extended by a number of months, a contribution paid at most this number of months after the end of membership continues it, instead of starting on the payment date. With 2 months and a membership ending on March 31st, a contribution paid on May 15th starts on April 1st; paid in July, it starts on the payment date. None by default,
 * **Force member picture ratio**: resize and crop the pictures of the members to the selected ratio (square, portrait or landscape),
 * **Display the link to download the empty adhesion form**: display a link to the empty adhesion form on the public pages and on the registration form, for people who would rather fill it in on paper,
 * **Public pages enabled**: enable or disable public pages,
