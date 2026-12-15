@@ -36,6 +36,9 @@
 - A dynamic choice stored as text (i.e. by an import) was not recognized when it was the first one
 - Exporting contributions or scheduled payments as CSV without any selection failed with an error page
 - Updating an instance installed before Galette 0.7 failed at the database step of the installer
+- Galette failed to load plugins when one of the configured plugins directories did not exist
+- Members forms and saving members, contributions or transactions were slow on PostgreSQL
+- Displaying the contributions status of a member who never contributed set the due date to the current day
 - Third party libraries have been updated
 
 .. _v1340:
