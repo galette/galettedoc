@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-13 21:25+0100\n"
-"PO-Revision-Date: 2026-12-14 21:44+0000\n"
+"PO-Revision-Date: 2026-12-15 15:05+0000\n"
 "Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
@@ -476,6 +476,10 @@ msgid ""
 "complete`` displays everything about each plugin, such as its description, "
 "its author, whether it has a database, and why it is disabled."
 msgstr ""
+"``--enabled`` in ``--disabled`` izpišeta le omogočene oziroma onemogočene "
+"vtičnike; ``--complete`` prikaže vse podatke o posameznem vtičniku, kot so "
+"njegov opis, avtor, podatek o tem, ali vtičnik uporablja zbirko podatkov, "
+"ter razlog, zakaj je onemogočen."
 
 #: ../command-line.rst:444
 msgid "Available commands are:"
@@ -490,22 +494,21 @@ msgid "``galette:plugins:enable``: enable a plugin"
 msgstr "``galette:plugins:enable``: omogoči vtičnik"
 
 #: ../command-line.rst:448
-#, fuzzy
-#| msgid "``galette:plugins:install-db``: install a plugin database"
 msgid ""
 "``galette:plugins:install-db``: install a plugin database, or update it when "
 "the plugin needs it"
-msgstr "``galette:plugins:install-db``: namestitev baze podatkov vtičnikov"
+msgstr ""
+"``galette:plugins:install-db``: namesti zbirko podatkov vtičnika ali jo "
+"posodobi, ko to vtičnik zahteva"
 
 #: ../command-line.rst:452
-#, fuzzy
-#| msgid "Plugin database installation will remove any existing plugin tables!"
 msgid ""
 "Plugin database installation will remove any existing plugin tables! A "
 "plugin that needs an update keeps its data: only its update scripts are run."
 msgstr ""
-"Namestitev baze podatkov vtičnikov bo odstranila vse obstoječe tabele "
-"vtičnikov!"
+"Namestitev podatkovne baze vtičnika bo odstranila vse obstoječe tabele "
+"vtičnika! Vtičnik, ki potrebuje posodobitev, ohrani svoje podatke: izvedejo "
+"se le njegovi skripti za posodobitev."
 
 #: ../command-line.rst:454
 msgid ""
