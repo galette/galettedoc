@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-13 21:25+0100\n"
-"PO-Revision-Date: 2026-12-09 17:47+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-15 15:06+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "install-update/sl/>\n"
 "Language: sl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 2026.12.2.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../installation/update.rst:5
 msgid "Updating"
@@ -145,11 +145,11 @@ msgstr ""
 msgid ""
 "``data/documents`` contains the :ref:`documents <documents>` of the "
 "association,"
-msgstr ""
+msgstr "``data/documents`` vsebuje :ref:`documents <dokumenti>` asociacije,"
 
 #: ../installation/update.rst:38
 msgid "``data/plugins`` remembers which plugins have been disabled,"
-msgstr ""
+msgstr "``data/plugins`` si zapomni, kateri vtičniki so bili onemogočeni,"
 
 #: ../installation/update.rst:39
 msgid ""
@@ -157,10 +157,13 @@ msgid ""
 "local_acls.inc.php``, ``config/local_export_fields.inc.php`` and ``config/"
 "exports.yaml``, if you created any of them,"
 msgstr ""
+"``config/behavior.inc.php``, ``config/local_paths.inc.php``, ``config/"
+"local_acls.inc.php``, ``config/local_export_fields.inc.php`` in ``config/"
+"exports.yaml``, če ste katerega od njih ustvarili,"
 
 #: ../installation/update.rst:40
 msgid "``lang/*_local_lang.php``, if you overrode some translations,"
-msgstr ""
+msgstr "``lang/*_local_lang.php``, če ste prepisali nekatere prevode,"
 
 #: ../installation/update.rst:41
 msgid ""
@@ -228,14 +231,12 @@ msgid "If it asks you nothing you're just done already ;)"
 msgstr "Če te nič ne vpraša, si že končal ;)"
 
 #: ../installation/update.rst:61
-#, fuzzy
-#| msgid "Updating database"
 msgid "Updating to Galette 1.4"
-msgstr "Posodabljanje baze podatkov"
+msgstr "Posodobitev na Galette 1.4"
 
 #: ../installation/update.rst:63
 msgid "Some changes are made on update to Galette 1.4:"
-msgstr ""
+msgstr "Pri posodobitvi na Galette 1.4 so uvedene nekatere spremembe:"
 
 #: ../installation/update.rst:65
 msgid ""
@@ -244,6 +245,10 @@ msgid ""
 "contributions and transactions - become :ref:`system roles <roles_upgrade>`, "
 "and are removed from the preferences,"
 msgstr ""
+"**Vloge**: pravice, ki so bile določene v nastavitvah – ustvarjanje članov "
+"in kaj lahko upravitelji skupin počnejo s člani, skupinami, poštnimi "
+"sporočili, izvozi, prispevki in transakcijami – postanejo :ref:`sistemske "
+"vloge <roles_upgrade>` in so odstranjene iz nastavitev,"
 
 #: ../installation/update.rst:66
 msgid ""
@@ -251,6 +256,10 @@ msgid ""
 "plugin stored. That plugin cannot be enabled anymore: do not copy it to the "
 "new installation directory. See :ref:`maps <maps>`,"
 msgstr ""
+"**Zemljevidi**: zemljevidi so zdaj del sistema Galette in prevzemajo podatke "
+"o lokacijah, ki so bili prej shranjeni v vtičniku za zemljevide. Tega "
+"vtičnika ni več mogoče omogočiti; ne kopirajte ga v mapo nove namestitve. "
+"Glejte :ref:`zemljevidi <maps>`,"
 
 #: ../installation/update.rst:67
 msgid ""
@@ -258,6 +267,9 @@ msgid ""
 "Instances where it was selected switch to the *optional* one, see :ref:`two-"
 "factor authentication <pref_2fa>`,"
 msgstr ""
+"**Dvofaktorska avtentikacija**: pravilnik z nastavitvijo *onemogočeno* je "
+"bil odstranjen. Primeri, kjer je bila izbrana ta možnost, se spremenijo v "
+"*izbirno* možnost; glejte :ref:`dvofaktorska avtentikacija <pref_2fa>`,"
 
 #: ../installation/update.rst:68
 msgid ""
