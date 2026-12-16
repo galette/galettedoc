@@ -9,9 +9,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-13 21:25+0100\n"
-"PO-Revision-Date: 2026-11-04 16:18+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 19:52+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-contributions/sl/>\n"
 "Language: sl\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 2026.11.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../usermanual/contributions.rst:3
 msgid "Contributions management"
@@ -192,7 +192,7 @@ msgstr ""
 
 #: ../usermanual/contributions.rst:61
 msgid "CSV import"
-msgstr ""
+msgstr "Uvoz datoteke CSV"
 
 #: ../usermanual/contributions.rst:65
 msgid ""
@@ -202,6 +202,11 @@ msgid ""
 "entry, also used to :ref:`import members <csv_imports>`, and requires the "
 "**Import contributions** permission."
 msgstr ""
+"Prispevke je mogoče uvoziti iz datoteke CSV, namesto da bi jih vnašali "
+"posamično – na primer seznam plačil, ki ga pošlje zveza, bančni izpisek ali "
+"izvoz iz plačilne platforme. To se izvede prek menijske postavke `Uvozi` (ki "
+"se uporablja tudi za :ref:`uvoz članov <csv_imports>`) in zahteva dovoljenje "
+"**Uvoz prispevkov**."
 
 #: ../usermanual/contributions.rst:67
 msgid ""
@@ -210,30 +215,37 @@ msgid ""
 "columns you do not need; the remaining ones can come in any order. Columns "
 "are separated with a semicolon, and the file must be encoded in UTF-8."
 msgstr ""
+"Prenesite predlogo z gumbom »Contributions model«; gre za prazno datoteko "
+"CSV, katere prva vrstica vsebuje imena vseh stolpcev, ki jih postopek uvoza "
+"prepozna. Odstranite stolpce, ki jih ne potrebujete; preostali so lahko v "
+"poljubnem vrstnem redu. Stolpci so ločeni s podpičjem, datoteka pa mora biti "
+"kodirana v formatu UTF-8."
 
 #: ../usermanual/contributions.rst:69
 msgid ""
 "Each line must tell which member the contribution is for, from at least one "
 "of these columns:"
 msgstr ""
+"Vsaka vrstica mora povedati, za katerega člana je prispevek, iz vsaj enega "
+"od teh stolpcev:"
 
 #: ../usermanual/contributions.rst:71
 msgid "``id_adh``: the identifier of the member in Galette,"
-msgstr ""
+msgstr "``id_adh``: identifikator člana v Galette,"
 
 #: ../usermanual/contributions.rst:72
 msgid "``num_adh``: the member number,"
-msgstr ""
+msgstr "``num_adh``: številka člana,"
 
 #: ../usermanual/contributions.rst:73
 msgid "``email_adh``: the email address,"
-msgstr ""
+msgstr "``email_adh``: e-poštni naslov,"
 
 #: ../usermanual/contributions.rst:74
 msgid ""
 "``nom_adh`` and ``prenom_adh``: the last name and the first name, which come "
 "together."
-msgstr ""
+msgstr "``nom_adh`` in ``prenom_adh``: priimek in ime, ki prideta skupaj."
 
 #: ../usermanual/contributions.rst:76
 msgid ""
@@ -241,42 +253,52 @@ msgid ""
 "member. A line that matches no member, or several members with the same "
 "name, is in error."
 msgstr ""
+"Če je v vrstici izpolnjenih več polj, morajo vsa pripadati istemu članu. "
+"Vrstica, ki ne ustreza nobenemu članu, ali pa ustreza več članom z istim "
+"imenom, je napačna."
 
 #: ../usermanual/contributions.rst:78
 msgid "The other columns are:"
-msgstr ""
+msgstr "Drugi stolpci so:"
 
 #: ../usermanual/contributions.rst:80
 msgid ""
 "``id_type_cotis`` (required): the contribution type, by its identifier or "
 "its label,"
 msgstr ""
+"``id_type_cotis`` (obvezno): vrsta prispevka, z identifikatorjem ali oznako,"
 
 #: ../usermanual/contributions.rst:81
 msgid "``montant_cotis``: the amount, required for a membership fee,"
-msgstr ""
+msgstr "``montant_cotis``: znesek, potreben za članarino,"
 
 #: ../usermanual/contributions.rst:82
 msgid ""
 "``type_paiement_cotis``: the payment type, by its identifier or its label; "
 "the default payment type of the preferences is used when empty,"
 msgstr ""
+"``type_paiement_cotis``: vrsta plačila, z identifikatorjem ali oznako; če je "
+"prazno, se uporabi privzeta vrsta plačila iz nastavitev,"
 
 #: ../usermanual/contributions.rst:83
 msgid "``date_enreg``: the record date, today when empty,"
-msgstr ""
+msgstr "``date_enreg``: datum zapisa, danes, ko je prazno,"
 
 #: ../usermanual/contributions.rst:84
 msgid ""
 "``date_debut_cotis``: the start date; when empty, it is the one the "
 "contribution form would propose,"
 msgstr ""
+"``date_debut_cotis``: začetni datum; če je prazen, je to tisti, ki bi ga "
+"predlagal obrazec za prispevek,"
 
 #: ../usermanual/contributions.rst:85
 msgid ""
 "``date_fin_cotis``: the end date of a membership; when empty, it is "
 "calculated from the start date,"
 msgstr ""
+"``date_fin_cotis``: končni datum članstva; če je prazno, se izračuna od "
+"začetnega datuma,"
 
 #: ../usermanual/contributions.rst:86
 msgid ""
@@ -284,14 +306,17 @@ msgid ""
 "memberships are extended by a number of months, and when no end date is "
 "given,"
 msgstr ""
+"``duree_mois_cotis``: podaljšanje članstva v mesecih, le kadar so članstva "
+"podaljšana za določeno število mesecev in kadar končni datum ni naveden,"
 
 #: ../usermanual/contributions.rst:87
 msgid "``info_cotis``: a comment."
-msgstr ""
+msgstr "``info_cotis``: komentar."
 
 #: ../usermanual/contributions.rst:89
 msgid "Dates are entered as in Galette forms, or as ``YYYY-MM-DD``."
 msgstr ""
+"Datumi se vnašajo tako kot v obrazcih Galette ali v obliki ``YYYY-MM-DD``."
 
 #: ../usermanual/contributions.rst:91
 msgid ""
@@ -300,33 +325,43 @@ msgid ""
 "checked per default: the file is entirely checked, the number of "
 "contributions that would be created is displayed, and nothing is stored."
 msgstr ""
+"Pošljite datoteko in jo izberite v razdelku »Obstoječe datoteke«, nato pa "
+"uporabite gumb »Uvozi prispevke«. Pri članih je potrditveno polje »poskusni "
+"zagon« (dry run) privzeto označeno: datoteka se v celoti preveri, prikaže se "
+"število prispevkov, ki bi bili ustvarjeni, vendar se nič ne shrani."
 
 #: ../usermanual/contributions.rst:93
 msgid ""
 "A file is imported as a whole, or not at all. Every error is listed with its "
 "line number; nothing is stored until all of them are fixed."
 msgstr ""
+"Datoteka se uvozi v celoti ali pa sploh ne. Vsaka napaka je navedena skupaj "
+"s številko vrstice; ničesar se ne shrani, dokler niso odpravljene vse napake."
 
 #: ../usermanual/contributions.rst:95
 msgid ""
 "Contributions that already exist are errors as well, so the same file cannot "
 "be imported twice:"
 msgstr ""
+"Tudi že obstoječi prispevki predstavljajo napake, zato iste datoteke ni "
+"mogoče uvoziti dvakrat:"
 
 #: ../usermanual/contributions.rst:97
 msgid ""
 "a membership fee whose period overlaps another membership of the member,"
-msgstr ""
+msgstr "članarina, katere obdobje se prekriva z drugim članstvom člana,"
 
 #: ../usermanual/contributions.rst:98
 msgid ""
 "a membership fee without start date, when the member already has one of the "
 "same type and amount recorded the same day,"
 msgstr ""
+"članarina brez datuma začetka, kadar ima član na isti dan že zabeleženo "
+"drugo članarino iste vrste in zneska,"
 
 #: ../usermanual/contributions.rst:99
 msgid "a donation of the same type, amount and date for the same member."
-msgstr ""
+msgstr "donacija iste vrste, zneska in datuma za istega člana."
 
 #: ../usermanual/contributions.rst:103
 msgid ""
@@ -334,6 +369,9 @@ msgid ""
 "a membership fee without dates begins when the current membership of the "
 "member ends."
 msgstr ""
+"Vnos datumov v datoteko je najzanesljivejši način za zaznavanje podvojenih "
+"vnosov: članarina brez navedenih datumov začne veljati takoj po izteku "
+"trenutnega članstva posameznega člana."
 
 #: ../usermanual/contributions.rst:105
 msgid ""
@@ -342,6 +380,10 @@ msgid ""
 "contribution email. Transactions, scheduled payments and dynamic fields of "
 "contributions cannot be imported."
 msgstr ""
+"Uvoženi prispevki delujejo enako kot tisti, vneseni prek obrazca – vključno "
+"z uporabo :ref:`spletnih kljukic (webhooks) <webhooks>` –, vendar člani ne "
+"prejmejo e-poštnega obvestila o novem prispevku. Transakcij, načrtovanih "
+"plačil in dinamičnih polj prispevkov ni mogoče uvoziti."
 
 #: ../usermanual/contributions.rst:108
 msgid "Contributions types"
