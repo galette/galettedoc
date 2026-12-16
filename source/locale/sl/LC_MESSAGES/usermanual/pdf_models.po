@@ -9,9 +9,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-13 21:25+0100\n"
-"PO-Revision-Date: 2026-12-11 23:10+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 19:52+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-pdf_models/sl/>\n"
 "Language: sl\n"
@@ -27,18 +27,14 @@ msgid "PDF models"
 msgstr "Modeli PDF"
 
 #: ../usermanual/pdf_models.rst:7
-#, fuzzy
-#| msgid ""
-#| "PDF models are provided for several outputs : an invoice model, a receipt "
-#| "model and a membership from model are currently available. All of them "
-#| "inherits from a `Global` model."
 msgid ""
 "PDF models are provided for several outputs: an invoice model, a receipt "
 "model and a membership form model are currently available. All of them "
 "inherit from a `Main` model."
 msgstr ""
-"Za več izhodov so na voljo modeli PDF: trenutno so na voljo model računa, "
-"model potrdila in model članstva iz. Vsi podedujejo model »Global«."
+"Na voljo so predloge PDF za različne izpise: trenutno so na razpolago "
+"predloga za račun, predloga za potrdilo o plačilu in predloga za pristopni "
+"obrazec. Vse izhajajo iz osnovne predloge `Main`."
 
 #: ../usermanual/pdf_models.rst:9
 msgid "PDF models management"
@@ -49,10 +45,8 @@ msgid "Models inheritance"
 msgstr "Dedovanje modelov"
 
 #: ../usermanual/pdf_models.rst:17
-#, fuzzy
-#| msgid "The global model defines three distinct parts:"
 msgid "The `Main` model defines three distinct parts:"
-msgstr "Globalni model opredeljuje tri različne dele:"
+msgstr "Model `Main` opredeljuje tri ločene dele:"
 
 #: ../usermanual/pdf_models.rst:19
 msgid "header,"
@@ -67,34 +61,24 @@ msgid "CSS styles."
 msgstr "Slogi CSS-ja."
 
 #: ../usermanual/pdf_models.rst:23
-#, fuzzy
-#| msgid ""
-#| "Each model which inherits from `Global` will automatically obtain same "
-#| "header and footer except if the new model redefines them, in which case "
-#| "only specific values will be applied."
 msgid ""
 "Each model which inherits from `Main` will automatically obtain same header "
 "and footer except if the new model redefines them, in which case only "
 "specific values will be applied."
 msgstr ""
-"Vsak model, ki podeduje `Globalno`, bo samodejno pridobil isto glavo in "
-"nogo, razen če ju novi model na novo definira, v tem primeru pa bodo "
-"uporabljene samo določene vrednosti."
+"Vsak model, ki deduje od `Main`, bo samodejno prevzel isto glavo in nogo, "
+"razen če ju novi model na novo določi – v tem primeru bodo uporabljene le te "
+"specifične vrednosti."
 
 #: ../usermanual/pdf_models.rst:25
-#, fuzzy
-#| msgid ""
-#| "For CSS properties it is a bit different: `Global` model properties will "
-#| "always be applied, and specific model properties will be appended (just "
-#| "like real CSS stylesheets)."
 msgid ""
 "For CSS properties it is a bit different: `Main` model properties will "
 "always be applied, and specific model properties will be appended (just like "
 "real CSS stylesheets)."
 msgstr ""
-"Za lastnosti CSS je nekoliko drugače: vedno bodo uporabljene `globalne` "
-"lastnosti modela, specifične lastnosti modela pa bodo dodane (tako kot pri "
-"pravih slogovnih predlogah CSS)."
+"Za lastnosti CSS je nekoliko drugače: lastnosti modela `Glavne` bodo vedno "
+"uporabljene, posebne lastnosti modela pa bodo dodane (tako kot dejanske "
+"tabele slogov CSS)."
 
 #: ../usermanual/pdf_models.rst:28
 msgid "Generalities"
@@ -156,14 +140,21 @@ msgid ""
 "**Reinitialize PDF models** from the :ref:`administration tools "
 "<admintools>` - this drops the changes made to every model."
 msgstr ""
+"Datoteke PDF se ustvarjajo z drugo knjižnico. Privzete predloge uporabljajo "
+"standardni HTML; predloge iz prejšnje različice se ob posodobitvi ohranijo v "
+"nespremenjeni obliki. Preverite, ali se še vedno izrišejo, kot je "
+"pričakovano, ali pa začnite znova s privzetimi nastavitvami z uporabo "
+"možnosti **Ponastavi predloge PDF** (Reinitialize PDF models) v razdelku "
+":ref:`orodja za upravljanje <admintools>` – s tem se razveljavijo spremembe, "
+"opravljene na vseh predlogah."
 
 #: ../usermanual/pdf_models.rst:44
 msgid "Some limitations to keep in mind:"
-msgstr ""
+msgstr "Nekatere omejitve, ki jih je treba upoštevati:"
 
 #: ../usermanual/pdf_models.rst:46
 msgid "text is written with one font only, DejaVu Sans,"
-msgstr ""
+msgstr "besedilo je napisano samo z eno pisavo, DejaVu Sans,"
 
 #: ../usermanual/pdf_models.rst:47
 msgid ""
@@ -171,25 +162,30 @@ msgid ""
 "with ``{ASSO_LOGO}`` or ``{ASSO_PRINT_LOGO}``, and any other picture as a "
 "``data:`` URI,"
 msgstr ""
+"Slik, shranjenih na strežniku, ni mogoče uporabiti v predlogi: logotip "
+"vstavite z ``{ASSO_LOGO}`` ali ``{ASSO_PRINT_LOGO}``, vse druge slike pa kot "
+"URI-je vrste ``data:``,"
 
 #: ../usermanual/pdf_models.rst:48
 msgid ""
 "a ``hr`` element styled with a ``border`` hides everything that follows it,"
-msgstr ""
+msgstr "Element ``hr``, oblikovan z ``border``, skrije vse, kar mu sledi,"
 
 #: ../usermanual/pdf_models.rst:49
 msgid ""
 "widths given to ``th`` cells of a ``<thead>`` are ignored: set them with a "
 "``<colgroup>`` instead,"
 msgstr ""
+"Širine, določene za celice ``th`` v elementu ``<thead>``, so prezrte; "
+"namesto tega jih določite z elementom ``<colgroup>``,"
 
 #: ../usermanual/pdf_models.rst:50
 msgid "``max-width`` and ``max-height`` are ignored on pictures,"
-msgstr ""
+msgstr "``max-width`` in ``max-height`` se na slikah prezreta,"
 
 #: ../usermanual/pdf_models.rst:51
 msgid "tables are not mirrored in right-to-left languages."
-msgstr ""
+msgstr "Pri jezikih, ki se pišejo od desne proti levi, se tabele ne zrcalijo."
 
 #: ../usermanual/pdf_models.rst:54
 msgid "Invoices and receipts"
@@ -204,17 +200,12 @@ msgid "Invoice PDF model"
 msgstr "Model računa v PDF obliki"
 
 #: ../usermanual/pdf_models.rst:63
-#, fuzzy
-#| msgid ""
-#| "As you can see in the above screenshot, invoice model does not define any "
-#| "header, footer or CSS styles, the ones form the `Global` model are used."
 msgid ""
 "As you can see in the above screenshot, invoice model does not define any "
 "header, footer or CSS styles, the ones from the `Main` model are used."
 msgstr ""
-"Kot lahko vidite na zgornjem posnetku zaslona, model računa ne definira "
-"nobenih slogov glave, noge ali CSS, temveč se uporabljajo tisti iz modela "
-"`Global`."
+"Kot lahko vidite na zgornjem posnetku zaslona, model računa ne določa glave, "
+"noge ali slogov CSS; uporabljeni so tisti iz modela `Main`."
 
 #: ../usermanual/pdf_models.rst:66
 msgid "Adhesion form"
