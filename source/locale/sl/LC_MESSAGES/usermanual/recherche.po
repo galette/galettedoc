@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-13 21:25+0100\n"
-"PO-Revision-Date: 2026-11-04 16:18+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 19:52+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-search/sl/>\n"
 "Language: sl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 2026.11.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../usermanual/recherche.rst:5
 msgid "Search"
@@ -66,11 +66,11 @@ msgstr "ime (ime, priimek in vzdevek),"
 
 #: ../usermanual/recherche.rst:24
 msgid "member number,"
-msgstr ""
+msgstr "številka člana,"
 
 #: ../usermanual/recherche.rst:25
 msgid "member identifier,"
-msgstr ""
+msgstr "identifikator člana,"
 
 #: ../usermanual/recherche.rst:26
 msgid "company name,"
@@ -94,16 +94,12 @@ msgid "job position,"
 msgstr "delovno mesto,"
 
 #: ../usermanual/recherche.rst:30
-#, fuzzy
-#| msgid ""
-#| "information (public information and - for administrators only - private "
-#| "information)."
 msgid ""
 "information (public information and - for administrators and staff members "
 "only - private information)."
 msgstr ""
-"informacije (javne informacije in – samo za administratorje – zasebne "
-"informacije)."
+"informacije (javne informacije in – samo za administratorje in člane osebja "
+"– zasebne informacije)."
 
 #: ../usermanual/recherche.rst:32
 msgid "a member status:"
@@ -134,14 +130,12 @@ msgid "staff members,"
 msgstr "člani osebja,"
 
 #: ../usermanual/recherche.rst:40
-#, fuzzy
-#| msgid "administrators."
 msgid "administrators,"
-msgstr "administratorji."
+msgstr "administratorji,"
 
 #: ../usermanual/recherche.rst:41
 msgid "non members (members whose status is *Non-member*)."
-msgstr ""
+msgstr "nečlani (člani, katerih status je *Nečlan*)."
 
 #: ../usermanual/recherche.rst:43
 msgid "a status of the account:"
@@ -219,13 +213,12 @@ msgid "**within contributions** allowing search on members contributions,"
 msgstr "**znotraj prispevkov**, kar omogoča iskanje po prispevkih članov,"
 
 #: ../usermanual/recherche.rst:65
-#, fuzzy
-#| msgid ""
-#| "**start of the membership period** and **end of the membership period**."
 msgid ""
 "**membership over a period**, which finds members from their membership "
 "history,"
-msgstr "**začetek članskega obdobja** in **konec članskega obdobja**."
+msgstr ""
+"**članstvo v določenem obdobju**, ki poišče člane na podlagi zgodovine "
+"članstva,"
 
 #: ../usermanual/recherche.rst:66
 msgid ""
@@ -340,10 +333,8 @@ msgstr ""
 "je zadnji dan februarja."
 
 #: ../usermanual/recherche.rst:107
-#, fuzzy
-#| msgid "members who never had a membership,"
 msgid "Members of a membership period"
-msgstr "člani, ki nikoli niso bili člani,"
+msgstr "Člani v obdobju članstva"
 
 #: ../usermanual/recherche.rst:111
 msgid ""
@@ -352,6 +343,11 @@ msgid ""
 "grant application for example, or who has been a member for long enough to "
 "vote at a general meeting."
 msgstr ""
+"Razdelek **Članstvo v določenem obdobju** v okviru naprednega iskanja "
+"omogoča iskanje članov na podlagi njihove zgodovine članstva – na primer, "
+"kdo je bil član v določeni sezoni (denimo za potrebe prijave na razpis za "
+"nepovratna sredstva) ali kdo je član že dovolj dolgo, da lahko glasuje na "
+"zboru članov."
 
 #: ../usermanual/recherche.rst:113
 msgid ""
@@ -364,36 +360,53 @@ msgid ""
 "instead, they are calendar years. One of the dates can be left empty, and "
 "both can be :ref:`relative dates <relative_dates>`."
 msgstr ""
+"**Imel članstvo**: poišče člane, katerih članarina se časovno prekriva z "
+"določenim obdobjem. Izberite obdobje s seznama, s čimer se samodejno "
+"izpolnita oba datuma, ali pa datume vnesite ročno. Obdobja na seznamu segajo "
+"od datuma **začetka članstva** do dneva pred naslednjim datumom začetka in "
+"so poimenovana po letih (npr. ``2024/2025`` ali ``2025``, če se začnejo 1. "
+"januarja); v primerih, ko se članstvo na podlagi plačane članarine podaljša "
+"za določeno število mesecev, pa gre za koledarska leta. Eden od datumov "
+"lahko ostane prazen, oba pa sta lahko tudi :ref:`relativna datuma "
+"<relative_dates>`."
 
 #: ../usermanual/recherche.rst:114
 msgid ""
 "**First membership**: finds members whose very first membership contribution "
 "began between the two dates."
 msgstr ""
+"**Prvo članstvo**: poišče člane, katerih povsem prvo članstvo se je začelo "
+"med datumoma."
 
 #: ../usermanual/recherche.rst:116
 msgid ""
 "Only membership contributions count; donations are ignored. Some limits are "
 "to be kept in mind:"
 msgstr ""
+"Štejejo le članski prispevki; donacije se ne upoštevajo. Upoštevati je treba "
+"nekatere omejitve:"
 
 #: ../usermanual/recherche.rst:118
 msgid ""
 "members exempted from dues have no membership contribution, they are never "
 "found,"
-msgstr ""
+msgstr "člani, oproščeni članarine, nimajo članarine, nikoli jih ne najdejo,"
 
 #: ../usermanual/recherche.rst:119
 msgid ""
 "removing a member also removes their contributions: figures of a past period "
 "decrease when members are removed afterwards,"
 msgstr ""
+"z odstranitvijo člana se odstranijo tudi njegovi prispevki: podatki za "
+"preteklo obdobje se zmanjšajo, če so člani naknadno odstranjeni,"
 
 #: ../usermanual/recherche.rst:120
 msgid ""
 "**First membership** only looks at the first contribution: it does not check "
 "memberships have been renewed every year since."
 msgstr ""
+"**Prvo članstvo** upošteva le prvi prispevek; ne preverja, ali je bilo "
+"članstvo v vseh nadaljnjih letih vsako leto obnovljeno."
 
 #: ../usermanual/recherche.rst:124
 msgid ""
@@ -401,6 +414,9 @@ msgid ""
 "of the membership period* as membership dates, stored as a :ref:`saved "
 "search <saved_searches>` to be run again each season,"
 msgstr ""
+"**Člani v trenutni sezoni**: *začetek obdobja članstva* in *konec obdobja "
+"članstva* kot datuma članstva, shranjena v obliki :ref:`shranjenega iskanja "
+"<saved_searches>`, ki se v vsaki sezoni znova izvede,"
 
 #: ../usermanual/recherche.rst:125
 msgid ""
@@ -409,12 +425,18 @@ msgid ""
 "a first membership before *today - 1 year*; then select the whole list and "
 "print an :ref:`attendance sheet <attendance_sheet>`."
 msgstr ""
+"**Člani, ki lahko glasujejo na občnem zboru** (v primeru, da statut zahteva "
+"enoletno članstvo): upošteva se trenutno obdobje članstva, pri čemer mora "
+"biti začetek članstva pred datumom *današnji dan – 1 leto*; nato izberite "
+"celoten seznam in natisnite :ref:`seznam prisotnih <attendance_sheet>`."
 
 #: ../usermanual/recherche.rst:127
 msgid ""
 "The :ref:`charts <charts>` page shows the number of members of each period, "
 "counted the same way."
 msgstr ""
+"Stran :ref:`grafi <charts>` prikazuje število članov v posameznem obdobju, "
+"izračunano na enak način."
 
 #: ../usermanual/recherche.rst:132
 msgid "Saved searches"
