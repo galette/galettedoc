@@ -103,3 +103,19 @@ Complete description
 ====================
 
 The API is described in the `OpenAPI <https://www.openapis.org/>`_ format, at ``/api/v1/openapi.json`` on your instance; no token is needed to read it. Many tools read this description: to browse the API, try requests, or generate code to use it.
+
+.. _api_explorer:
+
+Explore the API
+===============
+
+Your instance also shows this description as a page, at ``/api/v1/explorer``: it lists the endpoints, with their parameters and the data they return. No token is needed to browse it.
+
+To try a request, open an endpoint and click :guilabel:`Test Request`, paste your token in the :guilabel:`Bearer Token` field, then click :guilabel:`Send`. Your browser sends the request to your instance, with the rights of the token owner; nothing is sent to another site.
+
+The token is not stored by the page: paste it again after reloading it.
+
+Use an API client
+=================
+
+API clients are desktop applications to prepare, send and keep requests. Most of them, like `Bruno <https://www.usebruno.com/>`_, `Insomnia <https://insomnia.rest/>`_ or `Postman <https://www.postman.com/>`_, import an OpenAPI description: give them the address ``https://galette.example.org/api/v1/openapi.json`` of your instance, then set your token as bearer token in the authentication of the imported collection.
