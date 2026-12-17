@@ -56,20 +56,22 @@ Each type has:
 * a **name**,
 * a **description**, to explain for example who the type is meant for,
 * an **amount**: when a contribution of that type is added, this amount is proposed, and can still be changed. Leave it empty if the amount varies,
-* a **membership extension**: whether a contribution of that type extends the membership of the member.
+* a **kind**: **Membership fee** or **Donation**, chosen first,
+* a **membership extension**, for membership fees only: how a contribution of that type extends the membership of the member.
 
 .. image:: ../_styles/static/images/usermanual/lists_contribution_type_form.png
    :scale: 50%
    :align: center
    :alt: Editing a contribution type
 
-The choices of **Membership extension** depend on the **Default membership extension** set in the :ref:`preferences <man_preferences>`:
+.. versionchanged:: 1.4
 
-* **Default**: the membership is extended by the default duration, 12 months for example,
-* a number of months: the membership is extended by that duration instead; use it for a monthly or quarterly membership,
-* **No**: the contribution does not extend the membership. This is what donations use.
+   A contribution type is a membership fee or a donation. Donations never extend the membership, so the **No** membership extension is gone.
 
-When no default membership extension is set (because all memberships start on the same day of the year), the choices are only **Yes** and **No**.
+The choices of **Membership extension** depend on the :ref:`preferences <man_preferences>`:
+
+* when a **Default membership extension** is set, **As set in preferences** extends the membership by that duration, shown in brackets: 12 months for example. A number of months, from 1 to 11, extends it by that duration instead; use it for a monthly or quarterly membership,
+* when a **Beginning of membership** is set, all memberships start on the same day of the year: the only choice is **Until the end of the membership period**, with the end of the period in brackets.
 
 See :doc:`contributions management <contributions>` to record contributions.
 
