@@ -47,5 +47,6 @@ Main dashboard part propose you a quick access to main Galette features :)
    preferences.rst
    roles.rst
    webhooks.rst
+   api.rst
    avancee.rst
 
