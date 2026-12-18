@@ -111,6 +111,40 @@ msgstr ""
 
 #: ../usermanual/api.rst:39
 msgid ""
+"**Allowed IP addresses** limits the token to the servers that use it: enter "
+"their addresses or ranges, one per line, such as ``192.0.2.10``, "
+"``192.0.2.0/24`` or ``2001:db8::/32``. If the token leaks, it is then "
+"useless from anywhere else. A server often has both an IPv4 and an IPv6 "
+"address: enter both. Leave the field empty to allow any address."
+msgstr ""
+"**Allowed IP addresses** limite le jeton aux serveurs qui l'utilisent : "
+"saisissez leurs adresses ou leurs plages, une par ligne, comme "
+"``192.0.2.10``, ``192.0.2.0/24`` ou ``2001:db8::/32``. Si le jeton fuite, il"
+" est alors inutilisable depuis n'importe où ailleurs. Un serveur a souvent "
+"une adresse IPv4 et une adresse IPv6 : saisissez les deux. Laissez le champ "
+"vide pour autoriser toutes les adresses."
+
+#: ../usermanual/api.rst:41
+msgid ""
+"A token cannot be changed once created: if the address of your server "
+"changes, create another token."
+msgstr ""
+"Un jeton ne peut pas être modifié après sa création : si l'adresse de votre "
+"serveur change, créez un autre jeton."
+
+#: ../usermanual/api.rst:43
+msgid ""
+"If Galette is behind a proxy, :ref:`its depth must be set <proxy_ip>` for "
+"this limit to work: the form shows the address Galette sees you with, which "
+"must be yours and not the one of the proxy."
+msgstr ""
+"Si Galette est derrière un proxy, :ref:`sa profondeur doit être configurée "
+"<proxy_ip>` pour que cette limite fonctionne : le formulaire affiche "
+"l'adresse avec laquelle Galette vous voit, qui doit être la vôtre et non "
+"celle du proxy."
+
+#: ../usermanual/api.rst:45
+msgid ""
 "The token is displayed **only once**, right after its creation, with a "
 "button to copy it: Galette only keeps a fingerprint of it, and cannot show "
 "it again. If it is lost, revoke it and create another one."
@@ -120,7 +154,7 @@ msgstr ""
 "peut pas l'afficher à nouveau. S'il est perdu, révoquez-le et créez-en un "
 "autre."
 
-#: ../usermanual/api.rst:41
+#: ../usermanual/api.rst:47
 msgid ""
 "The list shows, for each token, its scopes, its creation and expiration "
 "dates, and when it was last used. The bin icon of the **Actions** column "
@@ -132,7 +166,7 @@ msgstr ""
 "**Actions** le révoque, après confirmation : les applications qui "
 "l'utilisent sont refusées dès leur requête suivante."
 
-#: ../usermanual/api.rst:43
+#: ../usermanual/api.rst:49
 msgid ""
 "Those granted the **Manage API tokens of all members** permission - "
 "administrators by default, see :ref:`roles <roles>` - see the tokens of "
@@ -143,18 +177,18 @@ msgstr ""
 "jetons de tout le monde depuis **Configuration > Jetons d'API**, et peuvent "
 "les révoquer."
 
-#: ../usermanual/api.rst:45
+#: ../usermanual/api.rst:51
 msgid "The super administrator is not a member, and cannot own tokens."
 msgstr ""
 "Le super administrateur n'est pas un adhérent, et ne peut pas posséder de "
 "jetons."
 
-#: ../usermanual/api.rst:47
+#: ../usermanual/api.rst:53
 msgid "Tokens can also be managed from the :ref:`command line <cli_api>`."
 msgstr ""
 "Les jetons peuvent aussi être gérés en :ref:`ligne de commande <cli_api>`."
 
-#: ../usermanual/api.rst:51
+#: ../usermanual/api.rst:57
 msgid ""
 "A token stops working as soon as its owner can no longer log in, for example "
 "when their account is deactivated."
@@ -162,11 +196,11 @@ msgstr ""
 "Un jeton cesse de fonctionner dès que son propriétaire ne peut plus se "
 "connecter, par exemple quand son compte est désactivé."
 
-#: ../usermanual/api.rst:54
+#: ../usermanual/api.rst:60
 msgid "Using the API"
 msgstr "Utiliser l'API"
 
-#: ../usermanual/api.rst:56
+#: ../usermanual/api.rst:62
 msgid ""
 "Addresses of the API start with ``/api/v1/`` under the address of your "
 "Galette instance. Each request carries the token in its ``Authorization`` "
@@ -176,31 +210,31 @@ msgstr ""
 "instance Galette. Chaque requête porte le jeton dans son en-tête "
 "``Authorization`` :"
 
-#: ../usermanual/api.rst:62
+#: ../usermanual/api.rst:68
 msgid "Answers are JSON documents. Available addresses are:"
 msgstr "Les réponses sont des documents JSON. Les adresses disponibles sont :"
 
-#: ../usermanual/api.rst:64
+#: ../usermanual/api.rst:70
 msgid "``/me``: the member who owns the token, and the token itself,"
 msgstr "``/me`` : l'adhérent propriétaire du jeton, et le jeton lui-même,"
 
-#: ../usermanual/api.rst:65
+#: ../usermanual/api.rst:71
 msgid "``/members`` and ``/members/{id}``: members,"
 msgstr "``/members`` et ``/members/{id}`` : les adhérents,"
 
-#: ../usermanual/api.rst:66
+#: ../usermanual/api.rst:72
 msgid "``/contributions`` and ``/contributions/{id}``: contributions,"
 msgstr "``/contributions`` et ``/contributions/{id}`` : les contributions,"
 
-#: ../usermanual/api.rst:67
+#: ../usermanual/api.rst:73
 msgid "``/transactions`` and ``/transactions/{id}``: transactions,"
 msgstr "``/transactions`` et ``/transactions/{id}`` : les transactions,"
 
-#: ../usermanual/api.rst:68
+#: ../usermanual/api.rst:74
 msgid "``/groups`` and ``/groups/{id}``: groups."
 msgstr "``/groups`` et ``/groups/{id}`` : les groupes."
 
-#: ../usermanual/api.rst:70
+#: ../usermanual/api.rst:76
 msgid ""
 "Members who cannot display the members list in Galette cannot read ``/"
 "members`` either: they get their own information from ``/me``."
@@ -209,7 +243,7 @@ msgstr ""
 "Galette ne peuvent pas non plus lire ``/members`` : ils obtiennent leurs "
 "propres informations avec ``/me``."
 
-#: ../usermanual/api.rst:72
+#: ../usermanual/api.rst:78
 msgid ""
 "``/members`` accepts a ``q`` parameter, a simple search as from the members "
 "list. ``/contributions`` and ``/transactions`` accept a ``member`` "
@@ -220,7 +254,7 @@ msgstr ""
 "paramètre ``member``, un identifiant d'adhérent, pour n'obtenir que les "
 "entrées de cet adhérent."
 
-#: ../usermanual/api.rst:74
+#: ../usermanual/api.rst:80
 msgid ""
 "``/members`` also takes the filters of the members list, which can be "
 "combined:"
@@ -228,7 +262,7 @@ msgstr ""
 "``/members`` accepte aussi les filtres de la liste des adhérents, qui "
 "peuvent être combinés :"
 
-#: ../usermanual/api.rst:76
+#: ../usermanual/api.rst:82
 msgid ""
 "``field``: where ``q`` is searched: ``name`` (the default one), ``number``, "
 "``company_name``, ``address``, ``email``, ``job``, ``infos`` or ``id``,"
@@ -236,7 +270,7 @@ msgstr ""
 "``field`` : où chercher ``q`` : ``name`` (par défaut), ``number``, "
 "``company_name``, ``address``, ``email``, ``job``, ``infos`` ou ``id``,"
 
-#: ../usermanual/api.rst:77
+#: ../usermanual/api.rst:83
 msgid ""
 "``membership``: ``up_to_date``, ``close_expiry``, ``late``, ``never``, "
 "``staff``, ``admin`` or ``none`` for non members,"
@@ -245,7 +279,7 @@ msgstr ""
 "proche), ``late`` (en retard), ``never`` (jamais cotisé), ``staff`` (membres "
 "du bureau), ``admin`` (administrateurs) ou ``none`` (non membres),"
 
-#: ../usermanual/api.rst:78
+#: ../usermanual/api.rst:84
 msgid ""
 "``account``: ``active``, ``inactive`` or ``all``; when it is missing, the "
 "default accounts filter set in the preferences applies, as on the members "
@@ -255,11 +289,11 @@ msgstr ""
 "filtre de comptes par défaut défini dans les préférences s'applique, comme "
 "sur la liste des adhérents,"
 
-#: ../usermanual/api.rst:79
+#: ../usermanual/api.rst:85
 msgid "``email``: ``with`` or ``without`` an email address,"
 msgstr "``email`` : ``with`` (avec) ou ``without`` (sans) adresse de courriel,"
 
-#: ../usermanual/api.rst:80
+#: ../usermanual/api.rst:86
 msgid ""
 "``group``: a group identifier, its direct subgroups being included, or "
 "``none`` for members who are in no group."
@@ -267,11 +301,11 @@ msgstr ""
 "``group`` : un identifiant de groupe, ses sous-groupes directs étant inclus, "
 "ou ``none`` pour les adhérents qui ne sont dans aucun groupe."
 
-#: ../usermanual/api.rst:82
+#: ../usermanual/api.rst:88
 msgid "For example, active members whose membership has expired:"
 msgstr "Par exemple, les adhérents actifs dont l'adhésion a expiré :"
 
-#: ../usermanual/api.rst:88
+#: ../usermanual/api.rst:94
 msgid ""
 "A filter with an unknown value is refused with a 400 error, rather than "
 "ignored."
@@ -279,7 +313,7 @@ msgstr ""
 "Un filtre dont la valeur est inconnue est refusé avec une erreur 400, plutôt "
 "qu'ignoré."
 
-#: ../usermanual/api.rst:90
+#: ../usermanual/api.rst:96
 msgid ""
 "Lists are split in pages, with the ``page`` and ``per_page`` parameters: 20 "
 "entries per page by default, 100 at most. Their answer gives the entries in "
@@ -290,7 +324,7 @@ msgstr ""
 "donne les entrées dans ``data``, et dans ``meta`` le nombre d'entrées de la "
 "liste complète :"
 
-#: ../usermanual/api.rst:101
+#: ../usermanual/api.rst:107
 msgid ""
 "Data is the same as the one :ref:`webhooks send <webhooks_payload>`: members "
 "fields follow the :ref:`core fields access rights <fields_acls>` for the "
@@ -301,7 +335,7 @@ msgstr ""
 "d'accès aux champs du cœur <fields_acls>` pour le propriétaire du jeton, et "
 "le mot de passe n'est jamais envoyé."
 
-#: ../usermanual/api.rst:103
+#: ../usermanual/api.rst:109
 msgid ""
 "What cannot be seen is answered as not found: a member asking for the "
 "information of another one gets the same answer as for a member that does "
@@ -311,7 +345,7 @@ msgstr ""
 "demande les informations d'un autre obtient la même réponse que pour un "
 "adhérent qui n'existe pas."
 
-#: ../usermanual/api.rst:105
+#: ../usermanual/api.rst:111
 msgid ""
 "Errors are JSON documents too, following the `RFC 9457 <https://www.rfc-"
 "editor.org/rfc/rfc9457>`_: the HTTP status, its title and, most of the time, "
@@ -321,7 +355,15 @@ msgstr ""
 "www.rfc-editor.org/rfc/rfc9457>`_ : le statut HTTP, son intitulé et, la "
 "plupart du temps, une explication :"
 
-#: ../usermanual/api.rst:116
+#: ../usermanual/api.rst:122
+msgid ""
+"A token used from an address it is not allowed from is refused with a 403 "
+"error, and the address Galette saw is written in its logs."
+msgstr ""
+"Un jeton utilisé depuis une adresse non autorisée est refusé avec une erreur"
+" 403, et l'adresse vue par Galette est écrite dans ses journaux."
+
+#: ../usermanual/api.rst:124
 msgid ""
 "Too many requests with an invalid token from the same address are refused "
 "for a while: the answer then gives in its ``Retry-After`` header the number "
@@ -331,11 +373,11 @@ msgstr ""
 "pendant un moment : la réponse donne alors dans son en-tête ``Retry-After`` "
 "le nombre de secondes à attendre."
 
-#: ../usermanual/api.rst:119
+#: ../usermanual/api.rst:127
 msgid "Complete description"
 msgstr "Description complète"
 
-#: ../usermanual/api.rst:121
+#: ../usermanual/api.rst:129
 msgid ""
 "The API is described in the `OpenAPI <https://www.openapis.org/>`_ format, "
 "at ``/api/v1/openapi.json`` on your instance; no token is needed to read it. "
@@ -347,11 +389,11 @@ msgstr ""
 "nécessaire pour la lire. De nombreux outils lisent cette description : pour "
 "parcourir l'API, essayer des requêtes, ou générer du code pour l'utiliser."
 
-#: ../usermanual/api.rst:126
+#: ../usermanual/api.rst:134
 msgid "Explore the API"
 msgstr "Explorer l'API"
 
-#: ../usermanual/api.rst:128
+#: ../usermanual/api.rst:136
 msgid ""
 "Your instance also shows this description as a page, at ``/api/v1/"
 "explorer``: it lists the endpoints, with their parameters and the data they "
@@ -362,7 +404,7 @@ msgstr ""
 "leurs paramètres et les données qu'elles renvoient. Aucun jeton n'est "
 "nécessaire pour la parcourir."
 
-#: ../usermanual/api.rst:130
+#: ../usermanual/api.rst:138
 msgid ""
 "To try a request, open an endpoint and click :guilabel:`Test Request`, paste "
 "your token in the :guilabel:`Bearer Token` field, then "
@@ -375,17 +417,17 @@ msgstr ""
 "instance, avec les droits du propriétaire du jeton ; rien n'est envoyé à un "
 "autre site."
 
-#: ../usermanual/api.rst:132
+#: ../usermanual/api.rst:140
 msgid "The token is not stored by the page: paste it again after reloading it."
 msgstr ""
 "La page ne conserve pas le jeton : collez-le à nouveau après l'avoir "
 "rechargée."
 
-#: ../usermanual/api.rst:135
+#: ../usermanual/api.rst:143
 msgid "Use an API client"
 msgstr "Utiliser un client d'API"
 
-#: ../usermanual/api.rst:137
+#: ../usermanual/api.rst:145
 msgid ""
 "API clients are desktop applications to prepare, send and keep requests. "
 "Most of them, like `Bruno <https://www.usebruno.com/>`_, `Insomnia <https://"

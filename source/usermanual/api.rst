@@ -36,6 +36,12 @@ An application reaches the API with a **personal access token**: a secret that s
 
 Members manage their tokens from **My Account > API tokens**. To create one, give it a **Name** that tells what it is used for, and an **Expiration date** if it should stop working at some point; leave the date empty for a token that never expires. Then click on **Create token**.
 
+**Allowed IP addresses** limits the token to the servers that use it: enter their addresses or ranges, one per line, such as ``192.0.2.10``, ``192.0.2.0/24`` or ``2001:db8::/32``. If the token leaks, it is then useless from anywhere else. A server often has both an IPv4 and an IPv6 address: enter both. Leave the field empty to allow any address.
+
+A token cannot be changed once created: if the address of your server changes, create another token.
+
+If Galette is behind a proxy, :ref:`its depth must be set <proxy_ip>` for this limit to work: the form shows the address Galette sees you with, which must be yours and not the one of the proxy.
+
 The token is displayed **only once**, right after its creation, with a button to copy it: Galette only keeps a fingerprint of it, and cannot show it again. If it is lost, revoke it and create another one.
 
 The list shows, for each token, its scopes, its creation and expiration dates, and when it was last used. The bin icon of the **Actions** column revokes it, after a confirmation: applications using it are refused from their next request.
@@ -112,6 +118,8 @@ Errors are JSON documents too, following the `RFC 9457 <https://www.rfc-editor.o
        "status": 404,
        "detail": "Member not found."
    }
+
+A token used from an address it is not allowed from is refused with a 403 error, and the address Galette saw is written in its logs.
 
 Too many requests with an invalid token from the same address are refused for a while: the answer then gives in its ``Retry-After`` header the number of seconds to wait.
 

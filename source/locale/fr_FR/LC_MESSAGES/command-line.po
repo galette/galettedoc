@@ -541,6 +541,14 @@ msgstr ""
 
 #: ../command-line.rst:486
 msgid ""
+"``--allow-ip`` limits the token to an IP address or range; repeat it to "
+"allow several ones:"
+msgstr ""
+"``--allow-ip`` limite le jeton à une adresse IP ou une plage d'adresses ; "
+"répétez-la pour en autoriser plusieurs :"
+
+#: ../command-line.rst:492
+msgid ""
 "``galette:api:token:list`` lists the tokens, those of one member only with "
 "``--login``, and ``galette:api:token:revoke`` revokes the token whose "
 "identifier is given, as shown by the list."
@@ -549,18 +557,18 @@ msgstr ""
 "``--login``, et ``galette:api:token:revoke`` révoque le jeton dont "
 "l'identifiant est donné, tel qu'affiché par la liste."
 
-#: ../command-line.rst:489
+#: ../command-line.rst:495
 msgid "Plugins commands"
 msgstr "Commandes des plugins"
 
-#: ../command-line.rst:491
+#: ../command-line.rst:497
 msgid ""
 "You can list existing plugins using the ``galette:plugins:list`` command:"
 msgstr ""
 "Vous pouvez lister les plugins existants à l'aide de la commande "
 "``galette:plugins:list`` :"
 
-#: ../command-line.rst:506
+#: ../command-line.rst:512
 msgid ""
 "``--enabled`` and ``--disabled`` only list enabled or disabled plugins; ``--"
 "complete`` displays everything about each plugin, such as its description, "
@@ -571,19 +579,19 @@ msgstr ""
 "comme sa description, son auteur, s'il a une base de données, et pourquoi il "
 "est désactivé."
 
-#: ../command-line.rst:508
+#: ../command-line.rst:514
 msgid "Available commands are:"
 msgstr "Les commandes disponibles sont :"
 
-#: ../command-line.rst:510
+#: ../command-line.rst:516
 msgid "``galette:plugins:disable``: disable a plugin"
 msgstr "``galette:plugins:disable`` : désactive un plugin"
 
-#: ../command-line.rst:511
+#: ../command-line.rst:517
 msgid "``galette:plugins:enable``: enable a plugin"
 msgstr "``galette:plugins:enable`` : active un plugin"
 
-#: ../command-line.rst:512
+#: ../command-line.rst:518
 msgid ""
 "``galette:plugins:install-db``: install a plugin database, or update it when "
 "the plugin needs it"
@@ -591,7 +599,7 @@ msgstr ""
 "``galette:plugins:install-db`` : installe la base de données d'un plugin, ou "
 "la met à jour quand le plugin en a besoin"
 
-#: ../command-line.rst:516
+#: ../command-line.rst:522
 msgid ""
 "Plugin database installation will remove any existing plugin tables! A "
 "plugin that needs an update keeps its data: only its update scripts are run."
@@ -600,7 +608,7 @@ msgstr ""
 "tables existantes de ce plugin ! Un plugin qui a besoin d'une mise à jour "
 "garde ses données : seuls ses scripts de mise à jour sont exécutés."
 
-#: ../command-line.rst:518
+#: ../command-line.rst:524
 msgid ""
 "For every plugin related command, you can precise which plugin(s) you want "
 "to act on, use the ``--all`` flag or either rely on interactive mode:"
