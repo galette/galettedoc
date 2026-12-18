@@ -30,6 +30,7 @@ Put the new installation directory next to the current one - for example ``/var/
 Some directories keep data and/or configurations and should be copied back to the new instance:
 
 * ``config/config.inc.php``. If the file is present, the update reads everything from it - database password included - and never asks you for a credential again. If it is missing, Galette cannot know it is an update: it would offer a brand new installation instead,
+* ``config/encryption.key``, since Galette 1.4: without it, :ref:`stored secrets <stored_secrets>` such as the SMTP password cannot be read anymore,
 * ``data/photos`` your members photos and logos,
 * ``data/exports`` contains CSV exports,
 * ``data/files`` contains files from dynamic fields of type file,
@@ -67,6 +68,12 @@ Some changes are made on update to Galette 1.4:
 * **Two-factor authentication**: the *disabled* policy has been removed. Instances where it was selected switch to the *optional* one, see :ref:`two-factor authentication <pref_2fa>`,
 * **Uploaded files**: documents, mailing attachments and files of dynamic fields are restricted to a list of :ref:`allowed extensions <upload_extensions>`. Check it covers the files your association uses,
 * **PDF**: PDF files are generated with another library. PDF models from previous versions are kept as they are on update: check your :ref:`PDF models <pdf_models>` render as expected.
+
+.. _update_14_secrets:
+
+The SMTP password, the second factors and the signing secrets of webhooks are also encrypted during the update, with a key created in the ``config/encryption.key`` file. From then on, **back up that file along with your database**, see :ref:`stored secrets <stored_secrets>`.
+
+If the update report tells that the key could not be created, make the ``config`` directory writable, then :ref:`encrypt the secrets from the command line <cli_secrets>`.
 
 Updating database
 =================

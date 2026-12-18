@@ -43,6 +43,8 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       galette:plugins:enable         Enable Galette plugins
       galette:plugins:install-db     Install Galette plugins database
       galette:plugins:list           List existing Galette plugins
+      galette:secrets:encrypt        Encrypt the secrets still stored in clear, such as the SMTP password
+      galette:secrets:status         Tell how secrets such as the SMTP password are stored
       galette:seed-fixtures          Seed database with E2E test fixtures (fictional members, contributions, groups, etc.)
       galette:superadmin:password    Change the super administrator password
       galette:twofactor:reset        Reset two-factor authentication of the super administrator or of a member
@@ -292,6 +294,50 @@ When nobody can give a code the server accepts -- its clock drifted, an update w
 While it runs, everybody logs in with their password alone, the super administrator included, and nobody is sent to enable a second factor, whatever the :ref:`policy <pref_2fa>`. Administrators and staff members are reminded of it by a **Two-factor suspended** banner.
 
 The suspension ends on its own: codes are asked for again without anybody having to do anything, so it cannot be forgotten. ``--resume`` ends it sooner, once the cause is fixed. It never changes the policy of the instance, and both the suspension and its end are recorded in the history.
+
+.. _cli_secrets:
+
+Stored secrets
+==============
+
+.. versionadded:: 1.4.0
+
+:ref:`Secrets such as the SMTP password <stored_secrets>` are stored encrypted. ``galette:secrets:status`` tells whether everything is in order, without ever displaying a secret. Run it as the user of your web server, the only one able to read the encryption key:
+
+::
+
+    $ sudo -u apache php bin/console galette:secrets:status
+
+    Stored secrets
+    ==============
+
+     ------------------------- ---------------------------------------------------
+      Encryption key            /var/www/galette/config/encryption.key (1a2b3c4d)
+      Sodium                    extension
+      Provided by environment   none
+     ------------------------- ---------------------------------------------------
+
+     ------------------------ ---------- ------------
+      Secrets                  In clear   Unreadable
+     ------------------------ ---------- ------------
+      Preferences              0          0
+      Members second factors   0          0
+      Webhooks                 0          0
+     ------------------------ ---------- ------------
+
+     [OK] Every secret is encrypted with the current key.
+
+* **In clear** counts the secrets that are not encrypted yet,
+* **Unreadable** counts those encrypted with another key: restore it, or see :ref:`what to do when the key is lost <lost_encryption_key>`,
+* **Provided by environment** lists the :ref:`passwords provided by the server <provided_secrets>`.
+
+The command fails when there is no valid key, or when a secret is in clear or unreadable, so it can be used for monitoring.
+
+``galette:secrets:encrypt`` encrypts the secrets still in clear. The update to Galette 1.4 already does it: you only need this command if the key could not be created at that time.
+
+::
+
+    $ sudo -u apache php bin/console galette:secrets:encrypt
 
 .. _cli_features:
 
