@@ -164,6 +164,9 @@ SMTP configuration is a bit more complex :
 * **SMTP port**: server port, required,
 * **Use SMTP authentication?**: if your server requires an authentication. In this case, you will also have to set username and password,
 * **SMTP user** and **SMTP password**: the credentials given by your mail provider. Leave the password empty to keep the current one,
+
+  The password is stored :ref:`encrypted <stored_secrets>`. Its field is disabled when the password is :ref:`provided by the server <provided_secrets>`.
+
 * **Use TLS for SMTP?**: enable SSL support,
 * **Allow unsecure TLS?**: on some cases, SSL certificate may be invalid (self signed for example).
 
