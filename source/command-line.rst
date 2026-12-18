@@ -483,6 +483,12 @@ API tokens
 
     $ php bin/console galette:api:token:create jdoe --name="Association website" --expires="+1 year"
 
+``--allow-ip`` limits the token to an IP address or range; repeat it to allow several ones:
+
+::
+
+    $ php bin/console galette:api:token:create jdoe --name="Association website" --allow-ip=192.0.2.10 --allow-ip=2001:db8::/32
+
 ``galette:api:token:list`` lists the tokens, those of one member only with ``--login``, and ``galette:api:token:revoke`` revokes the token whose identifier is given, as shown by the list.
 
 Plugins commands
