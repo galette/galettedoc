@@ -29,6 +29,9 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       help                           Display help for a command
       list                           List commands
      galette
+      galette:api:token:create       Create an API token for a member
+      galette:api:token:list         List API tokens
+      galette:api:token:revoke       Revoke an API token
       galette:cache:clear            Clear Galette cache, or some of its parts only
       galette:check-routes           Check Galette routes naming conventions
       galette:checks                 Check Galette requirements
@@ -466,6 +469,27 @@ Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones and th
      [OK] Webhooks processed: 3 delivered, 1 to be retried, 0 failed.
 
 At most 50 notifications are sent per run; ``--limit`` changes that number. For more complete documentation, see :ref:`sending webhooks in the background <webhooks_cron>`.
+
+.. _cli_api:
+
+API tokens
+==========
+
+.. versionadded:: 1.4.0
+
+:ref:`Tokens of the REST API <api_tokens>` can be managed from the command line as well. ``galette:api:token:create`` creates one for the member whose login is given, and displays it once; ``--name`` tells what it is used for, and ``--expires`` sets an expiration date, such as ``2027-06-30`` or ``"+90 days"``:
+
+::
+
+    $ php bin/console galette:api:token:create jdoe --name="Association website" --expires="+1 year"
+
+``--allow-ip`` limits the token to an IP address or range; repeat it to allow several ones:
+
+::
+
+    $ php bin/console galette:api:token:create jdoe --name="Association website" --allow-ip=192.0.2.10 --allow-ip=2001:db8::/32
+
+``galette:api:token:list`` lists the tokens, those of one member only with ``--login``, and ``galette:api:token:revoke`` revokes the token whose identifier is given, as shown by the list.
 
 Plugins commands
 ================
