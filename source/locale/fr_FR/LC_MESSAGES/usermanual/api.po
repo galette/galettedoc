@@ -222,6 +222,65 @@ msgstr ""
 
 #: ../usermanual/api.rst:74
 msgid ""
+"``/members`` also takes the filters of the members list, which can be "
+"combined:"
+msgstr ""
+"``/members`` accepte aussi les filtres de la liste des adhérents, qui "
+"peuvent être combinés :"
+
+#: ../usermanual/api.rst:76
+msgid ""
+"``field``: where ``q`` is searched: ``name`` (the default one), ``number``, "
+"``company_name``, ``address``, ``email``, ``job``, ``infos`` or ``id``,"
+msgstr ""
+"``field`` : où chercher ``q`` : ``name`` (par défaut), ``number``, "
+"``company_name``, ``address``, ``email``, ``job``, ``infos`` ou ``id``,"
+
+#: ../usermanual/api.rst:77
+msgid ""
+"``membership``: ``up_to_date``, ``close_expiry``, ``late``, ``never``, "
+"``staff``, ``admin`` or ``none`` for non members,"
+msgstr ""
+"``membership`` : ``up_to_date`` (à jour), ``close_expiry`` (échéance "
+"proche), ``late`` (en retard), ``never`` (jamais cotisé), ``staff`` (membres "
+"du bureau), ``admin`` (administrateurs) ou ``none`` (non membres),"
+
+#: ../usermanual/api.rst:78
+msgid ""
+"``account``: ``active``, ``inactive`` or ``all``; when it is missing, the "
+"default accounts filter set in the preferences applies, as on the members "
+"list,"
+msgstr ""
+"``account`` : ``active``, ``inactive`` ou ``all`` ; en son absence, le "
+"filtre de comptes par défaut défini dans les préférences s'applique, comme "
+"sur la liste des adhérents,"
+
+#: ../usermanual/api.rst:79
+msgid "``email``: ``with`` or ``without`` an email address,"
+msgstr "``email`` : ``with`` (avec) ou ``without`` (sans) adresse de courriel,"
+
+#: ../usermanual/api.rst:80
+msgid ""
+"``group``: a group identifier, its direct subgroups being included, or "
+"``none`` for members who are in no group."
+msgstr ""
+"``group`` : un identifiant de groupe, ses sous-groupes directs étant inclus, "
+"ou ``none`` pour les adhérents qui ne sont dans aucun groupe."
+
+#: ../usermanual/api.rst:82
+msgid "For example, active members whose membership has expired:"
+msgstr "Par exemple, les adhérents actifs dont l'adhésion a expiré :"
+
+#: ../usermanual/api.rst:88
+msgid ""
+"A filter with an unknown value is refused with a 400 error, rather than "
+"ignored."
+msgstr ""
+"Un filtre dont la valeur est inconnue est refusé avec une erreur 400, plutôt "
+"qu'ignoré."
+
+#: ../usermanual/api.rst:90
+msgid ""
 "Lists are split in pages, with the ``page`` and ``per_page`` parameters: 20 "
 "entries per page by default, 100 at most. Their answer gives the entries in "
 "``data``, and in ``meta`` the number of entries of the whole list:"
@@ -231,7 +290,7 @@ msgstr ""
 "donne les entrées dans ``data``, et dans ``meta`` le nombre d'entrées de la "
 "liste complète :"
 
-#: ../usermanual/api.rst:85
+#: ../usermanual/api.rst:101
 msgid ""
 "Data is the same as the one :ref:`webhooks send <webhooks_payload>`: members "
 "fields follow the :ref:`core fields access rights <fields_acls>` for the "
@@ -242,7 +301,7 @@ msgstr ""
 "d'accès aux champs du cœur <fields_acls>` pour le propriétaire du jeton, et "
 "le mot de passe n'est jamais envoyé."
 
-#: ../usermanual/api.rst:87
+#: ../usermanual/api.rst:103
 msgid ""
 "What cannot be seen is answered as not found: a member asking for the "
 "information of another one gets the same answer as for a member that does "
@@ -252,7 +311,7 @@ msgstr ""
 "demande les informations d'un autre obtient la même réponse que pour un "
 "adhérent qui n'existe pas."
 
-#: ../usermanual/api.rst:89
+#: ../usermanual/api.rst:105
 msgid ""
 "Errors are JSON documents too, following the `RFC 9457 <https://www.rfc-"
 "editor.org/rfc/rfc9457>`_: the HTTP status, its title and, most of the time, "
@@ -262,7 +321,7 @@ msgstr ""
 "www.rfc-editor.org/rfc/rfc9457>`_ : le statut HTTP, son intitulé et, la "
 "plupart du temps, une explication :"
 
-#: ../usermanual/api.rst:100
+#: ../usermanual/api.rst:116
 msgid ""
 "Too many requests with an invalid token from the same address are refused "
 "for a while: the answer then gives in its ``Retry-After`` header the number "
@@ -272,11 +331,11 @@ msgstr ""
 "pendant un moment : la réponse donne alors dans son en-tête ``Retry-After`` "
 "le nombre de secondes à attendre."
 
-#: ../usermanual/api.rst:103
+#: ../usermanual/api.rst:119
 msgid "Complete description"
 msgstr "Description complète"
 
-#: ../usermanual/api.rst:105
+#: ../usermanual/api.rst:121
 msgid ""
 "The API is described in the `OpenAPI <https://www.openapis.org/>`_ format, "
 "at ``/api/v1/openapi.json`` on your instance; no token is needed to read it. "
@@ -288,11 +347,11 @@ msgstr ""
 "nécessaire pour la lire. De nombreux outils lisent cette description : pour "
 "parcourir l'API, essayer des requêtes, ou générer du code pour l'utiliser."
 
-#: ../usermanual/api.rst:110
+#: ../usermanual/api.rst:126
 msgid "Explore the API"
 msgstr "Explorer l'API"
 
-#: ../usermanual/api.rst:112
+#: ../usermanual/api.rst:128
 msgid ""
 "Your instance also shows this description as a page, at ``/api/v1/"
 "explorer``: it lists the endpoints, with their parameters and the data they "
@@ -303,7 +362,7 @@ msgstr ""
 "leurs paramètres et les données qu'elles renvoient. Aucun jeton n'est "
 "nécessaire pour la parcourir."
 
-#: ../usermanual/api.rst:114
+#: ../usermanual/api.rst:130
 msgid ""
 "To try a request, open an endpoint and click :guilabel:`Test Request`, paste "
 "your token in the :guilabel:`Bearer Token` field, then "
@@ -316,17 +375,17 @@ msgstr ""
 "instance, avec les droits du propriétaire du jeton ; rien n'est envoyé à un "
 "autre site."
 
-#: ../usermanual/api.rst:116
+#: ../usermanual/api.rst:132
 msgid "The token is not stored by the page: paste it again after reloading it."
 msgstr ""
 "La page ne conserve pas le jeton : collez-le à nouveau après l'avoir "
 "rechargée."
 
-#: ../usermanual/api.rst:119
+#: ../usermanual/api.rst:135
 msgid "Use an API client"
 msgstr "Utiliser un client d'API"
 
-#: ../usermanual/api.rst:121
+#: ../usermanual/api.rst:137
 msgid ""
 "API clients are desktop applications to prepare, send and keep requests. "
 "Most of them, like `Bruno <https://www.usebruno.com/>`_, `Insomnia <https://"

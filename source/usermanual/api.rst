@@ -71,6 +71,22 @@ Members who cannot display the members list in Galette cannot read ``/members`` 
 
 ``/members`` accepts a ``q`` parameter, a simple search as from the members list. ``/contributions`` and ``/transactions`` accept a ``member`` parameter, a member identifier, to get only the entries of that member.
 
+``/members`` also takes the filters of the members list, which can be combined:
+
+* ``field``: where ``q`` is searched: ``name`` (the default one), ``number``, ``company_name``, ``address``, ``email``, ``job``, ``infos`` or ``id``,
+* ``membership``: ``up_to_date``, ``close_expiry``, ``late``, ``never``, ``staff``, ``admin`` or ``none`` for non members,
+* ``account``: ``active``, ``inactive`` or ``all``; when it is missing, the default accounts filter set in the preferences applies, as on the members list,
+* ``email``: ``with`` or ``without`` an email address,
+* ``group``: a group identifier, its direct subgroups being included, or ``none`` for members who are in no group.
+
+For example, active members whose membership has expired:
+
+::
+
+    $ curl -H "Authorization: Bearer gal_..." "https://galette.example.org/api/v1/members?membership=late&account=active"
+
+A filter with an unknown value is refused with a 400 error, rather than ignored.
+
 Lists are split in pages, with the ``page`` and ``per_page`` parameters: 20 entries per page by default, 100 at most. Their answer gives the entries in ``data``, and in ``meta`` the number of entries of the whole list:
 
 .. code-block:: json
