@@ -40,3 +40,20 @@ In order to install all third party dependencies, just go to the Galette source 
    $ ./bin/install_deps
 
 This script requires `Composer <https://getcomposer.org>`_ and `npm <https://npmjs.com>`_ (shipped with `Node.js <https://nodejs.org>`_) to be installed.
+
+Generated files
+---------------
+
+Some files are not versioned either, they are built when dependencies are installed:
+
+* compiled translations, which require ``msgfmt`` (from GNU gettext tools),
+* the list of the default emails texts of former releases, which is built from Git tags. When upgrading from Galette 1.3 or older, it is used to tell the emails texts you have customized from the ones you have not.
+
+Once you have updated your copy of the sources, build these files again:
+
+::
+
+   $ ./bin/console galette:compile-locales
+   $ ./bin/mail-texts-sums
+
+If your copy has no Git tags (a shallow clone, for example), retrieve them first with ``git fetch --tags``. Without this list, an upgrade does not lose any text: they are all kept as customized ones, and the upgrade report warns you.
