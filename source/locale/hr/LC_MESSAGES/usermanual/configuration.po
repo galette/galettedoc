@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.3\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-19 23:21+0100\n"
 "PO-Revision-Date: 2026-10-10 17:51+0000\n"
 "Last-Translator: Marko Puljic <markopuljic.uo@gmail.com>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/galette/doc-"
@@ -592,45 +592,129 @@ msgstr ""
 msgid "Edit mail send to a new member in french"
 msgstr "Uređivanje francuske poruke za novog člana"
 
-#: ../usermanual/configuration.rst:234
+#: ../usermanual/configuration.rst:236
+msgid ""
+"Emails are listed with their state, and only the texts you customize are "
+"stored: the others follow Galette updates."
+msgstr ""
+
+#: ../usermanual/configuration.rst:238
+msgid ""
+"Open **Configuration**, then **Emails content**. Choose a language: each one "
+"has its own texts. The list displays all emails, including those added by "
+"plugins, with their recipient and their state:"
+msgstr ""
+
+#: ../usermanual/configuration.rst:240
+msgid ""
+"**Default**: the text provided by Galette is used. It follows updates, new "
+"translations included,"
+msgstr ""
+
+#: ../usermanual/configuration.rst:241
+msgid "**Customized**: your own text is used. Updates never change it,"
+msgstr ""
+
+#: ../usermanual/configuration.rst:242
+msgid ""
+"**Default text changed**: your own text is still used, but the default one "
+"has changed since you customized it."
+msgstr ""
+
+#: ../usermanual/configuration.rst:244
+msgid "Emails list, with their recipient and their state"
+msgstr ""
+
+#: ../usermanual/configuration.rst:249
+msgid ""
+"Click on an email to change its subject and its body, then save. Saving a "
+"text that is the same as the default one does not customize it."
+msgstr ""
+
+#: ../usermanual/configuration.rst:251
+msgid "On a customized text, you can also:"
+msgstr ""
+
+#: ../usermanual/configuration.rst:253
+msgid "**Show the default text**, displayed next to yours,"
+msgstr ""
+
+#: ../usermanual/configuration.rst:254
+msgid ""
+"go **Back to the default text**: after a confirmation, your text is lost for "
+"this email and this language only."
+msgstr ""
+
+#: ../usermanual/configuration.rst:256
+msgid ""
+"When the default text has changed, a message offers to **Compare** it with "
+"yours. Choose **Keep mine** to go on with your text - it becomes "
+"**Customized** again - or go back to the default one."
+msgstr ""
+
+#: ../usermanual/configuration.rst:258
+msgid "Comparing a customized text with a default text that has changed"
+msgstr ""
+
+#: ../usermanual/configuration.rst:263
+msgid ""
+"To go back to the default texts for all emails and all languages at once, "
+"use the :ref:`administration tools <admintools>`."
+msgstr ""
+
+#: ../usermanual/configuration.rst:265
+msgid ""
+"When updating from a previous version, texts that are the same as a default "
+"one released with Galette follow updates from then on. All others are kept "
+"as they are, and displayed as **Customized**: if you did not change them "
+"yourself, go back to the default text to get updates."
+msgstr ""
+
+#: ../usermanual/configuration.rst:267
+msgid ""
+"Line breaks are now typed as is. The ``{BR}`` and ``{NEWLINE}`` variables "
+"are no longer proposed, but they still work in existing texts."
+msgstr ""
+
+#: ../usermanual/configuration.rst:269
 msgid "An email will be sent to member when:"
 msgstr "Članu se šalje e-pošta kada:"
 
-#: ../usermanual/configuration.rst:236
+#: ../usermanual/configuration.rst:271
 msgid ""
 "they register on their own. This mail contains authentication information,"
 msgstr "se sam registrira; poruka sadrži podatke za prijavu,"
 
-#: ../usermanual/configuration.rst:237
+#: ../usermanual/configuration.rst:272
 msgid ""
 "their card is added or edited by someone else (if the corresponding box is "
 "checked),"
 msgstr ""
 "netko drugi doda ili uredi njegov karton, ako je označen odgovarajući okvir,"
 
-#: ../usermanual/configuration.rst:238
+#: ../usermanual/configuration.rst:273
 msgid "they use the lost password feature,"
 msgstr "koristi oporavak lozinke,"
 
-#: ../usermanual/configuration.rst:239
+#: ../usermanual/configuration.rst:274
 msgid ""
 "a new contribution is attached to their account (if the corresponding box is "
 "checked)."
 msgstr "se njegovu računu doda uplata, ako je označen odgovarajući okvir."
 
-#: ../usermanual/configuration.rst:241
+#: ../usermanual/configuration.rst:276
 msgid "An email will be send to administrators when:"
 msgstr "Administratorima se šalje e-pošta kada:"
 
-#: ../usermanual/configuration.rst:243
+#: ../usermanual/configuration.rst:278
 msgid "a new member is added or registers on their own,"
 msgstr "se doda novi član ili se član sam registrira,"
 
-#: ../usermanual/configuration.rst:244
+#: ../usermanual/configuration.rst:279
 msgid "a new contribution is attached to a member account."
 msgstr "se članu doda uplata."
 
-#: ../usermanual/configuration.rst:246
+#: ../usermanual/configuration.rst:281
 msgid ""
 "Of course, emails will be sent only if Galette configuration allows it (and "
 "the setup is correct). Sending messages to administrators is configured "
@@ -643,7 +727,7 @@ msgstr ""
 "postavkama, a slanje članovima potvrdnim okvirom u sučelju. Iznimka su "
 "poruke pri samostalnoj registraciji, koje se uvijek šalju."
 
-#: ../usermanual/configuration.rst:248
+#: ../usermanual/configuration.rst:283
 msgid ""
 "Several variables - automatically replaced on sending - are available for "
 "both subject and contents. Some of them may be used in all messages, but "
@@ -654,7 +738,7 @@ msgstr ""
 "Neke se mogu koristiti u svim porukama, a druge samo pod određenim uvjetima. "
 "Više informacija potražite u pomoći unutar Galetteova sučelja."
 
-#: ../usermanual/configuration.rst:250
+#: ../usermanual/configuration.rst:285
 msgid ""
 "Links to download :ref:`documents <documents>` can be inserted as well; "
 "see :ref:`links in emails and PDF <documents_replacements>`."
