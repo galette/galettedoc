@@ -26,7 +26,7 @@ First, download latest Galette release from official repository:
 
 `Get latest Galette! <latest archive_>`__
 
-.. _latest archive: https://galette.eu/download/galette-1.3.4.tar.bz2
+.. _latest archive: https://galette.eu/download/galette-1.3.5.tar.bz2
 
 Then, uncompress the archive. If you are running Windows, you will have to install a file archiver software supporting the TAR archive format, such as `7zip <https://www.7-zip.org/>`_.
 If you are using Linux, run the following commands (adapt the version if needed):
@@ -34,8 +34,8 @@ If you are using Linux, run the following commands (adapt the version if needed)
 ::
 
    $ cd /var/www/
-   $ wget https://galette.eu/download/galette-1.3.4.tar.bz2
-   $ tar xjvf galette-1.3.4.tar.bz2
+   $ wget https://galette.eu/download/galette-1.3.5.tar.bz2
+   $ tar xjvf galette-1.3.5.tar.bz2
 
 What the archive contains and where to put it on your server is explained in the :ref:`archive contents <archivecontents>` and :ref:`installation directory <installationdir>` sections.
 
