@@ -76,6 +76,7 @@ today_fmt = '%d/%m/%Y'
 # if put on the exclude_patters list, such labels are not visible. The commented out files in the
 # exclude_patters list below, are such files. They generate a warning, but contain reference labels.
 exclude_patterns = [
+    'globals.rst',
     'changelogs/galette_10.rst',
     'installation/ftp.rst',
     'installation/unix.rst',

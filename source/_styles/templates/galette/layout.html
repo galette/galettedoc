@@ -2,16 +2,23 @@
     galette/layout.html
     ~~~~~~~~~~~~~~~~~~~~~
 
-    Sphinx layout template for the Galette theme.
+    Sphinx layout template for the Galette theme: the reading layout shared with
+    the website, the plugins sites and the API documentation.
 
-    :copyright: Copyright 2011-2017 Johan Cwiklinski.
+    The yellow stays in a low header; below it, the menu of the manual, the text,
+    and the contents of the page.
+
+    :copyright: Copyright 2011-2026 Johan Cwiklinski.
     :license: see LICENSE for details.
 #}
 {% extends "basic/layout.html" %}
-{% set css_files = css_files + ['_static/jquery.fancybox.min.css'] %}
+{%- set rtl = language in ['ar', 'fa', 'he', 'ota', 'ur'] %}
+{%- set html_tag = '<html lang="%s"%s>'|format(language|replace('_', '-'), ' dir="rtl"' if rtl else '') %}
+{%- set site_url = 'https://galette.eu/site/' ~ ('fr/' if language in ['fr', 'fr_FR'] else '') %}
+{%- set is_home = pagename == master_doc %}
+{%- set banner = {'installation/index': 'installation', 'usermanual/index': 'usermanual', 'plugins/index': 'plugins'}.get(pagename) %}
 
 {%- block extrahead %}
-  <meta name="viewport" content="width=device-width" />
   <meta name="readthedocs-addons-api-version" content="1" />
   {%- if doc_version != 'master' %}
   <meta name="robots" content="noindex, follow" />
@@ -22,86 +29,127 @@
   {%- endfor %}
   <link rel="alternate" hreflang="x-default" href="{{ doc_url }}/en/{{ doc_version }}/{{ pagename }}{{ file_suffix }}" />
   {%- endif %}
-  <script type="text/javascript" src="{{ pathto('_static/jquery.fancybox.min.js', 1) }}"></script>
-  <script type="text/javascript" src="{{ pathto('_static/intelligentscroll.js', 1) }}"></script>
-  <script type="text/javascript" src="{{ pathto('_static/langpicker.js', 1) }}"></script>
-  <script type="text/javascript">
-    $(function(){
-      $('.image-reference').fancybox();
-    })
-  </script>
+  {#- Before anything is drawn, so that a chosen theme does not flash #}
+  <script>try{var t=localStorage.getItem('doc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script defer src="{{ pathto('_static/galette.js', 1) }}"></script>
 {%- endblock %}
 
+{%- block body_tag %}<body{% if is_home %} class="home"{% endif %}>{% endblock %}
+
 {%- block header %}
-  <div id="galette">
-      <a href="#galette" class="nav-button-open" aria-label="open navigation">&#9776;</a>
-      <a href="#" class="nav-button-close" aria-label="close navigation">&#10761;</a>
-      <div id="header">
-          <div id="logo">
-              <a href="https://galette.eu/site/{% if language == 'fr' %}fr/{% endif %}">Galette</a>
-          </div>
+  <a class="skip" href="#page-text">{{ _('Skip to content') }}</a>
+  <header class="bar">
+    <div class="biscuit"><img src="{{ pathto('_static/images/biscuit.svg', 1) }}" alt="" width="440" height="433"/></div>
+    <div class="in">
+      <p class="site"><a href="{{ site_url }}">Galette</a><a href="{{ pathto(master_doc) }}">{{ _('Documentation') }} {{ version }}</a></p>
+      <div class="tools">
+        <nav aria-label="Galette">
+          <a href="https://galette.eu/download/">{{ _('Download') }}</a>
+          <a href="https://demo.galette.eu/">{{ _('Demo') }}</a>
+          <a href="https://github.com/galette/galette/issues">{{ _('Bugs') }}</a>
+          <a href="https://github.com/galette/galette">{{ _('Source code') }}</a>
+        </nav>
+        <form role="search" action="{{ pathto('search') }}" method="get">
+          <input type="search" name="q" aria-label="{{ _('Search') }}" placeholder="{{ _('Search') }}" autocomplete="off"/>
+          <button type="submit" aria-label="{{ _('Search') }}"><svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg></button>
+        </form>
+        {#- Filled by galette.js from the Read the Docs data, hidden until then #}
+        <div class="langselector" hidden>
+          <details class="langpicker">
+            <summary>
+              <svg class="langpicker-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4"/><path d="M12 2.8a14 14 0 0 1 0 18.4a14 14 0 0 1 0-18.4"/></svg>
+              <span class="langpicker-current"></span>
+              <svg class="langpicker-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 9.2 12 15.4l6.5-6.2"/></svg>
+            </summary>
+            <ul></ul>
+          </details>
+        </div>
+        {#- Shown by the script, as it does nothing without it #}
+        <button type="button" id="theme" data-dark="{{ _('Dark theme') }}" data-light="{{ _('Light theme') }}" hidden><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
       </div>
-      {#- Filled by langpicker.js from the Read the Docs data, hidden until then #}
-      <div class="langselector" hidden>
-        <details class="langpicker">
-          <summary>
-            <svg class="langpicker-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4"/><path d="M12 2.8a14 14 0 0 1 0 18.4a14 14 0 0 1 0-18.4"/></svg>
-            <span class="langpicker-current"></span>
-            <svg class="langpicker-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 9.2 12 15.4l6.5-6.2"/></svg>
-          </summary>
-          <ul></ul>
-        </details>
+    </div>
+  </header>
+{%- endblock %}
+
+{%- block relbar1 %}{% endblock %}
+{%- block relbar2 %}{% endblock %}
+
+{%- block content %}
+  <div class="cols">
+    {%- if not is_home %}
+    <nav class="side menu" aria-label="{{ _('Table of Contents') }}">
+      <details open>
+        <summary>{{ _('Table of Contents') }}</summary>
+        {{ toctree(maxdepth=2, titles_only=True)|replace('internal" href="#"', 'internal" href="#" aria-current="page"') }}
+      </details>
+    </nav>
+    {%- if display_toc %}
+    <nav class="side toc" aria-label="{{ _('On this page') }}">
+      <details open>
+        <summary>{{ _('On this page') }}</summary>
+        {{ toc }}
+      </details>
+    </nav>
+    {%- endif %}
+    {%- endif %}
+    <div class="text">
+      {#- Where Sphinx puts its link to hide the words searched for #}
+      <div id="searchbox"></div>
+      {%- if banner %}
+      <img class="banner" src="{{ pathto('_static/images/' ~ banner ~ '.jpg', 1) }}" alt="" width="1200" height="500"/>
+      {%- endif %}
+      {#- The search of Sphinx looks for these very role and class #}
+      <div class="body" role="main" id="page-text" tabindex="-1">
+        {% block body %}{% endblock %}
       </div>
-  <div id="wrapper">
-    <div id="page">
+      {%- if (prev or next) and not is_home %}
+      <nav class="turn" aria-label="{{ _('Navigation') }}">
+        {%- if prev %}
+        <a rel="prev" href="{{ prev.link|e }}"><span>{{ _('Previous topic') }}</span> {{ prev.title }}</a>
+        {%- endif %}
+        {%- if next %}
+        <a rel="next" href="{{ next.link|e }}"><span>{{ _('Next topic') }}</span> {{ next.title }}</a>
+        {%- endif %}
+      </nav>
+      {%- endif %}
+    </div>
+  </div>
 {%- endblock %}
 
 {%- block footer %}
-    </div><!-- /page -->
-  </div><!-- /wrapper -->
-  <div id="footer">
-    <span>
-    {%- if show_sphinx %}
-      {% trans sphinx_version=sphinx_version|e %}Built with <a href="https://sphinx-doc.org/">Sphinx</a> {{ sphinx_version }}.{% endtrans %}
-    {%- endif %}
-    {%- if last_updated %}
-      {%- if show_sphinx %}
-        &nbsp;-&nbsp;
-      {%- endif %}
-      {% trans last_updated=last_updated|e %}Last updated on {{ last_updated }}{% endtrans %}
-    {%- endif %}
-    {%- if show_copyright %}
-      {%- if show_sphinx or last_updated %}
-        &nbsp;-&nbsp;
-      {%- endif %}
-      <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Attribution-ShareAlike 3.0 International (CC BY-SA 3.0)">CC BY-SA 3.0</a>&nbsp;-&nbsp;
-      {%- if hasdoc('copyright') %}
-        {% trans path=pathto('copyright'), copyright=copyright|e %}&copy; <a href="{{ path }}">Copyright</a> {{ copyright }}{% endtrans %}
-      {%- else %}
+  <footer class="foot">
+    <div>
+      <strong><a href="{{ site_url }}">galette.eu</a></strong>
+      <ul>
+        <li><a href="https://github.com/galette">GitHub</a></li>
+        <li><a rel="me" href="https://framapiaf.org/@galette">Mastodon</a></li>
+        <li><a href="https://matrix.to/#/%23galette:matrix.org">Matrix</a></li>
+        <li><a href="https://discord.gg/98g2e3xka8">Discord</a></li>
+        <li><a href="{{ site_url }}feed.xml">RSS</a></li>
+      </ul>
+      <p>
+        {%- if show_sphinx %}
+        {% trans sphinx_version=sphinx_version|e %}Built with <a href="https://sphinx-doc.org/">Sphinx</a> {{ sphinx_version }}.{% endtrans %}
+        {%- endif %}
+        {%- if last_updated %}
+        {% trans last_updated=last_updated|e %}Last updated on {{ last_updated }}{% endtrans %}
+        {%- endif %}
+        {%- if show_copyright %}
+        <br/><a href="https://creativecommons.org/licenses/by-sa/3.0" title="Attribution-ShareAlike 3.0 International (CC BY-SA 3.0)">CC BY-SA 3.0</a>
         {% trans copyright=copyright|e %}&copy; <a href="https://galette.eu">{{ copyright }}</a>{% endtrans %}
-      {%- endif %}
-    {%- endif %}
-    {%- if show_sphinx or last_updated or show_copyright%}
-      <br/>
-    {%- endif %}
-    <a href="https://github.com/galette" title="Source code"><svg width="16" height="15.604"><path d="M8 0C3.58 0 0 3.582 0 8c0 3.535 2.292 6.533 5.47 7.59.4.075.547-.172.547-.385 0-.19-.007-.693-.01-1.36-2.226.483-2.695-1.073-2.695-1.073-.364-.924-.89-1.17-.89-1.17-.725-.496.056-.486.056-.486.803.056 1.225.824 1.225.824.714 1.223 1.873.87 2.33.665.072-.517.278-.87.507-1.07-1.777-.2-3.644-.888-3.644-3.953 0-.873.31-1.587.823-2.147-.09-.202-.36-1.015.07-2.117 0 0 .67-.215 2.2.82.64-.178 1.32-.266 2-.27.68.004 1.36.092 2 .27 1.52-1.035 2.19-.82 2.19-.82.43 1.102.16 1.915.08 2.117.51.56.82 1.274.82 2.147 0 3.073-1.87 3.75-3.65 3.947.28.24.54.73.54 1.48 0 1.07-.01 1.93-.01 2.19 0 .21.14.46.55.38C13.71 14.53 16 11.53 16 8c0-4.418-3.582-8-8-8"/></svg><span class="sr-only">galette</span></a>&nbsp;
-    <a href="https://framapiaf.org/@galette" title="Mastodon"><svg width="16" height="15.604"><path transform="scale(.07)" d="m107.87 0c-29.661 0.2425-58.205 3.4408-74.833 11.077 0 0-32.98 14.765-32.98 65.095 0 11.525-0.22549 25.314 0.13951 39.927 1.1975 49.22 9.0405 97.721 54.548 109.77 20.982 5.5538 39.007 6.7127 53.516 5.9152 26.311-1.4588 41.071-9.375 41.071-9.375l-0.86496-19.113s-18.811 5.9401-39.927 5.2176c-20.921-0.7175-43.017-2.2434-46.401-27.93-0.3125-2.2562-0.44643-4.6928-0.44643-7.2266 0 0 20.541 5.0296 46.568 6.2221 15.915 0.73 30.823-0.92562 45.982-2.7344 29.07-3.4712 54.38-21.385 57.561-37.751 5.0125-25.781 4.6038-62.919 4.6038-62.919 0-50.33-32.98-65.095-32.98-65.095-16.626-7.6363-45.171-10.835-74.833-11.077h-0.72545zm-33.566 39.314c12.355 0 21.716 4.7591 27.902 14.258l5.9989 10.073 6.0268-10.073c6.185-9.4988 15.546-14.258 27.902-14.258 10.678 0 19.267 3.7545 25.837 11.077 6.3688 7.3225 9.5424 17.232 9.5424 29.688v60.937h-24.135v-59.152c0-12.469-5.2429-18.806-15.737-18.806-11.602 0-17.439 7.5322-17.439 22.377v32.366h-23.996v-32.366c0-14.845-5.8082-22.377-17.411-22.377-10.494 0-15.737 6.3371-15.737 18.806v59.152h-24.163v-60.937c0-12.455 3.1724-22.365 9.5424-29.688 6.5688-7.3225 15.186-11.077 25.865-11.077z"/></svg><span class="sr-only">galette</span></a>&nbsp;
-    <a href="https://galette.eu/site/feed.xml" title="RSS feed"><svg width="16" height="16"><path d="M12.8 16C12.8 8.978 7.022 3.2 0 3.2V0c8.777 0 16 7.223 16 16h-3.2zM2.194 11.61c1.21 0 2.195.985 2.195 2.196 0 1.21-.99 2.194-2.2 2.194C.98 16 0 15.017 0 13.806c0-1.21.983-2.195 2.194-2.195zM10.606 16h-3.11c0-4.113-3.383-7.497-7.496-7.497v-3.11c5.818 0 10.606 4.79 10.606 10.607z"/></svg><span class="sr-only">RSS feed</span></a>&nbsp;
-    <a href="https://matrix.to/#/%23galette:matrix.org" title="Matrix"><svg width="16" height="16"><path d="m0.47807 0.43195v17.154h1.2317v0.4117h-1.7098v-17.998h1.7042v0.4117zm4.1024 5.4376v0.86614h0.024747c0.21654-0.31721 0.50225-0.5793 0.83802-0.77053 0.32621-0.18166 0.70304-0.27278 1.1192-0.27278 0.40495 0 0.77615 0.07874 1.108 0.23622 0.33465 0.15692 0.59055 0.43363 0.7649 0.8324 0.1901-0.28121 0.44769-0.52925 0.77615-0.74241 0.32621-0.21541 0.71429-0.32283 1.1586-0.32283 0.33858 0 0.65242 0.041619 0.93926 0.12373 0.28909 0.08324 0.53656 0.21541 0.74241 0.39764 0.20585 0.18166 0.36727 0.41957 0.48313 0.71429 0.1153 0.29359 0.17323 0.64679 0.17323 1.063v4.2913h-1.7604v-3.6333c0-0.21541-0.0084-0.41789-0.02475-0.60742-0.011752-0.17267-0.057927-0.34139-0.1361-0.49606-0.074803-0.14117-0.18898-0.25759-0.32846-0.33521-0.14454-0.082115-0.34083-0.12373-0.59055-0.12373-0.24747 0-0.44769 0.047807-0.6018 0.14229-0.15298 0.095613-0.27278 0.21935-0.35939 0.37233-0.089426 0.16142-0.14848 0.33858-0.17323 0.52137-0.029246 0.19516-0.04387 0.39201-0.04387 0.59055v3.5714h-1.7604v-3.5996c0-0.1901-0.00394-0.37852-0.011811-0.56243-0.0064118-0.1766-0.042126-0.35039-0.10574-0.51519-0.060742-0.15579-0.16873-0.28796-0.30934-0.37852-0.14511-0.094488-0.35771-0.14229-0.64117-0.14229-0.11136 0.0046682-0.2216 0.023622-0.32846 0.056243-0.14511 0.041901-0.28009 0.11361-0.39651 0.21035-0.12823 0.10349-0.23735 0.25253-0.32846 0.44657-0.090551 0.1946-0.13611 0.44882-0.13611 0.7649v3.7233h-1.7604v-6.4117zm10.613 11.699v-17.154h-1.2317v-0.4117h1.7098v17.998h-1.7098v-0.4117z"/></svg><span class="sr-only">Matrix</span></a>&nbsp;
-    <a href="https://discord.gg/98g2e3xka8" title="Discord"><svg width="16" height="16"><path d="M 14.02737,3.4854641 C 12.05474,2.0061266 10.178108,2.0471144 10.178108,2.0471144 L 9.9862924,2.2662555 C 12.315049,2.9785092 13.397092,4.0059018 13.397092,4.0059018 11.972405,3.2251553 10.575223,2.8415235 9.273859,2.6908752 8.287634,2.5812148 7.3423968,2.6087198 6.5068201,2.7182004 c -0.082155,0 -0.1506483,0.013663 -0.2328038,0.027325 -0.4794499,0.041168 -1.6438282,0.2191414 -3.1095031,0.863082 -0.5067751,0.2328038 -0.8082515,0.3972944 -0.8082515,0.3972944 0,0 1.1370531,-1.0822228 3.6026156,-1.7944765 L 5.8218917,2.0471144 c 0,0 -1.876632,-0.041168 -3.8492618,1.4383497 0,0 -1.972629852480001,3.5752904 -1.972629852480001,7.9861579 0,0 1.150715752480001,1.986292 4.178063352480002,2.08211 0,0 0.5067752,-0.616435 0.9177322,-1.136873 -1.7396463,-0.520618 -2.3972495,-1.616323 -2.3972495,-1.616323 0,0 0.1369857,0.09582 0.3836319,0.232803 0.013663,0.01366 0.027325,0.02733 0.05483,0.04117 0.041168,0.02732 0.082155,0.04117 0.1233231,0.06849 0.3424642,0.191816 0.6849284,0.342464 1.0000674,0.465787 0.5616053,0.219141 1.2328711,0.438282 2.0136176,0.588931 1.0273927,0.191816 2.2327588,0.260308 3.5477854,0.01366 0.6437615,-0.10966 1.3013645,-0.301296 1.9862925,-0.58911 0.47945,-0.178153 1.01373,-0.438282 1.575336,-0.808251 0,0 -0.684929,1.12321 -2.479405,1.630165 0.410957,0.520618 0.904069,1.109548 0.904069,1.109548 C 14.835622,13.457734 16,11.471622 16,11.471622 16,7.0607545 14.02737,3.4854641 14.02737,3.4854641 Z M 5.4386194,10.197583 c -0.7670839,0 -1.3971821,-0.6849285 -1.3971821,-1.5205053 0,-0.8355767 0.6164356,-1.5205051 1.3971821,-1.5205051 0.7807465,0 1.4108447,0.6849284 1.397182,1.5205051 0,0.8355768 -0.6164355,1.5205053 -1.397182,1.5205053 z m 4.9997976,0 c -0.7670838,0 -1.397182,-0.6849285 -1.397182,-1.5205053 0,-0.8355767 0.6164356,-1.5205051 1.397182,-1.5205051 0.780747,0 1.397182,0.6849284 1.397182,1.5205051 0,0.8355768 -0.616256,1.5205053 -1.397182,1.5205053 z" style="fill-rule:nonzero;stroke:none;stroke-width:0.179771;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none" stroke-linecap="round" /></svg><span class="sr-only">#galette</span></a></nav>
-    </span>
-  </div>
-  </div><!-- /galette -->
+        {%- endif %}
+      </p>
+    </div>
+  </footer>
+  {#- Screenshots at full size. Without the script, the link opens the file #}
+  <dialog class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-bar">
+      <span class="lightbox-counter"></span>
+      <button type="button" class="lightbox-close" aria-label="{{ _('Close image') }}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <button type="button" class="lightbox-prev" aria-label="{{ _('Previous image') }}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <img class="lightbox-view" src="data:," alt=""/>
+    <button type="button" class="lightbox-next" aria-label="{{ _('Next image') }}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </dialog>
 {%- endblock %}
-
-{%- block content %}
-  {{ super() }}
-{%- endblock %}
-
-{%- block document %}
-  {{ super() }}
-{%- endblock %}
-
-{# put the sidebar before the body #}
-{% block sidebar1 %}{{ sidebar() }}{% endblock %}
-{% block sidebar2 %}{% endblock %}
