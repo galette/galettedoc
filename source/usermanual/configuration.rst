@@ -231,6 +231,41 @@ Defaults are provided, but you can change them.
    :align: center
    :alt: Edit mail send to a new member in french
 
+.. versionchanged:: 1.4.0
+
+   Emails are listed with their state, and only the texts you customize are stored: the others follow Galette updates.
+
+Open **Configuration**, then **Emails content**. Choose a language: each one has its own texts. The list displays all emails, including those added by plugins, with their recipient and their state:
+
+* **Default**: the text provided by Galette is used. It follows updates, new translations included,
+* **Customized**: your own text is used. Updates never change it,
+* **Default text changed**: your own text is still used, but the default one has changed since you customized it.
+
+.. image:: ../_styles/static/images/usermanual/emails_list.png
+   :scale: 50%
+   :align: center
+   :alt: Emails list, with their recipient and their state
+
+Click on an email to change its subject and its body, then save. Saving a text that is the same as the default one does not customize it.
+
+On a customized text, you can also:
+
+* **Show the default text**, displayed next to yours,
+* go **Back to the default text**: after a confirmation, your text is lost for this email and this language only.
+
+When the default text has changed, a message offers to **Compare** it with yours. Choose **Keep mine** to go on with your text - it becomes **Customized** again - or go back to the default one.
+
+.. image:: ../_styles/static/images/usermanual/emails_compare.png
+   :scale: 50%
+   :align: center
+   :alt: Comparing a customized text with a default text that has changed
+
+To go back to the default texts for all emails and all languages at once, use the :ref:`administration tools <admintools>`.
+
+When updating from a previous version, texts that are the same as a default one released with Galette follow updates from then on. All others are kept as they are, and displayed as **Customized**: if you did not change them yourself, go back to the default text to get updates.
+
+Line breaks are now typed as is. The ``{BR}`` and ``{NEWLINE}`` variables are no longer proposed, but they still work in existing texts.
+
 An email will be sent to member when:
 
 * they register on their own. This mail contains authentication information,
