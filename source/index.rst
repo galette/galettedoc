@@ -25,13 +25,35 @@ Free your association management!
 
 :doc:`plugins documentation <plugins/index>`
 
+.. rst-class:: pages pages-install
+
 .. toctree::
    :maxdepth: 2
 
    installation/index.rst
+
+.. rst-class:: pages pages-user
+
+.. toctree::
+   :maxdepth: 2
+
    usermanual/index.rst
-   faq/index.rst
+
+.. rst-class:: pages pages-plugins
+
+.. toctree::
+   :maxdepth: 2
+
    plugins/index.rst
+
+.. rst-class:: pages pages-faq
+
+.. toctree::
+   :maxdepth: 2
+
+   faq/index.rst
+
+.. rst-class:: pages pages-more
 
 .. toctree::
    :maxdepth: 1
