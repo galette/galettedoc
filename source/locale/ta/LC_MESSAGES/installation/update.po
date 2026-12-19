@@ -7,8 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.1\n"
-"Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-13 21:25+0100\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 21:59+0100\n"
 "PO-Revision-Date: 2026-05-15 17:14+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/galette/doc-"
@@ -134,43 +134,49 @@ msgid ""
 msgstr ""
 
 #: ../installation/update.rst:33
+msgid ""
+"``config/encryption.key``, since Galette 1.4: without it, :ref:`stored "
+"secrets <stored_secrets>` such as the SMTP password cannot be read anymore,"
+msgstr ""
+
+#: ../installation/update.rst:34
 msgid "``data/photos`` your members photos and logos,"
 msgstr "``தரவு/புகைப்படங்கள்`` உங்கள் உறுப்பினர்கள் புகைப்படங்கள் மற்றும் சின்னங்கள்,"
 
-#: ../installation/update.rst:34
+#: ../installation/update.rst:35
 msgid "``data/exports`` contains CSV exports,"
 msgstr "``தரவு/ஏற்றுமதி`` சி.எச்.வி ஏற்றுமதி உள்ளது,"
 
-#: ../installation/update.rst:35
+#: ../installation/update.rst:36
 msgid "``data/files`` contains files from dynamic fields of type file,"
 msgstr "``தரவு/கோப்புகள்`` வகை கோப்பின் மாறும் புலங்களிலிருந்து கோப்புகளைக் கொண்டுள்ளது,"
 
-#: ../installation/update.rst:36
+#: ../installation/update.rst:37
 msgid "``data/attachments`` contains mailing attached documents."
 msgstr "``தரவு/இணைப்புகள்`` அஞ்சல் இணைக்கப்பட்ட ஆவணங்களைக் கொண்டுள்ளது."
 
-#: ../installation/update.rst:37
+#: ../installation/update.rst:38
 msgid ""
 "``data/documents`` contains the :ref:`documents <documents>` of the "
 "association,"
 msgstr ""
 
-#: ../installation/update.rst:38
+#: ../installation/update.rst:39
 msgid "``data/plugins`` remembers which plugins have been disabled,"
 msgstr ""
 
-#: ../installation/update.rst:39
+#: ../installation/update.rst:40
 msgid ""
 "``config/behavior.inc.php``, ``config/local_paths.inc.php``, ``config/"
 "local_acls.inc.php``, ``config/local_export_fields.inc.php`` and ``config/"
 "exports.yaml``, if you created any of them,"
 msgstr ""
 
-#: ../installation/update.rst:40
+#: ../installation/update.rst:41
 msgid "``lang/*_local_lang.php``, if you overrode some translations,"
 msgstr ""
 
-#: ../installation/update.rst:41
+#: ../installation/update.rst:42
 msgid ""
 "``plugins`` your current plugins. It is a good idea to check if new plugins "
 "versions are available ;)"
@@ -178,7 +184,7 @@ msgstr ""
 "`` செருகுநிரல்கள்`` உங்கள் தற்போதைய செருகுநிரல்கள். புதிய செருகுநிரல்கள் பதிப்புகள் "
 "கிடைக்குமா என்பதை சரிபார்க்க நல்லது;)"
 
-#: ../installation/update.rst:43
+#: ../installation/update.rst:44
 msgid ""
 "Finally, change your web server configuration so it points to the ``galette/"
 "webroot`` directory of the new installation directory (see :ref:`web server "
@@ -187,19 +193,19 @@ msgid ""
 "database backup, it is your way back."
 msgstr ""
 
-#: ../installation/update.rst:47
+#: ../installation/update.rst:48
 msgid ""
 "If the new files are reached through the same path as the old ones (a "
 "symbolic link, for example), PHP may keep running the previous version from "
 "its cache, and Galette asks for an update that is already done."
 msgstr ""
 
-#: ../installation/update.rst:49
+#: ../installation/update.rst:50
 msgid ""
 "Reload PHP (PHP-FPM, or your web server) once the new files are in place."
 msgstr ""
 
-#: ../installation/update.rst:51
+#: ../installation/update.rst:52
 msgid ""
 "Once files are updated, go to your Galette instance. It will ask you if "
 "needed to proceed to the update of your database."
@@ -207,7 +213,7 @@ msgstr ""
 "கோப்புகள் புதுப்பிக்கப்பட்டதும், உங்கள் கேலட் நிகழ்வுக்குச் செல்லவும். உங்கள் தரவுத்தளத்தின் "
 "புதுப்பிப்புக்குச் செல்ல தேவைப்பட்டால் அது உங்களிடம் கேட்கும்."
 
-#: ../installation/update.rst:53
+#: ../installation/update.rst:54
 msgid ""
 "If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/"
 "ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: "
@@ -215,21 +221,21 @@ msgid ""
 "file and runs an update, you have nothing to choose."
 msgstr ""
 
-#: ../installation/update.rst:55
+#: ../installation/update.rst:56
 msgid "If it asks you nothing you're just done already ;)"
 msgstr "அது உங்களிடம் எதுவும் கேட்கவில்லை என்றால் நீங்கள் ஏற்கனவே முடித்துவிட்டீர்கள்;)"
 
-#: ../installation/update.rst:61
+#: ../installation/update.rst:62
 #, fuzzy
 #| msgid "Updating database"
 msgid "Updating to Galette 1.4"
 msgstr "தரவுத்தளத்தைப் புதுப்பித்தல்"
 
-#: ../installation/update.rst:63
+#: ../installation/update.rst:64
 msgid "Some changes are made on update to Galette 1.4:"
 msgstr ""
 
-#: ../installation/update.rst:65
+#: ../installation/update.rst:66
 msgid ""
 "**Roles**: the rights that were set from the preferences - members creation, "
 "and what groups managers can do on members, groups, mailings, exports, "
@@ -237,39 +243,54 @@ msgid ""
 "and are removed from the preferences,"
 msgstr ""
 
-#: ../installation/update.rst:66
+#: ../installation/update.rst:67
 msgid ""
 "**Maps**: maps are now part of Galette, and take over the positions the maps "
 "plugin stored. That plugin cannot be enabled anymore: do not copy it to the "
 "new installation directory. See :ref:`maps <maps>`,"
 msgstr ""
 
-#: ../installation/update.rst:67
+#: ../installation/update.rst:68
 msgid ""
 "**Two-factor authentication**: the *disabled* policy has been removed. "
 "Instances where it was selected switch to the *optional* one, see :ref:`two-"
 "factor authentication <pref_2fa>`,"
 msgstr ""
 
-#: ../installation/update.rst:68
+#: ../installation/update.rst:69
 msgid ""
 "**Uploaded files**: documents, mailing attachments and files of dynamic "
 "fields are restricted to a list of :ref:`allowed extensions "
 "<upload_extensions>`. Check it covers the files your association uses,"
 msgstr ""
 
-#: ../installation/update.rst:69
+#: ../installation/update.rst:70
 msgid ""
 "**PDF**: PDF files are generated with another library. PDF models from "
 "previous versions are kept as they are on update: check your :ref:`PDF "
 "models <pdf_models>` render as expected."
 msgstr ""
 
-#: ../installation/update.rst:72
+#: ../installation/update.rst:74
+msgid ""
+"The SMTP password, the second factors and the signing secrets of webhooks "
+"are also encrypted during the update, with a key created in the ``config/"
+"encryption.key`` file. From then on, **back up that file along with your "
+"database**, see :ref:`stored secrets <stored_secrets>`."
+msgstr ""
+
+#: ../installation/update.rst:76
+msgid ""
+"If the update report tells that the key could not be created, make the "
+"``config`` directory writable, then :ref:`encrypt the secrets from the "
+"command line <cli_secrets>`."
+msgstr ""
+
+#: ../installation/update.rst:79
 msgid "Updating database"
 msgstr "தரவுத்தளத்தைப் புதுப்பித்தல்"
 
-#: ../installation/update.rst:76
+#: ../installation/update.rst:83
 msgid ""
 "Installing a new Galette release does not strictly means a database update "
 "will be required! Sometimes, only updating the files will be enough; even "
@@ -279,14 +300,14 @@ msgstr ""
 "பொருள்! சில நேரங்களில், கோப்புகளைப் புதுப்பிப்பது மட்டுமே போதுமானதாக இருக்கும்; ஒரு "
 "பெரிய வெளியீட்டிற்கு கூட."
 
-#: ../installation/update.rst:78
+#: ../installation/update.rst:85
 msgid ""
 "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
 "புதுப்பிப்பு தேவைப்பட்டால், புதுப்பிப்பை \"கட்டாயப்படுத்த\" தேவையில்லை என்று கலெட் "
 "உங்களுக்குச் சொல்லும்."
 
-#: ../installation/update.rst:80
+#: ../installation/update.rst:87
 msgid ""
 "Update process is very similar to :doc:`Galette installation process "
 "<galette>`, with some steps that change. All is mostly transparent, "
@@ -296,17 +317,17 @@ msgstr ""
 "<கேலட்>`, மாறும் சில படிகளுடன். அனைத்தும் பெரும்பாலும் வெளிப்படையானவை, ஒவ்வொரு "
 "அடியிலும் தகவல்கள் வழங்கப்படுகின்றன."
 
-#: ../installation/update.rst:83
+#: ../installation/update.rst:90
 msgid "Database information"
 msgstr "தரவுத்தள செய்தி"
 
-#: ../installation/update.rst:87
+#: ../installation/update.rst:94
 msgid ""
 "Database information are not asked anymore, and neither is the installation "
 "type."
 msgstr ""
 
-#: ../installation/update.rst:89
+#: ../installation/update.rst:96
 msgid ""
 "The update reads the database type, host, port, name, user, password and "
 "table prefix from your configuration file, and goes straight to the access "
@@ -315,15 +336,15 @@ msgid ""
 "table prefix included."
 msgstr ""
 
-#: ../installation/update.rst:92
+#: ../installation/update.rst:99
 msgid "Previous version selection"
 msgstr "முந்தைய பதிப்பு தேர்வு"
 
-#: ../installation/update.rst:96
+#: ../installation/update.rst:103
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 
-#: ../installation/update.rst:98
+#: ../installation/update.rst:105
 msgid ""
 "Galette reads the version its database holds and updates from there. The "
 "step below is only displayed when that reading is not conclusive - which is "
@@ -332,17 +353,17 @@ msgid ""
 "is displayed as bold text:"
 msgstr ""
 
-#: ../installation/update.rst:104
+#: ../installation/update.rst:111
 msgid ""
 "The step is also displayed when your database is already up to date, so you "
 "get a chance to stop before running the scripts again:"
 msgstr ""
 
-#: ../installation/update.rst:110
+#: ../installation/update.rst:117
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr "புதுப்பிப்பு ச்கிரிப்ட்கள் இயங்கியதும், ஒரு சுருக்கம் காண்பிக்கப்படும்."
 
-#: ../installation/update.rst:114
+#: ../installation/update.rst:121
 msgid ""
 "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
