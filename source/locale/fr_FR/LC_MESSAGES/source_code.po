@@ -135,6 +135,55 @@ msgstr ""
 "<https://npmjs.com>`_ (fourni avec `Node.js <https://nodejs.org>`_) soient "
 "installés."
 
+#: ../source_code.rst:45
+msgid "Generated files"
+msgstr "Fichiers générés"
+
+#: ../source_code.rst:47
+msgid ""
+"Some files are not versioned either, they are built when dependencies are "
+"installed:"
+msgstr ""
+"D'autres fichiers ne sont pas versionnés non plus, ils sont générés à "
+"l'installation des dépendances :"
+
+#: ../source_code.rst:49
+msgid ""
+"compiled translations, which require ``msgfmt`` (from GNU gettext tools),"
+msgstr ""
+"les traductions compilées, qui nécessitent ``msgfmt`` (fourni par les outils "
+"GNU gettext),"
+
+#: ../source_code.rst:50
+msgid ""
+"the list of the default emails texts of former releases, which is built from "
+"Git tags. When upgrading from Galette 1.3 or older, it is used to tell the "
+"emails texts you have customized from the ones you have not."
+msgstr ""
+"la liste des textes par défaut des courriels des versions précédentes, "
+"établie à partir des tags Git. Lors d'une mise à jour depuis Galette 1.3 ou "
+"antérieure, elle permet de distinguer les textes des courriels que vous avez "
+"personnalisés des autres."
+
+#: ../source_code.rst:52
+msgid ""
+"Once you have updated your copy of the sources, build these files again:"
+msgstr ""
+"Après avoir mis à jour votre copie des sources, générez à nouveau ces "
+"fichiers :"
+
+#: ../source_code.rst:59
+msgid ""
+"If your copy has no Git tags (a shallow clone, for example), retrieve them "
+"first with ``git fetch --tags``. Without this list, an upgrade does not lose "
+"any text: they are all kept as customized ones, and the upgrade report warns "
+"you."
+msgstr ""
+"Si votre copie ne contient pas les tags Git (un clone superficiel, par "
+"exemple), récupérez-les d'abord avec ``git fetch --tags``. Sans cette liste, "
+"une mise à jour ne perd aucun texte : ils sont tous conservés comme "
+"personnalisés, et le rapport de mise à jour vous en avertit."
+
 #~ msgid "Auto plugin"
 #~ msgstr "Plugin Auto"
 
