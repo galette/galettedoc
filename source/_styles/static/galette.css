@@ -818,6 +818,39 @@ h4, h5, h6 {
 }
 
 /** Home page: the whole table of contents is in the text, so no menu */
+/* The download of the installation page, as a button */
+.download {
+    margin: 28px 0;
+    text-align: center;
+}
+
+.text .download a {
+    display: inline-block;
+    unicode-bidi: plaintext;
+    padding: 7px 20px;
+    line-height: 38px;
+    border-radius: 6px;
+    background: var(--yellow);
+    color: var(--black);
+    font-size: 19px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.download a::before {
+    content: "";
+    display: inline-block;
+    width: 38px;
+    height: 38px;
+    margin: 0 7px;
+    vertical-align: top;
+    background: url('images/download.svg') center / contain no-repeat;
+}
+
+.text .download a:hover {
+    text-decoration: underline;
+}
+
 .home .cols {
     display: block;
     max-width: calc(1280px + 2 * var(--gutter));
