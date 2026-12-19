@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-13 21:25+0100\n"
+"POT-Creation-Date: 2026-12-19 22:35+0100\n"
 "PO-Revision-Date: 2026-12-18 10:50+0000\n"
 "Last-Translator: \"Alisson V. Silva\" "
 "<alissonvsilva@users.noreply.hosted.weblate.org>\n"
@@ -99,24 +99,75 @@ msgid ""
 "<maps_positions>` is displayed beside the card when maps are enabled."
 msgstr ""
 
-#: ../usermanual/adherents.rst:40
+#: ../usermanual/adherents.rst:42
+msgid "Members with the same name"
+msgstr ""
+
+#: ../usermanual/adherents.rst:46
+msgid ""
+"Galette checks no other member has the same name before a member is added, "
+"or when the name or surname of a member changes. Names are compared whatever "
+"their case, accents, hyphens, apostrophes or spaces, and name and surname "
+"may be swapped: \"Jean-Pierre Dupont\" and \"DUPONT jean pierre\" have the "
+"same name."
+msgstr ""
+
+#: ../usermanual/adherents.rst:48
+msgid ""
+"When such members exist, nothing is stored: the form is displayed again with "
+"what you entered, and lists them above the form:"
+msgstr ""
+
+#: ../usermanual/adherents.rst:50
+msgid ""
+"each member links to their card, opened in a new tab, and shows their birth "
+"date when it is known; **Same birth date** flags the ones born on the same "
+"day,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:51
+msgid ""
+"members you are not allowed to see, out of the groups you manage for "
+"example, are only counted, without their name,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:52
+msgid ""
+"check **This is another person, store anyway** and store again to add the "
+"member."
+msgstr ""
+
+#: ../usermanual/adherents.rst:54
+msgid ""
+"A member registering from the public pages, or adding one of their children, "
+"is never warned: the member is stored, and nothing tells them someone "
+"already has this name. Members with the same name are then written in the "
+"history, and listed in the email sent to the administrators."
+msgstr ""
+
+#: ../usermanual/adherents.rst:56
+msgid ""
+"This check can be turned off from the :ref:`preferences <pref_parameters>`."
+msgstr ""
+
+#: ../usermanual/adherents.rst:59
 msgid "Duplicate, remove"
 msgstr ""
 
-#: ../usermanual/adherents.rst:42
+#: ../usermanual/adherents.rst:61
 msgid ""
 "From a member card, **Duplicate** opens the form of a new member, filled in "
 "with the information of the current one; useful for members of a same family "
 "or a same company."
 msgstr ""
 
-#: ../usermanual/adherents.rst:44
+#: ../usermanual/adherents.rst:63
 msgid ""
 "Members can be removed one by one from the actions of the list, or several "
 "at once from the **For the selection:** menu."
 msgstr ""
 
-#: ../usermanual/adherents.rst:48
+#: ../usermanual/adherents.rst:67
 msgid ""
 "Removing a member also removes their picture, contributions, transactions, "
 "reminders and dynamic fields values, and removes them from their groups. "
@@ -124,59 +175,59 @@ msgid ""
 "rather set the account as inactive."
 msgstr ""
 
-#: ../usermanual/adherents.rst:51
+#: ../usermanual/adherents.rst:70
 msgid "Members list"
 msgstr "Lista de membros"
 
-#: ../usermanual/adherents.rst:53
+#: ../usermanual/adherents.rst:72
 msgid "Members list allows you to:"
 msgstr "A lista de membros permite que você:"
 
-#: ../usermanual/adherents.rst:55
+#: ../usermanual/adherents.rst:74
 msgid "filter and order members,"
 msgstr "Filtrar e ordenar membros,"
 
-#: ../usermanual/adherents.rst:56
+#: ../usermanual/adherents.rst:75
 msgid "display members card,"
 msgstr "Exibir cartão de membro,"
 
-#: ../usermanual/adherents.rst:57
+#: ../usermanual/adherents.rst:76
 msgid "removals,"
 msgstr "Mudanças,"
 
-#: ../usermanual/adherents.rst:58
+#: ../usermanual/adherents.rst:77
 msgid "send mailings,"
 msgstr "Enviar correspondências,"
 
-#: ../usermanual/adherents.rst:59
+#: ../usermanual/adherents.rst:78
 msgid "generate PDF labels,"
 msgstr "Gerar etiquetas em PDF,"
 
-#: ../usermanual/adherents.rst:60
+#: ../usermanual/adherents.rst:79
 msgid "generate PDF attendance sheets,"
 msgstr "Gerar folhas de presença em PDF,"
 
-#: ../usermanual/adherents.rst:61
+#: ../usermanual/adherents.rst:80
 msgid "generate PDF members cards,"
 msgstr "Gerar cartões de membros em PDF,"
 
-#: ../usermanual/adherents.rst:62
+#: ../usermanual/adherents.rst:81
 msgid "CSV exports,"
 msgstr "Exportações em CSV,"
 
-#: ../usermanual/adherents.rst:63
+#: ../usermanual/adherents.rst:82
 #, fuzzy
 #| msgid "mass changes."
 msgid "mass changes,"
 msgstr "Mudanças de massa."
 
-#: ../usermanual/adherents.rst:64
+#: ../usermanual/adherents.rst:83
 #, fuzzy
 #| msgid "contribution status,"
 msgid "mass add contributions."
 msgstr "Status de contribuição,"
 
-#: ../usermanual/adherents.rst:66
+#: ../usermanual/adherents.rst:85
 #, fuzzy
 #| msgid ""
 #| "Each possible action per member is grouped at the end of the line, "
@@ -191,11 +242,11 @@ msgstr ""
 "ações destinadas a serem aplicadas a uma seleção ficam na parte inferior da "
 "lista. Plugins podem adicionar entradas em ambos os casos."
 
-#: ../usermanual/adherents.rst:69
+#: ../usermanual/adherents.rst:88
 msgid "Filter and select members"
 msgstr "Filtrar e selecionar membros"
 
-#: ../usermanual/adherents.rst:71
+#: ../usermanual/adherents.rst:90
 msgid ""
 "Filtering members list is documented in :ref:`search section "
 "<search_galette>`. All possibilities can be used with actions on selection."
@@ -204,21 +255,21 @@ msgstr ""
 "`<search_galette>. Todas as possibilidades podem ser usadas com ações na "
 "seleção."
 
-#: ../usermanual/adherents.rst:76
+#: ../usermanual/adherents.rst:95
 msgid "Mass changes"
 msgstr "Alterações em massa"
 
-#: ../usermanual/adherents.rst:80
+#: ../usermanual/adherents.rst:99
 msgid "Members selected in list can be edited (partially) at once."
 msgstr ""
 "Os membros selecionados na lista podem ser editados (parcialmente) de uma só "
 "vez."
 
-#: ../usermanual/adherents.rst:82
+#: ../usermanual/adherents.rst:101
 msgid "Mass change selected members"
 msgstr "Mudança em massa de membros selecionados"
 
-#: ../usermanual/adherents.rst:87
+#: ../usermanual/adherents.rst:106
 msgid ""
 "Only fields with a checked checkbox at the beginning of the line will be "
 "changed. A summary will be displayed."
@@ -226,51 +277,51 @@ msgstr ""
 "Somente os campos com a caixa de seleção marcada no início da linha serão "
 "alterados. Um resumo será exibido."
 
-#: ../usermanual/adherents.rst:89
+#: ../usermanual/adherents.rst:108
 msgid "Summary of changes"
 msgstr "Resumo das alterações"
 
-#: ../usermanual/adherents.rst:95
+#: ../usermanual/adherents.rst:114
 msgid "Ordering"
 msgstr "Encomendar"
 
-#: ../usermanual/adherents.rst:96
+#: ../usermanual/adherents.rst:115
 msgid "It is possible to order members list on following fields:"
 msgstr "É possível ordenar a lista de membros pelos seguintes campos:"
 
-#: ../usermanual/adherents.rst:98
+#: ../usermanual/adherents.rst:117
 msgid "name,"
 msgstr "Nome,"
 
-#: ../usermanual/adherents.rst:99
+#: ../usermanual/adherents.rst:118
 msgid "nickname,"
 msgstr "Apelido,"
 
-#: ../usermanual/adherents.rst:100
+#: ../usermanual/adherents.rst:119
 msgid "status,"
 msgstr "Status,"
 
-#: ../usermanual/adherents.rst:101
+#: ../usermanual/adherents.rst:120
 msgid "contribution status,"
 msgstr "Status de contribuição,"
 
-#: ../usermanual/adherents.rst:102
+#: ../usermanual/adherents.rst:121
 msgid "modification date,"
 msgstr "Data de modificação,"
 
-#: ../usermanual/adherents.rst:103
+#: ../usermanual/adherents.rst:122
 msgid ""
 "dynamic fields displayed in the list, except repeatable and free text ones."
 msgstr ""
 
-#: ../usermanual/adherents.rst:105
+#: ../usermanual/adherents.rst:124
 msgid ""
 "In the list, a green icon identifies **sponsors**: the members who made a "
 "donation during the current period. The **Show legend** link explains all "
 "the icons of the list."
 msgstr ""
 
-#: ../usermanual/adherents.rst:107
+#: ../usermanual/adherents.rst:126
 msgid ""
 "Most of the times, the result is transparent. Just note ordering on `status` "
 "will use status priority and ordering on `contribution status` will use "
@@ -281,18 +332,18 @@ msgstr ""
 "contribuição` usará a data de criação, a isenção da contribuição e a data de "
 "vencimento;"
 
-#: ../usermanual/adherents.rst:111
+#: ../usermanual/adherents.rst:130
 msgid ""
 "Members whose dynamic field is empty always come last, whatever the order "
 "direction. A choice field is ordered as its choices are defined, not "
 "alphabetically."
 msgstr ""
 
-#: ../usermanual/adherents.rst:116
+#: ../usermanual/adherents.rst:135
 msgid "Configure CSV fields"
 msgstr "Configurar campos CSV"
 
-#: ../usermanual/adherents.rst:118
+#: ../usermanual/adherents.rst:137
 msgid ""
 "Per default, CSV export for a members selection will provide same fields as "
 "the ones that are displayed on screen. It is possible to change this "
@@ -307,7 +358,7 @@ msgstr ""
 "local_export_fields.inc.php``. Se, por exemplo, você quiser apenas o "
 "identificador, o nome e o sobrenome do membro, o conteúdo do arquivo será:"
 
-#: ../usermanual/adherents.rst:129
+#: ../usermanual/adherents.rst:148
 msgid ""
 "The export ends with two columns listing the groups of each member: `Groups` "
 "and `Managed groups`. Groups are written with their full name (``Parent / "
@@ -317,11 +368,11 @@ msgid ""
 "keep those columns in the ``local_export_fields.inc.php`` file."
 msgstr ""
 
-#: ../usermanual/adherents.rst:134
+#: ../usermanual/adherents.rst:153
 msgid "E-Mailing"
 msgstr "E-mail"
 
-#: ../usermanual/adherents.rst:137
+#: ../usermanual/adherents.rst:156
 msgid ""
 "From Galette, you can send mailings to a selection of members. Each sent "
 "mailing is stored in order to be reused, so you can select a stored mailing "
@@ -333,7 +384,7 @@ msgstr ""
 "selecione um e-mail armazenado como modelo, recuperando a lista de membros "
 "selecionados, o assunto e o conteúdo do e-mail."
 
-#: ../usermanual/adherents.rst:139
+#: ../usermanual/adherents.rst:158
 #, fuzzy
 #| msgid ""
 #| "To send a new mailing, select members from the list and then use the "
@@ -351,29 +402,29 @@ msgstr ""
 "membros selecionados não tiver um endereço de e-mail, o Galette sugerirá a "
 "impressão de etiquetas correspondentes."
 
-#: ../usermanual/adherents.rst:141
+#: ../usermanual/adherents.rst:160
 msgid "Selected members for mailing"
 msgstr "Membros selecionados para envio de correspondência"
 
-#: ../usermanual/adherents.rst:148
+#: ../usermanual/adherents.rst:167
 msgid ""
 "The **Manage selected members** button lets you change the recipients from "
 "the mailing form: search a member by name or ID to add them, or remove one "
 "from the list. Changes are applied once validated."
 msgstr ""
 
-#: ../usermanual/adherents.rst:150
+#: ../usermanual/adherents.rst:169
 msgid "Manage mailing recipients"
 msgstr ""
 
-#: ../usermanual/adherents.rst:157
+#: ../usermanual/adherents.rst:176
 msgid ""
 "Mailings are always sent with the sender name and address set in "
 "the :ref:`email preferences <pref_email>`; they can no longer be changed "
 "when sending a mailing."
 msgstr ""
 
-#: ../usermanual/adherents.rst:159
+#: ../usermanual/adherents.rst:178
 msgid ""
 "Once the subject has been filled, you can work on the contents. You can send "
 "email in text only, or in HTML (keep in mind sending HTML messages by mail "
@@ -384,7 +435,7 @@ msgstr ""
 "em HTML por e-mail geralmente não é a melhor opção). Um editor WYSIWYG de "
 "HTML simples está disponível."
 
-#: ../usermanual/adherents.rst:161
+#: ../usermanual/adherents.rst:180
 msgid ""
 "Once the HTML editor is enabled, the checkbox to handle HTML tags is "
 "automatically checked, remember to check the box if you do not use the "
@@ -394,7 +445,7 @@ msgstr ""
 "tags HTML será marcada automaticamente. Lembre-se de marcar a caixa se você "
 "não usar o editor, mas quiser enviar HTML!"
 
-#: ../usermanual/adherents.rst:163
+#: ../usermanual/adherents.rst:182
 msgid ""
 "Even if Galette is able to send HTML emails, this is discouraged. Messages "
 "length will be way larger (for almost nothing), and some (like me!) read "
@@ -406,7 +457,7 @@ msgstr ""
 "eu!) leem seus e-mails apenas em formato de texto. É por isso que a Galette "
 "**sempre** fornecerá uma versão em texto dos e-mails em HTML."
 
-#: ../usermanual/adherents.rst:165
+#: ../usermanual/adherents.rst:184
 msgid ""
 "It is also possible to add attachments, just click on the `Browse` button in "
 "that attachments section. If your browser is compatible, you can add several "
@@ -421,29 +472,29 @@ msgstr ""
 "identificador da mensagem (definido automaticamente a partir do banco de "
 "dados)."
 
-#: ../usermanual/adherents.rst:168
+#: ../usermanual/adherents.rst:187
 msgid ""
 "Each attachment has a maximum size of its own, which you can :ref:`change "
 "from the advanced configuration <upload_sizes>` page."
 msgstr ""
 
-#: ../usermanual/adherents.rst:170
+#: ../usermanual/adherents.rst:189
 msgid ""
 "Only files whose extension is in the list of :ref:`allowed extensions "
 "<upload_extensions>` can be attached."
 msgstr ""
 
-#: ../usermanual/adherents.rst:172
+#: ../usermanual/adherents.rst:191
 msgid "`Preview` button let you preview your message before sending it."
 msgstr ""
 "O botão \"Visualizar\" permite que você veja uma prévia da sua mensagem "
 "antes de enviá-la."
 
-#: ../usermanual/adherents.rst:174
+#: ../usermanual/adherents.rst:193
 msgid "Preview message"
 msgstr "Mensagem de pré-visualização"
 
-#: ../usermanual/adherents.rst:179
+#: ../usermanual/adherents.rst:198
 msgid ""
 "Any started emailings will be stored in your session to be retrieved in the "
 "future. An icon will be displayed in pages titles when a mailing is in "
@@ -454,7 +505,7 @@ msgstr ""
 "quando um envio de e-mail estiver em andamento e fornecerá um link para "
 "acessá-lo."
 
-#: ../usermanual/adherents.rst:181
+#: ../usermanual/adherents.rst:200
 msgid ""
 "If you want, you can cancel this mailing using the `Cancel mailing` button, "
 "it will be deleted from your session. If you want to store it for a longer "
@@ -466,36 +517,36 @@ msgstr ""
 "clicar no botão \"Salvar\". Ele será então armazenado na lista de e-mails e "
 "poderá ser acessado posteriormente."
 
-#: ../usermanual/adherents.rst:186
+#: ../usermanual/adherents.rst:205
 #, fuzzy
 #| msgid "send mailings,"
 msgid "Sending large mailings"
 msgstr "Enviar correspondências,"
 
-#: ../usermanual/adherents.rst:190
+#: ../usermanual/adherents.rst:209
 msgid ""
 "By default, a mailing is a single message, sent right away, carrying every "
 "recipient in blind copy - but mail servers restrict what one message may "
 "carry, and how fast you may send."
 msgstr ""
 
-#: ../usermanual/adherents.rst:194
+#: ../usermanual/adherents.rst:213
 msgid ""
 "Using your \"personal\" SMTP provider is often not a good idea; dedicated "
 "services are better suited for large mailings."
 msgstr ""
 
-#: ../usermanual/adherents.rst:196
+#: ../usermanual/adherents.rst:215
 msgid "And you even may have limits on a dedicated service."
 msgstr ""
 
-#: ../usermanual/adherents.rst:198
+#: ../usermanual/adherents.rst:217
 msgid ""
 "Galette :ref:`sending limits <mail_throttling>` changes what happens once "
 "you confirm the sending:"
 msgstr ""
 
-#: ../usermanual/adherents.rst:200
+#: ../usermanual/adherents.rst:219
 msgid ""
 "with a **batch size** set, Galette splits the recipients into several "
 "messages of at most that size, and waits the configured delay between two of "
@@ -503,25 +554,25 @@ msgid ""
 "left,"
 msgstr ""
 
-#: ../usermanual/adherents.rst:201
+#: ../usermanual/adherents.rst:220
 msgid ""
 "with an **hourly or daily limit** set, sending cannot be done in one go any "
 "more. Galette stores the mailing, queues one entry per recipient, and takes "
 "you to a progress page."
 msgstr ""
 
-#: ../usermanual/adherents.rst:203
+#: ../usermanual/adherents.rst:222
 msgid ""
 "The progress page sends the mailing batch after batch and shows how far it "
 "is: recipients sent, remaining and failed, and what the quota has consumed "
 "so far. Leave it open until it announces the mailing has been sent."
 msgstr ""
 
-#: ../usermanual/adherents.rst:205
+#: ../usermanual/adherents.rst:224
 msgid "A mailing being sent, halfway through its queue"
 msgstr ""
 
-#: ../usermanual/adherents.rst:210
+#: ../usermanual/adherents.rst:229
 msgid ""
 "Nothing is lost if you close it, or if the quota runs out before the end: "
 "the queue is stored in database. The page then tells you sending will resume "
@@ -530,24 +581,24 @@ msgid ""
 "<mailing_queue_cron>`."
 msgstr ""
 
-#: ../usermanual/adherents.rst:214
+#: ../usermanual/adherents.rst:233
 msgid ""
 "The progress page is the only thing a queued mailing *needs*. Galette "
 "proposes alternative methods to :ref:`drain the mail queue "
 "<mailing_queue_cron>` we really recommend ;-)"
 msgstr ""
 
-#: ../usermanual/adherents.rst:216
+#: ../usermanual/adherents.rst:235
 msgid ""
 "A queued mailing is stored in the history right away, and only counts as "
 "**sent** once its last recipient has left the queue."
 msgstr ""
 
-#: ../usermanual/adherents.rst:219
+#: ../usermanual/adherents.rst:238
 msgid "Mailings history"
 msgstr "Histórico de correspondências"
 
-#: ../usermanual/adherents.rst:221
+#: ../usermanual/adherents.rst:240
 msgid ""
 "When you start a mailing, it is stored into your session. Session ends when "
 "users log out, or on a server defined timeout. Mailing history stores the "
@@ -559,7 +610,7 @@ msgstr ""
 "servidor. O histórico de e-mails armazena as mensagens no banco de dados, "
 "garantindo que elas estejam sempre disponíveis no futuro."
 
-#: ../usermanual/adherents.rst:223
+#: ../usermanual/adherents.rst:242
 msgid ""
 "Every sent mailing is stored into the database, and can be used as a "
 "template to write a new one. In this case, a new mailing will be created "
@@ -569,7 +620,7 @@ msgstr ""
 "modelo para escrever um novo. Nesse caso, um novo e-mail será criado usando "
 "informações do histórico, e o original será mantido intacto."
 
-#: ../usermanual/adherents.rst:225
+#: ../usermanual/adherents.rst:244
 msgid ""
 "Mailings can be stored before they are sent. In this case, it is possible to "
 "continue it later. When you use history on a draft mailing, original entry "
@@ -579,7 +630,7 @@ msgstr ""
 "las posteriormente. Ao usar o histórico em uma mensagem rascunho, a entrada "
 "original será substituída no momento do envio."
 
-#: ../usermanual/adherents.rst:227
+#: ../usermanual/adherents.rst:246
 msgid ""
 "When you use an existing history entry, here are the information that will "
 "be used:"
@@ -587,31 +638,31 @@ msgstr ""
 "Ao utilizar um registro de histórico existente, estas são as informações que "
 "serão usadas:"
 
-#: ../usermanual/adherents.rst:229
+#: ../usermanual/adherents.rst:248
 msgid "recipients,"
 msgstr "Destinatários,"
 
-#: ../usermanual/adherents.rst:230
+#: ../usermanual/adherents.rst:249
 msgid "attachments,"
 msgstr "Anexos,"
 
-#: ../usermanual/adherents.rst:231
+#: ../usermanual/adherents.rst:250
 msgid "subject,"
 msgstr "Assunto,"
 
-#: ../usermanual/adherents.rst:232
+#: ../usermanual/adherents.rst:251
 msgid "message,"
 msgstr "Mensagem,"
 
-#: ../usermanual/adherents.rst:233
+#: ../usermanual/adherents.rst:252
 msgid "html/text flag."
 msgstr "Sinalizador html/texto."
 
-#: ../usermanual/adherents.rst:238
+#: ../usermanual/adherents.rst:257
 msgid "CSV imports"
 msgstr "Importações CSV"
 
-#: ../usermanual/adherents.rst:240
+#: ../usermanual/adherents.rst:259
 msgid ""
 "It is possible to import member data from a predefined model. A default "
 "model is provided, but you can configure it to suit your needs, using the "
@@ -621,17 +672,17 @@ msgstr ""
 "modelo padrão é fornecido, mas você pode configurá-lo de acordo com suas "
 "necessidades, usando a opção de menu \"Importações\"."
 
-#: ../usermanual/adherents.rst:242
+#: ../usermanual/adherents.rst:261
 msgid ""
 "Contributions can be imported from the same page; see :ref:`contributions "
 "CSV import <contributions_csv_import>`."
 msgstr ""
 
-#: ../usermanual/adherents.rst:245
+#: ../usermanual/adherents.rst:264
 msgid "Model"
 msgstr "Modelo"
 
-#: ../usermanual/adherents.rst:247
+#: ../usermanual/adherents.rst:266
 msgid ""
 "Import model defines fields and their order in a CSV file. When importing, "
 "current model will be used to check your CSV file integrity."
@@ -640,7 +691,7 @@ msgstr ""
 "importar, o modelo atual será usado para verificar a integridade do seu "
 "arquivo CSV."
 
-#: ../usermanual/adherents.rst:249
+#: ../usermanual/adherents.rst:268
 #, fuzzy
 #| msgid "To configure the model, click on the `Configure` button from the UI."
 msgid ""
@@ -650,11 +701,11 @@ msgstr ""
 "Para configurar o modelo, clique no botão \"Configurar\" na interface do "
 "usuário."
 
-#: ../usermanual/adherents.rst:251
+#: ../usermanual/adherents.rst:270
 msgid "Default import model"
 msgstr "Modelo de importação padrão"
 
-#: ../usermanual/adherents.rst:256
+#: ../usermanual/adherents.rst:275
 #, fuzzy
 #| msgid ""
 #| "If proposed model is not ok for you, click on `Edit model` and choose "
@@ -666,23 +717,23 @@ msgstr ""
 "Se o modelo proposto não for adequado para você, clique em \"Editar modelo\" "
 "e escolha os campos desejados:"
 
-#: ../usermanual/adherents.rst:258
+#: ../usermanual/adherents.rst:277
 msgid "Import model configuration"
 msgstr "Importar configuração do modelo"
 
-#: ../usermanual/adherents.rst:263
+#: ../usermanual/adherents.rst:282
 msgid ""
 "Once you have selected your fields, click on the `Store new model` button."
 msgstr "Após selecionar os campos, clique no botão \"Salvar novo modelo\"."
 
-#: ../usermanual/adherents.rst:265
+#: ../usermanual/adherents.rst:284
 msgid ""
 "Dynamic fields of the members can be imported as well, except file fields. "
 "A :ref:`repeatable field <dynamic_fields_repeat>` gets one column per value; "
 "a field with no limit gets 10 columns."
 msgstr ""
 
-#: ../usermanual/adherents.rst:267
+#: ../usermanual/adherents.rst:286
 #, fuzzy
 #| msgid ""
 #| "When in the current model tab, you can download an empty model from the "
@@ -697,58 +748,58 @@ msgstr ""
 "\"Gerar um arquivo CSV vazio\". Claro, você pode alterar o modelo se quiser "
 "ou removê-lo para retornar ao modelo padrão."
 
-#: ../usermanual/adherents.rst:272
+#: ../usermanual/adherents.rst:291
 msgid "Groups"
 msgstr "Grupos"
 
-#: ../usermanual/adherents.rst:276
+#: ../usermanual/adherents.rst:295
 msgid ""
 "Once at least one group exists, two more fields can be added to the model:"
 msgstr ""
 
-#: ../usermanual/adherents.rst:278
+#: ../usermanual/adherents.rst:297
 msgid "**Groups**: the groups the member belongs to,"
 msgstr ""
 
-#: ../usermanual/adherents.rst:279
+#: ../usermanual/adherents.rst:298
 msgid "**Managed groups**: the groups the member manages."
 msgstr ""
 
-#: ../usermanual/adherents.rst:281
+#: ../usermanual/adherents.rst:300
 msgid ""
 "Several groups are separated with a pipe (``|``) in the same cell, for "
 "example ``Section 33|Section 47``. A group can be named:"
 msgstr ""
 
-#: ../usermanual/adherents.rst:283
+#: ../usermanual/adherents.rst:302
 msgid "**by its name**, when no other group has the same name,"
 msgstr ""
 
-#: ../usermanual/adherents.rst:284
+#: ../usermanual/adherents.rst:303
 msgid ""
 "**by its full name** otherwise, with its parents, each followed by a slash "
 "surrounded by spaces, for example ``Federation / Section 33``."
 msgstr ""
 
-#: ../usermanual/adherents.rst:286
+#: ../usermanual/adherents.rst:305
 msgid ""
 "An unknown group, or a name several groups share, stops the import; the "
 "error message gives the line and, for a shared name, the full names to "
 "choose from. An empty cell attaches the member to no group."
 msgstr ""
 
-#: ../usermanual/adherents.rst:290
+#: ../usermanual/adherents.rst:309
 msgid ""
 "The header of a CSV export is translated, while the import only relies on "
 "columns order in the model: an exported file has to be adapted before it can "
 "be imported again."
 msgstr ""
 
-#: ../usermanual/adherents.rst:293
+#: ../usermanual/adherents.rst:312
 msgid "Import"
 msgstr "Importar"
 
-#: ../usermanual/adherents.rst:295
+#: ../usermanual/adherents.rst:314
 #, fuzzy
 #| msgid ""
 #| "Once you have retrieved and fill the empty file, you have to send it "
@@ -766,7 +817,7 @@ msgstr ""
 "a extensão do seu arquivo é \"csv\" (ou \"txt\") e se o tamanho não excede o "
 "tamanho máximo de upload (2 MB por padrão no PHP)."
 
-#: ../usermanual/adherents.rst:299
+#: ../usermanual/adherents.rst:318
 msgid ""
 "If you want to import a huge file, you can put it from your FTP client in "
 "the ``galette/data/imports`` directory, or split it into several smaller "
@@ -776,7 +827,7 @@ msgstr ""
 "no diretório ``galette/data/imports``, ou dividi-lo em vários arquivos "
 "menores que podem ser importados um por um."
 
-#: ../usermanual/adherents.rst:301
+#: ../usermanual/adherents.rst:320
 msgid ""
 "Sent files are listed in the `Existing files` section. You can show, remove "
 "or import it:"
@@ -784,11 +835,11 @@ msgstr ""
 "Os arquivos enviados são listados na seção \"Arquivos existentes\". Você "
 "pode exibi-los, removê-los ou importá-los:"
 
-#: ../usermanual/adherents.rst:303
+#: ../usermanual/adherents.rst:322
 msgid "Select and import file"
 msgstr "Selecione e importe o arquivo"
 
-#: ../usermanual/adherents.rst:308
+#: ../usermanual/adherents.rst:327
 msgid ""
 "The `dry run` checkbox (checked per default) is designed to test your file "
 "data are valid (mandatory fields filled, data formatting is correct, ...) "
@@ -799,13 +850,13 @@ msgstr ""
 "preenchidos, formatação de dados correta, etc.) sem armazenar nada no banco "
 "de dados."
 
-#: ../usermanual/adherents.rst:312
+#: ../usermanual/adherents.rst:331
 msgid ""
 "When one line is incorrect, nothing from the file is stored in the database. "
 "Using the dry run first is still advised, to fix all errors before importing."
 msgstr ""
 
-#: ../usermanual/adherents.rst:314
+#: ../usermanual/adherents.rst:333
 #, fuzzy
 #| msgid ""
 #| "You will have error messages than something went wrong (in dry-run mode "
@@ -817,7 +868,38 @@ msgstr ""
 "Você receberá mensagens de erro indicando que algo deu errado (tanto no modo "
 "de teste quanto em modo normal):"
 
-#: ../usermanual/adherents.rst:318
+#: ../usermanual/adherents.rst:337
+msgid ""
+"Rows with the same name as an existing member, or as a previous row of the "
+"file, are listed as well, compared as on the :ref:`member form "
+"<member_homonyms>`. **Rows with the same name as a member** tells what to do "
+"with them:"
+msgstr ""
+
+#: ../usermanual/adherents.rst:339
+msgid ""
+"**Stop and list them**, the default: nothing is imported; each row is listed "
+"with the members or rows having the same name,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:340
+msgid ""
+"**Skip them**: other rows are imported; skipped rows are listed, and counted,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:341
+msgid ""
+"**Import them anyway**: rows are imported as any other one, and still listed."
+msgstr ""
+
+#: ../usermanual/adherents.rst:343
+msgid ""
+"A dry run behaves as the import would. Galette remembers your choice for the "
+"next imports. This choice is not offered when the check is turned off in "
+"the :ref:`preferences <pref_parameters>`."
+msgstr ""
+
+#: ../usermanual/adherents.rst:347
 msgid ""
 "You may see mandatory missing fields even if import is ok. This may happen "
 "when all the fields you set as required in Galette configuration are not "
@@ -828,11 +910,11 @@ msgstr ""
 "obrigatórios na configuração do Galette não estiverem listados no seu modelo "
 "de importação."
 
-#: ../usermanual/adherents.rst:323
+#: ../usermanual/adherents.rst:352
 msgid "Links between members"
 msgstr "Ligações entre membros"
 
-#: ../usermanual/adherents.rst:327
+#: ../usermanual/adherents.rst:356
 msgid ""
 "You can link several members to a \"parent\" one. This may be used to store "
 "families for example, or members of a same company. You can access children "
@@ -842,7 +924,7 @@ msgstr ""
 "para armazenar famílias, por exemplo, ou membros de uma mesma empresa. Você "
 "pode acessar os membros filhos a partir do membro pai e vice-versa."
 
-#: ../usermanual/adherents.rst:329
+#: ../usermanual/adherents.rst:358
 msgid ""
 "You can add as many children as you want for a member, but a child cannot "
 "become a parent."
@@ -850,13 +932,13 @@ msgstr ""
 "Você pode adicionar quantos filhos quiser para um membro, mas um filho não "
 "pode se tornar um pai."
 
-#: ../usermanual/adherents.rst:331
+#: ../usermanual/adherents.rst:360
 msgid ""
 "Attaching a member to a parent, or detaching it, requires the *Manage "
 "members administrative information* permission, see :ref:`roles <roles>`."
 msgstr ""
 
-#: ../usermanual/adherents.rst:333
+#: ../usermanual/adherents.rst:362
 msgid ""
 "The other interesting point of this system is you can retrieve some "
 "information from the parent when sending mailings or labels. In the children "
@@ -870,7 +952,7 @@ msgstr ""
 "automaticamente opcionais, independentemente da configuração. Caso alguma "
 "dessas informações esteja ausente, ela será obtida do remetente principal."
 
-#: ../usermanual/adherents.rst:335
+#: ../usermanual/adherents.rst:364
 msgid ""
 "Members without email addresses cannot use the \"retrieve password\" "
 "feature. This does not affect the uniqueness email constraint in the "
@@ -879,11 +961,11 @@ msgstr ""
 "Membros sem endereço de e-mail não podem usar o recurso \"recuperar senha\". "
 "Isso não afeta a restrição de unicidade do e-mail no banco de dados."
 
-#: ../usermanual/adherents.rst:340
+#: ../usermanual/adherents.rst:369
 msgid "Resetting a second factor"
 msgstr ""
 
-#: ../usermanual/adherents.rst:344
+#: ../usermanual/adherents.rst:373
 msgid ""
 "A member who lost the device computing their codes, and has "
 "no :ref:`recovery code <man_2fa>` left either, cannot log in anymore. From "
@@ -894,7 +976,7 @@ msgid ""
 "member logs in with their password alone until they enrol again."
 msgstr ""
 
-#: ../usermanual/adherents.rst:346
+#: ../usermanual/adherents.rst:375
 msgid ""
 "A reset only ever goes downwards. Your own second factor is not reset from "
 "here -- use your own page, which asks for a code first, so that a session "
@@ -903,7 +985,7 @@ msgid ""
 "administrator's."
 msgstr ""
 
-#: ../usermanual/adherents.rst:350
+#: ../usermanual/adherents.rst:379
 msgid ""
 "Do check who is asking. Resetting a second factor removes a protection, and "
 "a phone call claiming to be a member is exactly how somebody would go about "
@@ -911,11 +993,11 @@ msgid ""
 "and for whom."
 msgstr ""
 
-#: ../usermanual/adherents.rst:353
+#: ../usermanual/adherents.rst:382
 msgid "Impersonating"
 msgstr "Impersonação"
 
-#: ../usermanual/adherents.rst:357
+#: ../usermanual/adherents.rst:386
 msgid ""
 "Some issues may be related to a particular account, because of its ACLs, "
 "groups, ... In this case, it is unfortunately frequent to see some "
@@ -925,7 +1007,7 @@ msgstr ""
 "suas ACLs, grupos, etc. Nesse caso, infelizmente é frequente vermos "
 "credenciais enviadas por e-mails inseguros, o que deve ser evitado."
 
-#: ../usermanual/adherents.rst:359
+#: ../usermanual/adherents.rst:388
 msgid ""
 "As super administrator user, you will see an extra icon in the members list, "
 "allowing you to log in as selected user without his credentials. Once you've "
