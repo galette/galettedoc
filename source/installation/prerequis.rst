@@ -16,7 +16,7 @@ To install Galette, you will need to meet the following requirements :
   * `PDO`, with `pdo_mysql` or `pdo_pgsql` depending on your database,
   * `openssl` is recommended, but not required.
 
-* A database server, `MariaDB <https://mariadb.org>`_ 10.5 minimum (or MySQL 8.0 minimum), or `PostgreSQL <https://postgresql.org>`_ 13 minimum.
+* A database server, `MariaDB <https://mariadb.org>`_ 10.5 minimum (or MySQL 8.0 minimum), or `PostgreSQL <https://postgresql.org>`_ 15 minimum.
 
 A recent web browser with Javascript enabled is also required to use Galette.
 
