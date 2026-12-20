@@ -273,6 +273,8 @@ The |folder| ``bin`` directory is only useful if you have a shell access on your
 
 Where to copy it on your host is explained in the :ref:`installation directory <installationdir>` section.
 
+.. _installation_specific_cases:
+
 Specific cases
 ==============
 
