@@ -51,7 +51,7 @@ On a new installation, system roles get what access levels allowed before:
 
 *Manage webhooks* is given to administrators only too: :ref:`webhooks <webhooks>` send members data out of Galette.
 
-*Manage API tokens of all members* is given to administrators only as well: it shows the :ref:`REST API <api>` tokens of every member, and revokes them. Each member manages their own tokens without any permission.
+*Manage API applications, and the tokens of all members* is given to administrators only as well: it shows the :ref:`REST API <api>` tokens of every member, revokes them, and manages the :ref:`applications <api_applications>` members can give an access to. Each member manages their own tokens without any permission.
 
 When upgrading, they get what your former settings allowed, see :ref:`roles_upgrade`.
 
@@ -126,7 +126,7 @@ A role given for one group grants its permissions on the members of that group o
 
    Managing :ref:`webhooks <webhooks>` does not apply to members either, and is not granted for one group.
 
-   Managing the :ref:`API tokens <api_tokens>` of all members is not granted for one group either.
+   Managing the :ref:`API tokens <api_tokens>` of all members, and API applications, is not granted for one group either.
 
    Some others would reach beyond the group, and are not granted for one group either: granting administrator rights, sending reminders to late members, importing members and exporting data. The role page flags them the same way.
 

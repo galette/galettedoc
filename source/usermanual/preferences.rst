@@ -388,6 +388,20 @@ The super administrator is covered as well, as any other account. As it is not a
 
 Members enable and manage their own second factor from their account; this is described in :ref:`the members part of this manual <man_2fa>`. Administrators and staff members can :ref:`reset the second factor of a member <member_2fa_reset>` who lost it.
 
+.. _pref_services:
+
+Webhooks and REST API
+^^^^^^^^^^^^^^^^^^^^^
+
+.. versionadded:: 1.4.0
+
+Two settings, at the bottom of the tab, let Galette exchange data with other applications. Both are disabled by default:
+
+* **Enable webhooks**: Galette notifies the services set up from the :ref:`webhooks page <webhooks_enable>`,
+* **Enable the REST API**: other applications read Galette data, on behalf of the members who allow them to. This setting is only displayed once the ``api`` :ref:`experimental feature <experimental_features>` is on, see :ref:`the REST API <api>`.
+
+They are also the quickest way to stop everything if something goes wrong: webhooks, tokens and applications are kept, and work again once the setting is back on. The :doc:`command line <../command-line>` can change them too, should Galette pages be out of reach.
+
 .. _auth_attempts:
 
 Authentication attempts

@@ -29,6 +29,9 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       help                           Display help for a command
       list                           List commands
      galette
+      galette:api:disable            Disable the REST API; tokens and applications are kept
+      galette:api:enable             Enable the REST API
+      galette:api:status             Tell whether the REST API is enabled
       galette:api:token:create       Create an API token for a member
       galette:api:token:list         List API tokens
       galette:api:token:revoke       Revoke an API token
@@ -54,6 +57,8 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       galette:twofactor:suspend      Stop asking for a second factor for a few hours, on the whole instance
       galette:twig-cache             Compile Twig templates in cache
       galette:twig-pot-references    Point POT file references to Twig templates instead of compiled ones
+      galette:webhooks:disable       Stop sending webhooks on the whole instance; notifications are kept
+      galette:webhooks:enable        Send webhooks to external services
       galette:webhooks:process       Send pending webhooks deliveries, and retry failed ones that are due
 
 The script finds Galette from its own location, not from the current directory: it can be run from anywhere, from a scheduled task for example, as ``php /var/www/galette/bin/console``. If the ``galette`` directory has been renamed and several directories next to it hold Galette, set the ``GALETTE_DIR`` environment variable to the one to use.
@@ -470,12 +475,20 @@ Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones and th
 
 At most 50 notifications are sent per run; ``--limit`` changes that number. For more complete documentation, see :ref:`sending webhooks in the background <webhooks_cron>`.
 
+``galette:webhooks:enable`` and ``galette:webhooks:disable`` turn webhooks on and off for the whole instance, as the :ref:`setting <webhooks_enable>` does. Nothing is sent while they are off, and notifications are kept: once webhooks are enabled again, run ``galette:webhooks:process`` to send them.
+
 .. _cli_api:
 
-API tokens
-==========
+REST API
+========
 
 .. versionadded:: 1.4.0
+
+``galette:api:enable`` and ``galette:api:disable`` turn the :ref:`REST API <api>` on and off, as the setting does; tokens and applications are kept. ``galette:api:status`` tells whether requests are answered: both the setting and the ``api`` :ref:`experimental feature <experimental_features>` must be on.
+
+::
+
+    $ php bin/console galette:api:disable
 
 :ref:`Tokens of the REST API <api_tokens>` can be managed from the command line as well. ``galette:api:token:create`` creates one for the member whose login is given, and displays it once; ``--name`` tells what it is used for, and ``--expires`` sets an expiration date, such as ``2027-06-30`` or ``"+90 days"``:
 
