@@ -21,6 +21,21 @@ Each notification is an HTTP ``POST`` request with a JSON body, signed so the re
    :align: center
    :alt: Webhooks list
 
+.. _webhooks_enable:
+
+Enabling webhooks
+=================
+
+Webhooks are disabled by default. To enable them, check **Enable webhooks** in the **Security parameters** tab of the :ref:`settings <pref_services>`, and save. The :ref:`command line <cli_webhooks>` does the same:
+
+::
+
+    $ php bin/console galette:webhooks:enable
+
+Uncheck the setting to stop everything at once, if a service gets data it should not for example. Nothing is sent to any service then, test events included, and the webhooks page tells so.
+
+Webhooks can be set up while they are disabled. Changes are still recorded for the active ones: **notifications are kept, and sent once webhooks are enabled**. Remove beforehand the webhooks that must not get them.
+
 Managing webhooks
 =================
 

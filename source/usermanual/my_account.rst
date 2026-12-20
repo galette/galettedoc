@@ -63,7 +63,7 @@ The same pages are listed in the **My Account** menu, on the left:
 
 **Two-factor authentication** is listed there as well. **Add a child member** may also be, when your :ref:`roles <roles>` allow it.
 
-When your association has turned on the :ref:`REST API <api>`, **API tokens** lets other applications read your data on your behalf; see :ref:`tokens <api_tokens>`.
+When your association offers the :ref:`REST API <api>`, **API tokens** lets other applications read your data on your behalf; see :ref:`tokens <api_tokens>`.
 
 When your association uses :ref:`maps <maps>`, **My localization** lets you set your position on the members map; see :ref:`members positions <maps_positions>`.
 

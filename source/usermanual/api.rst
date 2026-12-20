@@ -19,13 +19,23 @@ The API only reads data for now: nothing can be created, changed or removed thro
 Enabling the API
 ================
 
-The API is off until the ``api`` :ref:`experimental feature <experimental_features>` is enabled, from the advanced configuration page or with the :ref:`command line <cli_features>`:
+The API is disabled by default. Enabling it takes two steps:
 
-::
+1. Turn on the ``api`` :ref:`experimental feature <experimental_features>`, from the advanced configuration page or with the :ref:`command line <cli_features>`:
 
-    $ php bin/console galette:feature:enable api
+   ::
 
-While it is off, every API address answers that it does not exist, and the pages to manage tokens are not displayed.
+       $ php bin/console galette:feature:enable api
+
+   Until then, every API address answers that it does not exist, and neither the pages to manage tokens nor the setting below are displayed.
+
+2. Check **Enable the REST API** in the **Security parameters** tab of the :ref:`settings <pref_services>`, and save. The tab then shows the address of the API, to give to the applications that use it. The :ref:`command line <cli_api>` does the same:
+
+   ::
+
+       $ php bin/console galette:api:enable
+
+Uncheck the setting to close the API at once, if you suspect that a token has leaked for example. Every request is then refused, and no token can be created. Nothing is deleted: tokens and applications work again once the API is back on, so revoke beforehand those you no longer trust.
 
 .. _api_tokens:
 
@@ -44,9 +54,9 @@ If Galette is behind a proxy, :ref:`its depth must be set <proxy_ip>` for this l
 
 The token is displayed **only once**, right after its creation, with a button to copy it: Galette only keeps a fingerprint of it, and cannot show it again. If it is lost, revoke it and create another one.
 
-The list shows, for each token, its scopes, its creation and expiration dates, and when it was last used. The bin icon of the **Actions** column revokes it, after a confirmation: applications using it are refused from their next request.
+The list shows, for each token, its scopes, its allowed addresses, its creation and expiration dates, and when it was last used. The bin icon of the **Actions** column revokes it, after a confirmation: applications using it are refused from their next request. To revoke several tokens at once, check them, then choose **Revoke** in the actions of the list.
 
-Those granted the **Manage API tokens of all members** permission - administrators by default, see :ref:`roles <roles>` - see the tokens of everyone from **Configuration > API tokens**, and can revoke them.
+Those granted the **Manage API applications, and the tokens of all members** permission - administrators by default, see :ref:`roles <roles>` - see the tokens of everyone from **Configuration > API tokens**, and can revoke them, one by one or several at once.
 
 The super administrator is not a member, and cannot own tokens.
 
@@ -56,7 +66,33 @@ Tokens can also be managed from the :ref:`command line <cli_api>`.
 
    A token stops working as soon as its owner can no longer log in, for example when their account is deactivated.
 
-   Changing your password does not revoke your tokens, so that your scripts keep working. If someone else may have had access to your account, revoke the tokens you do not recognize too.
+   Changing your password does not revoke the tokens you created, so that your scripts keep working. If someone else may have had access to your account, revoke the tokens you do not recognize too. The accesses you gave to :ref:`applications <api_applications>` do end: allow these applications again.
+
+.. _api_applications:
+
+Applications
+============
+
+Copying a token suits a script or a website you manage yourself. An application meant for many members, on a phone for instance, can rather ask each of them for an access, with the OAuth 2 standard: members log in on Galette itself, and the application never knows their password.
+
+This requires the API to be enabled, and the ``api-oauth2`` :ref:`experimental feature <experimental_features>` as well:
+
+::
+
+    $ php bin/console galette:feature:enable api-oauth2
+
+Those granted the **Manage API applications, and the tokens of all members** permission then choose which applications can ask for an access, from **Configuration > Applications**. The **Galette Mobile** application is there from the start. To add another one, click on **Add an application**, and fill in:
+
+* **Name**: members see it when the application asks for an access,
+* **Redirect URIs**: where members are sent back to, one per line, exactly as the author of the application gives them. They start with ``https://``, with ``http://127.0.0.1`` for an application running on a computer, or with a scheme of its own such as ``org.example.app:/`` for a mobile one,
+* **The application runs on a server**: check it for a website, which then gets a secret. Leave it unchecked for an application running on a phone, a computer or in a browser, since it cannot keep a secret. This cannot be changed afterwards,
+* **Active**: an application that is not active cannot get any access. Turning it off also revokes all those members gave it.
+
+Galette then displays the values to enter in the settings of the application: its **Identifier**, its **Secret** if it has one, and the authorization and token addresses. The secret is displayed **only once**: if it is lost, remove the application and add it again.
+
+When an application asks for an access, members log in as usual, see its name and what it will be able to read, then choose **Authorize** or **Refuse**. Accept only if you have just asked to sign in from this application.
+
+The application then reads what the member sees, with their own rights, as with a token. Its access is listed along with the tokens of the member, with an **Application** label, and is revoked the same way. An application that has not been used for 90 days has to ask again.
 
 Using the API
 =============
@@ -121,6 +157,8 @@ Errors are JSON documents too, following the `RFC 9457 <https://www.rfc-editor.o
        "detail": "Member not found."
    }
 
+While the API is disabled in the settings, every request gets a 403 error whose ``type`` is ``tag:galette.eu,2026:api-disabled``. An application can tell it from a missing right that way, and must keep its token: it will work again.
+
 A token used from an address it is not allowed from is refused with a 403 error, and the address Galette saw is written in its logs.
 
 Too many requests with an invalid token from the same address are refused for a while: the answer then gives in its ``Retry-After`` header the number of seconds to wait.
@@ -149,7 +187,7 @@ With Nginx, the header is passed on without any setting, unless a proxy in front
 Complete description
 ====================
 
-The API is described in the `OpenAPI <https://www.openapis.org/>`_ format, at ``/api/v1/openapi.json`` on your instance; no token is needed to read it. Many tools read this description: to browse the API, try requests, or generate code to use it.
+The API is described in the `OpenAPI <https://www.openapis.org/>`_ format, at ``/api/v1/openapi.json`` on your instance; the API must be enabled, but no token is needed to read it. Many tools read this description: to browse the API, try requests, or generate code to use it.
 
 .. _api_explorer:
 
