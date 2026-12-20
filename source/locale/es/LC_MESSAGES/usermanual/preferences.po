@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-11-01 22:29+0100\n"
+"POT-Creation-Date: 2026-12-20 02:01+0100\n"
 "PO-Revision-Date: 2026-12-13 02:51+0000\n"
 "Last-Translator: bracodev <brayan262@gmail.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/galette/doc-user-"
@@ -1477,13 +1477,6 @@ msgstr "Autenticación de dos factores"
 
 #: ../usermanual/preferences.rst:386
 msgid ""
-"Marked **experimental**: it is complete and tested, but it is new, and the "
-"interface may still change. It is disabled by default; nothing happens until "
-"you choose otherwise."
-msgstr ""
-
-#: ../usermanual/preferences.rst:388
-msgid ""
 "A password is a single factor: whoever knows it is in. Two-factor "
 "authentication asks, right after the password, for a six digits code that "
 "changes every thirty seconds and comes from an application on the user own "
@@ -1495,7 +1488,7 @@ msgstr ""
 "aplicación en el propio teléfono o ordenador del usuario. Una contraseña "
 "robada ya no es suficiente."
 
-#: ../usermanual/preferences.rst:390
+#: ../usermanual/preferences.rst:388
 msgid ""
 "Galette implements the TOTP standard (:rfc:`6238`), the one every "
 "authenticator application speaks; no third party service is involved, and "
@@ -1505,20 +1498,20 @@ msgstr ""
 "aplicaciones de autenticación; no se involucra ningún servicio externo, y "
 "nada sale de tu servidor."
 
-#: ../usermanual/preferences.rst:392
+#: ../usermanual/preferences.rst:390
 msgid "Two policies are available:"
 msgstr ""
 
-#: ../usermanual/preferences.rst:394
+#: ../usermanual/preferences.rst:392
 msgid "**disabled** (default): nothing changes, nobody is asked for a code,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:395
+#: ../usermanual/preferences.rst:393
 msgid ""
 "**optional**: everybody may enable it from their own account, nobody has to."
 msgstr ""
 
-#: ../usermanual/preferences.rst:397
+#: ../usermanual/preferences.rst:395
 msgid ""
 "Making the second factor **compulsory** — for administrators and staff "
 "members, or for everyone — is written and tested, but it is not offered yet: "
@@ -1528,7 +1521,7 @@ msgid ""
 "once the optional policy has been used in the field."
 msgstr ""
 
-#: ../usermanual/preferences.rst:399
+#: ../usermanual/preferences.rst:397
 msgid ""
 "Since nobody is forced to enrol, administrators and staff members — the "
 "accounts that can read the civil status, the addresses and the financial "
@@ -1538,7 +1531,7 @@ msgid ""
 "browser, or after a year."
 msgstr ""
 
-#: ../usermanual/preferences.rst:403
+#: ../usermanual/preferences.rst:401
 msgid ""
 "Switching the policy back to **disabled** does not delete anything. Codes "
 "are no longer asked for, and the second factors already enabled start being "
@@ -1547,7 +1540,7 @@ msgid ""
 "enrolled then would never be asked for."
 msgstr ""
 
-#: ../usermanual/preferences.rst:405
+#: ../usermanual/preferences.rst:403
 msgid ""
 "The super administrator is covered as well, as any other account. As it is "
 "not a member, it has no recovery codes; see :ref:`what to do should you lose "
@@ -1557,7 +1550,7 @@ msgstr ""
 "Como no es un socio, no tiene códigos de recuperación; véase :ref:`qué hacer "
 "si lo pierdes <faq_2fa>`."
 
-#: ../usermanual/preferences.rst:407
+#: ../usermanual/preferences.rst:405
 msgid ""
 "Members enable and manage their own second factor from their account; this "
 "is described in :ref:`the members part of this manual <man_2fa>`. "
@@ -1569,11 +1562,11 @@ msgstr ""
 "Los administradores y miembros del personal pueden :ref:`restablecer el "
 "segundo factor de un socio que lo haya perdido <member_2fa_reset>`."
 
-#: ../usermanual/preferences.rst:412
+#: ../usermanual/preferences.rst:410
 msgid "Authentication attempts"
 msgstr "Intentos de autenticación"
 
-#: ../usermanual/preferences.rst:416
+#: ../usermanual/preferences.rst:414
 msgid ""
 "To protect accounts against people trying passwords one after the other, "
 "Galette counts the failed logins. After too many failures, further attempts "
@@ -1586,30 +1579,30 @@ msgstr ""
 "contraseña correcta. Lo mismo se aplica a las solicitudes de recuperación de "
 "contraseña y a los registros de usuario por cuenta propia."
 
-#: ../usermanual/preferences.rst:418
+#: ../usermanual/preferences.rst:416
 msgid "By default:"
 msgstr "Por defecto:"
 
-#: ../usermanual/preferences.rst:420
+#: ../usermanual/preferences.rst:418
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
 msgstr "5 intentos fallidos en una cuenta, desde una dirección, en 15 minutos,"
 
-#: ../usermanual/preferences.rst:421
+#: ../usermanual/preferences.rst:419
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 "30 intentos fallidos desde una dirección, en cualquier cuenta, en 15 minutos,"
 
-#: ../usermanual/preferences.rst:422
+#: ../usermanual/preferences.rst:420
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr ""
 "100 fallos de inicio de sesión en una cuenta, desde cualquier lugar, en un "
 "día,"
 
-#: ../usermanual/preferences.rst:423
+#: ../usermanual/preferences.rst:421
 msgid "3 password recovery requests within an hour,"
 msgstr "3 solicitudes de recuperación de contraseña en una hora,"
 
-#: ../usermanual/preferences.rst:425
+#: ../usermanual/preferences.rst:423
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
@@ -1618,18 +1611,18 @@ msgstr ""
 "duraciones se pueden cambiar desde la :ref:`configuración avanzada "
 "<advanced_config>`."
 
-#: ../usermanual/preferences.rst:427
+#: ../usermanual/preferences.rst:425
 msgid ""
 "**Configuration**, then **Authentication attempts** lists what is refused "
 "right now: what is counted, the account, the address, the number of failures "
 "and until when attempts are refused."
 msgstr ""
 
-#: ../usermanual/preferences.rst:429
+#: ../usermanual/preferences.rst:427
 msgid "Authentication attempts currently refused"
 msgstr "Tentativas de autenticación actualmente negadas"
 
-#: ../usermanual/preferences.rst:434
+#: ../usermanual/preferences.rst:432
 msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
@@ -1638,11 +1631,11 @@ msgstr ""
 "les permite intentarlo de nuevo de inmediato, y **Sube a todos** limpia toda "
 "la lista."
 
-#: ../usermanual/preferences.rst:437
+#: ../usermanual/preferences.rst:435
 msgid "Super administrator credentials"
 msgstr "Credenciales de superadministrador"
 
-#: ../usermanual/preferences.rst:441
+#: ../usermanual/preferences.rst:439
 msgid ""
 "The super administrator login and password are no longer in the preferences. "
 "Once logged in as super administrator, go to **My account**, then **My "
@@ -1653,7 +1646,7 @@ msgstr ""
 "**Mis datos personales**. Galette solicita la contraseña actual antes de "
 "guardar una nueva."
 
-#: ../usermanual/preferences.rst:443
+#: ../usermanual/preferences.rst:441
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."
