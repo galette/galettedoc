@@ -56,6 +56,8 @@ Tokens can also be managed from the :ref:`command line <cli_api>`.
 
    A token stops working as soon as its owner can no longer log in, for example when their account is deactivated.
 
+   Changing your password does not revoke your tokens, so that your scripts keep working. If someone else may have had access to your account, revoke the tokens you do not recognize too.
+
 Using the API
 =============
 
@@ -122,6 +124,27 @@ Errors are JSON documents too, following the `RFC 9457 <https://www.rfc-editor.o
 A token used from an address it is not allowed from is refused with a 403 error, and the address Galette saw is written in its logs.
 
 Too many requests with an invalid token from the same address are refused for a while: the answer then gives in its ``Retry-After`` header the number of seconds to wait.
+
+Valid tokens keep working from this address in the meantime.
+
+.. _api_authorization_header:
+
+"A bearer token is required"
+----------------------------
+
+If the API gives this answer although your requests carry a token, the web server does not pass the ``Authorization`` header on to PHP. This happens with Apache when PHP runs through PHP-FPM, FastCGI or CGI.
+
+The ``.htaccess`` file of the ``webroot`` directory takes care of it, but many servers do not read ``.htaccess`` files (``AllowOverride None``). Add this directive to the configuration of the virtual host in that case, in the ``<Directory>`` section of Galette, then reload Apache:
+
+.. code-block:: apache
+
+   <Directory /var/www/galette/galette/webroot/>
+       CGIPassAuth On
+   </Directory>
+
+It requires Apache 2.4.13 or above. On a shared hosting where you cannot change this configuration, ask your host to pass the ``Authorization`` header on to PHP.
+
+With Nginx, the header is passed on without any setting, unless a proxy in front of it removes it.
 
 Complete description
 ====================
