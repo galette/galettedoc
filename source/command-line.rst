@@ -504,6 +504,8 @@ REST API
 
 ``galette:api:token:list`` lists the tokens, those of one member only with ``--login``, and ``galette:api:token:revoke`` revokes the token whose identifier is given, as shown by the list.
 
+.. _cli_plugins:
+
 Plugins commands
 ================
 
