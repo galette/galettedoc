@@ -294,6 +294,14 @@ Several modes are provided in Galette you can configure with ``GALETTE_MODE`` co
 * ``TEST``: reserved for unit tests.
 * ``MAINT``: maintenance mode. Only super admin will be able to login.
 
+Under maintenance, every page shows a maintenance message, with a ``503`` HTTP status, except the login page. That page warns that only the super administrator can log in, and does not offer to recover a lost password. Any other account is refused, even with the right password. Users who were already logged in only get the maintenance message.
+
+Once logged in, the super administrator uses Galette as usual; a banner at the top of the pages reminds them of the maintenance mode. The maintenance ends when the ``GALETTE_MODE`` line is removed.
+
+.. versionchanged:: 1.3.6
+
+   The super administrator can log in under maintenance. Before, the login page itself was replaced by the maintenance message, and nobody could log in.
+
 .. _debug:
 
 Galette Debug
