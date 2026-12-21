@@ -49,5 +49,6 @@ Main dashboard part propose you a quick access to main Galette features :)
    webhooks.rst
    api.rst
    openid_connect.rst
+   advanced_configuration.rst
    avancee.rst
 
