@@ -139,14 +139,62 @@ msgstr ""
 
 #: ../plugins/index.rst:59
 msgid ""
-"Database ACLs will then be checked. Unlike Galette, no information will be "
-"asked to you, since all is already available from your current instance."
+"Unlike Galette, no information will be asked to you, since all is already "
+"available from your current instance."
 msgstr ""
-"Les droits de la base seront vérifiés. À l'inverse de l'installation de "
-"Galette, aucune information ne vous sera demandée, puisqu'elles sont déjà "
-"présentes depuis l'instance courante."
+"À l'inverse de l'installation de Galette, aucune information ne vous sera "
+"demandée, puisqu'elles sont déjà présentes depuis l'instance courante."
 
 #: ../plugins/index.rst:63
+msgid "Installing or updating a plugin database only asks for a confirmation."
+msgstr ""
+"Installer ou mettre à jour la base de données d'un plugin ne demande plus "
+"qu'une confirmation."
+
+#: ../plugins/index.rst:65
+msgid ""
+"Click on **Install** or **Update**, in the **Actions** column of the plugin. "
+"Galette tells whether the database will be installed, or updated and from "
+"which version, and only asks you to confirm:"
+msgstr ""
+"Cliquez sur **Installer** ou **Mise à jour**, dans la colonne **Actions** du "
+"plugin. Galette indique si la base sera installée, ou mise à jour et depuis "
+"quelle version, et vous demande seulement de confirmer :"
+
+#: ../plugins/index.rst:67
+msgid "Confirming the installation of a plugin database"
+msgstr "Confirmation de l'installation de la base de données d'un plugin"
+
+#: ../plugins/index.rst:72
+msgid ""
+"Database permissions are checked, and only displayed when they are not "
+"sufficient: fix them, then click on **Retry**. A plugin whose database is up "
+"to date cannot be installed again over its data."
+msgstr ""
+"Les droits sur la base de données sont vérifiés, et ne sont affichés que "
+"s'ils sont insuffisants : corrigez-les, puis cliquez sur **Réessayer**. Un "
+"plugin dont la base est à jour ne peut pas être réinstallé par-dessus ses "
+"données."
+
+#: ../plugins/index.rst:74
+msgid ""
+"When several plugins have a database to update, after a Galette update for "
+"example, a message above the list offers to update all of them at once with "
+"**Update all**."
+msgstr ""
+"Quand plusieurs plugins ont une base de données à mettre à jour, après une "
+"mise à jour de Galette par exemple, un message au-dessus de la liste propose "
+"de toutes les mettre à jour d'un coup avec **Tout mettre à jour**."
+
+#: ../plugins/index.rst:76
+msgid ""
+"Enabling a disabled plugin whose database is missing or outdated opens its "
+"installation or update right away."
+msgstr ""
+"Activer un plugin désactivé dont la base de données est absente ou périmée "
+"ouvre directement son installation ou sa mise à jour."
+
+#: ../plugins/index.rst:80
 msgid ""
 "Each plugin now has its own database version, and is updated on its own. The "
 "page lists the active plugins first, then the inactive ones, with the reason "
@@ -156,33 +204,30 @@ msgstr ""
 "jour indépendamment. La page liste d'abord les plugins actifs, puis les "
 "inactifs, avec la raison de leur inactivité."
 
-#: ../plugins/index.rst:65
+#: ../plugins/index.rst:82
 msgid ""
 "An icon next to the name of an inactive plugin tells why it is not active:"
 msgstr ""
 "Une icône à côté du nom d'un plugin inactif indique pourquoi il n'est pas "
 "actif :"
 
-#: ../plugins/index.rst:67
+#: ../plugins/index.rst:84
 msgid ""
 "**Not installed**: the plugin needs database tables that have not been "
-"created yet. Click on the database icon of the **Actions** column to install "
-"them,"
+"created yet. Click on **Install** to create them,"
 msgstr ""
 "**Non installé** : le plugin a besoin de tables en base de données qui n'ont "
-"pas encore été créées. Cliquez sur l'icône de base de données de la colonne "
-"**Actions** pour les installer,"
+"pas encore été créées. Cliquez sur **Installer** pour les créer,"
 
-#: ../plugins/index.rst:68
+#: ../plugins/index.rst:85
 msgid ""
 "**Need update**: the plugin files are more recent than its database. Click "
-"on the database icon to run the update,"
+"on **Update** to run the update,"
 msgstr ""
 "**Mise à jour requise** : les fichiers du plugin sont plus récents que sa "
-"base de données. Cliquez sur l'icône de base de données pour lancer la mise "
-"à jour,"
+"base de données. Cliquez sur **Mise à jour** pour lancer la mise à jour,"
 
-#: ../plugins/index.rst:69
+#: ../plugins/index.rst:86
 msgid ""
 "**Explicitly disabled**: the plugin has been disabled from this page, or "
 "from the :doc:`command line </command-line>`. Click on the activation icon "
@@ -192,7 +237,7 @@ msgstr ""
 "ou depuis la :doc:`ligne de commande </command-line>`. Cliquez sur l'icône "
 "d'activation pour le réactiver,"
 
-#: ../plugins/index.rst:70
+#: ../plugins/index.rst:87
 msgid ""
 "**Incompatible with current version**: the plugin is made for another "
 "version of Galette; look for a more recent version of the plugin,"
@@ -200,7 +245,7 @@ msgstr ""
 "**Incompatible avec la version courante** : le plugin est prévu pour une "
 "autre version de Galette ; cherchez une version plus récente du plugin,"
 
-#: ../plugins/index.rst:71
+#: ../plugins/index.rst:88
 msgid ""
 "**A required file is missing**: the plugin files are incomplete; download "
 "the plugin again,"
@@ -208,7 +253,7 @@ msgstr ""
 "**Un fichier requis est manquant** : les fichiers du plugin sont "
 "incomplets ; téléchargez à nouveau le plugin,"
 
-#: ../plugins/index.rst:72
+#: ../plugins/index.rst:89
 msgid ""
 "**Database version missing**: Galette cannot tell which version of the "
 "plugin database is installed,"
@@ -216,7 +261,7 @@ msgstr ""
 "**Version de base de données manquante** : Galette ne sait pas quelle "
 "version de la base de données du plugin est installée,"
 
-#: ../plugins/index.rst:73
+#: ../plugins/index.rst:90
 msgid ""
 "**Invalid plugin definition**: the ``_define.php`` file of the plugin is not "
 "valid; look for a more recent version of the plugin,"
@@ -224,7 +269,7 @@ msgstr ""
 "**Définition de plugin invalide** : le fichier ``_define.php`` du plugin "
 "n'est pas valide ; cherchez une version plus récente du plugin,"
 
-#: ../plugins/index.rst:74
+#: ../plugins/index.rst:91
 msgid ""
 "**Part of Galette now, can be removed**: the feature is now provided by "
 "Galette itself, as :ref:`maps <maps>` are; remove the plugin directory."
@@ -233,7 +278,25 @@ msgstr ""
 "est désormais fournie par Galette elle-même, comme les :ref:`cartes "
 "<maps>` ; supprimez le dossier du plugin."
 
-#: ../plugins/index.rst:76
+#: ../plugins/index.rst:93
+msgid ""
+"A plugin whose database is more recent than the plugin itself, after going "
+"back to a previous version of the plugin, is reported as incompatible: "
+"install the version of the plugin that matches its database again."
+msgstr ""
+"Un plugin dont la base de données est plus récente que le plugin lui-même, "
+"après un retour à une version précédente du plugin, est signalé comme "
+"incompatible : réinstallez la version du plugin qui correspond à sa base."
+
+#: ../plugins/index.rst:95
+msgid ""
+"Settings of active plugins are found in the **Configuration** menu, under "
+"**Plugin settings**; see the :ref:`main menu <main_menu>`."
+msgstr ""
+"Les réglages des plugins actifs se trouvent dans le menu **Configuration**, "
+"sous **Réglages des plugins** ; voir le :ref:`menu principal <main_menu>`."
+
+#: ../plugins/index.rst:97
 msgid ""
 "The name of an active plugin opens a window with information about it: "
 "version, author, routes and access rights."
@@ -241,13 +304,39 @@ msgstr ""
 "Le nom d'un plugin actif ouvre une fenêtre d'informations : version, auteur, "
 "routes et droits d'accès."
 
-#: ../plugins/index.rst:80
+#: ../plugins/index.rst:101
 msgid ""
 "Back up your database before installing or updating a plugin database, as "
 "you would before updating Galette itself."
 msgstr ""
 "Sauvegardez votre base de données avant d'installer ou de mettre à jour la "
 "base de données d'un plugin, comme avant une mise à jour de Galette lui-même."
+
+#~ msgid ""
+#~ "Database ACLs will then be checked. Unlike Galette, no information will "
+#~ "be asked to you, since all is already available from your current "
+#~ "instance."
+#~ msgstr ""
+#~ "Les droits de la base seront vérifiés. À l'inverse de l'installation de "
+#~ "Galette, aucune information ne vous sera demandée, puisqu'elles sont déjà "
+#~ "présentes depuis l'instance courante."
+
+#~ msgid ""
+#~ "**Not installed**: the plugin needs database tables that have not been "
+#~ "created yet. Click on the database icon of the **Actions** column to "
+#~ "install them,"
+#~ msgstr ""
+#~ "**Non installé** : le plugin a besoin de tables en base de données qui "
+#~ "n'ont pas encore été créées. Cliquez sur l'icône de base de données de la "
+#~ "colonne **Actions** pour les installer,"
+
+#~ msgid ""
+#~ "**Need update**: the plugin files are more recent than its database. "
+#~ "Click on the database icon to run the update,"
+#~ msgstr ""
+#~ "**Mise à jour requise** : les fichiers du plugin sont plus récents que sa "
+#~ "base de données. Cliquez sur l'icône de base de données pour lancer la "
+#~ "mise à jour,"
 
 #~ msgid ""
 #~ "If web server has read access to your plugins directory, then you can "

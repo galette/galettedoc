@@ -56,7 +56,24 @@ If web server has write access to the ``data/plugins`` directory, then you can e
 
 If plugin requires a database to work, you can play installation and update scripts from the interface.
 
-Database ACLs will then be checked. Unlike Galette, no information will be asked to you, since all is already available from your current instance.
+Unlike Galette, no information will be asked to you, since all is already available from your current instance.
+
+.. versionchanged:: 1.4.0
+
+   Installing or updating a plugin database only asks for a confirmation.
+
+Click on **Install** or **Update**, in the **Actions** column of the plugin. Galette tells whether the database will be installed, or updated and from which version, and only asks you to confirm:
+
+.. image:: ../_styles/static/images/usermanual/plugin_initdb.png
+   :scale: 50%
+   :align: center
+   :alt: Confirming the installation of a plugin database
+
+Database permissions are checked, and only displayed when they are not sufficient: fix them, then click on **Retry**. A plugin whose database is up to date cannot be installed again over its data.
+
+When several plugins have a database to update, after a Galette update for example, a message above the list offers to update all of them at once with **Update all**.
+
+Enabling a disabled plugin whose database is missing or outdated opens its installation or update right away.
 
 .. versionchanged:: 1.3.0
 
@@ -64,14 +81,18 @@ Database ACLs will then be checked. Unlike Galette, no information will be asked
 
 An icon next to the name of an inactive plugin tells why it is not active:
 
-* **Not installed**: the plugin needs database tables that have not been created yet. Click on the database icon of the **Actions** column to install them,
-* **Need update**: the plugin files are more recent than its database. Click on the database icon to run the update,
+* **Not installed**: the plugin needs database tables that have not been created yet. Click on **Install** to create them,
+* **Need update**: the plugin files are more recent than its database. Click on **Update** to run the update,
 * **Explicitly disabled**: the plugin has been disabled from this page, or from the :doc:`command line </command-line>`. Click on the activation icon to enable it again,
 * **Incompatible with current version**: the plugin is made for another version of Galette; look for a more recent version of the plugin,
 * **A required file is missing**: the plugin files are incomplete; download the plugin again,
 * **Database version missing**: Galette cannot tell which version of the plugin database is installed,
 * **Invalid plugin definition**: the ``_define.php`` file of the plugin is not valid; look for a more recent version of the plugin,
 * **Part of Galette now, can be removed**: the feature is now provided by Galette itself, as :ref:`maps <maps>` are; remove the plugin directory.
+
+A plugin whose database is more recent than the plugin itself, after going back to a previous version of the plugin, is reported as incompatible: install the version of the plugin that matches its database again.
+
+Settings of active plugins are found in the **Configuration** menu, under **Plugin settings**; see the :ref:`main menu <main_menu>`.
 
 The name of an active plugin opens a window with information about it: version, author, routes and access rights.
 
