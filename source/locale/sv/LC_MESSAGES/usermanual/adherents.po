@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: 2026-12-21 08:58+0000\n"
+"PO-Revision-Date: 2026-12-21 09:13+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-user-"
@@ -21,7 +21,7 @@ msgstr ""
 
 #: ../usermanual/adherents.rst:5
 msgid "Members management"
-msgstr ""
+msgstr "Medlemshantering"
 
 #: ../usermanual/adherents.rst:7
 msgid ""
@@ -29,6 +29,9 @@ msgid ""
 "login and dashboard will be members list, main part of the system. Of "
 "course, this list will be empty for now :)"
 msgstr ""
+"En av de första vyerna du möter efter installation, inloggning och "
+"kontrollpanel är medlemslistan, en central del av systemet. Just nu är "
+"listan förstås tom :)"
 
 #: ../usermanual/adherents.rst:9
 msgid ""
@@ -38,32 +41,39 @@ msgid ""
 "and maybe `Dynamic fields`) can be retracted clicking on their respective "
 "title."
 msgstr ""
+"Vi börjar med att skapa en ny medlem. Precis som överallt i Galette har "
+"obligatoriska fält en röd ram. Övriga är valfria. Sidans olika delar "
+"(`Identitet`, `Kontaktuppgifter`, `Galette-relaterade uppgifter` och "
+"eventuellt `Dynamiska fält`) kan fällas ihop genom att klicka på respektive "
+"rubrik."
 
 #: ../usermanual/adherents.rst:11
 msgid "`Identity` screen part adding member"
-msgstr ""
+msgstr "Avsnittet `Identitet` när en medlem läggs till"
 
 #: ../usermanual/adherents.rst:16
 msgid "`Identity` screen part editing member"
-msgstr ""
+msgstr "Avsnittet `Identitet` när en medlem redigeras"
 
 #: ../usermanual/adherents.rst:21
 msgid "On date fields, you can access a calendar:"
-msgstr ""
+msgstr "För datumfält kan du öppna en kalender:"
 
 #: ../usermanual/adherents.rst:23
 msgid "Date selection"
-msgstr ""
+msgstr "Datumval"
 
 #: ../usermanual/adherents.rst:27
 msgid ""
 "When storing a member (or any other object in Galette), page will be "
 "reloaded with all information you've entered (excepting passwords)."
 msgstr ""
+"När en medlem eller något annat objekt sparas i Galette läses sidan in på "
+"nytt med alla uppgifter du angett, utom lösenord."
 
 #: ../usermanual/adherents.rst:30
 msgid "Picture"
-msgstr ""
+msgstr "Bild"
 
 #: ../usermanual/adherents.rst:32
 msgid ""
@@ -73,10 +83,15 @@ msgid ""
 "to the chosen ratio; the **Cropping focus** option of the form tells which "
 "part of the picture to keep."
 msgstr ""
+"En bild i JPEG-, PNG-, GIF- eller WebP-format kan läggas till på varje "
+"medlemskort. När **Tvinga bildförhållande för medlemmar** är markerat i "
+":ref:`inställningarna <man_preferences>` ändras bildernas storlek och de "
+"beskärs till det valda förhållandet. Alternativet **Beskärningsfokus** i "
+"formuläret anger vilken del av bilden som ska behållas."
 
 #: ../usermanual/adherents.rst:35
 msgid "Member card"
-msgstr ""
+msgstr "Medlemskort"
 
 #: ../usermanual/adherents.rst:37
 msgid ""
@@ -85,10 +100,14 @@ msgid ""
 "the :ref:`roles <roles>` given to them. Their :ref:`position "
 "<maps_positions>` is displayed beside the card when maps are enabled."
 msgstr ""
+"Utöver formulärets uppgifter listar medlemskortet grupper som medlemmen "
+"tillhör eller ansvarar för och, för dem som får hantera roller, tilldelade "
+":ref:`roller <roles>`. När kartor är aktiverade visas medlemmens "
+":ref:`position <maps_positions>` bredvid kortet."
 
 #: ../usermanual/adherents.rst:42
 msgid "Members with the same name"
-msgstr ""
+msgstr "Medlemmar med samma namn"
 
 #: ../usermanual/adherents.rst:46
 msgid ""
@@ -98,12 +117,19 @@ msgid ""
 "may be swapped: \"Jean-Pierre Dupont\" and \"DUPONT jean pierre\" have the "
 "same name."
 msgstr ""
+"Galette kontrollerar att ingen annan medlem har samma namn innan en medlem "
+"läggs till eller när för- eller efternamnet ändras. Namnen jämförs oavsett "
+"skiftläge, accenter, bindestreck, apostrofer och mellanslag, och för- och "
+"efternamn kan byta plats. ”Jean-Pierre Dupont” och ”DUPONT jean pierre” "
+"räknas som samma namn."
 
 #: ../usermanual/adherents.rst:48
 msgid ""
 "When such members exist, nothing is stored: the form is displayed again with "
 "what you entered, and lists them above the form:"
 msgstr ""
+"Om sådana medlemmar finns sparas inget. Formuläret visas igen med "
+"uppgifterna du angav och medlemmarna listas ovanför:"
 
 #: ../usermanual/adherents.rst:50
 msgid ""
@@ -111,18 +137,25 @@ msgid ""
 "date when it is known; **Same birth date** flags the ones born on the same "
 "day,"
 msgstr ""
+"varje medlem länkar till sitt kort som öppnas i en ny flik och visar "
+"födelsedatum om det är känt. **Samma födelsedatum** markerar dem som föddes "
+"samma dag,"
 
 #: ../usermanual/adherents.rst:51
 msgid ""
 "members you are not allowed to see, out of the groups you manage for "
 "example, are only counted, without their name,"
 msgstr ""
+"medlemmar du inte får se, exempelvis utanför grupperna du ansvarar för, "
+"räknas bara utan namn,"
 
 #: ../usermanual/adherents.rst:52
 msgid ""
 "check **This is another person, store anyway** and store again to add the "
 "member."
 msgstr ""
+"markera **Detta är en annan person, spara ändå** och spara igen för att "
+"lägga till medlemmen."
 
 #: ../usermanual/adherents.rst:54
 msgid ""
@@ -131,15 +164,19 @@ msgid ""
 "already has this name. Members with the same name are then written in the "
 "history, and listed in the email sent to the administrators."
 msgstr ""
+"En medlem som registrerar sig via de offentliga sidorna eller lägger till "
+"ett av sina barn varnas aldrig. Medlemmen sparas utan besked om att namnet "
+"redan finns. Medlemmar med samma namn registreras då i historiken och listas "
+"i e-postmeddelandet till administratörerna."
 
 #: ../usermanual/adherents.rst:56
 msgid ""
 "This check can be turned off from the :ref:`preferences <pref_parameters>`."
-msgstr ""
+msgstr "Kontrollen kan stängas av i :ref:`inställningarna <pref_parameters>`."
 
 #: ../usermanual/adherents.rst:59
 msgid "Duplicate, remove"
-msgstr ""
+msgstr "Duplicera och ta bort"
 
 #: ../usermanual/adherents.rst:61
 msgid ""
@@ -147,12 +184,17 @@ msgid ""
 "with the information of the current one; useful for members of a same family "
 "or a same company."
 msgstr ""
+"Från ett medlemskort öppnar **Duplicera** formuläret för en ny medlem med "
+"den nuvarande medlemmens uppgifter. Det är användbart för medlemmar i samma "
+"familj eller företag."
 
 #: ../usermanual/adherents.rst:63
 msgid ""
 "Members can be removed one by one from the actions of the list, or several "
 "at once from the **For the selection:** menu."
 msgstr ""
+"Medlemmar kan tas bort en i taget via listans åtgärder eller flera samtidigt "
+"via menyn **För markeringen:**."
 
 #: ../usermanual/adherents.rst:67
 msgid ""
@@ -161,54 +203,58 @@ msgid ""
 "This cannot be undone. To keep the history of your association, you may "
 "rather set the account as inactive."
 msgstr ""
+"När en medlem tas bort försvinner även personens bild, bidrag, "
+"transaktioner, påminnelser och värden i dynamiska fält samt medlemskap i "
+"grupper. Detta kan inte ångras. För att bevara föreningens historik kan du i "
+"stället inaktivera kontot."
 
 #: ../usermanual/adherents.rst:70
 msgid "Members list"
-msgstr ""
+msgstr "Medlemslista"
 
 #: ../usermanual/adherents.rst:72
 msgid "Members list allows you to:"
-msgstr ""
+msgstr "I medlemslistan kan du"
 
 #: ../usermanual/adherents.rst:74
 msgid "filter and order members,"
-msgstr ""
+msgstr "filtrera och sortera medlemmar,"
 
 #: ../usermanual/adherents.rst:75
 msgid "display members card,"
-msgstr ""
+msgstr "visa medlemskort,"
 
 #: ../usermanual/adherents.rst:76
 msgid "removals,"
-msgstr ""
+msgstr "ta bort medlemmar,"
 
 #: ../usermanual/adherents.rst:77
 msgid "send mailings,"
-msgstr ""
+msgstr "skicka utskick,"
 
 #: ../usermanual/adherents.rst:78
 msgid "generate PDF labels,"
-msgstr ""
+msgstr "skapa adressetiketter i PDF-format,"
 
 #: ../usermanual/adherents.rst:79
 msgid "generate PDF attendance sheets,"
-msgstr ""
+msgstr "skapa närvarolistor i PDF-format,"
 
 #: ../usermanual/adherents.rst:80
 msgid "generate PDF members cards,"
-msgstr ""
+msgstr "skapa medlemskort i PDF-format,"
 
 #: ../usermanual/adherents.rst:81
 msgid "CSV exports,"
-msgstr ""
+msgstr "exportera till CSV."
 
 #: ../usermanual/adherents.rst:82
 msgid "mass changes,"
-msgstr ""
+msgstr "massändringar,"
 
 #: ../usermanual/adherents.rst:83
 msgid "mass add contributions."
-msgstr ""
+msgstr "lägg till bidrag för flera."
 
 #: ../usermanual/adherents.rst:85
 msgid ""
@@ -216,71 +262,80 @@ msgid ""
 "designed to be applied on a selection are in the **For the selection:** menu "
 "above the list. Plugins may add entries in both cases."
 msgstr ""
+"Varje åtgärd för en enskild medlem finns samlad i slutet av raden. Åtgärder "
+"för flera valda medlemmar finns i menyn **För markeringen:** ovanför listan. "
+"Insticksmoduler kan lägga till poster på båda ställena."
 
 #: ../usermanual/adherents.rst:88
 msgid "Filter and select members"
-msgstr ""
+msgstr "Filtrera och välj medlemmar"
 
 #: ../usermanual/adherents.rst:90
 msgid ""
 "Filtering members list is documented in :ref:`search section "
 "<search_galette>`. All possibilities can be used with actions on selection."
 msgstr ""
+"Filtrering av medlemslistan beskrivs i :ref:`avsnittet om sökning "
+"<search_galette>`. Alla alternativen kan användas med åtgärder för "
+"markeringen."
 
 #: ../usermanual/adherents.rst:95
 msgid "Mass changes"
-msgstr ""
+msgstr "Massändringar"
 
 #: ../usermanual/adherents.rst:99
 msgid "Members selected in list can be edited (partially) at once."
-msgstr ""
+msgstr "Medlemmar som markerats i listan kan delvis redigeras på en gång."
 
 #: ../usermanual/adherents.rst:101
 msgid "Mass change selected members"
-msgstr ""
+msgstr "Ändra markerade medlemmar"
 
 #: ../usermanual/adherents.rst:106
 msgid ""
 "Only fields with a checked checkbox at the beginning of the line will be "
 "changed. A summary will be displayed."
 msgstr ""
+"Bara fält med en markerad kryssruta i början av raden ändras. En "
+"sammanfattning visas."
 
 #: ../usermanual/adherents.rst:108
 msgid "Summary of changes"
-msgstr ""
+msgstr "Sammanfattning av ändringar"
 
 #: ../usermanual/adherents.rst:114
 msgid "Ordering"
-msgstr ""
+msgstr "Sortering"
 
 #: ../usermanual/adherents.rst:115
 msgid "It is possible to order members list on following fields:"
-msgstr ""
+msgstr "Medlemslistan kan sorteras efter följande fält:"
 
 #: ../usermanual/adherents.rst:117
 msgid "name,"
-msgstr ""
+msgstr "namn,"
 
 #: ../usermanual/adherents.rst:118
 msgid "nickname,"
-msgstr ""
+msgstr "smeknamn,"
 
 #: ../usermanual/adherents.rst:119
 msgid "status,"
-msgstr ""
+msgstr "status,"
 
 #: ../usermanual/adherents.rst:120
 msgid "contribution status,"
-msgstr ""
+msgstr "bidragsstatus,"
 
 #: ../usermanual/adherents.rst:121
 msgid "modification date,"
-msgstr ""
+msgstr "ändringsdatum,"
 
 #: ../usermanual/adherents.rst:122
 msgid ""
 "dynamic fields displayed in the list, except repeatable and free text ones."
 msgstr ""
+"dynamiska fält som visas i listan, utom upprepningsbara fält och fritextfält."
 
 #: ../usermanual/adherents.rst:124
 msgid ""
@@ -288,6 +343,9 @@ msgid ""
 "donation during the current period. The **Show legend** link explains all "
 "the icons of the list."
 msgstr ""
+"I listan markerar en grön ikon **sponsorer**, medlemmar som donerat under "
+"den aktuella perioden. Länken **Visa teckenförklaring** förklarar alla "
+"ikoner i listan."
 
 #: ../usermanual/adherents.rst:126
 msgid ""
@@ -295,6 +353,9 @@ msgid ""
 "will use status priority and ordering on `contribution status` will use "
 "creation date, contribution exemption and due date;"
 msgstr ""
+"Oftast är resultatet självklart. Observera att sortering efter `status` "
+"använder statusens prioritet och att `contribution status` använder "
+"skapandedatum, avgiftsbefrielse och förfallodatum."
 
 #: ../usermanual/adherents.rst:130
 msgid ""
@@ -302,10 +363,13 @@ msgid ""
 "direction. A choice field is ordered as its choices are defined, not "
 "alphabetically."
 msgstr ""
+"Medlemmar vars dynamiska fält är tomt hamnar alltid sist, oavsett "
+"sorteringsriktning. Ett valfält sorteras enligt ordningen på alternativen, "
+"inte alfabetiskt."
 
 #: ../usermanual/adherents.rst:135
 msgid "Configure CSV fields"
-msgstr ""
+msgstr "Konfigurera CSV-fält"
 
 #: ../usermanual/adherents.rst:137
 msgid ""
@@ -316,6 +380,11 @@ msgid ""
 "want identifier, first and last member names, the content of the file will "
 "be:"
 msgstr ""
+"Som standard innehåller CSV-exporten av valda medlemmar samma fält som visas "
+"på skärmen. Du kan ändra detta genom att själv ange vilka fält som ska "
+"exporteras i filen ``galette/config/local_export_fields.inc.php``. Om du "
+"exempelvis bara vill ha identifierare, förnamn och efternamn kan filen se ut "
+"så här:"
 
 #: ../usermanual/adherents.rst:148
 msgid ""
@@ -326,10 +395,17 @@ msgid ""
 "only see those groups. Use the ``groups`` and ``groups_managed`` keys to "
 "keep those columns in the ``local_export_fields.inc.php`` file."
 msgstr ""
+"Exporten avslutas med två kolumner som listar varje medlems grupper: "
+"`Grupper` och `Ansvarade grupper`. Grupper skrivs med fullständigt namn "
+"(``Överordnad / Underordnad``) och skiljs åt med lodstreck (``|``), det "
+"format som :ref:`importen <csv_imports_groups>` förväntar sig. Användare "
+"vars roller bara gäller vissa grupper ser bara dessa grupper. Använd "
+"nycklarna ``groups`` och ``groups_managed`` för att behålla kolumnerna i "
+"filen ``local_export_fields.inc.php``."
 
 #: ../usermanual/adherents.rst:153
 msgid "E-Mailing"
-msgstr ""
+msgstr "E-postutskick"
 
 #: ../usermanual/adherents.rst:156
 msgid ""
@@ -338,6 +414,10 @@ msgid ""
 "to be used as a template, retrieving selected members list, mailing subject "
 "and contents."
 msgstr ""
+"Från Galette kan du skicka utskick till ett urval av medlemmar. Varje "
+"skickat utskick lagras så att det kan återanvändas. Du kan välja ett lagrat "
+"utskick som mall och hämta listan över valda medlemmar, ämnesraden och "
+"innehållet."
 
 #: ../usermanual/adherents.rst:158
 msgid ""
@@ -346,10 +426,13 @@ msgid ""
 "members do not have an email address, Galette will propose you to print "
 "corresponding labels."
 msgstr ""
+"För att skicka ett nytt utskick väljer du medlemmar i listan och sedan **E-"
+"post** i menyn **För markeringen:** ovanför listan. Om några saknar e-"
+"postadress erbjuder Galette dig att skriva ut motsvarande etiketter."
 
 #: ../usermanual/adherents.rst:160
 msgid "Selected members for mailing"
-msgstr ""
+msgstr "Medlemmar valda för utskick"
 
 #: ../usermanual/adherents.rst:167
 msgid ""
@@ -357,10 +440,13 @@ msgid ""
 "the mailing form: search a member by name or ID to add them, or remove one "
 "from the list. Changes are applied once validated."
 msgstr ""
+"Med knappen **Hantera valda medlemmar** kan du ändra mottagarna från "
+"utskicksformuläret. Sök efter namn eller ID för att lägga till en medlem, "
+"eller ta bort någon från listan. Ändringarna tillämpas när de bekräftas."
 
 #: ../usermanual/adherents.rst:169
 msgid "Manage mailing recipients"
-msgstr ""
+msgstr "Hantera mottagare"
 
 #: ../usermanual/adherents.rst:176
 msgid ""
@@ -368,6 +454,9 @@ msgid ""
 "the :ref:`email preferences <pref_email>`; they can no longer be changed "
 "when sending a mailing."
 msgstr ""
+"Utskick skickas alltid med avsändarnamnet och adressen som anges i :ref:`e-"
+"postinställningarna <pref_email>`. De kan inte längre ändras när du skickar "
+"ett utskick."
 
 #: ../usermanual/adherents.rst:178
 msgid ""
@@ -375,6 +464,9 @@ msgid ""
 "email in text only, or in HTML (keep in mind sending HTML messages by mail "
 "is often not the way to go). A simple HTML WYSIWYG editor is provided."
 msgstr ""
+"När ämnet har fyllts i kan du arbeta med innehållet. Du kan skicka e-post "
+"som ren text eller HTML. HTML-meddelanden är ofta inte att föredra. En enkel "
+"visuell HTML-redigerare finns."
 
 #: ../usermanual/adherents.rst:180
 msgid ""
@@ -382,6 +474,9 @@ msgid ""
 "automatically checked, remember to check the box if you do not use the "
 "editor but want to send HTML!"
 msgstr ""
+"När HTML-redigeraren aktiveras markeras kryssrutan för HTML-taggar "
+"automatiskt. Kom ihåg att markera den om du vill skicka HTML utan "
+"redigeraren."
 
 #: ../usermanual/adherents.rst:182
 msgid ""
@@ -390,6 +485,9 @@ msgid ""
 "their emails as text only. That is why Galette will **always** provide a "
 "text version of HTML emails."
 msgstr ""
+"Även om Galette kan skicka HTML-e-post avråds det. Meddelandena blir mycket "
+"längre utan större nytta, och vissa läser sin e-post som ren text. Därför "
+"tillhandahåller Galette **alltid** en textversion av HTML-meddelanden."
 
 #: ../usermanual/adherents.rst:184
 msgid ""
@@ -399,26 +497,37 @@ msgid ""
 "disk, under a directory named with the mailing identifier (automatically "
 "defined from database)."
 msgstr ""
+"Du kan också lägga till bilagor genom att klicka på knappen `Bläddra` i "
+"avsnittet för bilagor. Om webbläsaren stöder det kan du lägga till flera "
+"filer samtidigt med tangenterna `Shift` och `Ctrl`. Alla bilagor lagras på "
+"disken i en katalog som får utskickets identifierare som namn automatiskt "
+"från databasen."
 
 #: ../usermanual/adherents.rst:187
 msgid ""
 "Each attachment has a maximum size of its own, which you can :ref:`change "
 "from the advanced configuration <upload_sizes>` page."
 msgstr ""
+"Varje bilaga har en egen maximal storlek som du kan :ref:`ändra på sidan för "
+"avancerad konfiguration <upload_sizes>`."
 
 #: ../usermanual/adherents.rst:189
 msgid ""
 "Only files whose extension is in the list of :ref:`allowed extensions "
 "<upload_extensions>` can be attached."
 msgstr ""
+"Bara filer vars filändelse finns i listan över :ref:`tillåtna filändelser "
+"<upload_extensions>` kan bifogas."
 
 #: ../usermanual/adherents.rst:191
 msgid "`Preview` button let you preview your message before sending it."
 msgstr ""
+"Knappen `Förhandsgranska` låter dig förhandsgranska meddelandet innan det "
+"skickas."
 
 #: ../usermanual/adherents.rst:193
 msgid "Preview message"
-msgstr ""
+msgstr "Förhandsgranska meddelande"
 
 #: ../usermanual/adherents.rst:198
 msgid ""
@@ -426,6 +535,8 @@ msgid ""
 "future. An icon will be displayed in pages titles when a mailing is in "
 "progress and will provide a link to go to it."
 msgstr ""
+"Påbörjade utskick lagras i sessionen så att de kan hämtas senare. När ett "
+"utskick pågår visas en ikon i sidornas rubriker med en länk dit."
 
 #: ../usermanual/adherents.rst:200
 msgid ""
@@ -434,10 +545,13 @@ msgid ""
 "time, you can add the `Save` button. It will then be stored in the mailings "
 "list, and you will be able to grab it later."
 msgstr ""
+"Du kan avbryta utskicket med knappen `Avbryt utskick`, så tas det bort från "
+"sessionen. Vill du behålla det längre kan du använda knappen `Spara`. Då "
+"lagras det i utskickslistan och kan hämtas senare."
 
 #: ../usermanual/adherents.rst:205
 msgid "Sending large mailings"
-msgstr ""
+msgstr "Skicka stora utskick"
 
 #: ../usermanual/adherents.rst:209
 msgid ""
@@ -445,22 +559,29 @@ msgid ""
 "recipient in blind copy - but mail servers restrict what one message may "
 "carry, and how fast you may send."
 msgstr ""
+"Som standard är ett utskick ett enda meddelande som skickas direkt med alla "
+"mottagare som dold kopia. E-postservrar begränsar dock vad ett meddelande "
+"får innehålla och hur snabbt du får skicka."
 
 #: ../usermanual/adherents.rst:213
 msgid ""
 "Using your \"personal\" SMTP provider is often not a good idea; dedicated "
 "services are better suited for large mailings."
 msgstr ""
+"Din ”personliga” SMTP-leverantör är ofta ett dåligt val. Särskilda tjänster "
+"passar bättre för stora utskick."
 
 #: ../usermanual/adherents.rst:215
 msgid "And you even may have limits on a dedicated service."
-msgstr ""
+msgstr "Även en särskild tjänst kan ha gränser."
 
 #: ../usermanual/adherents.rst:217
 msgid ""
 "Galette :ref:`sending limits <mail_throttling>` changes what happens once "
 "you confirm the sending:"
 msgstr ""
+"Galettes :ref:`sändningsgränser <mail_throttling>` ändrar vad som händer när "
+"du bekräftar utskicket:"
 
 #: ../usermanual/adherents.rst:219
 msgid ""
@@ -469,6 +590,9 @@ msgid ""
 "them. Sending stays synchronous: the confirmation comes once everything has "
 "left,"
 msgstr ""
+"om en **batchstorlek** anges delar Galette upp mottagarna i flera "
+"meddelanden med högst det antalet och väntar den angivna tiden mellan dem. "
+"Sändningen förblir synkron och bekräftelsen kommer när allt har skickats,"
 
 #: ../usermanual/adherents.rst:220
 msgid ""
@@ -476,6 +600,9 @@ msgid ""
 "more. Galette stores the mailing, queues one entry per recipient, and takes "
 "you to a progress page."
 msgstr ""
+"om en **tim- eller dygnsgräns** anges kan allt inte längre skickas på en "
+"gång. Galette lagrar utskicket, köar en post per mottagare och öppnar en "
+"sida som visar förloppet."
 
 #: ../usermanual/adherents.rst:222
 msgid ""
@@ -483,10 +610,14 @@ msgid ""
 "is: recipients sent, remaining and failed, and what the quota has consumed "
 "so far. Leave it open until it announces the mailing has been sent."
 msgstr ""
+"Förloppssidan skickar utskicket i omgångar och visar hur långt det kommit, "
+"hur många mottagare som fått meddelandet, återstår eller misslyckats samt "
+"hur mycket av kvoten som använts. Låt sidan vara öppen tills den meddelar "
+"att utskicket är klart."
 
 #: ../usermanual/adherents.rst:224
 msgid "A mailing being sent, halfway through its queue"
-msgstr ""
+msgstr "Ett utskick halvvägs genom kön"
 
 #: ../usermanual/adherents.rst:229
 msgid ""
@@ -496,6 +627,10 @@ msgid ""
 "again, or from a :ref:`drainer running outside the browser "
 "<mailing_queue_cron>`."
 msgstr ""
+"Inget går förlorat om du stänger sidan eller om kvoten tar slut före slutet. "
+"Kön lagras i databasen. Sidan meddelar då att sändningen återupptas senare. "
+"Återstående meddelanden skickas när du öppnar utskicket igen eller med hjälp "
+"av en :ref:`köhanterare som körs utanför webbläsaren <mailing_queue_cron>`."
 
 #: ../usermanual/adherents.rst:233
 msgid ""
@@ -503,16 +638,21 @@ msgid ""
 "proposes alternative methods to :ref:`drain the mail queue "
 "<mailing_queue_cron>` we really recommend ;-)"
 msgstr ""
+"Förloppssidan är det enda ett köat utskick *behöver*. Galette erbjuder "
+"alternativa sätt att :ref:`tömma e-postkön <mailing_queue_cron>`, vilket vi "
+"verkligen rekommenderar ;-)"
 
 #: ../usermanual/adherents.rst:235
 msgid ""
 "A queued mailing is stored in the history right away, and only counts as "
 "**sent** once its last recipient has left the queue."
 msgstr ""
+"Ett köat utskick lagras genast i historiken och räknas som **skickat** först "
+"när den sista mottagaren lämnat kön."
 
 #: ../usermanual/adherents.rst:238
 msgid "Mailings history"
-msgstr ""
+msgstr "Utskickshistorik"
 
 #: ../usermanual/adherents.rst:240
 msgid ""
@@ -521,6 +661,9 @@ msgid ""
 "mailing in the database, this ensure it will always be available in the "
 "future."
 msgstr ""
+"När du påbörjar ett utskick lagras det i sessionen. Sessionen avslutas när "
+"användaren loggar ut eller efter serverns tidsgräns. Utskickshistoriken "
+"lagrar utskicket i databasen så att det alltid finns tillgängligt senare."
 
 #: ../usermanual/adherents.rst:242
 msgid ""
@@ -528,6 +671,9 @@ msgid ""
 "template to write a new one. In this case, a new mailing will be created "
 "using information from the history, and the original one will be kept as is."
 msgstr ""
+"Varje skickat utskick lagras i databasen och kan användas som mall för ett "
+"nytt. Då skapas ett nytt utskick med uppgifter från historiken och "
+"originalet behålls oförändrat."
 
 #: ../usermanual/adherents.rst:244
 msgid ""
@@ -535,36 +681,38 @@ msgid ""
 "continue it later. When you use history on a draft mailing, original entry "
 "will be replaced on sending."
 msgstr ""
+"Utskick kan sparas innan de skickas och då fortsätta senare. Om du använder "
+"historiken för ett utkast ersätts originalposten när det skickas."
 
 #: ../usermanual/adherents.rst:246
 msgid ""
 "When you use an existing history entry, here are the information that will "
 "be used:"
-msgstr ""
+msgstr "När du använder en befintlig historikpost används följande uppgifter:"
 
 #: ../usermanual/adherents.rst:248
 msgid "recipients,"
-msgstr ""
+msgstr "mottagare,"
 
 #: ../usermanual/adherents.rst:249
 msgid "attachments,"
-msgstr ""
+msgstr "bilagor,"
 
 #: ../usermanual/adherents.rst:250
 msgid "subject,"
-msgstr ""
+msgstr "ämne,"
 
 #: ../usermanual/adherents.rst:251
 msgid "message,"
-msgstr ""
+msgstr "meddelande,"
 
 #: ../usermanual/adherents.rst:252
 msgid "html/text flag."
-msgstr ""
+msgstr "markering för HTML eller text."
 
 #: ../usermanual/adherents.rst:257
 msgid "CSV imports"
-msgstr ""
+msgstr "CSV-importer"
 
 #: ../usermanual/adherents.rst:259
 msgid ""
@@ -572,47 +720,57 @@ msgid ""
 "model is provided, but you can configure it to suit your needs, using the "
 "`Imports` menu entry."
 msgstr ""
+"Medlemsuppgifter kan importeras från en fördefinierad mall. Det finns en "
+"standardmall som du kan anpassa efter behov via menyposten `Importer`."
 
 #: ../usermanual/adherents.rst:261
 msgid ""
 "Contributions can be imported from the same page; see :ref:`contributions "
 "CSV import <contributions_csv_import>`."
 msgstr ""
+"Bidrag kan importeras från samma sida. Se :ref:`CSV-import av bidrag "
+"<contributions_csv_import>`."
 
 #: ../usermanual/adherents.rst:264
 msgid "Model"
-msgstr ""
+msgstr "Mall"
 
 #: ../usermanual/adherents.rst:266
 msgid ""
 "Import model defines fields and their order in a CSV file. When importing, "
 "current model will be used to check your CSV file integrity."
 msgstr ""
+"Importmallen anger fälten och deras ordning i en CSV-fil. Vid import används "
+"den aktuella mallen för att kontrollera filens giltighet."
 
 #: ../usermanual/adherents.rst:268
 msgid ""
 "To configure the model, click on the `Configure import model` button from "
 "the UI."
 msgstr ""
+"Klicka på knappen `Konfigurera importmall` i gränssnittet för att "
+"konfigurera mallen."
 
 #: ../usermanual/adherents.rst:270
 msgid "Default import model"
-msgstr ""
+msgstr "Standardmall för import"
 
 #: ../usermanual/adherents.rst:275
 msgid ""
 "If proposed model is not ok for you, open the `Change model` tab and choose "
 "your fields:"
 msgstr ""
+"Om den föreslagna mallen inte passar öppnar du fliken `Ändra mall` och "
+"väljer fält:"
 
 #: ../usermanual/adherents.rst:277
 msgid "Import model configuration"
-msgstr ""
+msgstr "Konfigurera importmallen"
 
 #: ../usermanual/adherents.rst:282
 msgid ""
 "Once you have selected your fields, click on the `Store new model` button."
-msgstr ""
+msgstr "När du valt fälten klickar du på knappen `Spara ny mall`."
 
 #: ../usermanual/adherents.rst:284
 msgid ""
@@ -620,6 +778,9 @@ msgid ""
 "A :ref:`repeatable field <dynamic_fields_repeat>` gets one column per value; "
 "a field with no limit gets 10 columns."
 msgstr ""
+"Medlemmarnas dynamiska fält kan också importeras, utom filfält. Ett "
+":ref:`upprepningsbart fält <dynamic_fields_repeat>` får en kolumn per värde. "
+"Ett fält utan gräns får 10 kolumner."
 
 #: ../usermanual/adherents.rst:286
 msgid ""
@@ -627,6 +788,9 @@ msgid ""
 "`Generate empty CSV file` button. Of course, you can change model if you "
 "want, or remove it to get the default model back."
 msgstr ""
+"På fliken för aktuell mall kan du hämta en tom mall med knappen `Skapa tom "
+"CSV-fil`. Du kan ändra mallen eller ta bort den för att återgå till "
+"standardmallen."
 
 #: ../usermanual/adherents.rst:291
 msgid "Groups"
@@ -635,31 +799,36 @@ msgstr "Grupper"
 #: ../usermanual/adherents.rst:295
 msgid ""
 "Once at least one group exists, two more fields can be added to the model:"
-msgstr ""
+msgstr "När minst en grupp finns kan två ytterligare fält läggas till i mallen:"
 
 #: ../usermanual/adherents.rst:297
 msgid "**Groups**: the groups the member belongs to,"
-msgstr ""
+msgstr "**Grupper**: grupperna medlemmen tillhör,"
 
 #: ../usermanual/adherents.rst:298
 msgid "**Managed groups**: the groups the member manages."
-msgstr ""
+msgstr "**Ansvarade grupper**: grupperna medlemmen ansvarar för."
 
 #: ../usermanual/adherents.rst:300
 msgid ""
 "Several groups are separated with a pipe (``|``) in the same cell, for "
 "example ``Section 33|Section 47``. A group can be named:"
 msgstr ""
+"Flera grupper i samma cell skiljs åt med ett lodstreck (``|``), till exempel "
+"``Section 33|Section 47``. En grupp kan anges"
 
 #: ../usermanual/adherents.rst:302
 msgid "**by its name**, when no other group has the same name,"
-msgstr ""
+msgstr "**med sitt namn**, om ingen annan grupp har samma namn,"
 
 #: ../usermanual/adherents.rst:303
 msgid ""
 "**by its full name** otherwise, with its parents, each followed by a slash "
 "surrounded by spaces, for example ``Federation / Section 33``."
 msgstr ""
+"**med sitt fullständiga namn** annars, med överordnade grupper följda av ett "
+"snedstreck med mellanslag på båda sidor, exempelvis ``Federation / Section "
+"33``."
 
 #: ../usermanual/adherents.rst:305
 msgid ""
@@ -667,6 +836,9 @@ msgid ""
 "error message gives the line and, for a shared name, the full names to "
 "choose from. An empty cell attaches the member to no group."
 msgstr ""
+"En okänd grupp eller ett namn som flera grupper delar stoppar importen. "
+"Felmeddelandet anger raden och, om namnet delas, de fullständiga namnen att "
+"välja mellan. En tom cell kopplar inte medlemmen till någon grupp."
 
 #: ../usermanual/adherents.rst:309
 msgid ""
@@ -674,10 +846,13 @@ msgid ""
 "columns order in the model: an exported file has to be adapted before it can "
 "be imported again."
 msgstr ""
+"Rubrikerna i en CSV-export är översatta medan importen bara utgår från "
+"kolumnordningen i mallen. En exporterad fil måste därför anpassas innan den "
+"kan importeras igen."
 
 #: ../usermanual/adherents.rst:312
 msgid "Import"
-msgstr ""
+msgstr "Import"
 
 #: ../usermanual/adherents.rst:314
 msgid ""
@@ -686,6 +861,10 @@ msgid ""
 "extension is ``csv`` (or ``txt``) and its size does not exceed "
 "the :ref:`maximum size allowed for imports <upload_sizes>` (2 Mo by default)."
 msgstr ""
+"När du hämtat och fyllt i den tomma filen laddar du upp den med formuläret "
+"`Ladda upp ny fil`. Galette kontrollerar då att filändelsen är ``csv`` eller "
+"``txt`` och att storleken inte överskrider :ref:`maxstorleken för importer "
+"<upload_sizes>` (2 Mo som standard)."
 
 #: ../usermanual/adherents.rst:318
 msgid ""
@@ -693,16 +872,21 @@ msgid ""
 "the ``galette/data/imports`` directory, or split it into several smaller "
 "files you can import one by one."
 msgstr ""
+"Om du vill importera en mycket stor fil kan du lägga den i katalogen "
+"``galette/data/imports`` med en FTP-klient eller dela upp den i flera mindre "
+"filer som du importerar en i taget."
 
 #: ../usermanual/adherents.rst:320
 msgid ""
 "Sent files are listed in the `Existing files` section. You can show, remove "
 "or import it:"
 msgstr ""
+"Uppladdade filer listas i avsnittet `Befintliga filer`. Du kan visa, ta bort "
+"eller importera dem:"
 
 #: ../usermanual/adherents.rst:322
 msgid "Select and import file"
-msgstr ""
+msgstr "Välj och importera fil"
 
 #: ../usermanual/adherents.rst:327
 msgid ""
@@ -710,18 +894,25 @@ msgid ""
 "data are valid (mandatory fields filled, data formatting is correct, ...) "
 "without storing anything in the database."
 msgstr ""
+"Kryssrutan `prova körning` (markerad som standard) testar att filens data är "
+"giltiga, till exempel att obligatoriska fält är ifyllda och formateringen är "
+"rätt, utan att lagra något i databasen."
 
 #: ../usermanual/adherents.rst:331
 msgid ""
 "When one line is incorrect, nothing from the file is stored in the database. "
 "Using the dry run first is still advised, to fix all errors before importing."
 msgstr ""
+"Om en rad är felaktig lagras inget från filen i databasen. Det rekommenderas "
+"ändå att först göra en provkörning för att rätta alla fel före importen."
 
 #: ../usermanual/adherents.rst:333
 msgid ""
 "Galette displays error messages if something went wrong, in dry-run mode or "
 "not. A successful dry run says nothing has been stored."
 msgstr ""
+"Galette visar felmeddelanden om något går fel, både vid provkörning och "
+"vanlig körning. En lyckad provkörning innebär att inget har lagrats."
 
 #: ../usermanual/adherents.rst:337
 msgid ""
@@ -730,22 +921,32 @@ msgid ""
 "<member_homonyms>`. **Rows with the same name as a member** tells what to do "
 "with them:"
 msgstr ""
+"Rader med samma namn som en befintlig medlem eller en tidigare rad i filen "
+"listas också, med samma jämförelse som i :ref:`medlemsformuläret "
+"<member_homonyms>`. **Rader med samma namn som en medlem** anger vad som ska "
+"göras med dem:"
 
 #: ../usermanual/adherents.rst:339
 msgid ""
 "**Stop and list them**, the default: nothing is imported; each row is listed "
 "with the members or rows having the same name,"
 msgstr ""
+"**Stoppa och lista dem**, standard: inget importeras. Varje rad listas med "
+"medlemmarna eller raderna som har samma namn,"
 
 #: ../usermanual/adherents.rst:340
 msgid ""
 "**Skip them**: other rows are imported; skipped rows are listed, and counted,"
 msgstr ""
+"**Hoppa över dem**: övriga rader importeras. Överhoppade rader listas och "
+"räknas,"
 
 #: ../usermanual/adherents.rst:341
 msgid ""
 "**Import them anyway**: rows are imported as any other one, and still listed."
 msgstr ""
+"**Importera dem ändå**: raderna importeras som alla andra och listas "
+"fortfarande."
 
 #: ../usermanual/adherents.rst:343
 msgid ""
@@ -753,6 +954,9 @@ msgid ""
 "next imports. This choice is not offered when the check is turned off in "
 "the :ref:`preferences <pref_parameters>`."
 msgstr ""
+"En provkörning fungerar som importen skulle göra. Galette minns valet till "
+"nästa import. Valet visas inte när kontrollen är avstängd i "
+":ref:`inställningarna <pref_parameters>`."
 
 #: ../usermanual/adherents.rst:347
 msgid ""
@@ -760,10 +964,13 @@ msgid ""
 "when all the fields you set as required in Galette configuration are not "
 "listed in your import model."
 msgstr ""
+"Du kan få se att obligatoriska fält saknas även om importen verkar korrekt. "
+"Det kan hända om alla fält du gjort obligatoriska i Galettes konfiguration "
+"inte finns i importmallen."
 
 #: ../usermanual/adherents.rst:352
 msgid "Links between members"
-msgstr ""
+msgstr "Kopplingar mellan medlemmar"
 
 #: ../usermanual/adherents.rst:356
 msgid ""
@@ -771,18 +978,26 @@ msgid ""
 "families for example, or members of a same company. You can access children "
 "members from the parent, and parent from the children."
 msgstr ""
+"Du kan koppla flera medlemmar till en ”överordnad” medlem. Det kan användas "
+"för exempelvis familjer eller medlemmar i samma företag. Du når underordnade "
+"medlemmar från den överordnade och tvärtom."
 
 #: ../usermanual/adherents.rst:358
 msgid ""
 "You can add as many children as you want for a member, but a child cannot "
 "become a parent."
 msgstr ""
+"Du kan lägga till hur många underordnade som helst för en medlem, men en "
+"underordnad kan inte bli överordnad."
 
 #: ../usermanual/adherents.rst:360
 msgid ""
 "Attaching a member to a parent, or detaching it, requires the *Manage "
 "members administrative information* permission, see :ref:`roles <roles>`."
 msgstr ""
+"Att koppla en medlem till en överordnad eller koppla loss medlemmen kräver "
+"behörigheten *Hantera medlemmars administrativa uppgifter*, se :ref:`roller "
+"<roles>`."
 
 #: ../usermanual/adherents.rst:362
 msgid ""
@@ -792,6 +1007,11 @@ msgid ""
 "the configuration says. If any of those information is missing, it will be "
 "retrieved from the parent."
 msgstr ""
+"Systemet gör det också möjligt att hämta vissa uppgifter från den "
+"överordnade medlemmen vid utskick eller utskrift av etiketter. För "
+"underordnade medlemmar blir e-postadress och postadress automatiskt valfria "
+"oavsett konfigurationen. Saknade uppgifter hämtas från den överordnade "
+"medlemmen."
 
 #: ../usermanual/adherents.rst:364
 msgid ""
@@ -799,10 +1019,12 @@ msgid ""
 "feature. This does not affect the uniqueness email constraint in the "
 "database."
 msgstr ""
+"Medlemmar utan e-postadress kan inte använda funktionen för att hämta "
+"lösenordet. Kravet på unika e-postadresser i databasen påverkas inte."
 
 #: ../usermanual/adherents.rst:369
 msgid "Resetting a second factor"
-msgstr ""
+msgstr "Återställ en andra faktor"
 
 #: ../usermanual/adherents.rst:373
 msgid ""
@@ -814,6 +1036,14 @@ msgid ""
 "factor: the secret and the remaining recovery codes are dropped, and the "
 "member logs in with their password alone until they enrol again."
 msgstr ""
+"En medlem som förlorat enheten som beräknar koderna och inte heller har "
+"någon :ref:`återställningskod <man_2fa>` kvar kan inte längre logga in. Från "
+"medlemssidan kan användare med behörigheten *Skicka nya lösenordslänkar till "
+"medlemmar, återställ deras tvåfaktorsautentisering* återställa den andra "
+"faktorn. Som standard har administratörer och personal behörigheten, se "
+":ref:`roller <roles>`. Hemligheten och återstående återställningskoder tas "
+"bort och medlemmen loggar in med enbart lösenord tills funktionen aktiveras "
+"igen."
 
 #: ../usermanual/adherents.rst:375
 msgid ""
@@ -823,6 +1053,11 @@ msgid ""
 "staff member's, and only the super administrator can reset an "
 "administrator's."
 msgstr ""
+"En återställning gäller alltid nedåt i behörighetshierarkin. Din egen andra "
+"faktor kan inte återställas här. Använd din egen sida, som först begär en "
+"kod, så att någon som hittar en öppen session inte kan ta bort skyddet. Bara "
+"en administratör kan återställa personalens och bara superadministratören "
+"kan återställa en administratörs."
 
 #: ../usermanual/adherents.rst:379
 msgid ""
@@ -831,10 +1066,14 @@ msgid ""
 "getting one removed. The reset is recorded in the history, with who did it "
 "and for whom."
 msgstr ""
+"Kontrollera vem som ber om detta. En återställning av den andra faktorn tar "
+"bort ett skydd, och ett telefonsamtal från någon som påstår sig vara medlem "
+"kan användas för att få skyddet borttaget. Återställningen registreras i "
+"historiken med vem som gjorde den och för vem."
 
 #: ../usermanual/adherents.rst:382
 msgid "Impersonating"
-msgstr ""
+msgstr "Agera som en annan användare"
 
 #: ../usermanual/adherents.rst:386
 msgid ""
@@ -842,6 +1081,9 @@ msgid ""
 "groups, ... In this case, it is unfortunately frequent to see some "
 "credentials sent by insecure emails; which should really be avoided."
 msgstr ""
+"Vissa problem kan bero på ett visst konto, dess åtkomsträttigheter eller "
+"grupper. Då händer det tyvärr ofta att inloggningsuppgifter skickas i "
+"oskyddad e-post. Det bör undvikas."
 
 #: ../usermanual/adherents.rst:388
 msgid ""
@@ -850,3 +1092,7 @@ msgid ""
 "impersonated the user, you can reproduce the issue and fix it or get all "
 "required information to report the issue upstream."
 msgstr ""
+"Som superadministratör ser du en extra ikon i medlemslistan som låter dig "
+"logga in som den valda användaren utan dennes inloggningsuppgifter. Då kan "
+"du återskapa problemet och rätta det eller samla uppgifter för en felrapport "
+"till utvecklarna."
