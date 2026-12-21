@@ -50,6 +50,8 @@ Two settings of the **Parameters** tab decide how memberships are counted, and d
 * **Default membership extension**: how many months a membership fee lasts, usually 12,
 * **Beginning of membership**: set it if all memberships of your association start on the same day of the year (on January 1st, or at the beginning of your season, for example). Leave it empty if each membership lasts from the day it is paid.
 
+Check the **Currency** as well: amounts are displayed and entered with it, see :ref:`currency <pref_currency>`.
+
 All the settings are described in :ref:`Galette preferences <man_preferences>`, and the way due dates are calculated in :ref:`management rules <management_rules>`.
 
 3. Check that emails can be sent

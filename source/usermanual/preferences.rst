@@ -68,6 +68,7 @@ Galette related parameters:
 * **Default lang**: default instance lang (can be changed many ways by the user),
 * **Lines / page**: number of lines to display on lists for pagination,
 * **Default payment type**: the payment type selected by default when a contribution is added,
+* **Currency**: the currency of the association, see :ref:`currency <pref_currency>`,
 * **Number of columns on the member form**: display the member form on one, two or three columns,
 * **Warn before storing a member with the same name as another one**: list :ref:`members with the same name <member_homonyms>` before a member is added or renamed, and in CSV imports. Checked by default,
 * **After member creation**: defines action to execute after a member has been added:
@@ -110,6 +111,19 @@ Galette related parameters:
    This URL should be changed only if there are issues, this may cause instability.
 
    A contextual help is provided, check it for more information.
+
+.. _pref_currency:
+
+Currency
+^^^^^^^^
+
+.. versionadded:: 1.4.0
+
+The currency of the association is chosen in the **Parameters** tab, or at the **Memberships** step of the setup assistant. It is the euro on new installations. Every amount is displayed with it, in the format of the language of the user, and entered next to its symbol; see :ref:`amounts <amounts>`.
+
+An updated instance has no currency until one is chosen, and amounts are displayed without any; the update report reminds you of it.
+
+Galette does not convert amounts. Once amounts are stored - in contributions, transactions, scheduled payments or contributions types - a warning is displayed when another currency is selected, and the change has to be confirmed with the **Confirm the currency change** checkbox. The change is recorded in the :ref:`history <history>`. The same goes for ``pref_currency`` in the :ref:`advanced configuration <advanced_config>`.
 
 .. _pref_rights:
 

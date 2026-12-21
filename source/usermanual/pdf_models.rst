@@ -33,6 +33,10 @@ Each of those fields can take some replacement values, refer to the inline help 
 
 ``{ASSO_LOGO}`` inserts the logo of the association, and ``{ASSO_PRINT_LOGO}`` the logo for printing set in the **Cards** tab of the preferences, which is often better suited to paper.
 
+.. versionadded:: 1.4.0
+
+``{CONTRIB_AMOUNT_CURRENCY}`` inserts the amount of the contribution with the :ref:`currency <pref_currency>`, in the format of the language of the document; ``{CONTRIB_AMOUNT}`` stays a bare number. The default invoice and receipt use it, but models from a previous version are kept as they are on update: replace ``{CONTRIB_AMOUNT}`` in yours if you want the currency to be displayed. It can be used in :ref:`emails contents <emails_contents>` as well.
+
 Links to download :ref:`documents <documents>` can be inserted as well; see :ref:`links in emails and PDF <documents_replacements>`.
 
 Models rely on HTML and CSS styles, but keep in mind we are building a PDF file, and not displaying a page in a recent browser; there are many limitations.
