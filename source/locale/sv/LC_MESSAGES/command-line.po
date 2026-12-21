@@ -181,14 +181,14 @@ msgstr "Återställ tvåfaktorsautentisering"
 msgid ""
 "The super administrator has no recovery codes, and nobody above it to reset "
 "its :ref:`second factor <pref_2fa>` from the interface. This command is the "
-"way back in when its device is lost; like ``galette:superadmin:password``, "
+"way back in when its device is lost; like ``superadmin:password``, "
 "it runs on the machine hosting Galette, and that access stands as the "
 "authentication."
 msgstr ""
 "Superadministratören har inga återställningskoder och ingen överordnad som "
 "kan återställa dess :ref:`andra faktor <pref_2fa>` i gränssnittet. Kommandot "
 "ger åtkomst igen om enheten försvinner. Precis som "
-"``galette:superadmin:password`` körs det på datorn som är värd för Galette "
+"``superadmin:password`` körs det på datorn som är värd för Galette "
 "och åtkomsten till datorn fungerar som autentisering."
 
 #: ../command-line.rst:245
@@ -297,12 +297,12 @@ msgstr "Lagrade hemligheter"
 #: ../command-line.rst:317
 msgid ""
 ":ref:`Secrets such as the SMTP password <stored_secrets>` are stored "
-"encrypted. ``galette:secrets:status`` tells whether everything is in order, "
+"encrypted. ``secrets:status`` tells whether everything is in order, "
 "without ever displaying a secret. Run it as the user of your web server, the "
 "only one able to read the encryption key:"
 msgstr ""
 ":ref:`Hemligheter som SMTP-lösenordet <stored_secrets>` lagras krypterade. "
-"``galette:secrets:status`` visar om allt är i ordning utan att visa någon "
+"``secrets:status`` visar om allt är i ordning utan att visa någon "
 "hemlighet. Kör det som webbserverns användare, den enda som kan läsa "
 "krypteringsnyckeln:"
 
@@ -336,11 +336,11 @@ msgstr ""
 
 #: ../command-line.rst:348
 msgid ""
-"``galette:secrets:encrypt`` encrypts the secrets still in clear. The update "
+"``secrets:encrypt`` encrypts the secrets still in clear. The update "
 "to Galette 1.4 already does it: you only need this command if the key could "
 "not be created at that time."
 msgstr ""
-"``galette:secrets:encrypt`` krypterar hemligheter som fortfarande finns i "
+"``secrets:encrypt`` krypterar hemligheter som fortfarande finns i "
 "klartext. Uppdateringen till Galette 1.4 gör redan detta. Kommandot behövs "
 "bara om nyckeln inte kunde skapas då."
 
@@ -352,16 +352,16 @@ msgstr "Experimentella funktioner"
 msgid ""
 ":ref:`Experimental features <experimental_features>` can be turned on and "
 "off from the command line as well as from the advanced configuration page. "
-"``galette:feature:status`` lists them with their status, "
-"``galette:feature:enable`` turns one on, along with the features it "
-"requires, and ``galette:feature:disable`` turns one off, along with the "
+"``feature:status`` lists them with their status, "
+"``feature:enable`` turns one on, along with the features it "
+"requires, and ``feature:disable`` turns one off, along with the "
 "features that require it; ``--all`` turns them all off:"
 msgstr ""
 ":ref:`Experimentella funktioner <experimental_features>` kan aktiveras och "
 "inaktiveras både från kommandoraden och från sidan för avancerad "
-"konfiguration. ``galette:feature:status`` listar dem med status. "
-"``galette:feature:enable`` aktiverar en funktion och de funktioner den "
-"kräver, medan ``galette:feature:disable`` inaktiverar en funktion och de som "
+"konfiguration. ``feature:status`` listar dem med status. "
+"``feature:enable`` aktiverar en funktion och de funktioner den "
+"kräver, medan ``feature:disable`` inaktiverar en funktion och de som "
 "kräver den. ``--all`` stänger av alla:"
 
 #: ../command-line.rst:368
@@ -503,10 +503,10 @@ msgstr ""
 
 #: ../command-line.rst:482
 msgid ""
-"``galette:webhooks:enable`` and ``galette:webhooks:disable`` turn webhooks "
+"``webhooks:enable`` and ``webhooks:disable`` turn webhooks "
 "on and off for the whole instance, as the :ref:`setting <webhooks_enable>` "
 "does. Nothing is sent while they are off, and notifications are kept: once "
-"webhooks are enabled again, run ``galette:webhooks:process`` to send them."
+"webhooks are enabled again, run ``webhooks:process`` to send them."
 msgstr ""
 
 #: ../command-line.rst:487
@@ -515,9 +515,9 @@ msgstr ""
 
 #: ../command-line.rst:491
 msgid ""
-"``galette:api:enable`` and ``galette:api:disable`` turn the :ref:`REST API "
+"``api:enable`` and ``api:disable`` turn the :ref:`REST API "
 "<api>` on and off, as the setting does; tokens and applications are kept. "
-"``galette:api:status`` tells whether requests are answered: both the setting "
+"``api:status`` tells whether requests are answered: both the setting "
 "and the ``api`` :ref:`experimental feature <experimental_features>` must be "
 "on."
 msgstr ""
@@ -525,7 +525,7 @@ msgstr ""
 #: ../command-line.rst:497
 msgid ""
 ":ref:`Tokens of the REST API <api_tokens>` can be managed from the command "
-"line as well. ``galette:api:token:create`` creates one for the member whose "
+"line as well. ``api:token:create`` creates one for the member whose "
 "login is given, and displays it once; ``--name`` tells what it is used for, "
 "and ``--expires`` sets an expiration date, such as ``2027-06-30`` or ``\"+90 "
 "days\"``:"
@@ -539,8 +539,8 @@ msgstr ""
 
 #: ../command-line.rst:509
 msgid ""
-"``galette:api:token:list`` lists the tokens, those of one member only with "
-"``--login``, and ``galette:api:token:revoke`` revokes the token whose "
+"``api:token:list`` lists the tokens, those of one member only with "
+"``--login``, and ``api:token:revoke`` revokes the token whose "
 "identifier is given, as shown by the list."
 msgstr ""
 
@@ -550,20 +550,20 @@ msgstr ""
 
 #: ../command-line.rst:518
 msgid ""
-"``galette:openid:enable`` lets members :ref:`sign in on other sites "
-"<openid_connect>`, and ``galette:openid:disable`` stops it without deleting "
+"``openid:enable`` lets members :ref:`sign in on other sites "
+"<openid_connect>`, and ``openid:disable`` stops it without deleting "
 "anything. The security parameters of the preferences do the same."
 msgstr ""
 
 #: ../command-line.rst:520
 msgid ""
-"These commands, and the ``galette:oauth:*`` ones below, only exist when the "
+"These commands, and the ``oauth:*`` ones below, only exist when the "
 "``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`."
 msgstr ""
 
 #: ../command-line.rst:522
 msgid ""
-"``galette:oauth:import-plugin`` imports the :ref:`applications of the OAuth2 "
+"``oauth:import-plugin`` imports the :ref:`applications of the OAuth2 "
 "plugin <openid_connect_plugin>`. With ``--dry-run``, it only tells what "
 "would be imported, and why some applications cannot be; ``--file`` tells "
 "where the ``config.yml`` file is, if it is not in the plugin directory:"
@@ -571,7 +571,7 @@ msgstr ""
 
 #: ../command-line.rst:528
 msgid ""
-"``galette:oauth:key:rotate`` replaces the key Galette signs its answers "
+"``oauth:key:rotate`` replaces the key Galette signs its answers "
 "to :ref:`other sites <openid_connect>` with. There is no need to run it, "
 "unless you think that someone else may have read your database and your "
 "configuration files. Sites get the new key by themselves."
@@ -583,10 +583,10 @@ msgstr "Kommandon för insticksmoduler"
 
 #: ../command-line.rst:535
 msgid ""
-"You can list existing plugins using the ``galette:plugins:list`` command:"
+"You can list existing plugins using the ``plugins:list`` command:"
 msgstr ""
 "Du kan lista befintliga insticksmoduler med kommandot "
-"``galette:plugins:list``:"
+"``plugins:list``:"
 
 #: ../command-line.rst:550
 msgid ""
@@ -604,19 +604,19 @@ msgid "Available commands are:"
 msgstr "Tillgängliga kommandon är:"
 
 #: ../command-line.rst:554
-msgid "``galette:plugins:disable``: disable a plugin"
-msgstr "``galette:plugins:disable``: inaktivera en insticksmodul"
+msgid "``plugins:disable``: disable a plugin"
+msgstr "``plugins:disable``: inaktivera en insticksmodul"
 
 #: ../command-line.rst:555
-msgid "``galette:plugins:enable``: enable a plugin"
-msgstr "``galette:plugins:enable``: aktivera en insticksmodul"
+msgid "``plugins:enable``: enable a plugin"
+msgstr "``plugins:enable``: aktivera en insticksmodul"
 
 #: ../command-line.rst:556
 msgid ""
-"``galette:plugins:install-db``: install a plugin database, or update it when "
+"``plugins:install-db``: install a plugin database, or update it when "
 "the plugin needs it"
 msgstr ""
-"``galette:plugins:install-db``: installera en insticksmoduls databas eller "
+"``plugins:install-db``: installera en insticksmoduls databas eller "
 "uppdatera den vid behov"
 
 #: ../command-line.rst:560
