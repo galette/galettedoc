@@ -137,6 +137,47 @@ A few banners may also be displayed at the top of the pages:
 
 When a new Galette release is available, an icon is displayed next to the version number at the bottom of the pages, for administrators and staff members.
 
+.. _main_menu:
+
+Main menu
+=========
+
+.. versionchanged:: 1.4.0
+
+The main menu, on the left of the pages, only shows what you are allowed to reach. Its menus - **My Account**, **Members**, **Contributions**, **Management**, **Configuration** and **Public pages** - fold and unfold when you click on their title; plugins can add their own.
+
+Entries of **Management** and **Configuration** are grouped in sections:
+
+* **Management**: groups, documents, mailings and charts, then **Data** (exports and imports) and **Monitoring** (authentication attempts and logs),
+* **Configuration**: settings and maps settings, then **Administration** (advanced configuration, administration tools and setup assistant), **Forms and lists**, **Reference lists**, **Templates** (PDF models and emails content), **Access and integrations** (roles, webhooks, API tokens, applications and plugins) and **Plugin settings**.
+
+Turn **Compact menu** on, below the menu, to only display the icons of the menus; this choice is kept by the browser.
+
+.. _menu_search:
+
+Searching the menu
+^^^^^^^^^^^^^^^^^^
+
+The **Search in menu** field, at the top of the menu, finds pages as you type: menu entries, but also what the menu does not display, such as the tabs of the settings page or the forms of the dynamic fields. Entries are found from their name, their description, or a few other words: searching for "donation" finds the contributions types, for example. :kbd:`Enter` opens the first result.
+
+From any page, :kbd:`/` or :kbd:`Ctrl+K` (:kbd:`⌘+K` on a Mac) brings you to this field; :kbd:`/` only works when you are not typing in a field. With the compact menu, a search button replaces the field, and opens it in a window.
+
+.. image:: ../_styles/static/images/usermanual/menu_search.png
+   :align: center
+   :alt: Searching the main menu
+
+.. _site_map:
+
+Site map
+^^^^^^^^
+
+The **Site map** entry, at the end of the menu, lists every page of the menu on a single page, with what each one is for, and direct links to their tabs or forms. It is another way than the menu to reach a page, handy to discover what Galette offers, or when browsing with a screen reader.
+
+.. image:: ../_styles/static/images/usermanual/site_map.png
+   :scale: 50%
+   :align: center
+   :alt: Site map
+
 Interface
 =========
 
