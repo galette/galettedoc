@@ -231,10 +231,15 @@ msgid "**Never use database root user!**"
 msgstr "**N'utilisez jamais l'utilisateur root !**"
 
 #: ../installation/preparation.rst:88
+#, fuzzy
+#| msgid ""
+#| "For security reasons, it is strongly advised to rely on a specific user "
+#| "for Galette database, and give it only the access it needs, on the "
+#| "Galette database alone."
 msgid ""
 "For security reasons, it is strongly advised to rely on a specific user for "
-"Galette database, and give it only the access it needs, on the Galette "
-"database alone."
+"Galette database, and give him only requested access on the single Galette "
+"database."
 msgstr ""
 "Pour des raisons de sécurité, il est fortement conseillé d'utiliser un "
 "utilisateur spécifique à la base de données de Galette, et de ne lui donner "
@@ -330,22 +335,11 @@ msgstr ""
 msgid "Nginx would be:"
 msgstr "Pour Nginx, ce serait :"
 
-#: ../installation/preparation.rst:201
-msgid ""
-"If you refuse hidden files, and want members to :ref:`sign in on other sites "
-"<openid_connect>` with their Galette account, see :ref:`what must remain "
-"reachable <openid_connect_server>`."
-msgstr ""
-"Si vous refusez l'accès aux fichiers cachés, et que vous voulez que les "
-"adhérents puissent :ref:`se connecter à d'autres sites <openid_connect>` "
-"avec leur compte Galette, consultez :ref:`ce qui doit rester accessible "
-"<openid_connect_server>`."
-
-#: ../installation/preparation.rst:204
+#: ../installation/preparation.rst:202
 msgid "Using an alias"
 msgstr "Utiliser un alias"
 
-#: ../installation/preparation.rst:206
+#: ../installation/preparation.rst:204
 msgid ""
 "An alternative secured configuration, if you do not have a specific "
 "subdomain for Galette is to use an ``alias`` in your existing virtual host:"
@@ -354,7 +348,7 @@ msgstr ""
 "spécifique pour Galette est d'utiliser un ``alias`` dans votre hôte virtuel "
 "existant :"
 
-#: ../installation/preparation.rst:225
+#: ../installation/preparation.rst:223
 msgid ""
 "Do not forget with that solution you have to setup correctly your "
 "``RewriteBase`` directive."
@@ -362,11 +356,11 @@ msgstr ""
 "N'oubliez pas avec cette solution que vous devez définir correctement votre "
 "directive ``RewriteBase``."
 
-#: ../installation/preparation.rst:230
+#: ../installation/preparation.rst:228
 msgid "Linux/Unix"
 msgstr "Linux/Unix"
 
-#: ../installation/preparation.rst:232
+#: ../installation/preparation.rst:230
 msgid ""
 "Installing Galette on Linux implies you have an access to the terminal on "
 "the server and required ACLs on directories."
@@ -374,7 +368,7 @@ msgstr ""
 "Installer Galette sous Linux implique que vous ayez accès à une console sur "
 "le serveur, et les droits requis sur les répertoires."
 
-#: ../installation/preparation.rst:234
+#: ../installation/preparation.rst:232
 msgid ""
 "As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as "
 "root):"
@@ -382,7 +376,7 @@ msgstr ""
 "Par exemple, sur `Fedora <https://fedoraproject.org>`_, vous lancerez (en "
 "root) :"
 
-#: ../installation/preparation.rst:241
+#: ../installation/preparation.rst:239
 msgid ""
 "Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with "
 "``www-data:www-data``."
@@ -390,11 +384,11 @@ msgstr ""
 "Sous `Debian <https://debian.org/>`_, on remplacera ``apache:apache`` par "
 "``www-data:www-data``."
 
-#: ../installation/preparation.rst:243
+#: ../installation/preparation.rst:241
 msgid "On SELinux enabled systems, we'll also add:"
 msgstr "Sur les systèmes avec SELinux activé, on ajoutera :"
 
-#: ../installation/preparation.rst:251
+#: ../installation/preparation.rst:249
 msgid ""
 "You will also have to authorize webserver to connect to the network, with a "
 "SELinux boolean:"
@@ -402,11 +396,11 @@ msgstr ""
 "Vous devrez aussi autoriser le serveur web à se connecter au réseau, avec un "
 "booléen SELinux :"
 
-#: ../installation/preparation.rst:260
+#: ../installation/preparation.rst:258
 msgid "FTP"
 msgstr "FTP"
 
-#: ../installation/preparation.rst:264
+#: ../installation/preparation.rst:262
 msgid ""
 "Some archive or FTP software may corrupt files... It is strongly advised if "
 "you use windows that you use `7zip <https://www.7-zip.org/>`_ to uncompress "
@@ -417,7 +411,7 @@ msgstr ""
 "`7zip <https://www.7-zip.org/>`_ pour décompresser les archives et "
 "`FileZilla <https://filezilla-project.org/>`_ pour les transferts FTP."
 
-#: ../installation/preparation.rst:266
+#: ../installation/preparation.rst:264
 msgid ""
 "Once source code has been retrieved locally, use :samp:`tar xjvf "
 "{galette.tar.bz2}` command under Linux/Unix/MacOS or a graphical tool under "
@@ -427,7 +421,7 @@ msgstr ""
 "{galette.tar.bz2}` sous Linux/Unix/MacOS ou un outil de gestion graphique "
 "sous Windows."
 
-#: ../installation/preparation.rst:268
+#: ../installation/preparation.rst:266
 msgid ""
 "Just copy the |folder| ``galette`` directory of the uncompressed directory "
 "obtained, and all its sub directories and files, with your FTP client."
@@ -436,7 +430,7 @@ msgstr ""
 "décompression, ainsi que tous les fichiers et dossiers qu'ils contient, à "
 "l'aide de votre client FTP."
 
-#: ../installation/preparation.rst:270
+#: ../installation/preparation.rst:268
 msgid ""
 "The |folder| ``bin`` directory is only useful if you have a shell access on "
 "your host; if so, copy it next to ``galette``. Other files are not needed, "
@@ -447,7 +441,7 @@ msgstr ""
 "Les autres fichiers ne sont pas nécessaires, voir :ref:`archive contents "
 "<archivecontents>`."
 
-#: ../installation/preparation.rst:276
+#: ../installation/preparation.rst:274
 msgid ""
 "Where to copy it on your host is explained in the :ref:`installation "
 "directory <installationdir>` section."
@@ -455,33 +449,33 @@ msgstr ""
 "Où le copier sur votre hôte est expliqué dans la section :ref:`dossier "
 "d'installation <installationdir>`."
 
-#: ../installation/preparation.rst:281
+#: ../installation/preparation.rst:277
 msgid "Specific cases"
 msgstr "Cas particuliers"
 
 # a2fd9686759248da9ce7554211e4c5e4
-#: ../installation/preparation.rst:284
+#: ../installation/preparation.rst:280
 msgid "Ionos"
 msgstr "Ionos"
 
-#: ../installation/preparation.rst:286
+#: ../installation/preparation.rst:282
 msgid ""
-"If you're hosted on Ionos and want to use a specific subdomain for Galette, "
-"create the subdomain from their UI, and make it point to the ``webroot`` "
-"directory. Ionos also requires a ``RewriteBase /`` line in the ``.htaccess`` "
-"file of that directory: add it right after ``RewriteEngine On``."
+"If you're hosted on Ionos; and want to use a specific subdomain for Galette, "
+"you must create your subdomain from their UI, and make it points to the "
+"``webroot`` directory. You also have to edit the ``.htaccess`` file it "
+"contains, and uncomment the ``RewriteBase /`` directive."
 msgstr ""
-"Si vous êtes hébergé chez Ionos et que vous voulez utiliser un sous-domaine "
-"spécifique pour Galette, créez le sous-domaine depuis leur interface, et "
-"faites-le pointer sur le dossier ``webroot``. Ionos exige aussi une ligne "
-"``RewriteBase /`` dans le fichier ``.htaccess`` de ce dossier : ajoutez-la "
-"juste après ``RewriteEngine On``."
+"Si vous êtes hébergé chez Ionos ; et que vous voulez utiliser un sous "
+"domaine spécifique pour Galette, vous devez créer votre sous domaine depuis "
+"leur interface, et le faire pointer sur le dossier ``webroot``. Vous devrez "
+"également modifier le fichier ``.htaccess`` qu'il contient, et décommenter "
+"la directive ``RewriteBase /``."
 
-#: ../installation/preparation.rst:289
+#: ../installation/preparation.rst:285
 msgid "OVH"
 msgstr "OVH"
 
-#: ../installation/preparation.rst:291
+#: ../installation/preparation.rst:287
 msgid ""
 "This hosting company offers to `change PHP version you use from your "
 "customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/"
@@ -491,11 +485,22 @@ msgstr ""
 "depuis l'interface client <https://docs.ovhcloud.com/fr/guides/web-cloud/web-"
 "hosting/configure-your-web-hosting>`_."
 
-#: ../installation/preparation.rst:294
+#: ../installation/preparation.rst:291
+msgid ""
+"Many users have display images or attendance sheet issues on OVH hosts. The "
+"solution to this issue is to create a ``.ovhconfig`` file at your hosting "
+"root with the following contents:"
+msgstr ""
+"Beaucoup d'utilisateurs ont rencontré des problèmes de chargement d'images, "
+"ou de la liste d'émargement chez OVH. La solution à ce problème est de créer "
+"un fichier ``.ovhconfig`` à la racine de votre hébergement avec le contenu "
+"suivant :"
+
+#: ../installation/preparation.rst:298
 msgid "Nginx"
 msgstr "Nginx"
 
-#: ../installation/preparation.rst:296
+#: ../installation/preparation.rst:300
 msgid ""
 "`Nginx webserver <https://nginx.org>`_ configuration is different from "
 "Apache one (see `Nginx documentation for a more complete explanation "
@@ -506,7 +511,7 @@ msgstr ""
 "informations <https://nginx.org/en/docs/http/"
 "converting_rewrite_rules.html>`_)."
 
-#: ../installation/preparation.rst:298
+#: ../installation/preparation.rst:302
 msgid ""
 "So you have to convert restriction access files in Nginx configuration, as "
 "for example:"
@@ -514,22 +519,11 @@ msgstr ""
 "Donc vous devrez convertir les fichiers de restriction d'accès dans la "
 "configuration Nginx, comme par exemple :"
 
-#: ../installation/preparation.rst:306
-msgid ""
-"This is only needed when the whole ``galette`` directory is published, "
-"see :ref:`installation directory <installationdir>`. When the server only "
-"exposes ``webroot``, the other directories cannot be reached anyway."
-msgstr ""
-"Ce n'est nécessaire que si tout le dossier ``galette`` est publié, voir "
-"le :ref:`répertoire d'installation <installationdir>`. Quand le serveur "
-"n'expose que ``webroot``, les autres dossiers sont de toute façon "
-"inaccessibles."
-
-#: ../installation/preparation.rst:311
+#: ../installation/preparation.rst:313
 msgid "Windows"
 msgstr "Windows"
 
-#: ../installation/preparation.rst:313
+#: ../installation/preparation.rst:315
 msgid ""
 "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
 ">`_; other installation methods exist but are not listed here."
@@ -537,7 +531,7 @@ msgstr ""
 "L'installation décrite ici repose sur `XAMPP <https://www.apachefriends.org/"
 ">`_ ; d'autres méthodes existent mais ne sont pas listées ici."
 
-#: ../installation/preparation.rst:315
+#: ../installation/preparation.rst:317
 msgid ""
 "First of all, download XAMPP on your computer. Let's install it under ``C:"
 "\\xampp``."
@@ -545,7 +539,7 @@ msgstr ""
 "Tout d'abord, téléchargez XAMPP sur votre ordinateur. installons le dans ``C:"
 "\\xampp``."
 
-#: ../installation/preparation.rst:321
+#: ../installation/preparation.rst:323
 msgid ""
 "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), "
 "so you can start Apache and MySQL services."
@@ -553,7 +547,7 @@ msgstr ""
 "Lancez le programme ``xampp-control`` (vous le trouverez dans ``C:"
 "\\xampp``), vous pourrez ainsi lancer les services Apache et MySQL."
 
-#: ../installation/preparation.rst:327
+#: ../installation/preparation.rst:329
 msgid ""
 "Once those steps done, download Galette, uncompress it and move the |folder| "
 "``galette`` directory it contains to ``C:\\xampp\\htdocs\\galette``; web "
@@ -566,7 +560,7 @@ msgstr ""
 "127.0.0.1/galette/. Ouvrez simplement cette URL pour que le processus "
 "d'installation démarre."
 
-#: ../installation/preparation.rst:331
+#: ../installation/preparation.rst:333
 msgid ""
 "Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of "
 "the required extensions are already present, but commented (line begins with "
@@ -577,42 +571,53 @@ msgstr ""
 "(la ligne commence par un « ; »), dé-commentez les simplement et relancez "
 "XAMPP."
 
-#: ../installation/preparation.rst:333
+#: ../installation/preparation.rst:335
 msgid ""
-"If the ``openssl`` extension is not listed in the file, add the "
-"``extension=openssl`` line to it."
+"`openssl` extension is missing in the file, to activate it just add the "
+"following to your `php.ini`: ``extension=php_openssl.dll``"
 msgstr ""
-"Si l'extension ``openssl`` n'apparaît pas dans le fichier, ajoutez-y la "
-"ligne ``extension=openssl``."
+"L'extension `openssl` est absente du fichier, pour l'activer, ajoutez "
+"simplement ceci à votre `php.ini` : ``extension=php_openssl.dll``"
 
 #~ msgid ""
-#~ "`openssl` extension is missing in the file, to activate it just add the "
-#~ "following to your `php.ini`: ``extension=php_openssl.dll``"
+#~ "If you refuse hidden files, and want members to :ref:`sign in on other "
+#~ "sites <openid_connect>` with their Galette account, see :ref:`what must "
+#~ "remain reachable <openid_connect_server>`."
 #~ msgstr ""
-#~ "L'extension `openssl` est absente du fichier, pour l'activer, ajoutez "
-#~ "simplement ceci à votre `php.ini` : ``extension=php_openssl.dll``"
+#~ "Si vous refusez l'accès aux fichiers cachés, et que vous voulez que les "
+#~ "adhérents puissent :ref:`se connecter à d'autres sites <openid_connect>` "
+#~ "avec leur compte Galette, consultez :ref:`ce qui doit rester accessible "
+#~ "<openid_connect_server>`."
 
 #~ msgid ""
-#~ "If you're hosted on Ionos; and want to use a specific subdomain for "
-#~ "Galette, you must create your subdomain from their UI, and make it points "
-#~ "to the ``webroot`` directory. You also have to edit the ``.htaccess`` "
-#~ "file it contains, and uncomment the ``RewriteBase /`` directive."
+#~ "If you're hosted on Ionos and want to use a specific subdomain for "
+#~ "Galette, create the subdomain from their UI, and make it point to the "
+#~ "``webroot`` directory. Ionos also requires a ``RewriteBase /`` line in "
+#~ "the ``.htaccess`` file of that directory: add it right after "
+#~ "``RewriteEngine On``."
 #~ msgstr ""
-#~ "Si vous êtes hébergé chez Ionos ; et que vous voulez utiliser un sous "
-#~ "domaine spécifique pour Galette, vous devez créer votre sous domaine "
-#~ "depuis leur interface, et le faire pointer sur le dossier ``webroot``. "
-#~ "Vous devrez également modifier le fichier ``.htaccess`` qu'il contient, "
-#~ "et décommenter la directive ``RewriteBase /``."
+#~ "Si vous êtes hébergé chez Ionos et que vous voulez utiliser un sous-"
+#~ "domaine spécifique pour Galette, créez le sous-domaine depuis leur "
+#~ "interface, et faites-le pointer sur le dossier ``webroot``. Ionos exige "
+#~ "aussi une ligne ``RewriteBase /`` dans le fichier ``.htaccess`` de ce "
+#~ "dossier : ajoutez-la juste après ``RewriteEngine On``."
 
 #~ msgid ""
-#~ "Many users have display images or attendance sheet issues on OVH hosts. "
-#~ "The solution to this issue is to create a ``.ovhconfig`` file at your "
-#~ "hosting root with the following contents:"
+#~ "This is only needed when the whole ``galette`` directory is published, "
+#~ "see :ref:`installation directory <installationdir>`. When the server only "
+#~ "exposes ``webroot``, the other directories cannot be reached anyway."
 #~ msgstr ""
-#~ "Beaucoup d'utilisateurs ont rencontré des problèmes de chargement "
-#~ "d'images, ou de la liste d'émargement chez OVH. La solution à ce problème "
-#~ "est de créer un fichier ``.ovhconfig`` à la racine de votre hébergement "
-#~ "avec le contenu suivant :"
+#~ "Ce n'est nécessaire que si tout le dossier ``galette`` est publié, voir "
+#~ "le :ref:`répertoire d'installation <installationdir>`. Quand le serveur "
+#~ "n'expose que ``webroot``, les autres dossiers sont de toute façon "
+#~ "inaccessibles."
+
+#~ msgid ""
+#~ "If the ``openssl`` extension is not listed in the file, add the "
+#~ "``extension=openssl`` line to it."
+#~ msgstr ""
+#~ "Si l'extension ``openssl`` n'apparaît pas dans le fichier, ajoutez-y la "
+#~ "ligne ``extension=openssl``."
 
 #~ msgid "|folder| `data/tempimages`,"
 #~ msgstr "|folder| `data/tempimages`,"
