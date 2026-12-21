@@ -7,8 +7,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-21 08:56+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-faq-"
 "index/sv/>\n"
 "Language: sv\n"
@@ -16,28 +17,31 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../faq/index.rst:5
 msgid "Frequently Asked Question (FAQ)"
-msgstr ""
+msgstr "Vanliga frågor (FAQ)"
 
 #: ../faq/index.rst:9
 msgid "What if Galette does not work?"
-msgstr ""
+msgstr "Vad gör jag om Galette inte fungerar?"
 
 #: ../faq/index.rst:11
 msgid ""
 "Sometimes, after an update, a change on hosting, or a simple bug - even "
 "minor ones - may cause a fail in Galette. You may observe:"
 msgstr ""
+"Ibland kan en uppdatering, en ändring hos webbhotellet eller ett enkelt fel, "
+"även ett litet, få Galette att sluta fungera. Du kan till exempel se"
 
 #: ../faq/index.rst:13
 msgid "an error message is displayed,"
-msgstr ""
+msgstr "ett felmeddelande,"
 
 #: ../faq/index.rst:14
 msgid "a blank page,"
-msgstr ""
+msgstr "en tom sida,"
 
 #: ../faq/index.rst:15
 msgid "..."
@@ -49,6 +53,9 @@ msgid ""
 "those files, it is a very good start point to understand the problem and "
 "potentially solve it."
 msgstr ""
+"I alla dessa fall **måste du kontrollera loggarna**. De flesta fel "
+"registreras där. Det är en bra utgångspunkt för att förstå problemet och "
+"kanske lösa det."
 
 #: ../faq/index.rst:19
 msgid ""
@@ -60,10 +67,12 @@ msgid ""
 ":ref:`Enabling development mode <galettemodes>` will give you more "
 "information, and deactivate cache, that may help resolving your issue."
 msgstr ""
+":ref:`Aktivera utvecklingsläget <galettemodes>` för att få mer information "
+"och stänga av cachelagringen, vilket kan hjälpa dig att lösa problemet."
 
 #: ../faq/index.rst:27
 msgid "My two-factor authentication codes are refused"
-msgstr ""
+msgstr "Mina tvåfaktorskoder avvisas"
 
 #: ../faq/index.rst:31
 msgid ""
@@ -73,6 +82,10 @@ msgid ""
 "looks perfectly normal. This is, by a wide margin, the first thing to look "
 "at."
 msgstr ""
+"**Kontrollera klockorna först.** Koderna beräknas enbart utifrån aktuell "
+"tid. Om serverns eller enhetens klocka avviker med mer än ungefär en minut "
+"avvisas alla koder, medan allt annat ser helt normalt ut. Det här är "
+"överlägset det första du bör kontrollera."
 
 #: ../faq/index.rst:33
 msgid ""
@@ -83,6 +96,12 @@ msgid ""
 "again. Most authenticator applications also offer to correct their own clock "
 "for you."
 msgstr ""
+"Galette godtar koden för den aktuella trettio sekunder långa perioden och "
+"för perioden precis före och efter, vilket ger en tolerans på knappt en och "
+"en halv minut. Om avvikelsen är större ställer du först båda klockorna rätt. "
+"Aktivera NTP på servern och automatiskt datum och tid på telefonen. Försök "
+"sedan igen. De flesta autentiseringsappar kan också korrigera sin egen "
+"klocka."
 
 #: ../faq/index.rst:35
 msgid ""
@@ -91,10 +110,14 @@ msgid ""
 "can also be :ref:`suspended for the whole instance <cli_twofactor_suspend>` "
 "meanwhile."
 msgstr ""
+"När serverklockan är fel för alla och inte kan ställas rätt genast kan "
+"medlemmarna fortfarande logga in med sina återställningskoder. Under tiden "
+"kan den andra faktorn också :ref:`stängas av tillfälligt för hela instansen "
+"<cli_twofactor_suspend>`."
 
 #: ../faq/index.rst:37
 msgid "Two other cases look like a refusal but are not one:"
-msgstr ""
+msgstr "Två andra fall ser ut som avvisningar men är något annat:"
 
 #: ../faq/index.rst:39
 msgid ""
@@ -102,16 +125,22 @@ msgid ""
 "code you just used to enrol, or reloading the page after a successful login, "
 "is refused. Wait for the next one -- it comes at most thirty seconds later."
 msgstr ""
+"**samma kod två gånger**: en kod godtas bara en gång. Om du anger koden du "
+"nyss använde vid registreringen eller laddar om sidan efter en lyckad "
+"inloggning avvisas den. Vänta på nästa kod, som kommer inom högst trettio "
+"sekunder."
 
 #: ../faq/index.rst:40
 msgid ""
 "**too many attempts**: after a series of wrong codes, Galette stops "
 "answering for a while. Wait it out rather than trying harder."
 msgstr ""
+"**för många försök**: efter en serie felaktiga koder slutar Galette att "
+"svara en stund. Vänta i stället för att försöka gång på gång."
 
 #: ../faq/index.rst:43
 msgid "The server clock went backwards"
-msgstr ""
+msgstr "Serverklockan har gått bakåt"
 
 #: ../faq/index.rst:45
 msgid ""
@@ -122,24 +151,32 @@ msgid ""
 "been used, and is refused as such until the clock catches up with what was "
 "recorded."
 msgstr ""
+"Galette minns den senaste period för vilken en kod godtogs så att en kod "
+"inte kan användas två gånger. Om **serverns** klocka går bakåt, exempelvis "
+"när en virtuell maskin återställs från en ögonblicksbild, efter en stor NTP-"
+"korrigering eller på en värd helt utan NTP, hamnar varje kod i en period som "
+"redan använts. Den avvisas tills klockan hunnit ikapp den registrerade tiden."
 
 #: ../faq/index.rst:47
 msgid ""
 "Set the server clock right first. Then, for the account concerned, from the "
 "machine hosting Galette (:ref:`see the command line <cli_twofactor_reset>`):"
 msgstr ""
+"Ställ först serverklockan rätt. Kör sedan följande för det berörda kontot "
+"från datorn som är värd för Galette (:ref:`se kommandoraden "
+"<cli_twofactor_reset>`):"
 
 #: ../faq/index.rst:53 ../faq/index.rst:65
 msgid "and, for the super administrator:"
-msgstr ""
+msgstr "och för superadministratören:"
 
 #: ../faq/index.rst:59
 msgid "Without access to the command line, the same can be done in database:"
-msgstr ""
+msgstr "Utan åtkomst till kommandoraden kan du göra samma sak i databasen:"
 
 #: ../faq/index.rst:72
 msgid "I lost the device computing my codes"
-msgstr ""
+msgstr "Jag har förlorat enheten som beräknar mina koder"
 
 #: ../faq/index.rst:74
 msgid ""
@@ -148,6 +185,10 @@ msgid ""
 "in, disable the second factor and enable it again on your new device -- and "
 "keep the new recovery codes."
 msgstr ""
+"Använd en av de tio återställningskoder du fick när du aktiverade "
+"funktionen. Fältet där du anger en kod godtar även dem. Varje kod fungerar "
+"en gång. När du har loggat in inaktiverar du den andra faktorn och aktiverar "
+"den igen på din nya enhet. Spara de nya återställningskoderna."
 
 #: ../faq/index.rst:76
 msgid ""
@@ -155,10 +196,13 @@ msgid ""
 "member of your association to :ref:`reset your second factor "
 "<member_2fa_reset>`."
 msgstr ""
+"Om du inte heller har några återställningskoder kvar kan du be en "
+"administratör eller någon i föreningens personal att :ref:`återställa din "
+"andra faktor <member_2fa_reset>`."
 
 #: ../faq/index.rst:79
 msgid "The super administrator cannot log in anymore"
-msgstr ""
+msgstr "Superadministratören kan inte längre logga in"
 
 #: ../faq/index.rst:81
 msgid ""
@@ -166,12 +210,17 @@ msgid ""
 "it has no recovery codes. Clear its second factor from the machine hosting "
 "Galette:"
 msgstr ""
+"Kontot är inget medlemskonto, så ingen kan återställa det i gränssnittet och "
+"det har inga återställningskoder. Rensa dess andra faktor från datorn som är "
+"värd för Galette:"
 
 #: ../faq/index.rst:87
 msgid ""
 "Its second factor lives in the preferences, so without access to the command "
 "line, it can be cleared in database:"
 msgstr ""
+"Dess andra faktor finns i inställningarna. Utan åtkomst till kommandoraden "
+"kan den därför rensas i databasen:"
 
 #: ../faq/index.rst:94
 msgid ""
@@ -179,6 +228,9 @@ msgid ""
 "``PREFIX_DB`` setting of your configuration file). The next login asks for "
 "the password alone."
 msgstr ""
+"Ersätt ``galette_`` med ditt eget tabellprefix om du har ändrat det "
+"(inställningen ``PREFIX_DB`` i konfigurationsfilen). Vid nästa inloggning "
+"efterfrågas bara lösenordet."
 
 #: ../faq/index.rst:96
 msgid ""
@@ -186,18 +238,25 @@ msgid ""
 "goes wrong for everybody at once -- :ref:`suspend the second factor "
 "<cli_twofactor_suspend>`:"
 msgstr ""
+"För att sluta fråga efter koder för hela instansen, när något går fel för "
+"alla samtidigt, :ref:`stäng av den andra faktorn tillfälligt "
+"<cli_twofactor_suspend>`:"
 
 #: ../faq/index.rst:102
 msgid ""
 "or, in database, for 24 hours (the first line for MariaDB and MySQL, the "
 "second for PostgreSQL):"
 msgstr ""
+"eller i databasen, i 24 timmar (första raden för MariaDB och MySQL, andra "
+"för PostgreSQL):"
 
 #: ../faq/index.rst:109
 msgid ""
 "Members who had enabled one keep it; they are simply no longer asked for a "
 "code until the suspension ends."
 msgstr ""
+"Medlemmar som hade aktiverat den behåller den. Koder efterfrågas bara inte "
+"förrän avstängningen upphör."
 
 #: ../faq/index.rst:113
 msgid ""
@@ -205,10 +264,14 @@ msgid ""
 "database -- at hand before you enable a second factor on the super "
 "administrator account. It is the only way back in for it."
 msgstr ""
+"Se till att ha åtkomst till datorn som är värd för Galette, via "
+"kommandoraden eller databasen, innan du aktiverar en andra faktor för "
+"superadministratörskontot. Det är det enda sättet att få åtkomst igen till "
+"det kontot."
 
 #: ../faq/index.rst:117
 msgid "How to report a bug or ask for a feature?"
-msgstr ""
+msgstr "Hur rapporterar jag ett fel eller önskar en funktion?"
 
 #: ../faq/index.rst:119
 msgid ""
@@ -227,31 +290,31 @@ msgstr ""
 
 #: ../faq/index.rst:124
 msgid "Report a bug"
-msgstr ""
+msgstr "Rapportera ett fel"
 
 #: ../faq/index.rst:126
 msgid "Please, do not forget to:"
-msgstr ""
+msgstr "Kom ihåg att"
 
 #: ../faq/index.rst:128
 msgid "tell us the Galette version you are using,"
-msgstr ""
+msgstr "ange vilken version av Galette du använder,"
 
 #: ../faq/index.rst:129
 msgid "be clear and concise,"
-msgstr ""
+msgstr "vara tydlig och kortfattad,"
 
 #: ../faq/index.rst:130
 msgid "to provide all required information in order to reproduce the issue"
-msgstr ""
+msgstr "lämna alla uppgifter som behövs för att återskapa problemet,"
 
 #: ../faq/index.rst:131
 msgid "to provide related logs entries."
-msgstr ""
+msgstr "bifoga relevanta loggposter."
 
 #: ../faq/index.rst:134
 msgid "Request For Enhancement"
-msgstr ""
+msgstr "Funktionsönskemål"
 
 #: ../faq/index.rst:136
 msgid ""
@@ -262,7 +325,7 @@ msgstr ""
 
 #: ../faq/index.rst:140
 msgid "How to search in lists archives?"
-msgstr ""
+msgstr "Hur söker jag i listarkiven?"
 
 #: ../faq/index.rst:142
 msgid ""
@@ -289,35 +352,39 @@ msgstr ""
 
 #: ../faq/index.rst:150
 msgid "How to use same email address for several members?"
-msgstr ""
+msgstr "Hur använder jag samma e-postadress för flera medlemmar?"
 
 #: ../faq/index.rst:152
 msgid "This is a very frequent question; many would love to do that..."
-msgstr ""
+msgstr "Det är en mycket vanlig fråga. Många skulle vilja göra det ..."
 
 #: ../faq/index.rst:154
 msgid "**This is not possible.**"
-msgstr ""
+msgstr "**Det är inte möjligt.**"
 
 #: ../faq/index.rst:156
 msgid ""
 "Indeed, mail addresses must be unique in the database. It is a choice for "
 "the project on which several features are built:"
 msgstr ""
+"E-postadresser måste vara unika i databasen. Det är ett val i projektet som "
+"flera funktioner bygger på:"
 
 #: ../faq/index.rst:158
 msgid "lost password,"
-msgstr ""
+msgstr "glömt lösenord,"
 
 #: ../faq/index.rst:159
 msgid "login (since Galette 0.9)."
-msgstr ""
+msgstr "inloggning (sedan Galette 0.9)."
 
 #: ../faq/index.rst:161
 msgid ""
 "Making them non unique is not a solution we want to rely on. This would be "
 "complicated, and should be source of many bugs."
 msgstr ""
+"Att tillåta dubbletter är ingen lösning vi vill förlita oss på. Det skulle "
+"bli komplicerat och kunna orsaka många fel."
 
 #: ../faq/index.rst:163
 msgid ""
@@ -325,16 +392,21 @@ msgid ""
 "<linkmembers>`. That way, some information such as email and postal "
 "addresses will be retrieved from the parent member if missing."
 msgstr ""
+"Däremot går det att :ref:`länka flera medlemmar <linkmembers>` i Galette. Då "
+"hämtas vissa uppgifter, som e-postadress och postadress, från den "
+"överordnade medlemmen om de saknas."
 
 #: ../faq/index.rst:165
 msgid ""
 "This allows finally to use a unique email address for several members in "
 "database; but they are not duplicates in database."
 msgstr ""
+"På så sätt kan flera medlemmar använda en enda e-postadress utan att "
+"adressen finns lagrad flera gånger i databasen."
 
 #: ../faq/index.rst:171
 msgid "I forgot my password, what now?"
-msgstr ""
+msgstr "Jag har glömt lösenordet, vad gör jag nu?"
 
 #: ../faq/index.rst:173
 msgid ""
@@ -343,6 +415,10 @@ msgid ""
 "works once, and for 24 hours. See :ref:`forgotten or new password "
 "<my_account_password>`."
 msgstr ""
+"Klicka på **Glömt lösenordet?** på inloggningssidan, ange ditt användarnamn "
+"eller din e-postadress och följ länken i meddelandet du får. Länken fungerar "
+"en gång och i 24 timmar. Se :ref:`glömt eller nytt lösenord "
+"<my_account_password>`."
 
 #: ../faq/index.rst:175
 msgid ""
@@ -350,6 +426,9 @@ msgid ""
 "ask a staff member of your association to fix it, or to change your password "
 "for you."
 msgstr ""
+"Inget meddelande? Kontrollera skräppostmappen. Om ditt medlemskort saknar e-"
+"postadress kan du be någon i föreningens personal att rätta den eller ändra "
+"ditt lösenord åt dig."
 
 #: ../faq/index.rst:177
 msgid ""
@@ -357,14 +436,17 @@ msgid ""
 "password can be changed :ref:`from the command line "
 "<cli_superadmin_password>`, by the person who manages the server."
 msgstr ""
+"**Superadministratören** är ingen medlem och kan inte använda formuläret. "
+"Lösenordet kan ändras :ref:`från kommandoraden <cli_superadmin_password>` av "
+"den som hanterar servern."
 
 #: ../faq/index.rst:183
 msgid "A member cannot log in anymore"
-msgstr ""
+msgstr "En medlem kan inte längre logga in"
 
 #: ../faq/index.rst:185
 msgid "Check, in this order:"
-msgstr ""
+msgstr "Kontrollera följande i denna ordning:"
 
 #: ../faq/index.rst:187
 msgid ""
@@ -372,6 +454,9 @@ msgid ""
 "member card, and check the **Account** field in the **Galette-related data** "
 "part."
 msgstr ""
+"**Är kontot aktivt?** Ett inaktivt konto kan inte logga in. Öppna "
+"medlemskortet och kontrollera fältet **Konto** i avsnittet **Galette-"
+"relaterade uppgifter**."
 
 #: ../faq/index.rst:188
 msgid ""
@@ -388,32 +473,40 @@ msgid ""
 "**Is the password right?** If in doubt, the member can ask for a new one "
 "with **Lost your password?** on the login page."
 msgstr ""
+"**Är lösenordet rätt?** Vid tvivel kan medlemmen begära ett nytt via **Glömt "
+"lösenordet?** på inloggningssidan."
 
 #: ../faq/index.rst:190
 msgid ""
 "**Does the member use two-factor authentication?** See :ref:`my two-factor "
 "authentication codes are refused <faq_2fa>`."
 msgstr ""
+"**Använder medlemmen tvåfaktorsautentisering?** Se :ref:`mina "
+"tvåfaktorskoder avvisas <faq_2fa>`."
 
 #: ../faq/index.rst:196
 msgid "Emails sent by Galette never arrive"
-msgstr ""
+msgstr "E-post från Galette kommer aldrig fram"
 
 #: ../faq/index.rst:198
 msgid "Go to **Configuration**, then **Settings**, **E-Mail** tab:"
-msgstr ""
+msgstr "Gå till **Konfiguration**, sedan **Inställningar**, fliken **E-post**:"
 
 #: ../faq/index.rst:200
 msgid ""
 "check that an **Emailing method** is selected, and that the **Sender Email** "
 "is an address of your association,"
 msgstr ""
+"kontrollera att en **Metod för e-postutskick** har valts och att "
+"**Avsändarens e-postadress** är en av föreningens adresser,"
 
 #: ../faq/index.rst:201
 msgid ""
 "click on **Test connection**, then on **Send a test email**, to your own "
 "address; see :ref:`testing the settings <mail_tests>`."
 msgstr ""
+"klicka på **Testa anslutning** och sedan på **Skicka ett testmeddelande** "
+"till din egen adress, se :ref:`testa inställningarna <mail_tests>`."
 
 #: ../faq/index.rst:203
 msgid ""
@@ -421,6 +514,10 @@ msgid ""
 "your web host or your mail provider which settings to use: many of them "
 "require sending through their SMTP server, with a username and a password."
 msgstr ""
+"Om inte heller testmeddelandet kommer fram kontrollerar du skräpposten och "
+"frågar sedan webbhotellet eller e-postleverantören vilka inställningar som "
+"ska användas. Många kräver att du skickar via deras SMTP-server med "
+"användarnamn och lösenord."
 
 #: ../faq/index.rst:205
 msgid ""
@@ -428,10 +525,13 @@ msgid ""
 "how many messages you can send per hour or per day; see :ref:`sending limits "
 "<mail_throttling>`."
 msgstr ""
+"Om testmeddelandet kommer fram men inte utskicken kan e-postleverantören "
+"begränsa antalet meddelanden per timme eller dag. Se :ref:`sändningsgränser "
+"<mail_throttling>`."
 
 #: ../faq/index.rst:211
 msgid "How do I renew a membership?"
-msgstr ""
+msgstr "Hur förnyar jag ett medlemskap?"
 
 #: ../faq/index.rst:213
 msgid ""
@@ -441,7 +541,14 @@ msgid ""
 "previous one; no day is lost if the member renews early. "
 "See :ref:`management rules <man_generalites>`."
 msgstr ""
+"Registrera bara den nya medlemsavgiften. Gå till **Bidrag**, sedan **Lägg "
+"till en medlemsavgift** och välj medlem, bidragstyp och belopp. Galette "
+"beräknar automatiskt det nya slutdatumet från det föregående medlemskapets "
+"slut. Inga dagar går förlorade om medlemmen förnyar i förväg. Se "
+":ref:`hanteringsregler <man_generalites>`."
 
 #: ../faq/index.rst:215
 msgid "To remind late members to renew, see :ref:`reminders <reminders>`."
 msgstr ""
+"För att påminna medlemmar med utgånget medlemskap om att förnya det, se "
+":ref:`påminnelser <reminders>`."
