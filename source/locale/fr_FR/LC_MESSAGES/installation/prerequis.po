@@ -69,20 +69,31 @@ msgstr ""
 
 #: ../installation/prerequis.rst:24
 msgid ""
+"Without it, neither these applications nor :ref:`signing in on other sites "
+"<openid_connect>` exist in Galette: their pages, settings and commands are "
+"not there. Everything else works, personal API tokens included."
+msgstr ""
+"Sans elle, ni ces applications ni la :ref:`connexion à d'autres sites "
+"<openid_connect>` n'existent dans Galette : leurs pages, réglages et "
+"commandes sont absents. Tout le reste fonctionne, y compris les jetons d'API "
+"personnels."
+
+#: ../installation/prerequis.rst:26
+msgid ""
 "A database server, `MariaDB <https://mariadb.org>`_ 10.5 minimum (or MySQL "
 "8.0 minimum), or `PostgreSQL <https://postgresql.org>`_ 15 minimum."
 msgstr ""
 "Un serveur de base de données, `MariaDB <https://mariadb.org>`_ 10.5 minimum "
 "(ou MySQL 8.0 minimum), ou `PostgreSQL <https://postgresql.org>`_ 15 minimum."
 
-#: ../installation/prerequis.rst:26
+#: ../installation/prerequis.rst:28
 msgid ""
 "A recent web browser with Javascript enabled is also required to use Galette."
 msgstr ""
 "Un navigateur web récent avec Javascript activé est également nécessaire "
 "pour utiliser Galette."
 
-#: ../installation/prerequis.rst:28
+#: ../installation/prerequis.rst:30
 msgid ""
 "Galette is tested continuously with recent versions of these components. If "
 "you encounter issues with a recent version, please let us know ;)"
@@ -91,7 +102,7 @@ msgstr ""
 "composants. Si vous rencontrez des problèmes avec une version récente, "
 "n'hésitez pas à nous le faire savoir ;)"
 
-#: ../installation/prerequis.rst:30
+#: ../installation/prerequis.rst:32
 msgid ""
 "The installer checks the PHP version, the extensions and the database "
 "version, and tells you what is missing."
@@ -99,11 +110,11 @@ msgstr ""
 "L'installeur vérifie la version de PHP, les extensions et la version de la "
 "base de données, et vous indique ce qui manque."
 
-#: ../installation/prerequis.rst:35
+#: ../installation/prerequis.rst:37
 msgid "PHP settings"
 msgstr "Réglages de PHP"
 
-#: ../installation/prerequis.rst:37
+#: ../installation/prerequis.rst:39
 msgid ""
 "Galette works with the default settings of most PHP installations. A few of "
 "them are still worth a check:"
@@ -111,7 +122,7 @@ msgstr ""
 "Galette fonctionne avec les réglages par défaut de la plupart des "
 "installations de PHP. Quelques-uns méritent tout de même une vérification :"
 
-#: ../installation/prerequis.rst:39
+#: ../installation/prerequis.rst:41
 msgid ""
 "**Upload limits**: ``upload_max_filesize`` and ``post_max_size`` limit the "
 "size of the files sent to Galette (pictures, documents, attachments, "
@@ -122,7 +133,7 @@ msgstr ""
 "imports), quelles que soient ses propres :ref:`tailles maximales d'envoi "
 "<upload_sizes>`,"
 
-#: ../installation/prerequis.rst:40
+#: ../installation/prerequis.rst:42
 msgid ""
 "**Sending e-mails**: the *PHP mail() function* method needs PHP to be able "
 "to send messages; on Linux, ``sendmail_path`` must not be empty. If your "
@@ -134,7 +145,7 @@ msgstr ""
 "vide. Si votre hébergeur ne le permet pas, utilisez un serveur SMTP, voir "
 "les :ref:`paramètres de courriel <pref_email>`,"
 
-#: ../installation/prerequis.rst:41
+#: ../installation/prerequis.rst:43
 msgid ""
 "**News**: the news shown on the dashboard are only loaded when "
 "``allow_url_fopen`` is enabled,"
@@ -142,7 +153,7 @@ msgstr ""
 "**Actualités** : les actualités affichées sur le tableau de bord ne sont "
 "chargées que si ``allow_url_fopen`` est activé,"
 
-#: ../installation/prerequis.rst:42
+#: ../installation/prerequis.rst:44
 msgid ""
 "**OPcache** (optional): Galette is faster with it. PHP must be reloaded "
 "after an :ref:`update <update>`,"
@@ -150,7 +161,7 @@ msgstr ""
 "**OPcache** (facultatif) : Galette est plus rapide avec. PHP doit être "
 "rechargé après une :ref:`mise à jour <update>`,"
 
-#: ../installation/prerequis.rst:43
+#: ../installation/prerequis.rst:45
 msgid ""
 "**sodium** (optional): :ref:`stored secrets <stored_secrets>` are encrypted "
 "with a slower implementation written in PHP if not present."
@@ -159,11 +170,11 @@ msgstr ""
 "<stored_secrets>` sont chiffrés avec une implémentation plus lente, écrite "
 "en PHP."
 
-#: ../installation/prerequis.rst:48
+#: ../installation/prerequis.rst:50
 msgid "Choosing a hosting"
 msgstr "Choisir un hébergement"
 
-#: ../installation/prerequis.rst:50
+#: ../installation/prerequis.rst:52
 msgid ""
 "Galette runs on a dedicated or virtual server as well as on many shared "
 "hostings. Before choosing one, check that it provides:"
@@ -171,13 +182,13 @@ msgstr ""
 "Galette fonctionne sur un serveur dédié ou virtuel comme sur de nombreux "
 "hébergements mutualisés. Avant d'en choisir un, vérifiez qu'il propose :"
 
-#: ../installation/prerequis.rst:52
+#: ../installation/prerequis.rst:54
 msgid "**the versions above**: PHP, its extensions, and the database server,"
 msgstr ""
 "**les versions ci-dessus** : PHP, ses extensions et le serveur de base de "
 "données,"
 
-#: ../installation/prerequis.rst:53
+#: ../installation/prerequis.rst:55
 msgid ""
 "**a dedicated directory**: a domain or a subdomain you can point to the "
 "``galette/webroot`` directory. Galette can run from a subdirectory instead, "
@@ -188,7 +199,7 @@ msgstr ""
 "fonctionner depuis un sous-répertoire, mais c'est moins sûr, voir "
 "le :ref:`répertoire d'installation <installationdir>`,"
 
-#: ../installation/prerequis.rst:54
+#: ../installation/prerequis.rst:56
 msgid ""
 "**HTTPS**: without it, passwords and members data are sent in clear text "
 "over the internet,"
@@ -196,7 +207,7 @@ msgstr ""
 "**HTTPS** : sans lui, les mots de passe et les données des adhérents "
 "circulent en clair sur internet,"
 
-#: ../installation/prerequis.rst:55
+#: ../installation/prerequis.rst:57
 msgid ""
 "**scheduled tasks** (``cron``), for :ref:`automatic reminders and background "
 "sending <cron_tasks>`; Galette works without them,"
@@ -204,7 +215,7 @@ msgstr ""
 "**des tâches planifiées** (``cron``), pour les :ref:`relances automatiques "
 "et les envois en arrière-plan <cron_tasks>` ; Galette fonctionne sans,"
 
-#: ../installation/prerequis.rst:56
+#: ../installation/prerequis.rst:58
 msgid ""
 "**a shell access** (SSH), optional: it gives you the :doc:`command line <../"
 "command-line>`."
@@ -212,7 +223,7 @@ msgstr ""
 "**un accès shell** (SSH), facultatif : il vous donne accès à la :doc:`ligne "
 "de commande <../command-line>`."
 
-#: ../installation/prerequis.rst:58
+#: ../installation/prerequis.rst:60
 msgid ""
 "Some hosting companies need a specific setup, see :ref:`specific cases "
 "<installation_specific_cases>`."

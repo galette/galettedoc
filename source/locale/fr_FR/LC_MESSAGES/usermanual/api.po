@@ -243,6 +243,14 @@ msgstr ""
 
 #: ../usermanual/api.rst:68
 msgid ""
+"Applications only exist when the ``openssl`` PHP extension is loaded, "
+"see :ref:`prerequisites <prerequis>`."
+msgstr ""
+"Les applications n'existent que si l'extension PHP ``openssl`` est chargée, "
+"voir les :ref:`prérequis <prerequis>`."
+
+#: ../usermanual/api.rst:70
+msgid ""
 "This requires the API to be enabled. Those granted the **Manage API "
 "applications, and the tokens of all members** permission then choose which "
 "applications can ask for an access, from **Configuration > Applications**. "
@@ -256,12 +264,12 @@ msgstr ""
 "départ. Pour en ajouter une autre, cliquez sur **Ajouter une application**, "
 "et renseignez :"
 
-#: ../usermanual/api.rst:70
+#: ../usermanual/api.rst:72
 msgid "**Name**: members see it when the application asks for an access,"
 msgstr ""
 "**Nom** : les adhérents le voient quand l'application demande un accès,"
 
-#: ../usermanual/api.rst:71
+#: ../usermanual/api.rst:73
 msgid ""
 "**Redirect URIs**: where members are sent back to, one per line, exactly as "
 "the author of the application gives them. They start with ``https://``, with "
@@ -274,7 +282,7 @@ msgstr ""
 "sur un ordinateur, ou par un schéma qui lui est propre, comme "
 "``org.example.app:/``, pour une application mobile,"
 
-#: ../usermanual/api.rst:72
+#: ../usermanual/api.rst:74
 msgid ""
 "**The application runs on a server**: check it for a website, which then "
 "gets a secret. Leave it unchecked for an application running on a phone, a "
@@ -287,7 +295,7 @@ msgstr ""
 "elle ne peut pas garder de secret. Ce choix ne peut plus être modifié "
 "ensuite,"
 
-#: ../usermanual/api.rst:73
+#: ../usermanual/api.rst:75
 msgid ""
 "**Active**: an application that is not active cannot get any access. Turning "
 "it off also revokes all those members gave it."
@@ -296,7 +304,7 @@ msgstr ""
 "accès. La désactiver révoque également tous ceux que les adhérents lui ont "
 "donnés."
 
-#: ../usermanual/api.rst:75
+#: ../usermanual/api.rst:77
 msgid ""
 "Galette then displays the values to enter in the settings of the "
 "application: its **Identifier**, its **Secret** if it has one, and the "
@@ -309,7 +317,7 @@ msgstr ""
 "**qu'une seule fois** : s'il est perdu, supprimez l'application et ajoutez-"
 "la de nouveau."
 
-#: ../usermanual/api.rst:77
+#: ../usermanual/api.rst:79
 msgid ""
 "When an application asks for an access, members log in as usual, see its "
 "name and what it will be able to read, then choose **Authorize** or "
@@ -321,7 +329,7 @@ msgstr ""
 "**Autoriser** ou **Refuser**. N'acceptez que si vous venez de demander à "
 "vous connecter depuis cette application."
 
-#: ../usermanual/api.rst:79
+#: ../usermanual/api.rst:81
 msgid ""
 "The application then reads what the member sees, with their own rights, as "
 "with a token. Its access is listed along with the tokens of the member, with "
@@ -334,11 +342,11 @@ msgstr ""
 "façon. Une application qui n'a pas été utilisée pendant 90 jours doit "
 "demander un nouvel accès."
 
-#: ../usermanual/api.rst:82
+#: ../usermanual/api.rst:84
 msgid "Using the API"
 msgstr "Utiliser l'API"
 
-#: ../usermanual/api.rst:84
+#: ../usermanual/api.rst:86
 msgid ""
 "Addresses of the API start with ``/api/v1/`` under the address of your "
 "Galette instance. Each request carries the token in its ``Authorization`` "
@@ -348,31 +356,31 @@ msgstr ""
 "instance Galette. Chaque requête porte le jeton dans son en-tête "
 "``Authorization`` :"
 
-#: ../usermanual/api.rst:90
+#: ../usermanual/api.rst:92
 msgid "Answers are JSON documents. Available addresses are:"
 msgstr "Les réponses sont des documents JSON. Les adresses disponibles sont :"
 
-#: ../usermanual/api.rst:92
+#: ../usermanual/api.rst:94
 msgid "``/me``: the member who owns the token, and the token itself,"
 msgstr "``/me`` : l'adhérent propriétaire du jeton, et le jeton lui-même,"
 
-#: ../usermanual/api.rst:93
+#: ../usermanual/api.rst:95
 msgid "``/members`` and ``/members/{id}``: members,"
 msgstr "``/members`` et ``/members/{id}`` : les adhérents,"
 
-#: ../usermanual/api.rst:94
+#: ../usermanual/api.rst:96
 msgid "``/contributions`` and ``/contributions/{id}``: contributions,"
 msgstr "``/contributions`` et ``/contributions/{id}`` : les contributions,"
 
-#: ../usermanual/api.rst:95
+#: ../usermanual/api.rst:97
 msgid "``/transactions`` and ``/transactions/{id}``: transactions,"
 msgstr "``/transactions`` et ``/transactions/{id}`` : les transactions,"
 
-#: ../usermanual/api.rst:96
+#: ../usermanual/api.rst:98
 msgid "``/groups`` and ``/groups/{id}``: groups."
 msgstr "``/groups`` et ``/groups/{id}`` : les groupes."
 
-#: ../usermanual/api.rst:98
+#: ../usermanual/api.rst:100
 msgid ""
 "Members who cannot display the members list in Galette cannot read ``/"
 "members`` either: they get their own information from ``/me``."
@@ -381,7 +389,7 @@ msgstr ""
 "Galette ne peuvent pas non plus lire ``/members`` : ils obtiennent leurs "
 "propres informations avec ``/me``."
 
-#: ../usermanual/api.rst:100
+#: ../usermanual/api.rst:102
 msgid ""
 "``/members`` accepts a ``q`` parameter, a simple search as from the members "
 "list. ``/contributions`` and ``/transactions`` accept a ``member`` "
@@ -392,7 +400,7 @@ msgstr ""
 "paramètre ``member``, un identifiant d'adhérent, pour n'obtenir que les "
 "entrées de cet adhérent."
 
-#: ../usermanual/api.rst:102
+#: ../usermanual/api.rst:104
 msgid ""
 "``/members`` also takes the filters of the members list, which can be "
 "combined:"
@@ -400,7 +408,7 @@ msgstr ""
 "``/members`` accepte aussi les filtres de la liste des adhérents, qui "
 "peuvent être combinés :"
 
-#: ../usermanual/api.rst:104
+#: ../usermanual/api.rst:106
 msgid ""
 "``field``: where ``q`` is searched: ``name`` (the default one), ``number``, "
 "``company_name``, ``address``, ``email``, ``job``, ``infos`` or ``id``,"
@@ -408,7 +416,7 @@ msgstr ""
 "``field`` : où chercher ``q`` : ``name`` (par défaut), ``number``, "
 "``company_name``, ``address``, ``email``, ``job``, ``infos`` ou ``id``,"
 
-#: ../usermanual/api.rst:105
+#: ../usermanual/api.rst:107
 msgid ""
 "``membership``: ``up_to_date``, ``close_expiry``, ``late``, ``never``, "
 "``staff``, ``admin`` or ``none`` for non members,"
@@ -417,7 +425,7 @@ msgstr ""
 "proche), ``late`` (en retard), ``never`` (jamais cotisé), ``staff`` (membres "
 "du bureau), ``admin`` (administrateurs) ou ``none`` (non membres),"
 
-#: ../usermanual/api.rst:106
+#: ../usermanual/api.rst:108
 msgid ""
 "``account``: ``active``, ``inactive`` or ``all``; when it is missing, the "
 "default accounts filter set in the preferences applies, as on the members "
@@ -427,11 +435,11 @@ msgstr ""
 "filtre de comptes par défaut défini dans les préférences s'applique, comme "
 "sur la liste des adhérents,"
 
-#: ../usermanual/api.rst:107
+#: ../usermanual/api.rst:109
 msgid "``email``: ``with`` or ``without`` an email address,"
 msgstr "``email`` : ``with`` (avec) ou ``without`` (sans) adresse de courriel,"
 
-#: ../usermanual/api.rst:108
+#: ../usermanual/api.rst:110
 msgid ""
 "``group``: a group identifier, its direct subgroups being included, or "
 "``none`` for members who are in no group."
@@ -439,11 +447,11 @@ msgstr ""
 "``group`` : un identifiant de groupe, ses sous-groupes directs étant inclus, "
 "ou ``none`` pour les adhérents qui ne sont dans aucun groupe."
 
-#: ../usermanual/api.rst:110
+#: ../usermanual/api.rst:112
 msgid "For example, active members whose membership has expired:"
 msgstr "Par exemple, les adhérents actifs dont l'adhésion a expiré :"
 
-#: ../usermanual/api.rst:116
+#: ../usermanual/api.rst:118
 msgid ""
 "A filter with an unknown value is refused with a 400 error, rather than "
 "ignored."
@@ -451,7 +459,7 @@ msgstr ""
 "Un filtre dont la valeur est inconnue est refusé avec une erreur 400, plutôt "
 "qu'ignoré."
 
-#: ../usermanual/api.rst:118
+#: ../usermanual/api.rst:120
 msgid ""
 "Lists are split in pages, with the ``page`` and ``per_page`` parameters: 20 "
 "entries per page by default, 100 at most. Their answer gives the entries in "
@@ -462,7 +470,7 @@ msgstr ""
 "donne les entrées dans ``data``, et dans ``meta`` le nombre d'entrées de la "
 "liste complète :"
 
-#: ../usermanual/api.rst:129
+#: ../usermanual/api.rst:131
 msgid ""
 "Data is the same as the one :ref:`webhooks send <webhooks_payload>`: members "
 "fields follow the :ref:`core fields access rights <fields_acls>` for the "
@@ -473,7 +481,7 @@ msgstr ""
 "d'accès aux champs du cœur <fields_acls>` pour le propriétaire du jeton, et "
 "le mot de passe n'est jamais envoyé."
 
-#: ../usermanual/api.rst:131
+#: ../usermanual/api.rst:133
 msgid ""
 "What cannot be seen is answered as not found: a member asking for the "
 "information of another one gets the same answer as for a member that does "
@@ -483,7 +491,7 @@ msgstr ""
 "demande les informations d'un autre obtient la même réponse que pour un "
 "adhérent qui n'existe pas."
 
-#: ../usermanual/api.rst:133
+#: ../usermanual/api.rst:135
 msgid ""
 "Errors are JSON documents too, following the `RFC 9457 <https://www.rfc-"
 "editor.org/rfc/rfc9457>`_: the HTTP status, its title and, most of the time, "
@@ -493,7 +501,7 @@ msgstr ""
 "www.rfc-editor.org/rfc/rfc9457>`_ : le statut HTTP, son intitulé et, la "
 "plupart du temps, une explication :"
 
-#: ../usermanual/api.rst:144
+#: ../usermanual/api.rst:146
 msgid ""
 "While the API is disabled in the settings, every request gets a 403 error "
 "whose ``type`` is ``tag:galette.eu,2026:api-disabled``. An application can "
@@ -505,7 +513,7 @@ msgstr ""
 "disabled``. Une application peut ainsi la distinguer d'un droit manquant, et "
 "doit garder son jeton : il fonctionnera de nouveau."
 
-#: ../usermanual/api.rst:146
+#: ../usermanual/api.rst:148
 msgid ""
 "A token used from an address it is not allowed from is refused with a 403 "
 "error, and the address Galette saw is written in its logs."
@@ -513,7 +521,7 @@ msgstr ""
 "Un jeton utilisé depuis une adresse non autorisée est refusé avec une erreur "
 "403, et l'adresse vue par Galette est écrite dans ses journaux."
 
-#: ../usermanual/api.rst:148
+#: ../usermanual/api.rst:150
 msgid ""
 "Too many requests with an invalid token from the same address are refused "
 "for a while: the answer then gives in its ``Retry-After`` header the number "
@@ -523,17 +531,17 @@ msgstr ""
 "pendant un moment : la réponse donne alors dans son en-tête ``Retry-After`` "
 "le nombre de secondes à attendre."
 
-#: ../usermanual/api.rst:150
+#: ../usermanual/api.rst:152
 msgid "Valid tokens keep working from this address in the meantime."
 msgstr ""
 "Les jetons valides continuent de fonctionner depuis cette adresse pendant ce "
 "temps."
 
-#: ../usermanual/api.rst:155
+#: ../usermanual/api.rst:157
 msgid "\"A bearer token is required\""
 msgstr "« A bearer token is required »"
 
-#: ../usermanual/api.rst:157
+#: ../usermanual/api.rst:159
 msgid ""
 "If the API gives this answer although your requests carry a token, the web "
 "server does not pass the ``Authorization`` header on to PHP. This happens "
@@ -543,7 +551,7 @@ msgstr ""
 "que le serveur web ne transmet pas l'en-tête ``Authorization`` à PHP. Cela "
 "arrive avec Apache quand PHP fonctionne avec PHP-FPM, FastCGI ou CGI."
 
-#: ../usermanual/api.rst:159
+#: ../usermanual/api.rst:161
 msgid ""
 "The ``.htaccess`` file of the ``webroot`` directory takes care of it, but "
 "many servers do not read ``.htaccess`` files (``AllowOverride None``). Add "
@@ -555,7 +563,7 @@ msgstr ""
 "None``). Dans ce cas, ajoutez cette directive à la configuration de l'hôte "
 "virtuel, dans la section ``<Directory>`` de Galette, puis rechargez Apache :"
 
-#: ../usermanual/api.rst:167
+#: ../usermanual/api.rst:169
 msgid ""
 "It requires Apache 2.4.13 or above. On a shared hosting where you cannot "
 "change this configuration, ask your host to pass the ``Authorization`` "
@@ -565,7 +573,7 @@ msgstr ""
 "vous ne pouvez pas modifier cette configuration, demandez à votre hébergeur "
 "de transmettre l'en-tête ``Authorization`` à PHP."
 
-#: ../usermanual/api.rst:169
+#: ../usermanual/api.rst:171
 msgid ""
 "With Nginx, the header is passed on without any setting, unless a proxy in "
 "front of it removes it."
@@ -573,11 +581,11 @@ msgstr ""
 "Avec Nginx, l'en-tête est transmis sans aucun réglage, sauf si un proxy "
 "placé devant le retire."
 
-#: ../usermanual/api.rst:172
+#: ../usermanual/api.rst:174
 msgid "Complete description"
 msgstr "Description complète"
 
-#: ../usermanual/api.rst:174
+#: ../usermanual/api.rst:176
 msgid ""
 "The API is described in the `OpenAPI <https://www.openapis.org/>`_ format, "
 "at ``/api/v1/openapi.json`` on your instance; the API must be enabled, but "
@@ -590,11 +598,11 @@ msgstr ""
 "lisent cette description : pour parcourir l'API, essayer des requêtes, ou "
 "générer du code qui l'utilise."
 
-#: ../usermanual/api.rst:179
+#: ../usermanual/api.rst:181
 msgid "Explore the API"
 msgstr "Explorer l'API"
 
-#: ../usermanual/api.rst:181
+#: ../usermanual/api.rst:183
 msgid ""
 "Your instance also shows this description as a page, at ``/api/v1/"
 "explorer``: it lists the endpoints, with their parameters and the data they "
@@ -605,7 +613,7 @@ msgstr ""
 "leurs paramètres et les données qu'elles renvoient. Aucun jeton n'est "
 "nécessaire pour la parcourir."
 
-#: ../usermanual/api.rst:183
+#: ../usermanual/api.rst:185
 msgid ""
 "To try a request, open an endpoint and click :guilabel:`Test Request`, paste "
 "your token in the :guilabel:`Bearer Token` field, then "
@@ -618,17 +626,17 @@ msgstr ""
 "instance, avec les droits du propriétaire du jeton ; rien n'est envoyé à un "
 "autre site."
 
-#: ../usermanual/api.rst:185
+#: ../usermanual/api.rst:187
 msgid "The token is not stored by the page: paste it again after reloading it."
 msgstr ""
 "La page ne conserve pas le jeton : collez-le à nouveau après l'avoir "
 "rechargée."
 
-#: ../usermanual/api.rst:188
+#: ../usermanual/api.rst:190
 msgid "Use an API client"
 msgstr "Utiliser un client d'API"
 
-#: ../usermanual/api.rst:190
+#: ../usermanual/api.rst:192
 msgid ""
 "API clients are desktop applications to prepare, send and keep requests. "
 "Most of them, like `Bruno <https://www.usebruno.com/>`_, `Insomnia <https://"

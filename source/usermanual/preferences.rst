@@ -403,6 +403,8 @@ Three settings, at the bottom of the tab, let Galette exchange data with other a
 
 These features are marked as experimental: they may still change in the next versions.
 
+The last setting is only displayed when the ``openssl`` PHP extension is loaded: without it, signing in on other sites does not exist, see :ref:`prerequisites <prerequis>`.
+
 They are also the quickest way to stop everything if something goes wrong: webhooks, tokens and applications are kept, and work again once the setting is back on. The :doc:`command line <../command-line>` can change them too, should Galette pages be out of reach.
 
 .. _auth_attempts:

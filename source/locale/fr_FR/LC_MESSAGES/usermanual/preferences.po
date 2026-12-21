@@ -1436,6 +1436,16 @@ msgstr ""
 
 #: ../usermanual/preferences.rst:406
 msgid ""
+"The last setting is only displayed when the ``openssl`` PHP extension is "
+"loaded: without it, signing in on other sites does not exist, "
+"see :ref:`prerequisites <prerequis>`."
+msgstr ""
+"Le dernier réglage n'est affiché que si l'extension PHP ``openssl`` est "
+"chargée : sans elle, la connexion à d'autres sites n'existe pas, voir "
+"les :ref:`prérequis <prerequis>`."
+
+#: ../usermanual/preferences.rst:408
+msgid ""
 "They are also the quickest way to stop everything if something goes wrong: "
 "webhooks, tokens and applications are kept, and work again once the setting "
 "is back on. The :doc:`command line <../command-line>` can change them too, "
@@ -1447,11 +1457,11 @@ msgstr ""
 "command-line>` permet également de les modifier, si les pages de Galette "
 "sont inaccessibles."
 
-#: ../usermanual/preferences.rst:411
+#: ../usermanual/preferences.rst:413
 msgid "Authentication attempts"
 msgstr "Tentatives d'authentification"
 
-#: ../usermanual/preferences.rst:415
+#: ../usermanual/preferences.rst:417
 msgid ""
 "To protect accounts against people trying passwords one after the other, "
 "Galette counts the failed logins. After too many failures, further attempts "
@@ -1464,39 +1474,39 @@ msgstr ""
 "moment, même avec le bon mot de passe. Il en va de même pour les demandes de "
 "récupération de mot de passe et pour les auto-inscriptions."
 
-#: ../usermanual/preferences.rst:417
+#: ../usermanual/preferences.rst:419
 msgid "By default:"
 msgstr "Par défaut :"
 
-#: ../usermanual/preferences.rst:419
+#: ../usermanual/preferences.rst:421
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
 msgstr ""
 "5 échecs de connexion sur un compte, depuis une adresse, en 15 minutes,"
 
-#: ../usermanual/preferences.rst:420
+#: ../usermanual/preferences.rst:422
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 "30 échecs de connexion depuis une adresse, sur n'importe quel compte, en 15 "
 "minutes,"
 
-#: ../usermanual/preferences.rst:421
+#: ../usermanual/preferences.rst:423
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr ""
 "100 échecs de connexion sur un compte, depuis n'importe où, en une journée,"
 
-#: ../usermanual/preferences.rst:422
+#: ../usermanual/preferences.rst:424
 msgid "3 password recovery requests within an hour,"
 msgstr "3 demandes de récupération de mot de passe en une heure,"
 
-#: ../usermanual/preferences.rst:423
+#: ../usermanual/preferences.rst:425
 msgid "5 self registrations from one address within an hour,"
 msgstr "5 auto-inscriptions depuis une adresse en une heure,"
 
-#: ../usermanual/preferences.rst:424
+#: ../usermanual/preferences.rst:426
 msgid "5 wrong second factor codes on one account within 15 minutes,"
 msgstr "5 codes de second facteur erronés sur un compte en 15 minutes,"
 
-#: ../usermanual/preferences.rst:426
+#: ../usermanual/preferences.rst:428
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
@@ -1505,7 +1515,7 @@ msgstr ""
 "et ces durées se modifient depuis la :ref:`configuration avancée "
 "<advanced_config>`."
 
-#: ../usermanual/preferences.rst:428
+#: ../usermanual/preferences.rst:430
 msgid ""
 "**Management**, then **Authentication attempts** lists what is refused right "
 "now: what is counted, the account, the address, the number of failures and "
@@ -1515,11 +1525,11 @@ msgstr ""
 "en ce moment : ce qui est compté, le compte, l'adresse, le nombre d'échecs "
 "et jusqu'à quand les tentatives sont refusées."
 
-#: ../usermanual/preferences.rst:430
+#: ../usermanual/preferences.rst:432
 msgid "Authentication attempts currently refused"
 msgstr "Tentatives d'authentification actuellement refusées"
 
-#: ../usermanual/preferences.rst:435
+#: ../usermanual/preferences.rst:437
 msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
@@ -1528,11 +1538,11 @@ msgstr ""
 "**Lever** lui permet de réessayer tout de suite, et **Les lever toutes** "
 "vide toute la liste."
 
-#: ../usermanual/preferences.rst:438
+#: ../usermanual/preferences.rst:440
 msgid "Super administrator credentials"
 msgstr "Identifiants super administrateur"
 
-#: ../usermanual/preferences.rst:442
+#: ../usermanual/preferences.rst:444
 msgid ""
 "The super administrator login and password are no longer in the preferences. "
 "Once logged in as super administrator, go to **My account**, then **My "
@@ -1543,7 +1553,7 @@ msgstr ""
 "compte**, puis **Mes informations**. Galette demande le mot de passe actuel "
 "avant d'en enregistrer un nouveau."
 
-#: ../usermanual/preferences.rst:444
+#: ../usermanual/preferences.rst:446
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."

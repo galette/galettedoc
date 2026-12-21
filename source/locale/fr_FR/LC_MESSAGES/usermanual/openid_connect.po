@@ -59,6 +59,18 @@ msgstr "Avant de commencer"
 
 #: ../usermanual/openid_connect.rst:22
 msgid ""
+"**Check PHP**: the ``openssl`` PHP extension must be loaded, "
+"see :ref:`prerequisites <prerequis>`. Without it, signing in on other sites "
+"does not exist in Galette: neither its setting, nor the applications page, "
+"nor its commands are there,"
+msgstr ""
+"**Vérifiez PHP** : l'extension PHP ``openssl`` doit être chargée, voir "
+"les :ref:`prérequis <prerequis>`. Sans elle, la connexion à d'autres sites "
+"n'existe pas dans Galette : ni son réglage, ni la page des applications, ni "
+"ses commandes ne sont là,"
+
+#: ../usermanual/openid_connect.rst:23
+msgid ""
 "**Enable signing in**: check **Enable signing in on other sites** in the "
 "security parameters of the :ref:`preferences <man_preferences>`, or run "
 "``galette:openid:enable`` from the :ref:`command line <cli_openid>`. "
@@ -71,7 +83,7 @@ msgstr ""
 "Décocher cette case plus tard ne supprime rien : plus personne ne peut se "
 "connecter à ces sites, jusqu'à ce qu'elle soit de nouveau cochée,"
 
-#: ../usermanual/openid_connect.rst:23
+#: ../usermanual/openid_connect.rst:24
 msgid ""
 "**Set the address of Galette**: fill in **Galette base URL** in "
 "the :ref:`preferences <man_preferences>`. It must start with ``https``. "
@@ -81,7 +93,7 @@ msgstr ""
 "les :ref:`préférences <man_preferences>`. Elle doit commencer par ``https``. "
 "Les sites la retiennent : n'en changez plus ensuite,"
 
-#: ../usermanual/openid_connect.rst:24
+#: ../usermanual/openid_connect.rst:25
 msgid ""
 "**Check your web server**: open ``https://galette.example.org/.well-known/"
 "openid-configuration``, with the address of your own instance. You must get "
@@ -93,11 +105,11 @@ msgstr ""
 "devez obtenir une page de données techniques. Si vous obtenez une erreur, "
 "consultez :ref:`la configuration du serveur web <openid_connect_server>`."
 
-#: ../usermanual/openid_connect.rst:29
+#: ../usermanual/openid_connect.rst:30
 msgid "Add a site"
 msgstr "Ajouter un site"
 
-#: ../usermanual/openid_connect.rst:31
+#: ../usermanual/openid_connect.rst:32
 msgid ""
 "Those granted the **Manage API applications, and the tokens of all members** "
 "permission - administrators by default, see :ref:`roles <roles>` - manage "
@@ -111,7 +123,7 @@ msgstr ""
 "Applications**. Cliquez sur **Ajouter une application**, et choisissez le "
 "type de site : Nextcloud, WordPress, DokuWiki, ou **Une autre application**."
 
-#: ../usermanual/openid_connect.rst:33
+#: ../usermanual/openid_connect.rst:34
 msgid ""
 "For the first three, Galette only needs the **Address of the site**, as "
 "members type it. For another application, enter its **Redirect URIs**: its "
@@ -123,11 +135,11 @@ msgstr ""
 "application, saisissez ses **URI de redirection** : sa documentation, ou sa "
 "propre page de réglages, les donne. Elles doivent être exactement les mêmes."
 
-#: ../usermanual/openid_connect.rst:35
+#: ../usermanual/openid_connect.rst:36
 msgid "Then choose:"
 msgstr "Choisissez ensuite :"
 
-#: ../usermanual/openid_connect.rst:37
+#: ../usermanual/openid_connect.rst:38
 msgid ""
 "**Who can use it**: all active members, members whose dues are up to date, "
 "groups managers with staff members and administrators, or staff members and "
@@ -138,7 +150,7 @@ msgstr ""
 "administrateurs, ou les membres du bureau et les administrateurs seulement. "
 "Les autres savent pourquoi l'accès leur est refusé,"
 
-#: ../usermanual/openid_connect.rst:38
+#: ../usermanual/openid_connect.rst:39
 msgid ""
 "**What the application gets**: the data Galette sends about members. Only "
 "check what the site needs, see :ref:`the list <openid_connect_data>`,"
@@ -147,7 +159,7 @@ msgstr ""
 "adhérents. Ne cochez que ce dont le site a besoin, voir :ref:`la liste "
 "<openid_connect_data>`,"
 
-#: ../usermanual/openid_connect.rst:39
+#: ../usermanual/openid_connect.rst:40
 msgid ""
 "**Application of the association**: members are not asked whether they agree "
 "to send their data to the site. Only check it for a site your association is "
@@ -157,7 +169,7 @@ msgstr ""
 "s'ils acceptent d'envoyer leurs données au site. Ne la cochez que pour un "
 "site dont votre association est responsable."
 
-#: ../usermanual/openid_connect.rst:41
+#: ../usermanual/openid_connect.rst:42
 msgid ""
 "Once the form is saved, Galette displays the values to enter in the settings "
 "of the site: an **Identifier**, a **Secret** and the **Address of the OpenID "
@@ -171,7 +183,7 @@ msgstr ""
 "S'il est perdu, **Remplacer le secret**, en bas de la page de l'application, "
 "en donne un nouveau."
 
-#: ../usermanual/openid_connect.rst:43
+#: ../usermanual/openid_connect.rst:44
 msgid ""
 "Below, ``https://galette.example.org`` stands for the address of your "
 "instance."
@@ -179,23 +191,23 @@ msgstr ""
 "Dans la suite, ``https://galette.example.org`` représente l'adresse de votre "
 "instance."
 
-#: ../usermanual/openid_connect.rst:46
+#: ../usermanual/openid_connect.rst:47
 msgid "Nextcloud"
 msgstr "Nextcloud"
 
-#: ../usermanual/openid_connect.rst:48
+#: ../usermanual/openid_connect.rst:49
 msgid "In Nextcloud, install the **OpenID Connect user backend** application."
 msgstr ""
 "Dans Nextcloud, installez l'application **OpenID Connect user backend**."
 
-#: ../usermanual/openid_connect.rst:49
+#: ../usermanual/openid_connect.rst:50
 msgid ""
 "From **Administration settings > OpenID Connect**, register a new provider."
 msgstr ""
 "Depuis **Paramètres d'administration > OpenID Connect**, enregistrez un "
 "nouveau fournisseur."
 
-#: ../usermanual/openid_connect.rst:50
+#: ../usermanual/openid_connect.rst:51
 msgid ""
 "Enter ``Galette`` as **Identifier**: it is the name members see on the login "
 "page."
@@ -203,7 +215,7 @@ msgstr ""
 "Saisissez ``Galette`` comme **Identifier** : c'est le nom que les adhérents "
 "voient sur la page de connexion."
 
-#: ../usermanual/openid_connect.rst:51
+#: ../usermanual/openid_connect.rst:52
 msgid ""
 "Copy the identifier given by Galette in **Client ID**, and the secret in "
 "**Client secret**."
@@ -211,7 +223,7 @@ msgstr ""
 "Recopiez l'identifiant donné par Galette dans **Client ID**, et le secret "
 "dans **Client secret**."
 
-#: ../usermanual/openid_connect.rst:52
+#: ../usermanual/openid_connect.rst:53
 msgid ""
 "Enter ``https://galette.example.org/.well-known/openid-configuration`` as "
 "**Discovery endpoint**."
@@ -219,7 +231,7 @@ msgstr ""
 "Saisissez ``https://galette.example.org/.well-known/openid-configuration`` "
 "comme **Discovery endpoint**."
 
-#: ../usermanual/openid_connect.rst:53
+#: ../usermanual/openid_connect.rst:54
 msgid ""
 "To get Galette groups in Nextcloud, enter ``openid email profile groups`` as "
 "**Scope**, and check **Use group provisioning**."
@@ -227,7 +239,7 @@ msgstr ""
 "Pour retrouver les groupes de Galette dans Nextcloud, saisissez ``openid "
 "email profile groups`` comme **Scope**, et cochez **Use group provisioning**."
 
-#: ../usermanual/openid_connect.rst:55
+#: ../usermanual/openid_connect.rst:56
 msgid ""
 "Keep **Use unique user ID** checked: Galette members and groups then never "
 "mix up with the accounts and groups Nextcloud already has. Someone who "
@@ -238,16 +250,16 @@ msgstr ""
 "Nextcloud a déjà. Une personne qui a déjà un compte Nextcloud en obtient un "
 "second."
 
-#: ../usermanual/openid_connect.rst:58
+#: ../usermanual/openid_connect.rst:59
 msgid "WordPress"
 msgstr "WordPress"
 
-#: ../usermanual/openid_connect.rst:60
+#: ../usermanual/openid_connect.rst:61
 msgid "In WordPress, install the **OpenID Connect Generic Client** extension."
 msgstr ""
 "Dans WordPress, installez l'extension **OpenID Connect Generic Client**."
 
-#: ../usermanual/openid_connect.rst:61
+#: ../usermanual/openid_connect.rst:62
 msgid ""
 "From **Settings > OpenID Connect Client**, open **Quick Setup: Import from "
 "Discovery Document**, enter ``https://galette.example.org/.well-known/openid-"
@@ -259,7 +271,7 @@ msgstr ""
 "known/openid-configuration`` et cliquez sur **Load Configuration**. Les "
 "adresses sont remplies."
 
-#: ../usermanual/openid_connect.rst:62
+#: ../usermanual/openid_connect.rst:63
 msgid ""
 "Copy the identifier given by Galette in **Client ID**, and the secret in "
 "**Client Secret Key**."
@@ -267,7 +279,7 @@ msgstr ""
 "Recopiez l'identifiant donné par Galette dans **Client ID**, et le secret "
 "dans **Client Secret Key**."
 
-#: ../usermanual/openid_connect.rst:63
+#: ../usermanual/openid_connect.rst:64
 msgid ""
 "Enter ``openid profile email`` as **OpenID Scope**: it is not filled in by "
 "the import."
@@ -275,7 +287,7 @@ msgstr ""
 "Saisissez ``openid profile email`` comme **OpenID Scope** : l'import ne le "
 "remplit pas."
 
-#: ../usermanual/openid_connect.rst:64
+#: ../usermanual/openid_connect.rst:65
 msgid ""
 "Enter ``{given_name} {family_name}`` as **Display Name Formatting** to "
 "display the name of members rather than their login."
@@ -283,11 +295,11 @@ msgstr ""
 "Saisissez ``{given_name} {family_name}`` comme **Display Name Formatting** "
 "pour afficher le nom des adhérents plutôt que leur identifiant."
 
-#: ../usermanual/openid_connect.rst:65
+#: ../usermanual/openid_connect.rst:66
 msgid "Click on **Save Changes**."
 msgstr "Enregistrez les modifications."
 
-#: ../usermanual/openid_connect.rst:67
+#: ../usermanual/openid_connect.rst:68
 msgid ""
 "An account is created in WordPress the first time a member signs in. If an "
 "account with the same email address already exists, the member is refused."
@@ -296,7 +308,7 @@ msgstr ""
 "connecte. Si un compte avec la même adresse de courriel existe déjà, l'accès "
 "est refusé à l'adhérent."
 
-#: ../usermanual/openid_connect.rst:71
+#: ../usermanual/openid_connect.rst:72
 msgid ""
 "**Link Existing Users** lets members use that account, once they have "
 "confirmed their email address in Galette; the others are refused. Leave "
@@ -308,7 +320,7 @@ msgstr ""
 "refusé. Laissez **Link Users Without Verified Email** décoché : il ne sert à "
 "rien avec Galette."
 
-#: ../usermanual/openid_connect.rst:73
+#: ../usermanual/openid_connect.rst:74
 msgid ""
 "When they log out, members come back to the login page of WordPress, whose "
 "address holds their language. Galette knows this address for its default "
@@ -323,82 +335,82 @@ msgstr ""
 "dans **Adresses après déconnexion**, sur la page de l'application dans "
 "Galette."
 
-#: ../usermanual/openid_connect.rst:76
+#: ../usermanual/openid_connect.rst:77
 msgid "DokuWiki"
 msgstr "DokuWiki"
 
-#: ../usermanual/openid_connect.rst:78
+#: ../usermanual/openid_connect.rst:79
 msgid "In DokuWiki, install the **oauth** and **oauthgeneric** plugins."
 msgstr "Dans DokuWiki, installez les plugins **oauth** et **oauthgeneric**."
 
-#: ../usermanual/openid_connect.rst:79
+#: ../usermanual/openid_connect.rst:80
 msgid ""
 "In the configuration manager, choose ``oauth`` as authentication backend."
 msgstr ""
 "Dans le gestionnaire de configuration, choisissez ``oauth`` comme mécanisme "
 "d'authentification."
 
-#: ../usermanual/openid_connect.rst:80
+#: ../usermanual/openid_connect.rst:81
 msgid "Fill in the settings of the **oauthgeneric** plugin:"
 msgstr "Renseignez les réglages du plugin **oauthgeneric** :"
 
-#: ../usermanual/openid_connect.rst:82
+#: ../usermanual/openid_connect.rst:83
 msgid "application UID: the identifier given by Galette,"
 msgstr "UID de l'application : l'identifiant donné par Galette,"
 
-#: ../usermanual/openid_connect.rst:83
+#: ../usermanual/openid_connect.rst:84
 msgid "application secret: the secret given by Galette,"
 msgstr "secret de l'application : le secret donné par Galette,"
 
-#: ../usermanual/openid_connect.rst:84
+#: ../usermanual/openid_connect.rst:85
 msgid ""
 "authentication endpoint: ``https://galette.example.org/oauth/authorize``,"
 msgstr ""
 "adresse d'authentification : ``https://galette.example.org/oauth/authorize``,"
 
-#: ../usermanual/openid_connect.rst:85
+#: ../usermanual/openid_connect.rst:86
 msgid "token endpoint: ``https://galette.example.org/oauth/token``,"
 msgstr "adresse des jetons : ``https://galette.example.org/oauth/token``,"
 
-#: ../usermanual/openid_connect.rst:86
+#: ../usermanual/openid_connect.rst:87
 msgid "user info API endpoint: ``https://galette.example.org/oauth/userinfo``,"
 msgstr ""
 "adresse des informations de l'utilisateur : ``https://galette.example.org/"
 "oauth/userinfo``,"
 
-#: ../usermanual/openid_connect.rst:87
+#: ../usermanual/openid_connect.rst:88
 msgid "URL to log the user out: ``https://galette.example.org/oauth/logout``,"
 msgstr "adresse de déconnexion : ``https://galette.example.org/oauth/logout``,"
 
-#: ../usermanual/openid_connect.rst:88
+#: ../usermanual/openid_connect.rst:89
 msgid "authorization method: ``Bearer Header``,"
 msgstr "méthode d'autorisation : ``Bearer Header``,"
 
-#: ../usermanual/openid_connect.rst:89
+#: ../usermanual/openid_connect.rst:90
 msgid "scopes: ``openid,profile,email,groups``,"
 msgstr "scopes : ``openid,profile,email,groups``,"
 
-#: ../usermanual/openid_connect.rst:90
+#: ../usermanual/openid_connect.rst:91
 msgid "state parameter: checked,"
 msgstr "paramètre state : coché,"
 
-#: ../usermanual/openid_connect.rst:91
+#: ../usermanual/openid_connect.rst:92
 msgid "username: ``preferred_username``,"
 msgstr "nom d'utilisateur : ``preferred_username``,"
 
-#: ../usermanual/openid_connect.rst:92
+#: ../usermanual/openid_connect.rst:93
 msgid "full name: ``name``,"
 msgstr "nom complet : ``name``,"
 
-#: ../usermanual/openid_connect.rst:93
+#: ../usermanual/openid_connect.rst:94
 msgid "user email: ``email``,"
 msgstr "adresse de courriel : ``email``,"
 
-#: ../usermanual/openid_connect.rst:94
+#: ../usermanual/openid_connect.rst:95
 msgid "user groups: ``groups``."
 msgstr "groupes : ``groups``."
 
-#: ../usermanual/openid_connect.rst:96
+#: ../usermanual/openid_connect.rst:97
 msgid ""
 "In the settings of the **oauth** plugin, allow authenticated users to be "
 "registered, unless anybody can already register on your wiki."
@@ -407,7 +419,7 @@ msgstr ""
 "utilisateurs authentifiés, sauf si tout le monde peut déjà s'inscrire sur "
 "votre wiki."
 
-#: ../usermanual/openid_connect.rst:100
+#: ../usermanual/openid_connect.rst:101
 msgid ""
 "DokuWiki uses the groups it gets as they are: members of a Galette group "
 "named ``admin`` become administrators of the wiki. If you do not need "
@@ -419,11 +431,11 @@ msgstr ""
 "pas besoin des groupes de Galette, décochez-les dans Galette et laissez le "
 "dernier réglage vide."
 
-#: ../usermanual/openid_connect.rst:103
+#: ../usermanual/openid_connect.rst:104
 msgid "Other applications"
 msgstr "Autres applications"
 
-#: ../usermanual/openid_connect.rst:105
+#: ../usermanual/openid_connect.rst:106
 msgid ""
 "Any application that supports OpenID Connect can be used. Most of them ask "
 "for the address of the provider, ``https://galette.example.org``, or for the "
@@ -435,29 +447,29 @@ msgstr ""
 "ou celle de sa configuration, ``https://galette.example.org/.well-known/"
 "openid-configuration``. D'autres demandent chaque adresse :"
 
-#: ../usermanual/openid_connect.rst:107
+#: ../usermanual/openid_connect.rst:108
 msgid "**authorization**: ``https://galette.example.org/oauth/authorize``,"
 msgstr "**autorisation** : ``https://galette.example.org/oauth/authorize``,"
 
-#: ../usermanual/openid_connect.rst:108
+#: ../usermanual/openid_connect.rst:109
 msgid "**token**: ``https://galette.example.org/oauth/token``,"
 msgstr "**jeton** : ``https://galette.example.org/oauth/token``,"
 
-#: ../usermanual/openid_connect.rst:109
+#: ../usermanual/openid_connect.rst:110
 msgid "**user information**: ``https://galette.example.org/oauth/userinfo``,"
 msgstr ""
 "**informations de l'utilisateur** : ``https://galette.example.org/oauth/"
 "userinfo``,"
 
-#: ../usermanual/openid_connect.rst:110
+#: ../usermanual/openid_connect.rst:111
 msgid "**keys** (JWKS): ``https://galette.example.org/oauth/keys``,"
 msgstr "**clés** (JWKS) : ``https://galette.example.org/oauth/keys``,"
 
-#: ../usermanual/openid_connect.rst:111
+#: ../usermanual/openid_connect.rst:112
 msgid "**logout**: ``https://galette.example.org/oauth/logout``."
 msgstr "**déconnexion** : ``https://galette.example.org/oauth/logout``."
 
-#: ../usermanual/openid_connect.rst:113
+#: ../usermanual/openid_connect.rst:114
 msgid ""
 "Leave **The application runs on a server** checked for a website. Uncheck it "
 "for an application that runs on a phone, on a computer or in the browser: it "
@@ -470,11 +482,11 @@ msgstr ""
 "utiliser PKCE avec la méthode ``S256``, et Galette demande toujours aux "
 "adhérents s'ils acceptent."
 
-#: ../usermanual/openid_connect.rst:118
+#: ../usermanual/openid_connect.rst:119
 msgid "What sites get"
 msgstr "Ce que reçoivent les sites"
 
-#: ../usermanual/openid_connect.rst:120
+#: ../usermanual/openid_connect.rst:121
 msgid ""
 "A site gets what is checked on its page in Galette, as long as it asks for "
 "it. The technical names below are the scopes to enter in its settings, then "
@@ -484,7 +496,7 @@ msgstr ""
 "demander. Les noms techniques ci-dessous sont les scopes à saisir dans ses "
 "réglages, puis les champs qu'il reçoit :"
 
-#: ../usermanual/openid_connect.rst:122
+#: ../usermanual/openid_connect.rst:123
 msgid ""
 "**Sign in with the Galette account** (``openid``): ``sub``, the member "
 "identifier, that never changes,"
@@ -492,7 +504,7 @@ msgstr ""
 "**Connexion avec le compte Galette** (``openid``) : ``sub``, l'identifiant "
 "de l'adhérent, qui ne change jamais,"
 
-#: ../usermanual/openid_connect.rst:123
+#: ../usermanual/openid_connect.rst:124
 msgid ""
 "**Name, login and language** (``profile``): ``name``, ``given_name``, "
 "``family_name``, ``preferred_username`` and ``locale``,"
@@ -500,7 +512,7 @@ msgstr ""
 "**Nom, identifiant et langue** (``profile``) : ``name``, ``given_name``, "
 "``family_name``, ``preferred_username`` et ``locale``,"
 
-#: ../usermanual/openid_connect.rst:124
+#: ../usermanual/openid_connect.rst:125
 msgid ""
 "**Email address** (``email``): ``email``, and ``email_verified``, which "
 "tells whether the member has confirmed it with the code Galette sends to "
@@ -510,7 +522,7 @@ msgstr ""
 "indique si l'adhérent l'a confirmée avec le code que Galette envoie à cette "
 "adresse,"
 
-#: ../usermanual/openid_connect.rst:125
+#: ../usermanual/openid_connect.rst:126
 msgid ""
 "**Phone number** (``phone``): ``phone_number``, the mobile phone one if "
 "there is one,"
@@ -518,17 +530,17 @@ msgstr ""
 "**Numéro de téléphone** (``phone``) : ``phone_number``, celui du mobile s'il "
 "y en a un,"
 
-#: ../usermanual/openid_connect.rst:126
+#: ../usermanual/openid_connect.rst:127
 msgid "**Postal address** (``address``): ``address``,"
 msgstr "**Adresse postale** (``address``) : ``address``,"
 
-#: ../usermanual/openid_connect.rst:127
+#: ../usermanual/openid_connect.rst:128
 msgid ""
 "**Groups** (``groups``): ``groups``, the names of the groups of the member,"
 msgstr ""
 "**Groupes** (``groups``) : ``groups``, les noms des groupes de l'adhérent,"
 
-#: ../usermanual/openid_connect.rst:128
+#: ../usermanual/openid_connect.rst:129
 msgid ""
 "**Role** (``roles``): ``roles``, with ``admin``, ``staff`` and "
 "``groupmanager``,"
@@ -536,7 +548,7 @@ msgstr ""
 "**Rôle** (``roles``) : ``roles``, avec ``admin``, ``staff`` et "
 "``groupmanager``,"
 
-#: ../usermanual/openid_connect.rst:129
+#: ../usermanual/openid_connect.rst:130
 msgid ""
 "**Membership** (``membership``): ``membership_status``, "
 "``membership_up_to_date`` and ``membership_due_date``,"
@@ -544,7 +556,7 @@ msgstr ""
 "**Adhésion** (``membership``) : ``membership_status``, "
 "``membership_up_to_date`` et ``membership_due_date``,"
 
-#: ../usermanual/openid_connect.rst:130
+#: ../usermanual/openid_connect.rst:131
 msgid ""
 "**Birth date and place, gender, job and GPG key** (``personal``): "
 "``birthdate``, ``birthplace``, ``gender``, ``job`` and ``gpg_id``,"
@@ -552,15 +564,15 @@ msgstr ""
 "**Date et lieu de naissance, genre, profession et clé GPG** (``personal``) : "
 "``birthdate``, ``birthplace``, ``gender``, ``job`` et ``gpg_id``,"
 
-#: ../usermanual/openid_connect.rst:131
+#: ../usermanual/openid_connect.rst:132
 msgid "**Social networks** (``socials``): ``socials``."
 msgstr "**Réseaux sociaux** (``socials``) : ``socials``."
 
-#: ../usermanual/openid_connect.rst:133
+#: ../usermanual/openid_connect.rst:134
 msgid "Empty information is not sent."
 msgstr "Les informations vides ne sont pas envoyées."
 
-#: ../usermanual/openid_connect.rst:137
+#: ../usermanual/openid_connect.rst:138
 msgid ""
 "An email address only belongs to the member for sure when ``email_verified`` "
 "is true: addresses entered by staff members or imported are not confirmed. "
@@ -573,11 +585,11 @@ msgstr ""
 "compte existant d'un site à partir de la seule adresse de courriel, sauf si "
 "le site vérifie ``email_verified``."
 
-#: ../usermanual/openid_connect.rst:140
+#: ../usermanual/openid_connect.rst:141
 msgid "What members see"
 msgstr "Ce que voient les adhérents"
 
-#: ../usermanual/openid_connect.rst:142
+#: ../usermanual/openid_connect.rst:143
 msgid ""
 "Members click on the button of the site, and reach the login page of "
 "Galette, which tells where they are going. They log in as usual, with "
@@ -589,7 +601,7 @@ msgstr ""
 "d'habitude, avec leur :ref:`second facteur <man_2fa>` s'ils en ont un. S'ils "
 "sont déjà connectés à Galette, ils n'ont rien à saisir."
 
-#: ../usermanual/openid_connect.rst:144
+#: ../usermanual/openid_connect.rst:145
 msgid ""
 "The first time, Galette lists what the site will get and asks whether they "
 "agree. It does not ask again, unless the site wants to know more."
@@ -598,7 +610,7 @@ msgstr ""
 "s'ils acceptent. Elle ne le redemande pas, sauf si le site veut en savoir "
 "plus."
 
-#: ../usermanual/openid_connect.rst:146
+#: ../usermanual/openid_connect.rst:147
 msgid ""
 "**Connected applications**, in the **My Account** menu, lists the sites they "
 "use. **Disconnect** ends the access of a site: it no longer gets anything "
@@ -608,7 +620,7 @@ msgstr ""
 "qu'ils utilisent. **Déconnecter** met fin à l'accès d'un site : il ne reçoit "
 "plus rien de Galette, mais garde ce qu'il sait déjà."
 
-#: ../usermanual/openid_connect.rst:148
+#: ../usermanual/openid_connect.rst:149
 msgid ""
 "When they log out from a site that supports it, members are logged out from "
 "Galette as well. Galette may ask them first."
@@ -616,13 +628,13 @@ msgstr ""
 "Quand ils se déconnectent d'un site qui le permet, les adhérents sont aussi "
 "déconnectés de Galette. Galette peut leur demander confirmation."
 
-#: ../usermanual/openid_connect.rst:150
+#: ../usermanual/openid_connect.rst:151
 msgid "The super administrator is not a member, and cannot sign in elsewhere."
 msgstr ""
 "Le super-administrateur n'est pas un adhérent, et ne peut pas se connecter "
 "ailleurs."
 
-#: ../usermanual/openid_connect.rst:154
+#: ../usermanual/openid_connect.rst:155
 msgid ""
 "When an account is deactivated, or when a member no longer fulfils the "
 "conditions you have chosen, Galette refuses them from then on. A site where "
@@ -633,11 +645,11 @@ msgstr ""
 "où la personne est déjà connectée peut garder sa session ouverte jusqu'à son "
 "expiration."
 
-#: ../usermanual/openid_connect.rst:159
+#: ../usermanual/openid_connect.rst:160
 msgid "Coming from the OAuth2 plugin"
 msgstr "Venir du plugin OAuth2"
 
-#: ../usermanual/openid_connect.rst:161
+#: ../usermanual/openid_connect.rst:162
 msgid ""
 "This feature replaces the OAuth2 plugin. Sites that use it can be imported, "
 "with their identifier and secret:"
@@ -645,11 +657,11 @@ msgstr ""
 "Cette fonctionnalité remplace le plugin OAuth2. Les sites qui l'utilisent "
 "peuvent être importés, avec leur identifiant et leur secret :"
 
-#: ../usermanual/openid_connect.rst:163
+#: ../usermanual/openid_connect.rst:164
 msgid "Keep the ``config.yml`` file of the plugin, and back it up."
 msgstr "Conservez le fichier ``config.yml`` du plugin, et sauvegardez-le."
 
-#: ../usermanual/openid_connect.rst:164
+#: ../usermanual/openid_connect.rst:165
 msgid ""
 "Click on **Import applications of the OAuth2 plugin** on the applications "
 "page, or use the :ref:`command line <cli_openid>`. Galette displays what "
@@ -660,7 +672,7 @@ msgstr ""
 "affiche ce qui sera importé, et pourquoi certains sites ne peuvent pas "
 "l'être."
 
-#: ../usermanual/openid_connect.rst:165
+#: ../usermanual/openid_connect.rst:166
 msgid ""
 "Update the plugin to version 4: it keeps the former addresses alive, so that "
 "sites go on working without any change."
@@ -668,7 +680,7 @@ msgstr ""
 "Mettez à jour le plugin en version 4 : il maintient les anciennes adresses, "
 "pour que les sites continuent de fonctionner sans rien changer."
 
-#: ../usermanual/openid_connect.rst:167
+#: ../usermanual/openid_connect.rst:168
 msgid ""
 "Members have to sign in again on each site, and agree once. Addresses that "
 "start with ``http`` are not imported: sites must use ``https``."
@@ -677,7 +689,7 @@ msgstr ""
 "Les adresses qui commencent par ``http`` ne sont pas importées : les sites "
 "doivent utiliser ``https``."
 
-#: ../usermanual/openid_connect.rst:169
+#: ../usermanual/openid_connect.rst:170
 msgid ""
 "While the plugin is active, signing in on other sites stays enabled, "
 "whatever the setting says: the sites that still use its former addresses "
@@ -687,18 +699,18 @@ msgstr ""
 "quel que soit le paramètre : les sites qui utilisent encore ses anciennes "
 "adresses en dépendent."
 
-#: ../usermanual/openid_connect.rst:171
+#: ../usermanual/openid_connect.rst:172
 msgid ""
 "Once every site uses the addresses of Galette given above, remove the plugin."
 msgstr ""
 "Une fois que tous les sites utilisent les adresses de Galette données plus "
 "haut, supprimez le plugin."
 
-#: ../usermanual/openid_connect.rst:176
+#: ../usermanual/openid_connect.rst:177
 msgid "Web server configuration"
 msgstr "Configuration du serveur web"
 
-#: ../usermanual/openid_connect.rst:178
+#: ../usermanual/openid_connect.rst:179
 msgid ""
 "Some servers refuse addresses that start with a dot, which is a good thing "
 "for hidden files, but prevents sites from reading ``/.well-known/openid-"
@@ -708,7 +720,7 @@ msgstr ""
 "une bonne chose pour les fichiers cachés, mais cela empêche les sites de "
 "lire ``/.well-known/openid-configuration``."
 
-#: ../usermanual/openid_connect.rst:180
+#: ../usermanual/openid_connect.rst:181
 msgid ""
 "With Nginx, add this to the configuration of Galette, next to the other "
 "``location`` blocks:"
@@ -716,7 +728,7 @@ msgstr ""
 "Avec Nginx, ajoutez ceci à la configuration de Galette, à côté des autres "
 "blocs ``location`` :"
 
-#: ../usermanual/openid_connect.rst:188
+#: ../usermanual/openid_connect.rst:189
 msgid ""
 "With Apache, the ``.htaccess`` file provided with Galette is enough, unless "
 "the configuration of the server refuses such addresses; ask your hosting "
@@ -725,11 +737,11 @@ msgstr ""
 "Avec Apache, le fichier ``.htaccess`` fourni avec Galette suffit, sauf si la "
 "configuration du serveur refuse ces adresses ; demandez à votre hébergeur."
 
-#: ../usermanual/openid_connect.rst:191
+#: ../usermanual/openid_connect.rst:192
 msgid "If something goes wrong"
 msgstr "En cas de problème"
 
-#: ../usermanual/openid_connect.rst:193
+#: ../usermanual/openid_connect.rst:194
 msgid ""
 "**Nobody can sign in with Galette until its address is set**: fill in "
 "**Galette base URL** in the preferences, with an address that starts with "
@@ -739,7 +751,7 @@ msgstr ""
 "renseignée** : renseignez **URL de Galette** dans les préférences, avec une "
 "adresse qui commence par ``https``,"
 
-#: ../usermanual/openid_connect.rst:194
+#: ../usermanual/openid_connect.rst:195
 msgid ""
 "**The site cannot read the configuration**: the server of the site must be "
 "able to reach Galette. Nextcloud and WordPress refuse addresses of a local "
@@ -749,7 +761,7 @@ msgstr ""
 "pouvoir joindre Galette. Nextcloud et WordPress refusent par défaut les "
 "adresses d'un réseau local,"
 
-#: ../usermanual/openid_connect.rst:195
+#: ../usermanual/openid_connect.rst:196
 msgid ""
 "**The site refuses members because their email address is not verified**: "
 "they can confirm it from their card, with **Confirm this address**. Sites "
@@ -760,7 +772,7 @@ msgstr ""
 "cette adresse**. Certains sites ont aussi un réglage pour accepter les "
 "autres adresses,"
 
-#: ../usermanual/openid_connect.rst:196
+#: ../usermanual/openid_connect.rst:197
 msgid ""
 "**The redirect address is refused**: the one the site sends is not among the "
 "**Redirect URIs** of the application in Galette. Copy it from the settings "
@@ -770,7 +782,7 @@ msgstr ""
 "pas parmi les **URI de redirection** de l'application dans Galette. Recopiez-"
 "la depuis les réglages du site, jusqu'à la barre oblique finale,"
 
-#: ../usermanual/openid_connect.rst:197
+#: ../usermanual/openid_connect.rst:198
 msgid ""
 "**The secret is refused**: replace it from the page of the application, then "
 "enter the new one in the settings of the site,"
@@ -778,7 +790,7 @@ msgstr ""
 "**Le secret est refusé** : remplacez-le depuis la page de l'application, "
 "puis saisissez le nouveau dans les réglages du site,"
 
-#: ../usermanual/openid_connect.rst:198
+#: ../usermanual/openid_connect.rst:199
 msgid ""
 "**Information is missing on the site**: it must be both checked in Galette "
 "and asked for by the site, in its scopes."

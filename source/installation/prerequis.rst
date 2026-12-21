@@ -21,6 +21,8 @@ To install Galette, you will need to meet the following requirements :
 
     Applications that connect to the :ref:`API <api>` with OAuth 2 need it.
 
+    Without it, neither these applications nor :ref:`signing in on other sites <openid_connect>` exist in Galette: their pages, settings and commands are not there. Everything else works, personal API tokens included.
+
 * A database server, `MariaDB <https://mariadb.org>`_ 10.5 minimum (or MySQL 8.0 minimum), or `PostgreSQL <https://postgresql.org>`_ 15 minimum.
 
 A recent web browser with Javascript enabled is also required to use Galette.

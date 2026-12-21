@@ -65,6 +65,8 @@ Applications
 
 Copying a token suits a script or a website you manage yourself. An application meant for many members, on a phone for instance, can rather ask each of them for an access, with the OAuth 2 standard: members log in on Galette itself, and the application never knows their password.
 
+Applications only exist when the ``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`.
+
 This requires the API to be enabled. Those granted the **Manage API applications, and the tokens of all members** permission then choose which applications can ask for an access, from **Configuration > Applications**. The **Galette Mobile** application is there from the start. To add another one, click on **Add an application**, and fill in:
 
 * **Name**: members see it when the application asks for an access,

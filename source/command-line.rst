@@ -517,6 +517,8 @@ Applications members sign in on
 
 ``galette:openid:enable`` lets members :ref:`sign in on other sites <openid_connect>`, and ``galette:openid:disable`` stops it without deleting anything. The security parameters of the preferences do the same.
 
+These commands, and the ``galette:oauth:*`` ones below, only exist when the ``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`.
+
 ``galette:oauth:import-plugin`` imports the :ref:`applications of the OAuth2 plugin <openid_connect_plugin>`. With ``--dry-run``, it only tells what would be imported, and why some applications cannot be; ``--file`` tells where the ``config.yml`` file is, if it is not in the plugin directory:
 
 ::
