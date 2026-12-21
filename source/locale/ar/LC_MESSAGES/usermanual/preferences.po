@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-21 18:01+0100\n"
 "PO-Revision-Date: 2023-10-19 19:39+0000\n"
 "Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Arabic <https://hosted.weblate.org/projects/galette/doc-user-"
@@ -1148,10 +1148,60 @@ msgid ""
 msgstr ""
 
 #: ../usermanual/preferences.rst:394
-msgid "Authentication attempts"
+msgid "Webhooks and REST API"
 msgstr ""
 
 #: ../usermanual/preferences.rst:398
+msgid ""
+"Three settings, at the bottom of the tab, let Galette exchange data with "
+"other applications. All are disabled by default:"
+msgstr ""
+
+#: ../usermanual/preferences.rst:400
+msgid ""
+"**Enable webhooks**: Galette notifies the services set up from "
+"the :ref:`webhooks page <webhooks_enable>`,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:401
+msgid ""
+"**Enable the REST API**: other applications read Galette data, on behalf of "
+"the members who allow them to, see :ref:`the REST API <api>`,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:402
+msgid ""
+"**Enable signing in on other sites**: members sign in on the sites set up "
+"from the applications page with their Galette account, see :ref:`signing in "
+"on other sites <openid_connect>`."
+msgstr ""
+
+#: ../usermanual/preferences.rst:404
+msgid ""
+"These features are marked as experimental: they may still change in the next "
+"versions."
+msgstr ""
+
+#: ../usermanual/preferences.rst:406
+msgid ""
+"The last setting is only displayed when the ``openssl`` PHP extension is "
+"loaded: without it, signing in on other sites does not exist, "
+"see :ref:`prerequisites <prerequis>`."
+msgstr ""
+
+#: ../usermanual/preferences.rst:408
+msgid ""
+"They are also the quickest way to stop everything if something goes wrong: "
+"webhooks, tokens and applications are kept, and work again once the setting "
+"is back on. The :doc:`command line <../command-line>` can change them too, "
+"should Galette pages be out of reach."
+msgstr ""
+
+#: ../usermanual/preferences.rst:413
+msgid "Authentication attempts"
+msgstr ""
+
+#: ../usermanual/preferences.rst:417
 msgid ""
 "To protect accounts against people trying passwords one after the other, "
 "Galette counts the failed logins. After too many failures, further attempts "
@@ -1159,69 +1209,69 @@ msgid ""
 "password recovery requests and to self registrations."
 msgstr ""
 
-#: ../usermanual/preferences.rst:400
+#: ../usermanual/preferences.rst:419
 msgid "By default:"
 msgstr ""
 
-#: ../usermanual/preferences.rst:402
+#: ../usermanual/preferences.rst:421
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:403
+#: ../usermanual/preferences.rst:422
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:404
+#: ../usermanual/preferences.rst:423
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:405
+#: ../usermanual/preferences.rst:424
 msgid "3 password recovery requests within an hour,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:406
+#: ../usermanual/preferences.rst:425
 msgid "5 self registrations from one address within an hour,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:407
+#: ../usermanual/preferences.rst:426
 msgid "5 wrong second factor codes on one account within 15 minutes,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:409
+#: ../usermanual/preferences.rst:428
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
 msgstr ""
 
-#: ../usermanual/preferences.rst:411
+#: ../usermanual/preferences.rst:430
 msgid ""
 "**Management**, then **Authentication attempts** lists what is refused right "
 "now: what is counted, the account, the address, the number of failures and "
 "until when attempts are refused."
 msgstr ""
 
-#: ../usermanual/preferences.rst:413
+#: ../usermanual/preferences.rst:432
 msgid "Authentication attempts currently refused"
 msgstr ""
 
-#: ../usermanual/preferences.rst:418
+#: ../usermanual/preferences.rst:437
 msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
 msgstr ""
 
-#: ../usermanual/preferences.rst:421
+#: ../usermanual/preferences.rst:440
 msgid "Super administrator credentials"
 msgstr ""
 
-#: ../usermanual/preferences.rst:425
+#: ../usermanual/preferences.rst:444
 msgid ""
 "The super administrator login and password are no longer in the preferences. "
 "Once logged in as super administrator, go to **My account**, then **My "
 "information**. Galette asks for the current password before saving a new one."
 msgstr ""
 
-#: ../usermanual/preferences.rst:427
+#: ../usermanual/preferences.rst:446
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."
