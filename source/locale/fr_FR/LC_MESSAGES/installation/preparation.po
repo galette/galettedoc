@@ -38,10 +38,10 @@ msgstr "Contenus de l'archive"
 
 #: ../installation/preparation.rst:17
 msgid ""
-"The archive contains a single ``galette-1.3.1`` directory, laid out as "
+"The archive contains a single ``galette-1.3.5`` directory, laid out as "
 "follows:"
 msgstr ""
-"L'archive contient un seul répertoire ``galette-1.3.1``, organisé comme "
+"L'archive contient un seul répertoire ``galette-1.3.5``, organisé comme "
 "suit :"
 
 #: ../installation/preparation.rst:35
@@ -79,18 +79,18 @@ msgstr "Dossier d'installation"
 #: ../installation/preparation.rst:46
 msgid ""
 "The :ref:`installation example <installation>` extracts the archive in ``/"
-"var/www/galette-1.3.1``. This directory, which holds ``bin`` and "
+"var/www/galette-1.3.5``. This directory, which holds ``bin`` and "
 "``galette``, is called the **installation directory** in this documentation. "
 "Unless stated otherwise, paths such as ``config`` or ``data`` are relative "
 "to its |folder| ``galette`` subdirectory: ``data`` stands for ``/var/www/"
-"galette-1.3.1/galette/data``."
+"galette-1.3.5/galette/data``."
 msgstr ""
 "L':ref:`exemple d'installation <installation>` extrait l'archive dans ``/var/"
-"www/galette-1.3.1``. Ce dossier, qui contient ``bin`` et ``galette``, est "
+"www/galette-1.3.5``. Ce dossier, qui contient ``bin`` et ``galette``, est "
 "nommé **dossier d'installation** dans cette documentation. Sauf indication "
 "contraire, les chemins tels que ``config`` ou ``data`` sont relatifs à leur "
 "sous répertoire |folder| ``galette`` : ``data`` est synonyme de ``/var/www/"
-"galette-1.3.1/galette/data``."
+"galette-1.3.5/galette/data``."
 
 #: ../installation/preparation.rst:48
 msgid ""
@@ -233,12 +233,12 @@ msgstr "**N'utilisez jamais l'utilisateur root !**"
 #: ../installation/preparation.rst:88
 msgid ""
 "For security reasons, it is strongly advised to rely on a specific user for "
-"Galette database, and give him only requested access on the single Galette "
-"database."
+"Galette database, and give it only the access it needs, on the Galette "
+"database alone."
 msgstr ""
 "Pour des raisons de sécurité, il est fortement conseillé d'utiliser un "
 "utilisateur spécifique à la base de données de Galette, et de ne lui donner "
-"que les droits requis sur la base de données de Galette."
+"que les droits dont il a besoin, sur la seule base de données de Galette."
 
 #: ../installation/preparation.rst:90
 msgid ""
@@ -258,13 +258,13 @@ msgstr "PostgreSQL"
 
 #: ../installation/preparation.rst:109
 msgid ""
-"Those commands may vary, please refer to `MariaDB <https://mariadb.com/kb/en/"
-"library/documentation/>`_ or `PostgreSQL <https://docs.postgresqlfr.org>`_ "
-"documentations, or use a graphical tool:"
+"Those commands may vary, please refer to `MariaDB <https://mariadb.com/"
+"docs>`_ or `PostgreSQL <https://www.postgresql.org/docs/>`_ documentations, "
+"or use a graphical tool:"
 msgstr ""
-"Ces commandes peuvent varier, reportez-vous aux documentation `MariaDB "
-"<https://mariadb.com/kb/en/library/documentation/>`_ ou `PostgreSQL <https://"
-"docs.postgresqlfr.org>`_, ou utilisez un outil graphique :"
+"Ces commandes peuvent varier, reportez-vous aux documentations `MariaDB "
+"<https://mariadb.com/docs>`_ ou `PostgreSQL <https://doc.postgresql.fr/>`_, "
+"ou utilisez un outil graphique :"
 
 #: ../installation/preparation.rst:111
 msgid "`phpMyAdmin <https://www.phpmyadmin.net>`_ for MariaDB ;"
@@ -301,10 +301,10 @@ msgstr ""
 
 #: ../installation/preparation.rst:125
 msgid ""
-"The examples below use ``/var/www/galette-1.3.1`` as :ref:`installation "
+"The examples below use ``/var/www/galette-1.3.5`` as :ref:`installation "
 "directory <installationdir>`."
 msgstr ""
-"Les exemples ci-dessous utilisent ``/var/www/galette-1.3.1`` "
+"Les exemples ci-dessous utilisent ``/var/www/galette-1.3.5`` "
 "comme :ref:`dossier d'installation <installationdir>`."
 
 #: ../installation/preparation.rst:129
@@ -579,11 +579,18 @@ msgstr ""
 
 #: ../installation/preparation.rst:333
 msgid ""
-"`openssl` extension is missing in the file, to activate it just add the "
-"following to your `php.ini`: ``extension=php_openssl.dll``"
+"If the ``openssl`` extension is not listed in the file, add the "
+"``extension=openssl`` line to it."
 msgstr ""
-"L'extension `openssl` est absente du fichier, pour l'activer, ajoutez "
-"simplement ceci à votre `php.ini` : ``extension=php_openssl.dll``"
+"Si l'extension ``openssl`` n'apparaît pas dans le fichier, ajoutez-y la "
+"ligne ``extension=openssl``."
+
+#~ msgid ""
+#~ "`openssl` extension is missing in the file, to activate it just add the "
+#~ "following to your `php.ini`: ``extension=php_openssl.dll``"
+#~ msgstr ""
+#~ "L'extension `openssl` est absente du fichier, pour l'activer, ajoutez "
+#~ "simplement ceci à votre `php.ini` : ``extension=php_openssl.dll``"
 
 #~ msgid ""
 #~ "If you're hosted on Ionos; and want to use a specific subdomain for "
