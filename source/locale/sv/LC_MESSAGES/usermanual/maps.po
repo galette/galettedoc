@@ -7,8 +7,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-21 09:06+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-user-"
 "maps/sv/>\n"
 "Language: sv\n"
@@ -16,14 +17,17 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../usermanual/maps.rst:5
 msgid "Maps"
-msgstr ""
+msgstr "Kartor"
 
 #: ../usermanual/maps.rst:9
 msgid "Maps were provided by the Maps plugin before, see :ref:`maps_plugin`."
 msgstr ""
+"Tidigare tillhandahölls kartorna av insticksmodulen Maps, se "
+":ref:`maps_plugin`."
 
 #: ../usermanual/maps.rst:11
 msgid ""
@@ -31,16 +35,21 @@ msgid ""
 "and longitude). Positions are displayed on members cards, and on a public "
 "map of the members."
 msgstr ""
+"Galette kan lagra var medlemmarna bor som en geografisk position med latitud "
+"och longitud. Positionerna visas på medlemskorten och på en offentlig "
+"medlemskarta."
 
 #: ../usermanual/maps.rst:13
 msgid ""
 "Maps are disabled on a new installation. Once they are enabled, members can "
 "set their own position, and so can those who are allowed to edit members."
 msgstr ""
+"Kartor är inaktiverade vid en ny installation. När de aktiverats kan "
+"medlemmarna ange sin egen position, liksom de som får redigera medlemmar."
 
 #: ../usermanual/maps.rst:18
 msgid "Settings"
-msgstr ""
+msgstr "Inställningar"
 
 #: ../usermanual/maps.rst:20
 msgid ""
@@ -48,6 +57,9 @@ msgid ""
 "requires the *Change settings* permission, which only administrators have by "
 "default."
 msgstr ""
+"Kartor ställs in via **Konfiguration**, sedan **Kartinställningar**. Sidan "
+"kräver behörigheten *Ändra inställningar*, som bara administratörer har som "
+"standard."
 
 #: ../usermanual/maps.rst:22
 msgid ""
@@ -55,10 +67,13 @@ msgid ""
 "positions on members cards and the public map are only displayed once maps "
 "are enabled."
 msgstr ""
+"Markera **Visa medlemmarnas positioner på kartor** för att aktivera "
+"kartorna. Menyposter, positioner på medlemskort och den offentliga kartan "
+"visas först när kartorna är aktiverade."
 
 #: ../usermanual/maps.rst:24
 msgid "Maps settings, with their preview"
-msgstr ""
+msgstr "Kartinställningar med förhandsgranskning"
 
 #: ../usermanual/maps.rst:29
 msgid ""
@@ -69,10 +84,16 @@ msgid ""
 "marker where visitors see it, and the square of the grid the position is "
 "snapped to."
 msgstr ""
+"En **Förhandsgranskning** av den offentliga kartan visas bredvid "
+"inställningarna. Den följer formuläret medan du fyller i det, innan något "
+"sparas: bakgrundskartan, kartans mittpunkt och hur långt från den lagrade "
+"positionen medlemmarna visas. Exempelpositioner visas med en grå punkt där "
+"positionen lagras, en markör där besökare ser den och rutnätsrutan som "
+"positionen anpassas till."
 
 #: ../usermanual/maps.rst:34
 msgid "Positions precision"
-msgstr ""
+msgstr "Positionernas precision"
 
 #: ../usermanual/maps.rst:36
 msgid ""
@@ -80,33 +101,39 @@ msgid ""
 "show it as is: positions are snapped to a grid, so a marker lands near the "
 "member, not on their door."
 msgstr ""
+"En medlems lagrade position är ofta hemadressen. Kartan visar den inte "
+"exakt. Positionerna anpassas till ett rutnät så att markören hamnar i "
+"närheten av medlemmen, inte vid dörren."
 
 #: ../usermanual/maps.rst:38
 msgid "The precision is set with **Members positions precision**:"
-msgstr ""
+msgstr "Precisionen anges med **Medlemmarnas positionsprecision**:"
 
 #: ../usermanual/maps.rst:40
 msgid ""
 "**About 100 km**, **About 50 km**, **About 5 km**: for a region, a "
 "département or a town,"
 msgstr ""
+"**Cirka 100 km**, **Cirka 50 km**, **Cirka 5 km**: för en region, ett "
+"departement eller en ort,"
 
 #: ../usermanual/maps.rst:41
 msgid "**About 500 m**: the default, a neighbourhood,"
-msgstr ""
+msgstr "**Cirka 500 m**: standardvärdet, ett bostadsområde,"
 
 #: ../usermanual/maps.rst:42
 msgid "**About 50 m**: a street,"
-msgstr ""
+msgstr "**Cirka 50 m**: en gata,"
 
 #: ../usermanual/maps.rst:43
 msgid "**Exact position**: no snapping."
-msgstr ""
+msgstr "**Exakt position**: ingen anpassning till rutnätet."
 
 #: ../usermanual/maps.rst:45
 msgid ""
 "The value is how far, at most, a marker may be from the stored position."
 msgstr ""
+"Värdet anger hur långt från den lagrade positionen en markör högst får ligga."
 
 #: ../usermanual/maps.rst:47
 msgid ""
@@ -116,22 +143,30 @@ msgid ""
 "member sees their own position, and those of their children, as they are "
 "stored."
 msgstr ""
+"Anpassningen gäller på den offentliga kartan för besökare och medlemmar som "
+"inte får visa de berörda medlemmarna. De som har behörigheten *Visa "
+"medlemmar* ser medlemmarnas exakta positioner, och varje medlem ser sin egen "
+"och sina barns lagrade positioner."
 
 #: ../usermanual/maps.rst:49
 msgid ""
 "When the map shows snapped positions, zooming stops at a level matching the "
 "precision, so that a marker does not seem to point at a precise address."
 msgstr ""
+"När kartan visar anpassade positioner begränsas zoomningen till en nivå som "
+"motsvarar precisionen, så att en markör inte verkar peka ut en exakt adress."
 
 #: ../usermanual/maps.rst:54
 msgid "Background map"
-msgstr ""
+msgstr "Bakgrundskarta"
 
 #: ../usermanual/maps.rst:56
 msgid ""
 "The background map comes from a provider, chosen with **Background map "
 "provider**:"
 msgstr ""
+"Bakgrundskartan kommer från en leverantör som väljs med **Leverantör av "
+"bakgrundskarta**:"
 
 #: ../usermanual/maps.rst:58
 msgid ""
@@ -139,16 +174,21 @@ msgid ""
 "that lets member markers stand out. No account, no API key, and the service "
 "can be `self-hosted <https://openfreemap.org>`_,"
 msgstr ""
+"**OpenFreeMap, ljusgrå**: standard. Vektorrutor i diskret grått gör att "
+"medlemsmarkörerna framträder. Inget konto eller API-nyckel krävs och "
+"tjänsten kan `drivas i egen regi <https://openfreemap.org>`_,"
 
 #: ../usermanual/maps.rst:59
 msgid "**OpenFreeMap, colours**: the same service, rendered in full colour,"
-msgstr ""
+msgstr "**OpenFreeMap, färger**: samma tjänst i fullfärg,"
 
 #: ../usermanual/maps.rst:60
 msgid ""
 "**VersaTiles, colours** and **VersaTiles, grey**: vector tiles as well, from "
 "the `VersaTiles <https://versatiles.org>`_ project,"
 msgstr ""
+"**VersaTiles, färger** och **VersaTiles, grå**: också vektorrutor, från "
+"projektet `VersaTiles <https://versatiles.org>`_,"
 
 #: ../usermanual/maps.rst:61
 msgid ""
@@ -156,38 +196,48 @@ msgid ""
 "institute. It only covers France and its overseas territories: outside, the "
 "map remains empty,"
 msgstr ""
+"**Plan IGN, endast Frankrike**: vektorkartan från Frankrikes nationella "
+"geografiska institut. Den täcker bara Frankrike och dess utomeuropeiska "
+"territorier. Utanför dem är kartan tom,"
 
 #: ../usermanual/maps.rst:62
 msgid ""
 "**OpenStreetMap**: the standard rendering, from the OpenStreetMap Foundation "
 "servers,"
 msgstr ""
+"**OpenStreetMap**: standardutseendet från OpenStreetMap Foundations servrar,"
 
 #: ../usermanual/maps.rst:63
 msgid ""
 "**OpenStreetMap France** and **Humanitarian OSM Team**: hosted by the OSM-FR "
 "association; the second one gives more weight to roads and facilities,"
 msgstr ""
+"**OpenStreetMap France** och **Humanitarian OSM Team**: drivs av föreningen "
+"OSM-FR. Den senare framhäver vägar och anläggningar,"
 
 #: ../usermanual/maps.rst:64
 msgid "**OpenStreetMap Germany**: German rendering, favouring local names,"
-msgstr ""
+msgstr "**OpenStreetMap Germany**: tyskt kartutseende som föredrar lokala namn,"
 
 #: ../usermanual/maps.rst:65
 msgid ""
 "**CyclOSM, for cycling**: cycleways, bicycle parkings and repair shops stand "
 "out,"
 msgstr ""
+"**CyclOSM, för cykling**: cykelvägar, cykelparkeringar och verkstäder "
+"framträder,"
 
 #: ../usermanual/maps.rst:66
 msgid ""
 "**OpenTopoMap, topographic**: contour lines and relief, for hiking or "
 "mountain clubs; it does not go down to the street level,"
 msgstr ""
+"**OpenTopoMap, topografisk**: höjdkurvor och terräng för vandring och "
+"bergsklubbar. Den visar inte gatunivå,"
 
 #: ../usermanual/maps.rst:67
 msgid "**Esri, light grey**: a very light grey rendering."
-msgstr ""
+msgstr "**Esri, ljusgrå**: ett mycket ljust grått kartutseende."
 
 #: ../usermanual/maps.rst:69
 msgid ""
@@ -195,10 +245,13 @@ msgid ""
 "get the OpenStreetMap background instead. So do the maps next to members "
 "cards, which do not need more than a glance."
 msgstr ""
+"Vektorrutor kräver en webbläsare som kan återge dem med WebGL 2. Andra "
+"webbläsare får OpenStreetMap som bakgrund i stället. Detsamma gäller "
+"kartorna vid medlemskorten, som bara behöver ge en snabb överblick."
 
 #: ../usermanual/maps.rst:71
 msgid "Maps never zoom further than their background map allows."
-msgstr ""
+msgstr "Kartor kan aldrig zoomas in längre än bakgrundskartan tillåter."
 
 #: ../usermanual/maps.rst:75
 msgid ""
@@ -206,6 +259,8 @@ msgid ""
 "associations or by volunteers, and they set conditions on the traffic they "
 "accept."
 msgstr ""
+"Kontrollera användningsvillkoren för leverantören du väljer. De flesta drivs "
+"av föreningar eller volontärer som ställer villkor för trafiken de tar emot."
 
 #: ../usermanual/maps.rst:77
 msgid ""
@@ -213,36 +268,49 @@ msgid ""
 "providers with an address of your own: a provider that is not listed, or "
 "your own tile server."
 msgstr ""
+"Det sista alternativet i listan, **Egna värden**, ersätter de föreslagna "
+"leverantörerna med en egen adress, till en leverantör som inte listas eller "
+"till en egen karttileserver."
 
 #: ../usermanual/maps.rst:79
 msgid ""
 "**Vector tiles** tells Galette what it is being given: a MapLibre style when "
 "checked, classic raster tiles when not,"
 msgstr ""
+"**Vektorrutor** anger för Galette vad som tillhandahålls: en MapLibre-stil "
+"när alternativet är markerat, annars vanliga rasterrutor,"
 
 #: ../usermanual/maps.rst:80
 msgid ""
 "**Address** is the style address for vector tiles, and the tiles address for "
 "raster ones, such as ``https://tile.openstreetmap.org/{z}/{x}/{y}.png``,"
 msgstr ""
+"**Adress** är stilens adress för vektorrutor och rutornas adress för "
+"rasterrutor, till exempel ``https://tile.openstreetmap.org/{z}/{x}/{y}.png``,"
 
 #: ../usermanual/maps.rst:81
 msgid ""
 "**Attribution** is the credit the provider requires. HTML is allowed. It is "
 "not a formality: data licences make it mandatory,"
 msgstr ""
+"**Erkännande** är den källangivelse leverantören kräver. HTML är tillåtet. "
+"Kravet följer av datalicenserna,"
 
 #: ../usermanual/maps.rst:82
 msgid ""
 "**Maximum zoom** is the deepest zoom level the provider serves. Going past "
 "it displays empty tiles,"
 msgstr ""
+"**Maximal zoom** är den högsta zoomnivå leverantören tillhandahåller. Vid "
+"högre nivåer visas tomma rutor,"
 
 #: ../usermanual/maps.rst:83
 msgid ""
 "**Subdomains** lists the letters the ``{s}`` token of the address is "
 "replaced with, for instance ``abc``. Raster tiles only."
 msgstr ""
+"**Underdomäner** listar bokstäverna som ersätter ``{s}`` i adressen, till "
+"exempel ``abc``. Gäller bara rasterrutor."
 
 #: ../usermanual/maps.rst:85
 msgid ""
@@ -251,10 +319,14 @@ msgid ""
 "servers shows an empty map: add those servers to the :ref:`external sites "
 "<external_stats>` of the advanced configuration."
 msgstr ""
+"Galette tillåter webbläsare att hämta filer för en vektorstil från servern i "
+"stilens adress. Om stilen hämtar rutor, typsnitt eller ikoner från andra "
+"servrar blir kartan tom. Lägg till servrarna under :ref:`externa webbplatser "
+"<external_stats>` i den avancerade konfigurationen."
 
 #: ../usermanual/maps.rst:90
 msgid "Maps center"
-msgstr ""
+msgstr "Kartans mittpunkt"
 
 #: ../usermanual/maps.rst:92
 msgid ""
@@ -263,6 +335,10 @@ msgid ""
 "has no position yet. Set **Maps center** to have them open on your "
 "association town instead."
 msgstr ""
+"När kartorna inte har något annat att visa öppnas de med hela Frankrike i "
+"bild, till exempel den offentliga kartan innan den anpassats till "
+"medlemspositionerna eller kartan för en medlem utan position. Ange **Kartans "
+"mittpunkt** för att i stället öppna dem vid föreningens ort."
 
 #: ../usermanual/maps.rst:94
 msgid ""
@@ -272,10 +348,15 @@ msgid ""
 "Coordinates can also be typed in directly. Both are required, or none; leave "
 "them empty to show the whole of France again."
 msgstr ""
+"Fälten **Ort** och **Land** fylls i med föreningens uppgifter. Ändra dem vid "
+"behov och välj **Sök koordinater**. De orter som hittas listas. Välj en för "
+"att fylla i **Latitud** och **Longitud**. Du kan också ange koordinater "
+"direkt. Båda krävs, eller inga alls. Lämna dem tomma för att åter visa hela "
+"Frankrike."
 
 #: ../usermanual/maps.rst:96
 msgid "Maps center, searched from the association town"
-msgstr ""
+msgstr "Kartans mittpunkt, sökt utifrån föreningens ort"
 
 #: ../usermanual/maps.rst:101
 msgid ""
@@ -283,10 +364,13 @@ msgid ""
 "nominatim.openstreetmap.org>`_ online service. Its answers are kept a week, "
 "so that a same town is not searched again."
 msgstr ""
+"Orter söks via onlinetjänsten `Nominatim <https://"
+"nominatim.openstreetmap.org>`_. Svaren sparas i en vecka så att samma ort "
+"inte behöver sökas igen."
 
 #: ../usermanual/maps.rst:106
 msgid "Members positions"
-msgstr ""
+msgstr "Medlemmarnas positioner"
 
 #: ../usermanual/maps.rst:108
 msgid ""
@@ -294,6 +378,9 @@ msgid ""
 "account** menu, or from the dashboard. The super administrator is not a "
 "member, and has no position."
 msgstr ""
+"Medlemmar anger sin egen position via **Min position** i menyn **Mitt "
+"konto** eller från kontrollpanelen. Superadministratören är ingen medlem och "
+"har ingen position."
 
 #: ../usermanual/maps.rst:110
 msgid ""
@@ -302,10 +389,13 @@ msgid ""
 "no position yet, users allowed to edit them are offered to **Geolocalize** "
 "them."
 msgstr ""
+"En medlems position visas bredvid kortet både när det visas och när det "
+"redigeras. Därifrån öppnas medlemmens karta. Om medlemmen saknar position "
+"kan användare som får redigera medlemmen välja **Geolokalisera**."
 
 #: ../usermanual/maps.rst:112
 msgid "Member position, beside the member card"
-msgstr ""
+msgstr "Medlemmens position bredvid medlemskortet"
 
 #: ../usermanual/maps.rst:117
 msgid ""
@@ -313,14 +403,17 @@ msgid ""
 "list and of the member card. It is displayed in a window, over the page: a "
 "member form being filled is kept as it is."
 msgstr ""
+"Medlemmens karta öppnas också via åtgärden **Geolokalisera** i medlemslistan "
+"och på medlemskortet. Den visas i ett fönster ovanpå sidan och det pågående "
+"medlemsformuläret lämnas orört."
 
 #: ../usermanual/maps.rst:119
 msgid "Setting a member position"
-msgstr ""
+msgstr "Ange en medlems position"
 
 #: ../usermanual/maps.rst:124
 msgid "There are several ways to find where a member lives:"
-msgstr ""
+msgstr "Det finns flera sätt att hitta var en medlem bor:"
 
 #: ../usermanual/maps.rst:126
 msgid ""
@@ -328,24 +421,28 @@ msgid ""
 "proposed, from the `Nominatim <https://nominatim.openstreetmap.org>`_ online "
 "service,"
 msgstr ""
+"om en ort angetts i medlemsuppgifterna föreslås matchande orter från "
+"onlinetjänsten `Nominatim <https://nominatim.openstreetmap.org>`_,"
 
 #: ../usermanual/maps.rst:127
 msgid "the search field of the map looks for a place,"
-msgstr ""
+msgstr "kartans sökfält söker efter en plats,"
 
 #: ../usermanual/maps.rst:128
 msgid "the **Show me where I am** button uses the location the browser gives,"
-msgstr ""
+msgstr "knappen **Visa var jag är** använder positionen som webbläsaren anger,"
 
 #: ../usermanual/maps.rst:129
 msgid "and a click anywhere on the map."
-msgstr ""
+msgstr "eller klicka var som helst på kartan."
 
 #: ../usermanual/maps.rst:131
 msgid ""
 "Then, use **I live here!**, or **Member lives here!**, to store the "
 "position. Clicking on a stored position allows to remove it."
 msgstr ""
+"Använd sedan **Jag bor här!** eller **Medlemmen bor här!** för att spara "
+"positionen. Klicka på en lagrad position för att ta bort den."
 
 #: ../usermanual/maps.rst:133
 msgid ""
@@ -354,10 +451,14 @@ msgid ""
 "they can edit. Those who can only display a member see their position, if "
 "there is one, with **Show on map**."
 msgstr ""
+"Medlemmar kan alltid ange sin egen och sina barns positioner. Användare med "
+"behörigheten *Redigera medlemmar* kan ange positionen för de medlemmar de "
+"får redigera. De som bara får visa en medlem kan se positionen, om den "
+"finns, via **Visa på karta**."
 
 #: ../usermanual/maps.rst:138
 msgid "Public map"
-msgstr ""
+msgstr "Offentlig karta"
 
 #: ../usermanual/maps.rst:140
 msgid ""
@@ -368,14 +469,19 @@ msgid ""
 "a company are displayed with a marker of their own; a click on a marker "
 "displays the member name."
 msgstr ""
+"När kartor aktiveras läggs **Kartor** till bland :ref:`offentliga sidor "
+"<man_public_pages>`, med en egen synlighetsinställning. Den visar medlemmar "
+"med giltigt medlemskap som valt att synas på offentliga sidor och de "
+"medlemmar den inloggade får visa. Företagsmedlemmar visas med en egen "
+"markör. Klicka på en markör för att visa medlemmens namn."
 
 #: ../usermanual/maps.rst:142
 msgid "Public map of the members"
-msgstr ""
+msgstr "Offentlig karta över medlemmarna"
 
 #: ../usermanual/maps.rst:150
 msgid "Coming from the Maps plugin"
-msgstr ""
+msgstr "Från insticksmodulen Maps"
 
 #: ../usermanual/maps.rst:152
 msgid ""
@@ -383,6 +489,9 @@ msgid ""
 "displayed as *Part of Galette now, can be removed* in the plugins list. "
 "Remove its directory from the ``plugins`` directory."
 msgstr ""
+"Kartorna ersätter insticksmodulen Maps. Den kan inte längre aktiveras och "
+"visas som *Ingår nu i Galette, kan tas bort* i listan över insticksmoduler. "
+"Ta bort dess katalog från katalogen ``plugins``."
 
 #: ../usermanual/maps.rst:154
 msgid ""
@@ -390,3 +499,6 @@ msgid ""
 "maps are then enabled. The background map and the precision chosen with the "
 "plugin are kept."
 msgstr ""
+"Positioner som lagrats med insticksmodulen tas över när Galette uppdateras "
+"och kartorna aktiveras då. Bakgrundskartan och precisionen som valts i "
+"insticksmodulen behålls."
