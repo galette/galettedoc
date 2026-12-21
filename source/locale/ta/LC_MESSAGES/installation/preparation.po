@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.1\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-21 18:01+0100\n"
 "PO-Revision-Date: 2026-12-20 08:38+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -200,10 +200,15 @@ msgid "**Never use database root user!**"
 msgstr "** தரவுத்தள ரூட் பயனரை ஒருபோதும் பயன்படுத்த வேண்டாம்! **"
 
 #: ../installation/preparation.rst:88
+#, fuzzy
+#| msgid ""
+#| "For security reasons, it is strongly advised to rely on a specific user "
+#| "for Galette database, and give him only requested access on the single "
+#| "Galette database."
 msgid ""
 "For security reasons, it is strongly advised to rely on a specific user for "
-"Galette database, and give him only requested access on the single Galette "
-"database."
+"Galette database, and give it only the access it needs, on the Galette "
+"database alone."
 msgstr ""
 "பாதுகாப்பு காரணங்களுக்காக, கேலட் தரவுத்தளத்திற்காக ஒரு குறிப்பிட்ட பயனரை நம்பும்படி "
 "கடுமையாக அறிவுறுத்தப்படுகிறது, மேலும் அவருக்கு ஒற்றை கேலட் தரவுத்தளத்தில் மட்டுமே "
@@ -295,11 +300,18 @@ msgstr ""
 msgid "Nginx would be:"
 msgstr "Nginx இருக்கும்:"
 
-#: ../installation/preparation.rst:202
+#: ../installation/preparation.rst:201
+msgid ""
+"If you refuse hidden files, and want members to :ref:`sign in on other sites "
+"<openid_connect>` with their Galette account, see :ref:`what must remain "
+"reachable <openid_connect_server>`."
+msgstr ""
+
+#: ../installation/preparation.rst:204
 msgid "Using an alias"
 msgstr "ஒரு மாற்றுப்பெயரைப் பயன்படுத்துதல்"
 
-#: ../installation/preparation.rst:204
+#: ../installation/preparation.rst:206
 msgid ""
 "An alternative secured configuration, if you do not have a specific "
 "subdomain for Galette is to use an ``alias`` in your existing virtual host:"
@@ -307,7 +319,7 @@ msgstr ""
 "ஒரு மாற்று பாதுகாப்பான உள்ளமைவு, உங்களிடம் ஒரு குறிப்பிட்ட துணை டொமைன் இல்லையென்றால், "
 "உங்கள் இருக்கும் மெய்நிகர் ஓச்டில் `` மாற்றுப்பெயர்`` பயன்படுத்த வேண்டும்:"
 
-#: ../installation/preparation.rst:223
+#: ../installation/preparation.rst:225
 msgid ""
 "Do not forget with that solution you have to setup correctly your "
 "``RewriteBase`` directive."
@@ -315,11 +327,11 @@ msgstr ""
 "அந்த தீர்வை மறந்துவிடாதீர்கள், உங்கள் `` மீண்டும் எழுதப்பட்ட பேச்`` உத்தரவை நீங்கள் சரியாக "
 "அமைக்க வேண்டும்."
 
-#: ../installation/preparation.rst:228
+#: ../installation/preparation.rst:230
 msgid "Linux/Unix"
 msgstr "லினக்ச்/யுனிக்ச்"
 
-#: ../installation/preparation.rst:230
+#: ../installation/preparation.rst:232
 msgid ""
 "Installing Galette on Linux implies you have an access to the terminal on "
 "the server and required ACLs on directories."
@@ -327,7 +339,7 @@ msgstr ""
 "லினக்சில் கேலட் நிறுவுவது சேவையகத்தில் முனையத்திற்கு அணுகல் இருப்பதையும் கோப்பகங்களில் "
 "ACL கள் தேவை என்பதையும் குறிக்கிறது."
 
-#: ../installation/preparation.rst:232
+#: ../installation/preparation.rst:234
 #, fuzzy
 #| msgid ""
 #| "As an example, on `Fedora <https://fedora.org>`_, you will run (as root):"
@@ -336,7 +348,7 @@ msgid ""
 "root):"
 msgstr "உதாரணமாக, `ஃபெடோரா <https://fedora.org> _ _ இல், நீங்கள் (ரூட் என) ஓடுவீர்கள்:"
 
-#: ../installation/preparation.rst:239
+#: ../installation/preparation.rst:241
 msgid ""
 "Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with "
 "``www-data:www-data``."
@@ -344,21 +356,21 @@ msgstr ""
 "`டெபியன் <https://debian.org/>`_ இன் கீழ், `` அப்பாச்சி`` `` www-data: www-data`` "
 "உடன் மாற்றுவோம்."
 
-#: ../installation/preparation.rst:241
+#: ../installation/preparation.rst:243
 msgid "On SELinux enabled systems, we'll also add:"
 msgstr "செலினக்ச் இயக்கப்பட்ட அமைப்புகளில், நாங்கள் சேர்ப்போம்:"
 
-#: ../installation/preparation.rst:249
+#: ../installation/preparation.rst:251
 msgid ""
 "You will also have to authorize webserver to connect to the network, with a "
 "SELinux boolean:"
 msgstr "செலினக்ச் பூலியன் மூலம் நெட்வொர்க்குடன் இணைக்க வெப்சர்வரை அங்கீகரிக்க வேண்டும்:"
 
-#: ../installation/preparation.rst:258
+#: ../installation/preparation.rst:260
 msgid "FTP"
 msgstr "Ftp"
 
-#: ../installation/preparation.rst:262
+#: ../installation/preparation.rst:264
 #, fuzzy
 #| msgid ""
 #| "Some archive or FTP software may corrupt files... It is strongly advised "
@@ -374,7 +386,7 @@ msgstr ""
 "<https://www.7-zip.fr> _ _ _ அவிழ்க்க மற்றும்` ஃபைல்சில்லா <https: // filezில்லா "
 "-project.org/>`_ TFP பரிமாற்றங்களுக்கு."
 
-#: ../installation/preparation.rst:264
+#: ../installation/preparation.rst:266
 msgid ""
 "Once source code has been retrieved locally, use :samp:`tar xjvf "
 "{galette.tar.bz2}` command under Linux/Unix/MacOS or a graphical tool under "
@@ -384,7 +396,7 @@ msgstr ""
 "{galette.tar.bz2}` லினக்ச்/யுனிக்ச்/மேகோச் அல்லது விண்டோசின் கீழ் ஒரு வரைகலை கருவி கீழ் "
 "கட்டளை."
 
-#: ../installation/preparation.rst:266
+#: ../installation/preparation.rst:268
 #, fuzzy
 #| msgid ""
 #| "Just copy the uncompressed directory obtained, and all its sub "
@@ -396,33 +408,39 @@ msgstr ""
 "பெறப்பட்ட சுருக்கப்படாத கோப்பகத்தையும், அதன் அனைத்து துணை கோப்பகங்களையும் கோப்புகளையும் "
 "உங்கள் FTP கிளையண்டுடன் நகலெடுக்கவும்."
 
-#: ../installation/preparation.rst:268
+#: ../installation/preparation.rst:270
 msgid ""
 "The |folder| ``bin`` directory is only useful if you have a shell access on "
 "your host; if so, copy it next to ``galette``. Other files are not needed, "
 "see :ref:`archive contents <archivecontents>`."
 msgstr ""
 
-#: ../installation/preparation.rst:274
+#: ../installation/preparation.rst:276
 msgid ""
 "Where to copy it on your host is explained in the :ref:`installation "
 "directory <installationdir>` section."
 msgstr ""
 
-#: ../installation/preparation.rst:277
+#: ../installation/preparation.rst:281
 msgid "Specific cases"
 msgstr "குறிப்பிட்ட வழக்குகள்"
 
-#: ../installation/preparation.rst:280
+#: ../installation/preparation.rst:284
 msgid "Ionos"
 msgstr "Ionos"
 
-#: ../installation/preparation.rst:282
+#: ../installation/preparation.rst:286
+#, fuzzy
+#| msgid ""
+#| "If you're hosted on Ionos; and want to use a specific subdomain for "
+#| "Galette, you must create your subdomain from their UI, and make it points "
+#| "to the ``webroot`` directory. You also have to edit the ``.htaccess`` "
+#| "file it contains, and uncomment the ``RewriteBase /`` directive."
 msgid ""
-"If you're hosted on Ionos; and want to use a specific subdomain for Galette, "
-"you must create your subdomain from their UI, and make it points to the "
-"``webroot`` directory. You also have to edit the ``.htaccess`` file it "
-"contains, and uncomment the ``RewriteBase /`` directive."
+"If you're hosted on Ionos and want to use a specific subdomain for Galette, "
+"create the subdomain from their UI, and make it point to the ``webroot`` "
+"directory. Ionos also requires a ``RewriteBase /`` line in the ``.htaccess`` "
+"file of that directory: add it right after ``RewriteEngine On``."
 msgstr ""
 "நீங்கள் அயோனோசில் புரவலன் செய்தால்; கேலட்டுக்கு ஒரு குறிப்பிட்ட துணை டொமைனைப் பயன்படுத்த "
 "விரும்புகிறீர்கள், நீங்கள் அவர்களின் இடைமுகம் இலிருந்து உங்கள் துணை டொமைனை உருவாக்க "
@@ -430,11 +448,11 @@ msgstr ""
 "`` .htaccess`` கோப்பையும் நீங்கள் திருத்த வேண்டும், மேலும் `` மீண்டும் எழுதப்பட்ட பேச் /`` "
 "கட்டளை."
 
-#: ../installation/preparation.rst:285
+#: ../installation/preparation.rst:289
 msgid "OVH"
 msgstr "OVH"
 
-#: ../installation/preparation.rst:287
+#: ../installation/preparation.rst:291
 #, fuzzy
 #| msgid ""
 #| "This hosting company offers to `change PHP version you use from your "
@@ -449,21 +467,11 @@ msgstr ""
 "பதிப்பை மாற்றுகிறது <https://docs.ovh.com/fr/hosting/configurer-l-php-sur-son-"
 "hebergent-web-mutu-2014/> ` _."
 
-#: ../installation/preparation.rst:291
-msgid ""
-"Many users have display images or attendance sheet issues on OVH hosts. The "
-"solution to this issue is to create a ``.ovhconfig`` file at your hosting "
-"root with the following contents:"
-msgstr ""
-"பல பயனர்கள் OVH ஓச்ட்களில் காட்சி படங்கள் அல்லது வருகை தாள் சிக்கல்கள் உள்ளன. இந்த "
-"சிக்கலுக்கான தீர்வு பின்வரும் உள்ளடக்கங்களுடன் உங்கள் ஓச்டிங் ரூட்டில் `` .ovhconfig`` கோப்பை "
-"உருவாக்குவதாகும்:"
-
-#: ../installation/preparation.rst:298
+#: ../installation/preparation.rst:294
 msgid "Nginx"
 msgstr "Nginx"
 
-#: ../installation/preparation.rst:300
+#: ../installation/preparation.rst:296
 #, fuzzy
 #| msgid ""
 #| "`Nginx webserver <https://nginx.com>`_ configuration is different from "
@@ -476,7 +484,7 @@ msgid ""
 "<https://nginx.org/en/docs/http/converting_rewrite_rules.html>`_)."
 msgstr ". /lieapeachache-htaccess/> `_)."
 
-#: ../installation/preparation.rst:302
+#: ../installation/preparation.rst:298
 msgid ""
 "So you have to convert restriction access files in Nginx configuration, as "
 "for example:"
@@ -484,11 +492,18 @@ msgstr ""
 "எனவே நீங்கள் கட்டுப்பாட்டு அணுகல் கோப்புகளை nginx உள்ளமைவில் மாற்ற வேண்டும், "
 "எடுத்துக்காட்டாக:"
 
-#: ../installation/preparation.rst:313
+#: ../installation/preparation.rst:306
+msgid ""
+"This is only needed when the whole ``galette`` directory is published, "
+"see :ref:`installation directory <installationdir>`. When the server only "
+"exposes ``webroot``, the other directories cannot be reached anyway."
+msgstr ""
+
+#: ../installation/preparation.rst:311
 msgid "Windows"
 msgstr "Windows"
 
-#: ../installation/preparation.rst:315
+#: ../installation/preparation.rst:313
 #, fuzzy
 #| msgid ""
 #| "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
@@ -501,7 +516,7 @@ msgstr ""
 "இங்கே விவரிக்கப்பட்டுள்ள நிறுவல் `xampp <https://www.apachefriends.org/xampp-"
 "windows.html>` _; பிற நிறுவல் முறைகள் உள்ளன, ஆனால் அவை இங்கே பட்டியலிடப்படவில்லை."
 
-#: ../installation/preparation.rst:317
+#: ../installation/preparation.rst:315
 msgid ""
 "First of all, download XAMPP on your computer. Let's install it under ``C:"
 "\\xampp``."
@@ -509,7 +524,7 @@ msgstr ""
 "முதலில், உங்கள் கணினியில் XAMPP ஐ பதிவிறக்கவும். அதை `` சி: \\ xampp`` இன் கீழ் "
 "நிறுவுவோம்."
 
-#: ../installation/preparation.rst:323
+#: ../installation/preparation.rst:321
 msgid ""
 "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), "
 "so you can start Apache and MySQL services."
@@ -517,7 +532,7 @@ msgstr ""
 "`` Xampp-control`` இயங்கக்கூடியதைத் தொடங்கவும் (நீங்கள் அதை `` c: \\ xampp`` இல் "
 "காணலாம்), எனவே நீங்கள் அப்பாச்சி மற்றும் MySQL சேவைகளைத் தொடங்கலாம்."
 
-#: ../installation/preparation.rst:329
+#: ../installation/preparation.rst:327
 #, fuzzy
 #| msgid ""
 #| "Once those steps done, download galette and move it to ``C:"
@@ -533,7 +548,7 @@ msgstr ""
 "கேலட்`` க்கு நகர்த்தவும், வலை பயன்பாடு http://127.0.0.1/galette/ இலிருந்து "
 "கிடைக்கும். இந்த முகவரி ஐப் பார்வையிடவும், எனவே நிறுவல் செயல்முறை தொடங்குகிறது."
 
-#: ../installation/preparation.rst:333
+#: ../installation/preparation.rst:331
 msgid ""
 "Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of "
 "the required extensions are already present, but commented (line begins with "
@@ -544,13 +559,27 @@ msgstr ""
 "தெரிவிக்கின்றன (வரி ஒரு \";\" உடன் தொடங்குகிறது), அவற்றை அவிழ்த்து XAMPP ஐ "
 "மறுதொடக்கம் செய்யுங்கள்."
 
-#: ../installation/preparation.rst:335
+#: ../installation/preparation.rst:333
 msgid ""
-"`openssl` extension is missing in the file, to activate it just add the "
-"following to your `php.ini`: ``extension=php_openssl.dll``"
+"If the ``openssl`` extension is not listed in the file, add the "
+"``extension=openssl`` line to it."
 msgstr ""
-"`OpenSsl` நீட்டிப்பு கோப்பில் இல்லை, அதை செயல்படுத்த, உங்கள்` php.ini` இல் "
-"பின்வருவனவற்றைச் சேர்க்கவும்: `` நீட்டிப்பு = php_openssl``"
+
+#~ msgid ""
+#~ "Many users have display images or attendance sheet issues on OVH hosts. "
+#~ "The solution to this issue is to create a ``.ovhconfig`` file at your "
+#~ "hosting root with the following contents:"
+#~ msgstr ""
+#~ "பல பயனர்கள் OVH ஓச்ட்களில் காட்சி படங்கள் அல்லது வருகை தாள் சிக்கல்கள் உள்ளன. இந்த "
+#~ "சிக்கலுக்கான தீர்வு பின்வரும் உள்ளடக்கங்களுடன் உங்கள் ஓச்டிங் ரூட்டில் `` .ovhconfig`` "
+#~ "கோப்பை உருவாக்குவதாகும்:"
+
+#~ msgid ""
+#~ "`openssl` extension is missing in the file, to activate it just add the "
+#~ "following to your `php.ini`: ``extension=php_openssl.dll``"
+#~ msgstr ""
+#~ "`OpenSsl` நீட்டிப்பு கோப்பில் இல்லை, அதை செயல்படுத்த, உங்கள்` php.ini` இல் "
+#~ "பின்வருவனவற்றைச் சேர்க்கவும்: `` நீட்டிப்பு = php_openssl``"
 
 #~ msgid "|folder| `data/templates_c`"
 #~ msgstr "|folder| `தரவு/வார்ப்புருக்கள்_சி`"
