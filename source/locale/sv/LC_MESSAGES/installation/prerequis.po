@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-21 18:01+0100\n"
 "PO-Revision-Date: 2026-12-21 08:08+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -31,11 +31,17 @@ msgstr "För att installera Galette behöver du uppfylla följande krav :"
 msgid "a web server (like Apache),"
 msgstr "en webbserver (som Apache),"
 
-#: ../installation/prerequis.rst:13
+#: ../installation/prerequis.rst:14
+msgid ""
+"Apache and `Nginx <https://nginx.org>`_ both have :ref:`configuration "
+"examples <installationsubdir>`. Apache needs its ``mod_rewrite`` module."
+msgstr ""
+
+#: ../installation/prerequis.rst:16
 msgid "PHP 8.3 or more recent,"
 msgstr "PHP 8.3 eller senare,"
 
-#: ../installation/prerequis.rst:15
+#: ../installation/prerequis.rst:18
 msgid ""
 "`ctype`, `curl`, `dom`, `fileinfo`, `filter`, `gd`, `gettext`, `iconv`, "
 "`intl`, `mbstring`, `session` and `SimpleXML`,"
@@ -43,15 +49,26 @@ msgstr ""
 "`ctype`, `curl`, `dom`, `fileinfo`, `filter`, `gd`, `gettext`, `iconv`, "
 "`intl`, `mbstring`, `session` och `SimpleXML`,"
 
-#: ../installation/prerequis.rst:16
+#: ../installation/prerequis.rst:19
 msgid "`PDO`, with `pdo_mysql` or `pdo_pgsql` depending on your database,"
 msgstr "`PDO`, med `pdo_mysql` eller `pdo_pgsql` beroende på databas,"
 
-#: ../installation/prerequis.rst:17
+#: ../installation/prerequis.rst:20
 msgid "`openssl` is recommended, but not required."
 msgstr "`openssl` rekommenderas men är inget krav."
 
-#: ../installation/prerequis.rst:19
+#: ../installation/prerequis.rst:22
+msgid "Applications that connect to the :ref:`API <api>` with OAuth 2 need it."
+msgstr ""
+
+#: ../installation/prerequis.rst:24
+msgid ""
+"Without it, neither these applications nor :ref:`signing in on other sites "
+"<openid_connect>` exist in Galette: their pages, settings and commands are "
+"not there. Everything else works, personal API tokens included."
+msgstr ""
+
+#: ../installation/prerequis.rst:26
 msgid ""
 "A database server, `MariaDB <https://mariadb.org>`_ 10.5 minimum (or MySQL "
 "8.0 minimum), or `PostgreSQL <https://postgresql.org>`_ 15 minimum."
@@ -59,14 +76,14 @@ msgstr ""
 "En databasserver, `MariaDB <https://mariadb.org>`_ minst 10.5 (eller MySQL "
 "minst 8.0), eller `PostgreSQL <https://postgresql.org>`_ minst 15."
 
-#: ../installation/prerequis.rst:21
+#: ../installation/prerequis.rst:28
 msgid ""
 "A recent web browser with Javascript enabled is also required to use Galette."
 msgstr ""
 "För att använda Galette krävs också en aktuell webbläsare med JavaScript "
 "aktiverat."
 
-#: ../installation/prerequis.rst:23
+#: ../installation/prerequis.rst:30
 msgid ""
 "Galette is tested continuously with recent versions of these components. If "
 "you encounter issues with a recent version, please let us know ;)"
@@ -74,14 +91,105 @@ msgstr ""
 "Galette testas löpande med nya versioner av dessa komponenter. Meddela oss "
 "gärna om du stöter på problem med en aktuell version ;)"
 
-#: ../installation/prerequis.rst:25
-msgid "Galette does not work on the following hostings:"
-msgstr "Galette fungerar inte hos följande webbhotell:"
+#: ../installation/prerequis.rst:32
+msgid ""
+"The installer checks the PHP version, the extensions and the database "
+"version, and tells you what is missing."
+msgstr ""
 
-#: ../installation/prerequis.rst:27
-msgid "Free,"
-msgstr "Free,"
+#: ../installation/prerequis.rst:37
+msgid "PHP settings"
+msgstr ""
 
-#: ../installation/prerequis.rst:28
-msgid "Olympe Networks."
-msgstr "Olympe Networks."
+#: ../installation/prerequis.rst:39
+msgid ""
+"Galette works with the default settings of most PHP installations. A few of "
+"them are still worth a check:"
+msgstr ""
+
+#: ../installation/prerequis.rst:41
+msgid ""
+"**Upload limits**: ``upload_max_filesize`` and ``post_max_size`` limit the "
+"size of the files sent to Galette (pictures, documents, attachments, "
+"imports), whatever its own :ref:`maximum upload sizes <upload_sizes>` say,"
+msgstr ""
+
+#: ../installation/prerequis.rst:42
+msgid ""
+"**Sending e-mails**: the *PHP mail() function* method needs PHP to be able "
+"to send messages; on Linux, ``sendmail_path`` must not be empty. If your "
+"host does not allow it, use a SMTP server, see :ref:`e-mail settings "
+"<pref_email>`,"
+msgstr ""
+
+#: ../installation/prerequis.rst:43
+msgid ""
+"**News**: the news shown on the dashboard are only loaded when "
+"``allow_url_fopen`` is enabled,"
+msgstr ""
+
+#: ../installation/prerequis.rst:44
+msgid ""
+"**OPcache** (optional): Galette is faster with it. PHP must be reloaded "
+"after an :ref:`update <update>`,"
+msgstr ""
+
+#: ../installation/prerequis.rst:45
+msgid ""
+"**sodium** (optional): :ref:`stored secrets <stored_secrets>` are encrypted "
+"with a slower implementation written in PHP if not present."
+msgstr ""
+
+#: ../installation/prerequis.rst:50
+msgid "Choosing a hosting"
+msgstr ""
+
+#: ../installation/prerequis.rst:52
+msgid ""
+"Galette runs on a dedicated or virtual server as well as on many shared "
+"hostings. Before choosing one, check that it provides:"
+msgstr ""
+
+#: ../installation/prerequis.rst:54
+msgid "**the versions above**: PHP, its extensions, and the database server,"
+msgstr ""
+
+#: ../installation/prerequis.rst:55
+msgid ""
+"**a dedicated directory**: a domain or a subdomain you can point to the "
+"``galette/webroot`` directory. Galette can run from a subdirectory instead, "
+"but it is less secure, see :ref:`installation directory <installationdir>`,"
+msgstr ""
+
+#: ../installation/prerequis.rst:56
+msgid ""
+"**HTTPS**: without it, passwords and members data are sent in clear text "
+"over the internet,"
+msgstr ""
+
+#: ../installation/prerequis.rst:57
+msgid ""
+"**scheduled tasks** (``cron``), for :ref:`automatic reminders and background "
+"sending <cron_tasks>`; Galette works without them,"
+msgstr ""
+
+#: ../installation/prerequis.rst:58
+msgid ""
+"**a shell access** (SSH), optional: it gives you the :doc:`command line <../"
+"command-line>`."
+msgstr ""
+
+#: ../installation/prerequis.rst:60
+msgid ""
+"Some hosting companies need a specific setup, see :ref:`specific cases "
+"<installation_specific_cases>`."
+msgstr ""
+
+#~ msgid "Galette does not work on the following hostings:"
+#~ msgstr "Galette fungerar inte hos följande webbhotell:"
+
+#~ msgid "Free,"
+#~ msgstr "Free,"
+
+#~ msgid "Olympe Networks."
+#~ msgstr "Olympe Networks."
