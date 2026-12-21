@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 23:21+0100\n"
-"PO-Revision-Date: 2026-12-21 09:00+0000\n"
+"PO-Revision-Date: 2026-12-21 09:19+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-user-"
@@ -21,11 +21,11 @@ msgstr ""
 
 #: ../usermanual/configuration.rst:5
 msgid "Fields Configuration"
-msgstr ""
+msgstr "Fältkonfiguration"
 
 #: ../usermanual/configuration.rst:8
 msgid "List fields"
-msgstr ""
+msgstr "Listfält"
 
 #: ../usermanual/configuration.rst:12
 msgid ""
@@ -33,21 +33,26 @@ msgid ""
 "order they will appear with a drag & drop interface. Related access rights "
 "can be set from core fields configuration (see below)."
 msgstr ""
+"Du kan välja vilka fält som visas i Galettes medlemslista och ordna dem "
+"genom att dra och släppa. Tillhörande åtkomsträttigheter anges i "
+"konfigurationen för kärnfält, se nedan."
 
 #: ../usermanual/configuration.rst:16
 msgid ""
 "The list must keep at least one field. The menu entry is **Core lists**."
-msgstr ""
+msgstr "Listan måste behålla minst ett fält. Menyposten heter **Kärnlistor**."
 
 #: ../usermanual/configuration.rst:18
 msgid ""
 "It is not possible to set access rights on id column, and parent will be "
 "accessible for staff members only."
 msgstr ""
+"Det går inte att ange åtkomsträttigheter för id-kolumnen, och överordnad "
+"medlem är bara tillgänglig för personalen."
 
 #: ../usermanual/configuration.rst:20
 msgid "List fields management"
-msgstr ""
+msgstr "Hantera listfält"
 
 #: ../usermanual/configuration.rst:27
 msgid ""
@@ -55,38 +60,48 @@ msgid ""
 "they are flagged with a `Dynamic field` label in the available fields and in "
 "the list. Separator and file fields cannot be displayed."
 msgstr ""
+"Medlemmarnas :ref:`dynamiska fält <dynamic_fields>` kan också läggas till i "
+"listan. De märks med `Dynamiskt fält` bland tillgängliga fält och i listan. "
+"Avgränsare och filfält kan inte visas."
 
 #: ../usermanual/configuration.rst:29
 msgid "In the members list:"
-msgstr ""
+msgstr "I medlemslistan:"
 
 #: ../usermanual/configuration.rst:31
 msgid ""
 "a dynamic field column is displayed only to users who can see the field, "
 "according to its access rights,"
 msgstr ""
+"en kolumn för ett dynamiskt fält visas bara för användare som får se fältet "
+"enligt dess åtkomsträttigheter,"
 
 #: ../usermanual/configuration.rst:32
 msgid ""
 "values longer than 20 characters are shortened; hover the value to read it "
 "entirely,"
 msgstr ""
+"värden som är längre än 20 tecken kortas av. Håll pekaren över värdet för "
+"att läsa det i sin helhet,"
 
 #: ../usermanual/configuration.rst:33
 msgid "values of a repeatable field are separated with commas,"
-msgstr ""
+msgstr "värden i ett upprepningsbart fält skiljs åt med kommatecken,"
 
 #: ../usermanual/configuration.rst:34
 msgid "a choice displays its label, and a boolean displays `Yes` or `No`."
 msgstr ""
+"ett valfält visar sin beteckning och ett booleskt fält visar `Ja` eller "
+"`Nej`."
 
 #: ../usermanual/configuration.rst:36
 msgid "Removing a dynamic field also removes its column from the list."
 msgstr ""
+"När ett dynamiskt fält tas bort försvinner även dess kolumn från listan."
 
 #: ../usermanual/configuration.rst:41
 msgid "Mandatory fields and access rights"
-msgstr ""
+msgstr "Obligatoriska fält och åtkomsträttigheter"
 
 #: ../usermanual/configuration.rst:43
 msgid ""
@@ -94,6 +109,9 @@ msgid ""
 "configuration may not suit your needs, but you can configure some elements "
 "easily ;)"
 msgstr ""
+"När du skapar eller redigerar en medlem är vissa fält obligatoriska. "
+"Standardkonfigurationen kanske inte passar dina behov, men du kan enkelt "
+"ändra vissa delar ;)"
 
 #: ../usermanual/configuration.rst:45
 msgid ""
@@ -101,22 +119,27 @@ msgid ""
 "fields available for members, and choose for each one if it is mandatory or "
 "not, as well as associated access rights:"
 msgstr ""
+"Via menyerna `Konfiguration` och `Kärnfält` får du tillgång till alla fält "
+"för medlemmar och kan välja om varje fält ska vara obligatoriskt samt ange "
+"dess åtkomsträttigheter:"
 
 #: ../usermanual/configuration.rst:47
 msgid "`Inaccessible` will make the field inaccessible for everyone,"
-msgstr ""
+msgstr "`Otillgänglig` gör fältet otillgängligt för alla,"
 
 #: ../usermanual/configuration.rst:48
 msgid ""
 "`Administrator` will make the field readable and writable for administrators "
 "only,"
 msgstr ""
+"`Administratör` gör fältet läsbart och skrivbart bara för administratörer,"
 
 #: ../usermanual/configuration.rst:49
 msgid ""
 "`Staff member` will make the field readable and writable for staff members "
 "and administrators,"
 msgstr ""
+"`Personal` gör fältet läsbart och skrivbart för personal och administratörer,"
 
 #: ../usermanual/configuration.rst:50
 msgid ""
@@ -124,26 +147,32 @@ msgid ""
 "managers on the members of groups they own, and for staff members and "
 "administrators,"
 msgstr ""
+"`Gruppansvarig` gör fältet läsbart och skrivbart för gruppansvariga för "
+"medlemmarna i deras grupper samt för personal och administratörer,"
 
 #: ../usermanual/configuration.rst:51
 msgid ""
 "`User, read/write` will make the field readable and writable for member, "
 "groups managers, staff members and administrators,"
 msgstr ""
+"`Användare, läs/skriv` gör fältet läsbart och skrivbart för medlemmen, "
+"gruppansvariga, personal och administratörer,"
 
 #: ../usermanual/configuration.rst:52
 msgid ""
 "`User, read only` will make the field read only for the members, but "
 "writable for groups managers, staff members and administrators."
 msgstr ""
+"`Användare, endast läsning` gör fältet skrivskyddat för medlemmarna men "
+"skrivbart för gruppansvariga, personal och administratörer."
 
 #: ../usermanual/configuration.rst:54
 msgid "Core fields management"
-msgstr ""
+msgstr "Hantera kärnfält"
 
 #: ../usermanual/configuration.rst:62
 msgid "Dynamic fields"
-msgstr ""
+msgstr "Dynamiska fält"
 
 #: ../usermanual/configuration.rst:64
 msgid ""
@@ -151,6 +180,8 @@ msgid ""
 "transactions. Some of them will be useless, but you may need fields that do "
 "not exist..."
 msgstr ""
+"Som standard har Galette många fält för medlemmar, bidrag och transaktioner. "
+"Vissa kanske inte behövs, men du kan behöva fält som saknas ..."
 
 #: ../usermanual/configuration.rst:66
 msgid ""
@@ -158,38 +189,40 @@ msgid ""
 "label, define if it is mandatory or not, and that's all : Galette will "
 "handle them automatically, just show the result ;)"
 msgstr ""
+"Här är det enkelt. Lägg bara till ett nytt dynamiskt fält med en beteckning "
+"och ange om det är obligatoriskt. Galette sköter resten automatiskt ;)"
 
 #: ../usermanual/configuration.rst:68
 msgid "There are several types of dynamic fields:"
-msgstr ""
+msgstr "Det finns flera typer av dynamiska fält:"
 
 #: ../usermanual/configuration.rst:70
 msgid "`separator`: just a label, like a part title,"
-msgstr ""
+msgstr "`avgränsare`: bara en beteckning, som en avsnittsrubrik,"
 
 #: ../usermanual/configuration.rst:71
 msgid "`free text`: multiline text area,"
-msgstr ""
+msgstr "`fritext`: textruta med flera rader,"
 
 #: ../usermanual/configuration.rst:72
 msgid "`single line`: one line text,"
-msgstr ""
+msgstr "`enradig text`: text på en rad,"
 
 #: ../usermanual/configuration.rst:73
 msgid "`choice`: a dropdown list,"
-msgstr ""
+msgstr "`val`: en rullgardinslista,"
 
 #: ../usermanual/configuration.rst:74
 msgid "`date`: a date field with a selector,"
-msgstr ""
+msgstr "`datum`: ett datumfält med väljare,"
 
 #: ../usermanual/configuration.rst:75
 msgid "`boolean`: a checkbox,"
-msgstr ""
+msgstr "`boolesk`: en kryssruta,"
 
 #: ../usermanual/configuration.rst:76
 msgid "`file`: add files."
-msgstr ""
+msgstr "`fil`: för att lägga till filer."
 
 #: ../usermanual/configuration.rst:78
 msgid ""
@@ -198,6 +231,10 @@ msgid ""
 "**Configuration**, then **Dynamic fields**, pick the form, and click on "
 "**Add**."
 msgstr ""
+"Dynamiska fält kan läggas till i formulären för medlemmar, bidrag och "
+"transaktioner samt i :ref:`inställningarna <pref_dynamic_fields>`. Gå till "
+"**Konfiguration**, sedan **Dynamiska fält**, välj formulär och klicka på "
+"**Lägg till**."
 
 #: ../usermanual/configuration.rst:84
 msgid ""
@@ -205,6 +242,9 @@ msgid ""
 "which causes issues trying to make searches. Now, every date is stored using "
 "the `Y-m-d` format."
 msgstr ""
+"Dynamiska datumfält lagrades tidigare i den inloggade användarens lokala "
+"format, vilket orsakade problem vid sökning. Nu lagras alla datum i formatet "
+"`Y-m-d`."
 
 #: ../usermanual/configuration.rst:86
 msgid ""
@@ -212,104 +252,115 @@ msgid ""
 "data using the related admin tool <admintools>` (⚠️ make sure to backup your "
 "database before! ⚠️)."
 msgstr ""
+"Om du använde dynamiska datumfält måste du :ref:`uppdatera dina data med det "
+"berörda administrationsverktyget <admintools>` (⚠️ säkerhetskopiera "
+"databasen först! ⚠️)."
 
 #: ../usermanual/configuration.rst:88
 msgid "While creating a new field (or editing an existing one); you also can:"
-msgstr ""
+msgstr "När du skapar ett nytt fält eller redigerar ett befintligt kan du också"
 
 #: ../usermanual/configuration.rst:90
 msgid "mark it as required,"
-msgstr ""
+msgstr "markera det som obligatoriskt,"
 
 #: ../usermanual/configuration.rst:91
 msgid "define access rights, the same as for core fields,"
-msgstr ""
+msgstr "ange åtkomsträttigheter, precis som för kärnfält,"
 
 #: ../usermanual/configuration.rst:92
 msgid "add extra information to help users."
-msgstr ""
+msgstr "lägga till extra information som hjälper användarna."
 
 #: ../usermanual/configuration.rst:94
 msgid "A dynamic field"
-msgstr ""
+msgstr "Ett dynamiskt fält"
 
 #: ../usermanual/configuration.rst:99
 msgid ""
 "Some field types like separators, dates and booleans, do not need any extra "
 "information; for others:"
 msgstr ""
+"Vissa fälttyper, som avgränsare, datum och booleska värden, behöver inga "
+"extra uppgifter. För övriga:"
 
 #: ../usermanual/configuration.rst:101
 msgid "`free text`:"
-msgstr ""
+msgstr "`fritext`:"
 
 #: ../usermanual/configuration.rst:103
 msgid "`width`: define number of columns,"
-msgstr ""
+msgstr "`bredd`: ange antal kolumner,"
 
 #: ../usermanual/configuration.rst:104
 msgid "`height`: define number of rows."
-msgstr ""
+msgstr "`höjd`: ange antal rader."
 
 #: ../usermanual/configuration.rst:106
 msgid "`single line`:"
-msgstr ""
+msgstr "`enradig text`:"
 
 #: ../usermanual/configuration.rst:108
 msgid "`width`: field width,"
-msgstr ""
+msgstr "`bredd`: fältets bredd,"
 
 #: ../usermanual/configuration.rst:109
 msgid "`size`: number of characters,"
-msgstr ""
+msgstr "`storlek`: antal tecken,"
 
 #: ../usermanual/configuration.rst:110
 msgid "`repeat`: number of possible occurrences."
-msgstr ""
+msgstr "`upprepning`: antal möjliga förekomster."
 
 #: ../usermanual/configuration.rst:112
 msgid "`choice`:"
-msgstr ""
+msgstr "`val`:"
 
 #: ../usermanual/configuration.rst:114
 msgid "`values`: possible values for the dropdown."
-msgstr ""
+msgstr "`värden`: möjliga värden i rullgardinslistan."
 
 #: ../usermanual/configuration.rst:116
 msgid "`file`:"
-msgstr ""
+msgstr "`fil`:"
 
 #: ../usermanual/configuration.rst:118
 msgid ""
 "`size`: maximum file size, in KiB (this size is limited to the one for the "
 "PHP configuration)."
-msgstr ""
+msgstr "`storlek`: maximal filstorlek i KiB, begränsad av PHP-konfigurationen."
 
 #: ../usermanual/configuration.rst:119
 msgid ""
 "stored files must have one of the :ref:`allowed extensions "
 "<upload_extensions>`."
 msgstr ""
+"Lagrade filer måste ha en av de :ref:`tillåtna filändelserna "
+"<upload_extensions>`."
 
 #: ../usermanual/configuration.rst:121
 msgid "Fields that hold a value also accept:"
-msgstr ""
+msgstr "Fält som innehåller ett värde har också följande alternativ:"
 
 #: ../usermanual/configuration.rst:123
 msgid "**Min Size**: for single line fields, the minimum number of characters,"
-msgstr ""
+msgstr "**Minsta storlek**: minsta antal tecken för enradiga fält,"
 
 #: ../usermanual/configuration.rst:124
 msgid ""
 "**Information**: a help text displayed along with the field; check **Display "
 "information above input** to display it above the field rather than under it,"
 msgstr ""
+"**Information**: hjälptext som visas tillsammans med fältet. Markera **Visa "
+"information ovanför inmatningen** för att visa den ovanför i stället för "
+"under fältet,"
 
 #: ../usermanual/configuration.rst:125
 msgid ""
 "**Width in forms**: whether the field takes the full width of the form, or "
 "half of it."
 msgstr ""
+"**Bredd i formulär**: om fältet upptar hela eller halva formulärets bredd."
 
 #: ../usermanual/configuration.rst:129
 msgid ""
@@ -317,16 +368,19 @@ msgid ""
 "can see or fill in the field, members, group managers, staff members or "
 "administrators."
 msgstr ""
+"**Behörigheter** för ett nytt fält är satta till **Otillgänglig**. Välj "
+"vilka som får se eller fylla i fältet: medlemmar, gruppansvariga, personal "
+"eller administratörer."
 
 #: ../usermanual/configuration.rst:134
 msgid "Repeatable fields"
-msgstr ""
+msgstr "Upprepningsbara fält"
 
 #: ../usermanual/configuration.rst:138
 msgid ""
 "Choice, date and file fields can be repeated too, not only single line "
 "fields."
-msgstr ""
+msgstr "Även val-, datum- och filfält kan upprepas, inte bara enradiga fält."
 
 #: ../usermanual/configuration.rst:140
 msgid ""
@@ -335,16 +389,23 @@ msgid ""
 "of values, or to ``0`` for no limit. Leave it empty, or set it to ``1``, for "
 "a field that holds a single value."
 msgstr ""
+"Enradiga fält, val-, datum- och filfält kan innehålla flera värden, till "
+"exempel flera telefonnummer. Ange högsta antal värden med alternativet "
+"**Upprepa**, eller ``0`` för obegränsat antal. Lämna det tomt eller ange "
+"``1`` för ett fält med ett enda värde."
 
 #: ../usermanual/configuration.rst:142
 msgid "A repeatable dynamic field"
-msgstr ""
+msgstr "Ett upprepningsbart dynamiskt fält"
 
 #: ../usermanual/configuration.rst:147
 msgid ""
 "On the form, the field is displayed once, with an **Add** button and the "
 "number of values that can still be added. Each click adds one more value."
 msgstr ""
+"I formuläret visas fältet en gång med en knapp **Lägg till** och antalet "
+"värden som återstår att lägga till. Varje klick lägger till ytterligare ett "
+"värde."
 
 #: ../usermanual/configuration.rst:151
 msgid ""
@@ -352,14 +413,17 @@ msgid ""
 "picked, rather than one list per value. Its option is named **Values that "
 "can be picked**: ``0`` lets as many values as wanted be picked."
 msgstr ""
+"Ett upprepningsbart valfält är en enda lista där flera värden kan väljas, i "
+"stället för en lista per värde. Alternativet heter **Värden som kan "
+"väljas**. Med ``0`` kan valfritt antal värden väljas."
 
 #: ../usermanual/configuration.rst:153
 msgid "A repeatable dynamic field on the member form"
-msgstr ""
+msgstr "Ett upprepningsbart dynamiskt fält i medlemsformuläret"
 
 #: ../usermanual/configuration.rst:159
 msgid "Labels translation"
-msgstr ""
+msgstr "Översätta beteckningar"
 
 #: ../usermanual/configuration.rst:161
 msgid ""
@@ -369,6 +433,11 @@ msgid ""
 "such as the slogan or the member card texts. Galette proposes an interface "
 "to translate those labels in each available language."
 msgstr ""
+"Galette hanterar flera språk, men vissa texter skriver du själv på ett enda "
+"språk. Det gäller namn på dynamiska fält, statusar, bidragstyper, "
+"betalningstyper, sociala nätverk och dokumenttyper samt vissa inställningar, "
+"till exempel sloganen och texterna på medlemskortet. Galette har ett "
+"gränssnitt för att översätta beteckningarna till varje tillgängligt språk."
 
 #: ../usermanual/configuration.rst:163
 msgid ""
@@ -376,6 +445,9 @@ msgid ""
 "translation for this language is filled in, the others are empty. When a "
 "translation is empty, the original text is displayed."
 msgstr ""
+"En ny beteckning anses vara skriven på Galettes aktuella språk. "
+"Översättningen till det språket fylls i och de övriga lämnas tomma. Om en "
+"översättning är tom visas originaltexten."
 
 #: ../usermanual/configuration.rst:165
 msgid ""
@@ -385,20 +457,27 @@ msgid ""
 "the **Translate** links of the preferences, open the same form for one label "
 "only."
 msgstr ""
+"Gå till **Konfiguration**, sedan **Översättning av beteckningar**, välj "
+"beteckningen och skriv dess översättning på varje språk. Ikonen **Översätt** "
+"i listorna över statusar, bidragstyper, betalningstyper och dynamiska fält "
+"samt länkarna **Översätt** i inställningarna öppnar samma formulär för en "
+"enda beteckning."
 
 #: ../usermanual/configuration.rst:167
 msgid "Translating a label typed in French"
-msgstr ""
+msgstr "Översätta en beteckning skriven på franska"
 
 #: ../usermanual/configuration.rst:175
 msgid "Labels provided by Galette"
-msgstr ""
+msgstr "Beteckningar som tillhandahålls av Galette"
 
 #: ../usermanual/configuration.rst:179
 msgid ""
 "Translations of the labels provided by Galette are displayed, instead of an "
 "empty form whose values were not used."
 msgstr ""
+"I stället för ett tomt formulär vars värden inte används visas "
+"översättningarna av beteckningarna från Galette."
 
 #: ../usermanual/configuration.rst:181
 msgid ""
@@ -408,10 +487,15 @@ msgid ""
 "to the `Galette translation on Weblate <https://hosted.weblate.org/projects/"
 "galette/>`_."
 msgstr ""
+"Standardstatusar, bidragstyper och betalningstyper tillhandahålls av Galette "
+"och översätts tillsammans med programmet. Deras översättningsformulär visar "
+"översättningarna skrivskyddat. För att förbättra dem kan du bidra till "
+"`Galettes översättning på Weblate <https://hosted.weblate.org/projects/"
+"galette/>`_."
 
 #: ../usermanual/configuration.rst:183
 msgid "Read-only translations of a label provided by Galette"
-msgstr ""
+msgstr "Skrivskyddade översättningar av en beteckning från Galette"
 
 #: ../usermanual/configuration.rst:188
 msgid ""
@@ -419,6 +503,9 @@ msgid ""
 "translations: the new label is then a text of your own, to be translated "
 "like any other."
 msgstr ""
+"Redigeringsformuläret påminner om att en ändring av en sådan beteckning "
+"ersätter dess automatiska översättningar. Den nya beteckningen blir då en "
+"egen text som måste översättas som vanligt."
 
 #: ../usermanual/configuration.rst:190
 msgid "Editing a contribution type"
@@ -426,18 +513,22 @@ msgstr "Redigera en bidragstyp"
 
 #: ../usermanual/configuration.rst:198
 msgid "Changing a label"
-msgstr ""
+msgstr "Ändra en beteckning"
 
 #: ../usermanual/configuration.rst:202
 msgid ""
 "Translations can be kept when a label is changed. They used to be reset."
 msgstr ""
+"Översättningarna kan behållas när en beteckning ändras. Tidigare "
+"nollställdes de."
 
 #: ../usermanual/configuration.rst:204
 msgid ""
 "When you change one of your own labels, its edit form proposes to **keep its "
 "translations in other languages**, checked by default:"
 msgstr ""
+"När du ändrar en egen beteckning erbjuder formuläret att **behålla "
+"översättningarna till andra språk**, vilket är markerat som standard:"
 
 #: ../usermanual/configuration.rst:206
 msgid ""
@@ -445,21 +536,29 @@ msgid ""
 "Keep it checked to fix a typo, or for a change that does not alter the "
 "meaning,"
 msgstr ""
+"**Markerat**: översättningarna till andra språk kopieras till den nya "
+"beteckningen. Behåll markeringen för att rätta ett skrivfel eller göra en "
+"ändring som inte påverkar betydelsen,"
 
 #: ../usermanual/configuration.rst:207
 msgid ""
 "**Unchecked**: translations are reset, as for a new label. Uncheck it when "
 "the meaning changes, since existing translations would no longer be right."
 msgstr ""
+"**Avmarkerat**: översättningarna nollställs som för en ny beteckning. "
+"Avmarkera om betydelsen ändras så att de tidigare översättningarna inte "
+"längre stämmer."
 
 #: ../usermanual/configuration.rst:209
 msgid ""
 "In both cases, the translation in the current language becomes the new label."
 msgstr ""
+"I båda fallen blir översättningen på det aktuella språket den nya "
+"beteckningen."
 
 #: ../usermanual/configuration.rst:211
 msgid "Keeping translations when changing a dynamic field name"
-msgstr ""
+msgstr "Behålla översättningar när ett dynamiskt fälts namn ändras"
 
 #: ../usermanual/configuration.rst:216
 msgid ""
@@ -467,10 +566,13 @@ msgid ""
 "type for example: they share the same translations, which are kept as long "
 "as one of them still uses the label."
 msgstr ""
+"Samma beteckning kan användas av flera objekt, till exempel en status och en "
+"bidragstyp. De delar då översättningar som behålls så länge något av "
+"objekten använder beteckningen."
 
 #: ../usermanual/configuration.rst:221
 msgid "Emails contents"
-msgstr ""
+msgstr "E-postinnehåll"
 
 #: ../usermanual/configuration.rst:223
 msgid ""
@@ -479,10 +581,14 @@ msgid ""
 "add a new member or a new contribution, or from the lost password feature "
 "for example."
 msgstr ""
+"Beroende på konfigurationen (se :ref:`inställningarna <pref_email>`) kan "
+"administrativa e-postmeddelanden skickas till användare och/eller "
+"administratörer, till exempel när en medlem eller ett bidrag läggs till "
+"eller via funktionen för glömt lösenord."
 
 #: ../usermanual/configuration.rst:225
 msgid "Defaults are provided, but you can change them."
-msgstr ""
+msgstr "Standardtexter finns, men du kan ändra dem."
 
 #: ../usermanual/configuration.rst:227
 msgid ""
@@ -490,16 +596,21 @@ msgid ""
 "``{VARIABLE}`` form - that will be replaced automatically on sending. Be "
 "careful not to forget any of those, that could cause sending issues."
 msgstr ""
+"Texterna innehåller variabler av formen ``{VARIABLE}`` som ersätts "
+"automatiskt när meddelandet skickas. Se till att ingen glöms bort, eftersom "
+"det kan orsaka problem vid utskick."
 
 #: ../usermanual/configuration.rst:229
 msgid "Edit mail send to a new member in french"
-msgstr ""
+msgstr "Redigera meddelandet till en ny medlem på franska"
 
 #: ../usermanual/configuration.rst:236
 msgid ""
 "Emails are listed with their state, and only the texts you customize are "
 "stored: the others follow Galette updates."
 msgstr ""
+"E-postmeddelanden listas med sin status. Bara de texter du anpassar lagras, "
+"övriga följer Galettes uppdateringar."
 
 #: ../usermanual/configuration.rst:238
 msgid ""
@@ -507,46 +618,57 @@ msgid ""
 "has its own texts. The list displays all emails, including those added by "
 "plugins, with their recipient and their state:"
 msgstr ""
+"Öppna **Konfiguration**, sedan **E-postinnehåll**. Välj språk, eftersom "
+"varje språk har egna texter. Listan visar alla meddelanden, även dem som "
+"insticksmoduler lagt till, med mottagare och status:"
 
 #: ../usermanual/configuration.rst:240
 msgid ""
 "**Default**: the text provided by Galette is used. It follows updates, new "
 "translations included,"
 msgstr ""
+"**Standard**: texten från Galette används och följer uppdateringar, "
+"inklusive nya översättningar,"
 
 #: ../usermanual/configuration.rst:241
 msgid "**Customized**: your own text is used. Updates never change it,"
-msgstr ""
+msgstr "**Anpassad**: din egen text används. Uppdateringar ändrar den aldrig,"
 
 #: ../usermanual/configuration.rst:242
 msgid ""
 "**Default text changed**: your own text is still used, but the default one "
 "has changed since you customized it."
 msgstr ""
+"**Standardtexten har ändrats**: din text används fortfarande, men "
+"standardtexten har ändrats sedan du anpassade den."
 
 #: ../usermanual/configuration.rst:244
 msgid "Emails list, with their recipient and their state"
-msgstr ""
+msgstr "E-postlista med mottagare och status"
 
 #: ../usermanual/configuration.rst:249
 msgid ""
 "Click on an email to change its subject and its body, then save. Saving a "
 "text that is the same as the default one does not customize it."
 msgstr ""
+"Klicka på ett meddelande för att ändra ämne och brödtext och spara sedan. Om "
+"texten är likadan som standardtexten räknas den inte som anpassad."
 
 #: ../usermanual/configuration.rst:251
 msgid "On a customized text, you can also:"
-msgstr ""
+msgstr "För en anpassad text kan du också"
 
 #: ../usermanual/configuration.rst:253
 msgid "**Show the default text**, displayed next to yours,"
-msgstr ""
+msgstr "välja **Visa standardtexten**, som visas bredvid din egen,"
 
 #: ../usermanual/configuration.rst:254
 msgid ""
 "go **Back to the default text**: after a confirmation, your text is lost for "
 "this email and this language only."
 msgstr ""
+"välja **Tillbaka till standardtexten**. Efter bekräftelse försvinner din "
+"text för just detta meddelande och språk."
 
 #: ../usermanual/configuration.rst:256
 msgid ""
@@ -554,16 +676,21 @@ msgid ""
 "yours. Choose **Keep mine** to go on with your text - it becomes "
 "**Customized** again - or go back to the default one."
 msgstr ""
+"När standardtexten har ändrats erbjuder ett meddelande att **Jämföra** den "
+"med din. Välj **Behåll min** för att fortsätta använda din text, som då blir "
+"**Anpassad** igen, eller återgå till standardtexten."
 
 #: ../usermanual/configuration.rst:258
 msgid "Comparing a customized text with a default text that has changed"
-msgstr ""
+msgstr "Jämföra en anpassad text med en ändrad standardtext"
 
 #: ../usermanual/configuration.rst:263
 msgid ""
 "To go back to the default texts for all emails and all languages at once, "
 "use the :ref:`administration tools <admintools>`."
 msgstr ""
+"För att återgå till standardtexterna för alla meddelanden och språk på en "
+"gång använder du :ref:`administrationsverktygen <admintools>`."
 
 #: ../usermanual/configuration.rst:265
 msgid ""
@@ -572,49 +699,61 @@ msgid ""
 "as they are, and displayed as **Customized**: if you did not change them "
 "yourself, go back to the default text to get updates."
 msgstr ""
+"Vid uppdatering från en tidigare version följer texter som är likadana som "
+"Galettes standardtexter fortsatta uppdateringar. Övriga behålls och visas "
+"som **Anpassade**. Om du inte själv har ändrat dem kan du återgå till "
+"standardtexten för att få uppdateringar."
 
 #: ../usermanual/configuration.rst:267
 msgid ""
 "Line breaks are now typed as is. The ``{BR}`` and ``{NEWLINE}`` variables "
 "are no longer proposed, but they still work in existing texts."
 msgstr ""
+"Radbrytningar skrivs numera direkt. Variablerna ``{BR}`` och ``{NEWLINE}`` "
+"föreslås inte längre men fungerar fortfarande i befintliga texter."
 
 #: ../usermanual/configuration.rst:269
 msgid "An email will be sent to member when:"
-msgstr ""
+msgstr "Ett e-postmeddelande skickas till medlemmen när"
 
 #: ../usermanual/configuration.rst:271
 msgid ""
 "they register on their own. This mail contains authentication information,"
 msgstr ""
+"personen registrerar sig själv. Meddelandet innehåller "
+"autentiseringsuppgifter,"
 
 #: ../usermanual/configuration.rst:272
 msgid ""
 "their card is added or edited by someone else (if the corresponding box is "
 "checked),"
 msgstr ""
+"någon annan lägger till eller redigerar personens kort, om motsvarande ruta "
+"är markerad,"
 
 #: ../usermanual/configuration.rst:273
 msgid "they use the lost password feature,"
-msgstr ""
+msgstr "personen använder funktionen för glömt lösenord,"
 
 #: ../usermanual/configuration.rst:274
 msgid ""
 "a new contribution is attached to their account (if the corresponding box is "
 "checked)."
 msgstr ""
+"ett nytt bidrag kopplas till personens konto, om motsvarande ruta är "
+"markerad."
 
 #: ../usermanual/configuration.rst:276
 msgid "An email will be send to administrators when:"
-msgstr ""
+msgstr "Ett e-postmeddelande skickas till administratörerna när"
 
 #: ../usermanual/configuration.rst:278
 msgid "a new member is added or registers on their own,"
-msgstr ""
+msgstr "en ny medlem läggs till eller registrerar sig själv,"
 
 #: ../usermanual/configuration.rst:279
 msgid "a new contribution is attached to a member account."
-msgstr ""
+msgstr "ett nytt bidrag kopplas till ett medlemskonto."
 
 #: ../usermanual/configuration.rst:281
 msgid ""
@@ -624,6 +763,10 @@ msgid ""
 "conditioned on a checkbox from the user interface, excepting for self "
 "registration messages that will always be sent."
 msgstr ""
+"E-post skickas förstås bara om Galettes konfiguration tillåter det och är "
+"korrekt. Meddelanden till administratörer konfigureras globalt i "
+"inställningarna, medan e-post till medlemmar styrs av en kryssruta i "
+"gränssnittet. Meddelanden om egen registrering skickas alltid."
 
 #: ../usermanual/configuration.rst:283
 msgid ""
@@ -632,6 +775,9 @@ msgid ""
 "others will be only on some conditions. Refer to the inline help on Galette "
 "interface to know more."
 msgstr ""
+"Flera variabler som ersätts automatiskt vid utskick finns för både ämnesrad "
+"och innehåll. Vissa kan användas i alla meddelanden, andra bara under vissa "
+"förutsättningar. Läs hjälpen i Galettes gränssnitt för mer information."
 
 #: ../usermanual/configuration.rst:285
 msgid ""
