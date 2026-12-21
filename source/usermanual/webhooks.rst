@@ -93,9 +93,7 @@ Every request carries a JSON body with the event type, the date it occurred on, 
        }
    }
 
-.. versionadded:: 1.4.0
-
-   Contributions and transactions carry a ``currency`` key: the ISO 4217 code of the :ref:`currency of the association <pref_currency>`, such as ``EUR``, or ``null`` when it is not set.
+Contributions and transactions carry a ``currency`` key: the ISO 4217 code of the :ref:`currency of the association <pref_currency>`, such as ``EUR``, or ``null`` when it is not set.
 
 Members fields follow the :ref:`core fields access rights <fields_acls>`: a field is sent only if a user with the webhook **data access level** - staff member or administrator - is allowed to see it. The password is never sent, whatever the level. Choose the lowest level the service actually needs.
 
