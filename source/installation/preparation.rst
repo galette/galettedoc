@@ -269,10 +269,6 @@ Just copy the |folder| ``galette`` directory of the uncompressed directory obtai
 
 The |folder| ``bin`` directory is only useful if you have a shell access on your host; if so, copy it next to ``galette``. Other files are not needed, see :ref:`archive contents <archivecontents>`.
 
-.. image:: ../_styles/static/images/installation/filezilla.jpg
-   :scale: 50 %
-   :align: center
-
 Where to copy it on your host is explained in the :ref:`installation directory <installationdir>` section.
 
 .. _installation_specific_cases:
@@ -314,15 +310,7 @@ Installation described here rely on `XAMPP <https://www.apachefriends.org/>`_; o
 
 First of all, download XAMPP on your computer. Let's install it under ``C:\xampp``.
 
-.. image:: ../_styles/static/images/installation/windows/xampp_directory.jpg
-   :scale: 50 %
-   :align: center
-
 Launch the ``xampp-control`` executable (you can find it in ``C:\xampp``), so you can start Apache and MySQL services.
-
-.. image:: ../_styles/static/images/installation/windows/xampp_control.jpg
-   :scale: 50 %
-   :align: center
 
 Once those steps done, download Galette, uncompress it and move the |folder| ``galette`` directory it contains to ``C:\xampp\htdocs\galette``; web application will be available from http://127.0.0.1/galette/. Just visit this URL so the installation process begin.
 
