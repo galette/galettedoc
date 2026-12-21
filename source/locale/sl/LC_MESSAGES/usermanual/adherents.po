@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: 2026-12-20 22:24+0000\n"
+"PO-Revision-Date: 2026-12-21 17:01+0000\n"
 "Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
@@ -120,12 +120,20 @@ msgid ""
 "may be swapped: \"Jean-Pierre Dupont\" and \"DUPONT jean pierre\" have the "
 "same name."
 msgstr ""
+"Galette preveri, ali že obstaja član z enakim imenom, preden doda novega "
+"člana oziroma ob spremembi imena ali priimka obstoječega člana. Pri "
+"primerjavi imen se ne upoštevajo velikost črk, naglasi, vezaji, apostrofi "
+"ali presledki, prav tako pa sta ime in priimek lahko zamenjana: »Jean-Pierre "
+"Dupont« in »DUPONT jean pierre« se obravnavata kot isto ime."
 
 #: ../usermanual/adherents.rst:48
 msgid ""
 "When such members exist, nothing is stored: the form is displayed again with "
 "what you entered, and lists them above the form:"
 msgstr ""
+"Če so najdeni člani z enakim imenom, se podatki ne shranijo; obrazec se "
+"ponovno prikaže z vnesenimi podatki, nad njim pa se izpiše seznam najdenih "
+"oseb:"
 
 #: ../usermanual/adherents.rst:50
 msgid ""
@@ -133,18 +141,25 @@ msgid ""
 "date when it is known; **Same birth date** flags the ones born on the same "
 "day,"
 msgstr ""
+"vsak član je povezan s svojo kartoteko, ki se odpre v novem zavihku, in "
+"prikazuje datum rojstva (če je znan); oznaka **Isti datum rojstva** opozori "
+"na osebe, rojene na isti dan,"
 
 #: ../usermanual/adherents.rst:51
 msgid ""
 "members you are not allowed to see, out of the groups you manage for "
 "example, are only counted, without their name,"
 msgstr ""
+"člani, do katerih nimate dostopa (na primer tisti, ki niso v skupinah, ki "
+"jih upravljate), so le prešteti, njihova imena pa niso prikazana,"
 
 #: ../usermanual/adherents.rst:52
 msgid ""
 "check **This is another person, store anyway** and store again to add the "
 "member."
 msgstr ""
+"če želite člana kljub temu dodati, označite možnost **To je druga oseba, "
+"vseeno shrani** in ponovno sprožite shranjevanje."
 
 #: ../usermanual/adherents.rst:54
 msgid ""
@@ -153,11 +168,17 @@ msgid ""
 "already has this name. Members with the same name are then written in the "
 "history, and listed in the email sent to the administrators."
 msgstr ""
+"Če se član registrira prek javnih strani ali doda svojega otroka, sistem ne "
+"prikaže nobenega opozorila; član se shrani, ne da bi bil uporabnik obveščen, "
+"da ime že obstaja. Podatki o članih z enakim imenom se nato zabeležijo v "
+"zgodovino in navedejo v e-poštnem sporočilu, poslanem administratorjem."
 
 #: ../usermanual/adherents.rst:56
 msgid ""
 "This check can be turned off from the :ref:`preferences <pref_parameters>`."
 msgstr ""
+"To preverjanje lahko izklopite v razdelku :ref:`nastavitve <pref_parameters>"
+"`."
 
 #: ../usermanual/adherents.rst:59
 msgid "Duplicate, remove"
@@ -917,22 +938,33 @@ msgid ""
 "<member_homonyms>`. **Rows with the same name as a member** tells what to do "
 "with them:"
 msgstr ""
+"Prav tako so navedene vrstice, ki vsebujejo ime, enako imenu že obstoječega "
+"člana ali imenu v predhodni vrstici datoteke; primerjava poteka na enak "
+"način kot v :ref:`obrazcu za člane <member_homonyms>`. Možnost **Vrstice z "
+"imenom, enakim imenu člana** določa, kako naj sistem ravna v takih primerih:"
 
 #: ../usermanual/adherents.rst:339
 msgid ""
 "**Stop and list them**, the default: nothing is imported; each row is listed "
 "with the members or rows having the same name,"
 msgstr ""
+"**Ustavi in izpiši seznam** (privzeta nastavitev): nič se ne uvozi; vsaka "
+"sporna vrstica je navedena skupaj s člani ali drugimi vrsticami, ki imajo "
+"enako ime,"
 
 #: ../usermanual/adherents.rst:340
 msgid ""
 "**Skip them**: other rows are imported; skipped rows are listed, and counted,"
 msgstr ""
+"**Preskoči**: ostale vrstice se uvozijo; preskočene vrstice so navedene na "
+"seznamu in preštete,"
 
 #: ../usermanual/adherents.rst:341
 msgid ""
 "**Import them anyway**: rows are imported as any other one, and still listed."
 msgstr ""
+"**Vseeno uvozi**: vrstice se uvozijo enako kot vse druge, vendar so kljub "
+"temu navedene na seznamu."
 
 #: ../usermanual/adherents.rst:343
 msgid ""
@@ -940,6 +972,9 @@ msgid ""
 "next imports. This choice is not offered when the check is turned off in "
 "the :ref:`preferences <pref_parameters>`."
 msgstr ""
+"Poskusni uvoz deluje enako kot dejanski uvoz. Galette si zapomni vašo izbiro "
+"za prihodnje uvoze. Ta možnost ni na voljo, če je preverjanje izklopljeno v "
+":ref:`nastavitvah <pref_parameters>`."
 
 #: ../usermanual/adherents.rst:347
 msgid ""
