@@ -281,20 +281,12 @@ Specific cases
 Ionos
 -----
 
-If you're hosted on Ionos; and want to use a specific subdomain for Galette, you must create your subdomain from their UI, and make it points to the ``webroot`` directory. You also have to edit the ``.htaccess`` file it contains, and uncomment the ``RewriteBase /`` directive.
+If you're hosted on Ionos and want to use a specific subdomain for Galette, create the subdomain from their UI, and make it point to the ``webroot`` directory. Ionos also requires a ``RewriteBase /`` line in the ``.htaccess`` file of that directory: add it right after ``RewriteEngine On``.
 
 OVH
 ---
 
 This hosting company offers to `change PHP version you use from your customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/configure-your-web-hosting>`_.
-
-.. warning::
-
-   Many users have display images or attendance sheet issues on OVH hosts. The solution to this issue is to create a ``.ovhconfig`` file at your hosting root with the following contents:
-
-   ::
-
-      app.engine=phpcgi
 
 Nginx
 -----
@@ -308,6 +300,8 @@ So you have to convert restriction access files in Nginx configuration, as for e
    location ~ /(data|config|lib)/ {
        deny all;
    }
+
+This is only needed when the whole ``galette`` directory is published, see :ref:`installation directory <installationdir>`. When the server only exposes ``webroot``, the other directories cannot be reached anyway.
 
 .. _installationwindows:
 
