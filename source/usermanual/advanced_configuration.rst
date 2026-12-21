@@ -100,6 +100,29 @@ The **Previous versions** card only shows when the cache sits in its default dir
 
 Some caches are not cleared along with the others, since clearing them is not free: the towns located for the :ref:`maps <maps>`, the date telemetry data were last sent, and the requests recorded by the debug bar. They can only be cleared one by one, with the :ref:`galette:cache:clear command <cli_cache_clear>`, which also lists what each cache holds.
 
+.. _advanced_config_emergency:
+
+Emergency
+=========
+
+.. versionadded:: 1.4.0
+
+When an account or an access is compromised - a stolen password or a leaked API token, for example - the **Emergency** tab cuts what is open, without waiting for sessions or tokens to expire. Change the compromised passwords first: otherwise, whoever holds them signs in again.
+
+.. image:: ../_styles/static/images/usermanual/advanced_config_emergency.png
+   :scale: 50%
+   :align: center
+   :alt: The emergency tab of the advanced configuration
+
+Two actions are offered. Neither can be undone, and your password is asked again for each of them:
+
+* **Sign everybody out**: every session is closed at its next request; everybody but you has to sign in again,
+* **Revoke all API accesses**: every :ref:`personal token <api_tokens>` and every access given to :ref:`applications <api_applications>` is revoked; the tab tells how many are open. Applications stay declared, but members have to give them access again.
+
+Both actions are recorded in the :ref:`history <history>`. The ``sessions:close`` and ``api:token:revoke --all`` commands do the same from the :doc:`command line </command-line>`.
+
+The tab also tells whether :ref:`webhooks <webhooks>` and the :ref:`REST API <api>` are enabled, and links to the **Security parameters** of the preferences, where they are turned off and on again.
+
 .. _upload_extensions:
 
 Change allowed file extensions
