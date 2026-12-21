@@ -10,7 +10,7 @@ If you are using an old Galette release, it's time to update.
 
    An update is often not something light, your data may be modified. So, please make sure you made **a backup of your current database**, or you may lose all or a part of your data.
 
-   A backup of all Galette files is also recommended it would be helpful if you find a bug that prevent you to migrate and have to restore an old version;
+   A backup of all Galette files is also recommended: it will help if a bug prevents the update and you have to restore the previous version.
 
 .. note::
 
@@ -23,6 +23,8 @@ Updating files
 
 First, logout from your instance, and make sure to use a maintenance mode to prevent other users to reach the instance.
 
+Galette has its own :ref:`maintenance mode <galettemodes>`: only the super administrator can log in. To enable it, add the ``define('GALETTE_MODE', 'MAINT');`` line to the ``config/behavior.inc.php`` file (see :ref:`behavior configuration <behavior>`). Enable it before you back up the database, so no one changes the data after the backup.
+
 Then, download latest Galette version and uncompress it in a new :ref:`installation directory <installationdir>`. For more information on files installation, refer to the :ref:`prepare installation <preparation>` section.
 
 Put the new installation directory next to the current one - for example ``/var/www/galette-1.3.1`` beside ``/var/www/galette-1.3.0``. Do not copy new files over the old ones: files removed from Galette would stay on your server. Do not forget to set :ref:`file permissions <droitsfichiers>` on the new directory.
@@ -33,6 +35,7 @@ Some directories keep data and/or configurations and should be copied back to th
 * ``config/encryption.key``, since Galette 1.4: without it, :ref:`stored secrets <stored_secrets>` such as the SMTP password cannot be read anymore,
 * ``data/photos`` your members photos and logos,
 * ``data/exports`` contains CSV exports,
+* ``data/imports`` contains the CSV files uploaded to be imported,
 * ``data/files`` contains files from dynamic fields of type file,
 * ``data/attachments`` contains mailing attached documents.
 * ``data/documents`` contains the :ref:`documents <documents>` of the association,
@@ -80,7 +83,7 @@ Updating database
 
 .. warning::
 
-   Installing a new Galette release does not strictly means a database update will be required! Sometimes, only updating the files will be enough; even for a major release.
+   A new Galette release does not always need a database update: sometimes, updating the files is enough, even for a major release.
 
    Galette will tell you if an update is needed, no need to "force" an update.
 
@@ -119,3 +122,17 @@ Once update scripts have run, a summary will be displayed.
 .. note::
 
    The ``data/ENABLE_INSTALL`` file is removed once the update has completed.
+
+.. _update_after:
+
+After the update
+================
+
+Each plugin has its own database version. Once Galette is updated, open the :ref:`plugins management interface <plugins_managment>`:
+
+* a plugin marked as *Need update* runs its update scripts from the database icon. The ``galette:plugins:install-db`` :ref:`command <cli_plugins>` does the same from the command line,
+* a plugin marked as *Incompatible with current version* is made for another Galette release: download a more recent version of it.
+
+If you enabled the maintenance mode, remove the ``GALETTE_MODE`` line from the ``config/behavior.inc.php`` file of the new installation directory: it has been copied along with the configuration.
+
+Once everything works, you can remove the previous installation directory.
