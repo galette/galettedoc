@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-21 18:01+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -141,7 +141,7 @@ msgid "**Never use database root user!**"
 msgstr ""
 
 #: ../installation/preparation.rst:88
-msgid "For security reasons, it is strongly advised to rely on a specific user for Galette database, and give him only requested access on the single Galette database."
+msgid "For security reasons, it is strongly advised to rely on a specific user for Galette database, and give it only the access it needs, on the Galette database alone."
 msgstr ""
 
 #: ../installation/preparation.rst:90
@@ -200,126 +200,130 @@ msgstr ""
 msgid "Nginx would be:"
 msgstr ""
 
-#: ../installation/preparation.rst:202
-msgid "Using an alias"
+#: ../installation/preparation.rst:201
+msgid "If you refuse hidden files, and want members to :ref:`sign in on other sites <openid_connect>` with their Galette account, see :ref:`what must remain reachable <openid_connect_server>`."
 msgstr ""
 
 #: ../installation/preparation.rst:204
+msgid "Using an alias"
+msgstr ""
+
+#: ../installation/preparation.rst:206
 msgid "An alternative secured configuration, if you do not have a specific subdomain for Galette is to use an ``alias`` in your existing virtual host:"
 msgstr ""
 
-#: ../installation/preparation.rst:223
+#: ../installation/preparation.rst:225
 msgid "Do not forget with that solution you have to setup correctly your ``RewriteBase`` directive."
 msgstr ""
 
-#: ../installation/preparation.rst:228
+#: ../installation/preparation.rst:230
 msgid "Linux/Unix"
 msgstr ""
 
-#: ../installation/preparation.rst:230
+#: ../installation/preparation.rst:232
 msgid "Installing Galette on Linux implies you have an access to the terminal on the server and required ACLs on directories."
 msgstr ""
 
-#: ../installation/preparation.rst:232
+#: ../installation/preparation.rst:234
 msgid "As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as root):"
 msgstr ""
 
-#: ../installation/preparation.rst:239
+#: ../installation/preparation.rst:241
 msgid "Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with ``www-data:www-data``."
 msgstr ""
 
-#: ../installation/preparation.rst:241
+#: ../installation/preparation.rst:243
 msgid "On SELinux enabled systems, we'll also add:"
 msgstr ""
 
-#: ../installation/preparation.rst:249
+#: ../installation/preparation.rst:251
 msgid "You will also have to authorize webserver to connect to the network, with a SELinux boolean:"
 msgstr ""
 
-#: ../installation/preparation.rst:258
+#: ../installation/preparation.rst:260
 msgid "FTP"
 msgstr ""
 
-#: ../installation/preparation.rst:262
+#: ../installation/preparation.rst:264
 msgid "Some archive or FTP software may corrupt files... It is strongly advised if you use windows that you use `7zip <https://www.7-zip.org/>`_ to uncompress and `FileZilla <https://filezilla-project.org/>`_ for FTP transfers."
 msgstr ""
 
-#: ../installation/preparation.rst:264
+#: ../installation/preparation.rst:266
 msgid "Once source code has been retrieved locally, use :samp:`tar xjvf {galette.tar.bz2}` command under Linux/Unix/MacOS or a graphical tool under Windows."
 msgstr ""
 
-#: ../installation/preparation.rst:266
+#: ../installation/preparation.rst:268
 msgid "Just copy the |folder| ``galette`` directory of the uncompressed directory obtained, and all its sub directories and files, with your FTP client."
 msgstr ""
 
-#: ../installation/preparation.rst:268
+#: ../installation/preparation.rst:270
 msgid "The |folder| ``bin`` directory is only useful if you have a shell access on your host; if so, copy it next to ``galette``. Other files are not needed, see :ref:`archive contents <archivecontents>`."
 msgstr ""
 
-#: ../installation/preparation.rst:274
+#: ../installation/preparation.rst:276
 msgid "Where to copy it on your host is explained in the :ref:`installation directory <installationdir>` section."
 msgstr ""
 
-#: ../installation/preparation.rst:277
+#: ../installation/preparation.rst:281
 msgid "Specific cases"
 msgstr ""
 
-#: ../installation/preparation.rst:280
+#: ../installation/preparation.rst:284
 msgid "Ionos"
 msgstr ""
 
-#: ../installation/preparation.rst:282
-msgid "If you're hosted on Ionos; and want to use a specific subdomain for Galette, you must create your subdomain from their UI, and make it points to the ``webroot`` directory. You also have to edit the ``.htaccess`` file it contains, and uncomment the ``RewriteBase /`` directive."
+#: ../installation/preparation.rst:286
+msgid "If you're hosted on Ionos and want to use a specific subdomain for Galette, create the subdomain from their UI, and make it point to the ``webroot`` directory. Ionos also requires a ``RewriteBase /`` line in the ``.htaccess`` file of that directory: add it right after ``RewriteEngine On``."
 msgstr ""
 
-#: ../installation/preparation.rst:285
+#: ../installation/preparation.rst:289
 msgid "OVH"
 msgstr ""
 
-#: ../installation/preparation.rst:287
+#: ../installation/preparation.rst:291
 msgid "This hosting company offers to `change PHP version you use from your customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/configure-your-web-hosting>`_."
 msgstr ""
 
-#: ../installation/preparation.rst:291
-msgid "Many users have display images or attendance sheet issues on OVH hosts. The solution to this issue is to create a ``.ovhconfig`` file at your hosting root with the following contents:"
-msgstr ""
-
-#: ../installation/preparation.rst:298
+#: ../installation/preparation.rst:294
 msgid "Nginx"
 msgstr ""
 
-#: ../installation/preparation.rst:300
+#: ../installation/preparation.rst:296
 msgid "`Nginx webserver <https://nginx.org>`_ configuration is different from Apache one (see `Nginx documentation for a more complete explanation <https://nginx.org/en/docs/http/converting_rewrite_rules.html>`_)."
 msgstr ""
 
-#: ../installation/preparation.rst:302
+#: ../installation/preparation.rst:298
 msgid "So you have to convert restriction access files in Nginx configuration, as for example:"
 msgstr ""
 
-#: ../installation/preparation.rst:313
+#: ../installation/preparation.rst:306
+msgid "This is only needed when the whole ``galette`` directory is published, see :ref:`installation directory <installationdir>`. When the server only exposes ``webroot``, the other directories cannot be reached anyway."
+msgstr ""
+
+#: ../installation/preparation.rst:311
 msgid "Windows"
 msgstr ""
 
-#: ../installation/preparation.rst:315
+#: ../installation/preparation.rst:313
 msgid "Installation described here rely on `XAMPP <https://www.apachefriends.org/>`_; other installation methods exist but are not listed here."
 msgstr ""
 
-#: ../installation/preparation.rst:317
+#: ../installation/preparation.rst:315
 msgid "First of all, download XAMPP on your computer. Let's install it under ``C:\\xampp``."
 msgstr ""
 
-#: ../installation/preparation.rst:323
+#: ../installation/preparation.rst:321
 msgid "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), so you can start Apache and MySQL services."
 msgstr ""
 
-#: ../installation/preparation.rst:329
+#: ../installation/preparation.rst:327
 msgid "Once those steps done, download Galette, uncompress it and move the |folder| ``galette`` directory it contains to ``C:\\xampp\\htdocs\\galette``; web application will be available from http://127.0.0.1/galette/. Just visit this URL so the installation process begin."
 msgstr ""
 
-#: ../installation/preparation.rst:333
+#: ../installation/preparation.rst:331
 msgid "Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of the required extensions are already present, but commented (line begins with a \";\"), just uncomment them and restart XAMPP."
 msgstr ""
 
-#: ../installation/preparation.rst:335
-msgid "`openssl` extension is missing in the file, to activate it just add the following to your `php.ini`: ``extension=php_openssl.dll``"
+#: ../installation/preparation.rst:333
+msgid "If the ``openssl`` extension is not listed in the file, add the ``extension=openssl`` line to it."
 msgstr ""
