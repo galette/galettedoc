@@ -1,0 +1,447 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2011-2024, Johan Cwiklinski
+# This file is distributed under the same license as the Galette package.
+# Daniel Nylander <yeagersthlm2@users.noreply.hosted.weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Galette 1.4\n"
+"Report-Msgid-Bugs-To: translations@galette.eu\n"
+"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"PO-Revision-Date: 2026-12-21 10:11+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-user-"
+"advanced/sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+#: ../usermanual/advanced_configuration.rst:5
+msgid "Advanced configuration"
+msgstr "Avancerad konfiguration"
+
+#: ../usermanual/advanced_configuration.rst:9
+msgid ""
+"The settings form only shows a curated set of settings. The **Configuration "
+"> Advanced configuration** entry lists them **all**, one row per setting, "
+"including those that have no place on the form and those that used to be "
+"reachable only by editing a PHP file."
+msgstr ""
+"Inställningsformuläret visar bara ett urval av inställningarna. "
+"**Konfiguration > Avancerad konfiguration** listar dem **alla**, en rad per "
+"inställning, även dem som saknar plats i formuläret och dem som tidigare "
+"bara kunde nås genom att redigera en PHP-fil."
+
+#: ../usermanual/advanced_configuration.rst:13
+msgid ""
+"This page can break your installation, be very careful. Values are checked, "
+"but a setting that is perfectly valid can still be wrong for your instance, "
+"and nothing asks you to confirm before storing it."
+msgstr ""
+"Den här sidan kan få installationen att sluta fungera, så var försiktig. "
+"Värdena kontrolleras, men en inställning som är helt giltig kan ändå vara "
+"fel för din instans, och inget ber om bekräftelse innan den sparas."
+
+#: ../usermanual/advanced_configuration.rst:15
+msgid "Galette advanced configuration"
+msgstr "Avancerad konfiguration i Galette"
+
+#: ../usermanual/advanced_configuration.rst:20
+msgid ""
+"Only the super administrator can reach the page, and the password is asked "
+"again before it opens. The confirmation is remembered for fifteen minutes; "
+"after that, or after a new login, it is asked again."
+msgstr ""
+"Bara superadministratören har tillgång till sidan och måste ange lösenordet "
+"igen innan den öppnas. Bekräftelsen gäller i femton minuter. Därefter, eller "
+"efter en ny inloggning, måste lösenordet anges igen."
+
+#: ../usermanual/advanced_configuration.rst:22
+msgid "Password asked before the advanced configuration page opens"
+msgstr "Lösenordet efterfrågas innan sidan för avancerad konfiguration öppnas"
+
+#: ../usermanual/advanced_configuration.rst:27
+msgid ""
+"Settings are saved **one at a time**: each row has its own **Save** button, "
+"and a **Reset to default** button appears as soon as the value differs from "
+"the one Galette ships with. Nothing is submitted for the whole page, so a "
+"mistake on one row cannot take the others with it."
+msgstr ""
+"Inställningarna sparas **en i taget**. Varje rad har en egen knapp "
+"**Spara**, och knappen **Återställ till standardvärdet** visas så snart "
+"värdet skiljer sig från Galettes standardvärde. Hela sidan skickas aldrig in "
+"på en gång, så ett fel på en rad påverkar inte de andra."
+
+#: ../usermanual/advanced_configuration.rst:29
+msgid ""
+"A value goes through the very same checks as the settings form, and is "
+"refused with the same messages: a number outside its bounds, a malformed "
+"email address, but also a change that would break a rule *between* settings, "
+"such as setting both a membership extension and a fixed beginning of "
+"membership."
+msgstr ""
+"Ett värde genomgår samma kontroller som i inställningsformuläret och avvisas "
+"med samma meddelanden. Det gäller till exempel tal utanför tillåtna gränser "
+"och felaktiga e-postadresser, men också ändringar som bryter mot en regel "
+"*mellan* inställningar, till exempel att samtidigt ange en förlängning av "
+"medlemskapet och en fast starttid för det."
+
+#: ../usermanual/advanced_configuration.rst:31
+msgid "A search field above the table filters the rows on the setting name."
+msgstr ""
+"Ett sökfält ovanför tabellen filtrerar raderna efter inställningens namn."
+
+#: ../usermanual/advanced_configuration.rst:33
+msgid "Each row carries a status, also recalled in the page legend:"
+msgstr "Varje rad har en status som också förklaras i sidans teckenförklaring"
+
+#: ../usermanual/advanced_configuration.rst:35
+msgid "**default**: never changed, the value Galette ships with,"
+msgstr ""
+"**standard**: värdet har aldrig ändrats och är det som följer med Galette,"
+
+#: ../usermanual/advanced_configuration.rst:36
+msgid ""
+"**modified**: changed from the default, here or from the settings form. It "
+"can be reset,"
+msgstr ""
+"**ändrad**: värdet har ändrats från standardvärdet här eller i "
+"inställningsformuläret. Det kan återställas,"
+
+#: ../usermanual/advanced_configuration.rst:37
+msgid ""
+"**read-only**: Galette maintains this value itself, such as a generated "
+"identifier or a date it records. It is shown for information only,"
+msgstr ""
+"**skrivskyddad**: Galette underhåller själv värdet, till exempel en "
+"genererad identifierare eller ett registrerat datum. Det visas bara som "
+"information,"
+
+#: ../usermanual/advanced_configuration.rst:38
+msgid ""
+"**secret**: a password or a token. Its value is never displayed, only "
+"whether one is set, and it is changed from the settings form,"
+msgstr ""
+"**hemlig**: ett lösenord eller en token. Värdet visas aldrig, bara om ett "
+"värde har angetts. Det ändras i inställningsformuläret,"
+
+#: ../usermanual/advanced_configuration.rst:39
+msgid ""
+"**locked**: a constant declared in :ref:`behavior.inc.php <behavior>` takes "
+"precedence over the stored value. Remove it from that file to manage the "
+"setting from here,"
+msgstr ""
+"**låst**: en konstant som anges i :ref:`behavior.inc.php <behavior>` har "
+"företräde framför det lagrade värdet. Ta bort den ur filen för att hantera "
+"inställningen här,"
+
+#: ../usermanual/advanced_configuration.rst:40
+msgid ""
+"**unknown**: a row found in database that Galette does not describe. It may "
+"come from an older version or from a plugin. It is displayed, never edited."
+msgstr ""
+"**okänd**: en rad i databasen som Galette saknar beskrivning för. Den kan "
+"komma från en äldre version eller en insticksmodul. Den visas men kan aldrig "
+"redigeras."
+
+#: ../usermanual/advanced_configuration.rst:41
+msgid ""
+"a plugin name: the setting is declared by that plugin rather than by "
+"Galette. Once the plugin is deactivated, the setting becomes **unknown** "
+"again, and keeps its value until the plugin comes back."
+msgstr ""
+"ett namn på en insticksmodul: inställningen deklareras av insticksmodulen i "
+"stället för av Galette. När modulen inaktiveras blir inställningen åter "
+"**okänd** och behåller sitt värde tills modulen aktiveras igen."
+
+#: ../usermanual/advanced_configuration.rst:43
+msgid ""
+"A setting can also carry an **alpha** label, on top of its status. It drives "
+"a feature that has not been through a release yet: it works, but it has seen "
+"little use. Try it on a test instance before your production one, and "
+"`report what you find <https://github.com/galette/galette/issues/new/"
+"choose>`_."
+msgstr ""
+"En inställning kan också ha märkningen **alfa** utöver sin status. Den styr "
+"en funktion som ännu inte har ingått i en utgåva. Funktionen fungerar men "
+"har använts lite. Prova den på en testinstans före produktionsinstansen och "
+"`rapportera dina iakttagelser <https://github.com/galette/galette/issues/new/"
+"choose>`_."
+
+#: ../usermanual/advanced_configuration.rst:45
+msgid "The statuses a setting can carry"
+msgstr "Statusvärden för en inställning"
+
+#: ../usermanual/advanced_configuration.rst:50
+msgid ""
+"A setting only shows an input when it can be edited from there. In the "
+"example below, ``pref_x_forwarded_for_index`` is locked by a constant and "
+"only displays what applies, while ``pref_session_timeout``, right after it, "
+"is editable:"
+msgstr ""
+"Ett inmatningsfält visas bara när inställningen kan redigeras här. I "
+"exemplet nedan är ``pref_x_forwarded_for_index`` låst av en konstant och "
+"visar bara det gällande värdet. Nästa inställning, ``pref_session_timeout``, "
+"kan redigeras:"
+
+#: ../usermanual/advanced_configuration.rst:52
+msgid "A locked setting, and an editable one"
+msgstr "En låst inställning och en redigerbar"
+
+#: ../usermanual/advanced_configuration.rst:57
+msgid ""
+"The **Constants** tab lists the constants ``behavior.inc.php`` understands, "
+"whether each one is currently declared, and what it is set to. It is there "
+"so you can see how the instance is configured without opening the file. A "
+"constant a setting now replaces only appears in that table while it is "
+"declared, along with a link to the setting it overrides."
+msgstr ""
+"Fliken **Konstanter** listar de konstanter som ``behavior.inc.php`` känner "
+"till, om de är deklarerade och vilka värden de har. Där kan du se hur "
+"instansen är konfigurerad utan att öppna filen. En konstant som numera "
+"ersätts av en inställning visas bara i tabellen så länge den är deklarerad, "
+"tillsammans med en länk till inställningen som den åsidosätter."
+
+#: ../usermanual/advanced_configuration.rst:59
+msgid "Constants behavior.inc.php understands"
+msgstr "Konstanter som behavior.inc.php känner till"
+
+#: ../usermanual/advanced_configuration.rst:67
+msgid "Experimental features"
+msgstr "Experimentella funktioner"
+
+#: ../usermanual/advanced_configuration.rst:69
+msgid ""
+"Some features are complete, but new enough to stay off until you decide to "
+"try them. The **Experimental features** tab lists them, with what each one "
+"requires: **Enable** turns one on for the whole instance, **Disable** turns "
+"it off again. The tab is only displayed when Galette offers such features; "
+"the only one for now is ``two-factor-required``, which offers "
+"the :ref:`compulsory two-factor authentication policies <pref_2fa>`."
+msgstr ""
+"Vissa funktioner är färdiga men så nya att de förblir avstängda tills du "
+"väljer att prova dem. Fliken **Experimentella funktioner** listar dem och "
+"vad var och en kräver. **Aktivera** slår på en funktion för hela instansen "
+"och **Inaktivera** stänger av den igen. Fliken visas bara när Galette har "
+"sådana funktioner. För närvarande finns bara ``two-factor-required``, som "
+"erbjuder :ref:`policyer för obligatorisk tvåfaktorsautentisering <pref_2fa>`."
+
+#: ../usermanual/advanced_configuration.rst:71
+msgid ""
+"A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant "
+"(see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can "
+"only be changed there. The ``galette:feature:enable``, "
+"``galette:feature:disable`` and ``galette:feature:status`` commands do the "
+"same from the command line."
+msgstr ""
+"En funktion som anges i konstanten ``GALETTE_FEATURE_FLAGS`` "
+"(se :ref:`beteendekonfigurationen <behavior>`) visas som *låst* och kan bara "
+"ändras där. Kommandona ``galette:feature:enable``, "
+"``galette:feature:disable`` och ``galette:feature:status`` gör samma sak "
+"från kommandoraden."
+
+#: ../usermanual/advanced_configuration.rst:76
+msgid "Cache"
+msgstr "Cache"
+
+#: ../usermanual/advanced_configuration.rst:80
+msgid ""
+"Galette keeps in its cache files it can build again whenever it needs them: "
+"compiled pages, the news feed, the list of available releases, and a few "
+"others. Clearing it is the first thing to try when a change does not show, "
+"after an update for example."
+msgstr ""
+"Galette lagrar filer i sin cache som kan skapas på nytt vid behov, till "
+"exempel kompilerade sidor, nyhetsflödet och listan över tillgängliga "
+"versioner. Börja med att tömma cachen när en ändring inte syns, till exempel "
+"efter en uppdatering."
+
+#: ../usermanual/advanced_configuration.rst:82
+msgid ""
+"The **Cache** tab of the advanced configuration page sums the cache up in "
+"cards, each with its own button:"
+msgstr ""
+"Fliken **Cache** på sidan för avancerad konfiguration visar en översikt i "
+"kort, vart och ett med en egen knapp"
+
+#: ../usermanual/advanced_configuration.rst:84
+msgid ""
+"**Galette cache**: what the running version keeps. **Clear cache** removes "
+"it. No data is lost, the next pages are only slower to display,"
+msgstr ""
+"**Galettes cache**: det som den aktuella versionen lagrar. **Töm cache** tar "
+"bort det. Inga data går förlorade, men nästa sidor visas långsammare,"
+
+#: ../usermanual/advanced_configuration.rst:85
+msgid ""
+"**Previous versions**: caches left behind by updates, no longer used. "
+"**Delete previous versions** removes them,"
+msgstr ""
+"**Tidigare versioner**: cache som blivit kvar efter uppdateringar och inte "
+"längre används. **Ta bort tidigare versioner** raderar den,"
+
+#: ../usermanual/advanced_configuration.rst:86
+msgid ""
+"**OPcache used**: the memory PHP uses to keep its scripts compiled. **Reset "
+"OPcache** empties it."
+msgstr ""
+"**Använt OPcache**: minnet som PHP använder för att lagra kompilerade "
+"skript. **Återställ OPcache** tömmer det."
+
+#: ../usermanual/advanced_configuration.rst:88
+msgid "The cache tab of the advanced configuration"
+msgstr "Fliken för cache i den avancerade konfigurationen"
+
+#: ../usermanual/advanced_configuration.rst:93
+msgid ""
+"Files are removed by the web server itself, so none of them is left behind "
+"with the wrong owner, as happens when they are removed by hand from another "
+"account."
+msgstr ""
+"Filerna tas bort av webbservern själv, så inga filer blir kvar med fel "
+"ägare, vilket kan hända när de tas bort manuellt från ett annat konto."
+
+#: ../usermanual/advanced_configuration.rst:95
+msgid ""
+"The **Previous versions** card only shows when the cache sits in its default "
+"directory, ``galette/data/cache``. The **OPcache used** card only shows when "
+"OPcache is enabled, and when its functions are not restricted to other "
+"scripts by ``opcache.restrict_api``."
+msgstr ""
+"Kortet **Tidigare versioner** visas bara när cachen finns i "
+"standardkatalogen ``galette/data/cache``. Kortet **Använt OPcache** visas "
+"bara när OPcache är aktiverat och funktionerna inte begränsas till andra "
+"skript av ``opcache.restrict_api``."
+
+#: ../usermanual/advanced_configuration.rst:99
+msgid ""
+"OPcache memory is shared by every application of the same PHP pool: "
+"resetting it applies to all of them, not only to Galette."
+msgstr ""
+"OPcache-minnet delas av alla program i samma PHP-pool. En återställning "
+"påverkar alla dessa program, inklusive Galette."
+
+#: ../usermanual/advanced_configuration.rst:101
+msgid ""
+"Some caches are not cleared along with the others, since clearing them is "
+"not free: the towns located for the :ref:`maps <maps>`, the date telemetry "
+"data were last sent, and the requests recorded by the debug bar. They can "
+"only be cleared one by one, with the :ref:`galette:cache:clear command "
+"<cli_cache_clear>`, which also lists what each cache holds."
+msgstr ""
+"Vissa cacher töms inte tillsammans med de andra eftersom det kostar resurser "
+"att tömma dem. Det gäller orterna som sökts fram för :ref:`kartorna <maps>`, "
+"datumet då telemetridata senast skickades och begärandena som "
+"felsökningsfältet registrerat. De kan bara tömmas en i taget "
+"med :ref:`kommandot galette:cache:clear <cli_cache_clear>`, som också listar "
+"innehållet i varje cache."
+
+#: ../usermanual/advanced_configuration.rst:106
+msgid "Change allowed file extensions"
+msgstr "Ändra tillåtna filändelser"
+
+#: ../usermanual/advanced_configuration.rst:110
+msgid ""
+"Documents, files attached to an :ref:`e-mailing <emailing>` and files stored "
+"in a :ref:`dynamic field <dynamic_fields>` are only accepted when their "
+"extension is in the list set by ``pref_upload_extensions``, reachable from "
+"the :ref:`advanced configuration <advanced_config>` page."
+msgstr ""
+"Dokument, filer bifogade till ett :ref:`utskick <emailing>` och filer i "
+"ett :ref:`dynamiskt fält <dynamic_fields>` godtas bara om filändelsen finns "
+"i listan som anges av ``pref_upload_extensions`` på sidan "
+"för :ref:`avancerad konfiguration <advanced_config>`."
+
+#: ../usermanual/advanced_configuration.rst:112
+msgid ""
+"Extensions are separated by spaces, without their dot. The default list "
+"holds office documents, pictures, text and zip archives:"
+msgstr ""
+"Filändelserna skiljs åt med blanksteg och anges utan punkt. Standardlistan "
+"innehåller kontorsdokument, bilder, text och zip-arkiv:"
+
+#: ../usermanual/advanced_configuration.rst:118
+msgid ""
+"Add the extensions your association needs, or remove those it does not want "
+"to receive. An empty list lets any extension in."
+msgstr ""
+"Lägg till de filändelser föreningen behöver eller ta bort dem ni inte vill "
+"ta emot. En tom lista tillåter alla filändelser."
+
+#: ../usermanual/advanced_configuration.rst:120
+msgid ""
+"Member pictures, logos and CSV imports are not concerned: they keep the "
+"fixed list of formats they can work with."
+msgstr ""
+"Medlemsbilder, logotyper och CSV-importer berörs inte. De behåller sina "
+"fasta listor över format som stöds."
+
+#: ../usermanual/advanced_configuration.rst:124
+msgid ""
+"Files a web server could run, such as ``.php`` ones, are always refused, "
+"whatever the list says. Adding such an extension to the list is refused as "
+"well."
+msgstr ""
+"Filer som en webbserver kan köra, till exempel filer med ändelsen ``.php``, "
+"avvisas alltid, oavsett vad listan säger. Det går inte heller att lägga till "
+"sådana filändelser i listan."
+
+#: ../usermanual/advanced_configuration.rst:129
+msgid "Administration tools"
+msgstr "Administrationsverktyg"
+
+#: ../usermanual/advanced_configuration.rst:133
+msgid ""
+"All the admin tools operations are destructive, use them with caution, and "
+"**make sure you did a database backup** before!"
+msgstr ""
+"Alla åtgärder i administrationsverktygen är destruktiva. Använd dem "
+"försiktigt och **se till att säkerhetskopiera databasen** först!"
+
+#: ../usermanual/advanced_configuration.rst:135
+msgid "There are a few tools provided for Galette admin that permits to:"
+msgstr "Galette har några verktyg för administratörer som kan användas för att"
+
+#: ../usermanual/advanced_configuration.rst:137
+msgid ""
+"**reinitialize mailings contents** will reset all emails contents to default "
+"values,"
+msgstr ""
+"**återställa innehållet i utskick** till standardvärdena för alla e-"
+"postmeddelanden,"
+
+#: ../usermanual/advanced_configuration.rst:138
+msgid ""
+"**reinitialize fields configuration** will reset all members core fields to "
+"their default value. This does not imply dynamic fields,"
+msgstr ""
+"**återställa fältkonfigurationen** för alla medlemmars grundfält till "
+"standardvärdena. Dynamiska fält berörs inte,"
+
+#: ../usermanual/advanced_configuration.rst:139
+msgid ""
+"**reinitialize PDF models** will reset all PDF models to default values,"
+msgstr "**återställa PDF-mallar** till standardvärdena för alla PDF-mallar,"
+
+#: ../usermanual/advanced_configuration.rst:140
+msgid ""
+"**generate empty logins and passwords** those information are required to "
+"improve security, but sometimes missing (if you import a CSV for example). "
+"This feature will set random values as login and password fields that would "
+"be empty in database."
+msgstr ""
+"**generera inloggningsnamn och lösenord för tomma fält**. Uppgifterna behövs "
+"för säkerheten men kan saknas, till exempel efter en CSV-import. Funktionen "
+"fyller tomma inloggningsnamns- och lösenordsfält i databasen med "
+"slumpmässiga värden."
+
+#: ../usermanual/advanced_configuration.rst:141
+msgid ""
+"**Fix dynamic fields dates format** will convert all dynamic fields dates to "
+"the new format (see :ref:`dynamic fields <dynamic_fields>`)."
+msgstr ""
+"**Rätta datumformatet för dynamiska fält** genom att konvertera alla datum i "
+"dessa fält till det nya formatet (se :ref:`dynamiska fält <dynamic_fields>`)."
