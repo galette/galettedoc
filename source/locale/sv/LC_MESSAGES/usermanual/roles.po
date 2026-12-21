@@ -7,8 +7,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-21 09:08+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-user-"
 "roles/sv/>\n"
 "Language: sv\n"
@@ -16,10 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../usermanual/roles.rst:5
 msgid "Roles"
-msgstr ""
+msgstr "Roller"
 
 #: ../usermanual/roles.rst:9
 msgid ""
@@ -28,6 +30,10 @@ msgid ""
 "Permissions are not given one by one to users: they are gathered in "
 "**roles**, and roles are given to members."
 msgstr ""
+"Vad en användare får göra i Galette beskrivs med **behörigheter**, till "
+"exempel *Visa medlemmar*, *Skapa bidrag* eller *Skicka utskick*. "
+"Behörigheter tilldelas inte användare en och en. De samlas i **roller** som "
+"tilldelas medlemmar."
 
 #: ../usermanual/roles.rst:11
 msgid ""
@@ -37,6 +43,11 @@ msgid ""
 "own roles, for a treasurer or a secretary for instance, to give to whom you "
 "choose, for all the groups or for one group only."
 msgstr ""
+"Vissa roller tilldelas automatiskt utifrån medlemsuppgifter och motsvarar "
+"tidigare versioners åtkomstnivåer (medlemmar, gruppansvariga, personal och "
+"administratörer). Du kan ändra deras behörigheter och skapa egna roller, "
+"exempelvis för en kassör eller sekreterare, att tilldela valfria personer "
+"för alla grupper eller en enda grupp."
 
 #: ../usermanual/roles.rst:13
 msgid ""
@@ -44,77 +55,82 @@ msgid ""
 "the *Manage roles and their permissions* permission, which only "
 "administrators have by default."
 msgstr ""
+"Roller hanteras via **Konfiguration**, sedan **Roller**. Sidan kräver "
+"behörigheten *Hantera roller och deras behörigheter*, som bara "
+"administratörer har som standard."
 
 #: ../usermanual/roles.rst:16
 msgid "System roles"
-msgstr ""
+msgstr "Systemroller"
 
 #: ../usermanual/roles.rst:18
 msgid ""
 "Five roles are given from members information; they cannot be renamed, "
 "removed nor given by hand:"
 msgstr ""
+"Fem roller tilldelas utifrån medlemsuppgifter. De kan inte byta namn, tas "
+"bort eller tilldelas manuellt:"
 
 #: ../usermanual/roles.rst:24 ../usermanual/roles.rst:162
 msgid "Role"
-msgstr ""
+msgstr "Roll"
 
 #: ../usermanual/roles.rst:25
 msgid "Given to"
-msgstr ""
+msgstr "Tilldelas"
 
 #: ../usermanual/roles.rst:26
 msgid "Inherits from"
-msgstr ""
+msgstr "Ärver från"
 
 #: ../usermanual/roles.rst:27
 msgid "**Member**"
-msgstr ""
+msgstr "**Medlem**"
 
 #: ../usermanual/roles.rst:28
 msgid "any logged in member"
-msgstr ""
+msgstr "alla inloggade medlemmar"
 
 #: ../usermanual/roles.rst:30
 msgid "**Up to date member**"
-msgstr ""
+msgstr "**Medlem med giltigt medlemskap**"
 
 #: ../usermanual/roles.rst:31
 msgid "members whose account is active and whose membership is up to date"
-msgstr ""
+msgstr "medlemmar vars konto är aktivt och vars medlemskap är giltigt"
 
 #: ../usermanual/roles.rst:32 ../usermanual/roles.rst:35
 #: ../usermanual/roles.rst:38 ../usermanual/roles.rst:165
 msgid "Member"
-msgstr ""
+msgstr "Medlem"
 
 #: ../usermanual/roles.rst:33
 msgid "**Group manager**"
-msgstr ""
+msgstr "**Gruppansvarig**"
 
 #: ../usermanual/roles.rst:34
 msgid "managers of a group, on the groups they manage only"
-msgstr ""
+msgstr "gruppansvariga, endast för grupperna de ansvarar för"
 
 #: ../usermanual/roles.rst:36
 msgid "**Staff member**"
-msgstr ""
+msgstr "**Personal**"
 
 #: ../usermanual/roles.rst:37
 msgid "members with a staff status (President, Treasurer, Secretary...)"
-msgstr ""
+msgstr "medlemmar med en personalstatus (ordförande, kassör, sekreterare ...)"
 
 #: ../usermanual/roles.rst:39
 msgid "**Administrator**"
-msgstr ""
+msgstr "**Administratör**"
 
 #: ../usermanual/roles.rst:40
 msgid "members for whom the *administrator* checkbox has been checked"
-msgstr ""
+msgstr "medlemmar där kryssrutan *administratör* har markerats"
 
 #: ../usermanual/roles.rst:41
 msgid "Staff member"
-msgstr ""
+msgstr "Personal"
 
 #: ../usermanual/roles.rst:43
 msgid ""
@@ -125,11 +141,20 @@ msgid ""
 "groups they manage. **Member** and **Up to date member** are given to nearly "
 "every member: their page only tells how many have them."
 msgstr ""
+"En roll **ärver** sin överordnade rolls behörigheter. En administratör får "
+"alla personalens behörigheter och medlemmarnas. Sidan för en systemroll "
+"visar varifrån den kommer och listar administratörer, personal eller "
+"gruppansvariga som har den. Varje gruppansvarig visas en gång med alla "
+"grupper personen ansvarar för. **Medlem** och **Medlem med giltigt "
+"medlemskap** tilldelas nästan alla medlemmar. Deras sidor visar bara hur "
+"många som har dem."
 
 #: ../usermanual/roles.rst:45
 msgid ""
 "On a new installation, system roles get what access levels allowed before:"
 msgstr ""
+"Vid en ny installation får systemrollerna vad de tidigare åtkomstnivåerna "
+"tillät:"
 
 #: ../usermanual/roles.rst:47
 msgid ""
@@ -137,6 +162,9 @@ msgid ""
 "edit their own information, and see their own contributions and "
 "transactions, see :ref:`below <roles_own>`,"
 msgstr ""
+"**Medlem** och **Medlem med giltigt medlemskap**: inga behörigheter. "
+"Medlemmar kan fortfarande visa och redigera sina egna uppgifter och se sina "
+"egna bidrag och transaktioner, se :ref:`nedan <roles_own>`,"
 
 #: ../usermanual/roles.rst:48
 msgid ""
@@ -144,6 +172,9 @@ msgid ""
 "those members as CSV, print their cards, labels and attendance sheets, "
 "export their groups as PDF,"
 msgstr ""
+"**Gruppansvarig**: visa medlemmarna och grupperna de ansvarar för, exportera "
+"medlemmarna som CSV, skriva ut deras kort, etiketter och närvarolistor samt "
+"exportera grupperna som PDF,"
 
 #: ../usermanual/roles.rst:49
 msgid ""
@@ -153,6 +184,10 @@ msgid ""
 "types), emails contents and PDF models, data exports, logs and system "
 "information,"
 msgstr ""
+"**Personal**: allt som rör medlemmar utom *Skapa barnmedlemmar*, som ingen "
+"roll har som standard, samt bidrag, transaktioner, grupper, utskick och "
+"dokument, referenslistor (statusar, titlar, bidrags- och betalningstyper), e-"
+"postinnehåll och PDF-mallar, dataexporter, loggar och systeminformation,"
 
 #: ../usermanual/roles.rst:50
 msgid ""
@@ -160,28 +195,37 @@ msgid ""
 "settings, fields configuration, authentication restrictions, plugins and "
 "roles."
 msgstr ""
+"**Administratör**: dessutom tilldela medlemmar administratörsrättigheter och "
+"hantera inställningar, fältkonfiguration, autentiseringsbegränsningar, "
+"insticksmoduler och roller."
 
 #: ../usermanual/roles.rst:52
 msgid ""
 "*Manage webhooks* is given to administrators only too: :ref:`webhooks "
 "<webhooks>` send members data out of Galette."
 msgstr ""
+"*Hantera webhooks* tilldelas också bara administratörer. :ref:`Webhooks "
+"<webhooks>` skickar medlemsdata ut från Galette."
 
 #: ../usermanual/roles.rst:54
 msgid ""
 "When upgrading, they get what your former settings allowed, "
 "see :ref:`roles_upgrade`."
 msgstr ""
+"Vid uppgradering får de vad dina tidigare inställningar tillät, se "
+":ref:`roles_upgrade`."
 
 #: ../usermanual/roles.rst:56
 msgid ""
 "The **super administrator** is not a member, and has no role: it is always "
 "granted everything."
 msgstr ""
+"**Superadministratören** är ingen medlem och har ingen roll. Kontot har "
+"alltid alla behörigheter."
 
 #: ../usermanual/roles.rst:61
 msgid "What members own"
-msgstr ""
+msgstr "Medlemmarnas egna uppgifter"
 
 #: ../usermanual/roles.rst:63
 msgid ""
@@ -192,10 +236,16 @@ msgid ""
 "has no permission at all. Printing their own membership card still depends "
 "on the **Allow members to print card ?** preference."
 msgstr ""
+"Vissa behörigheter gäller alltid medlemmens egna uppgifter, bidrag och "
+"transaktioner samt barnens. De märks **Alltid för egna uppgifter** i "
+"behörighetslistorna. Detta kan inte ändras. En medlem kan alltid se sitt "
+"eget kort även om rollen **Medlem** saknar behörigheter. Att skriva ut det "
+"egna medlemskortet beror fortfarande på inställningen **Tillåt medlemmar att "
+"skriva ut kort?**."
 
 #: ../usermanual/roles.rst:66
 msgid "Roles list and edition"
-msgstr ""
+msgstr "Lista över roller och redigering"
 
 #: ../usermanual/roles.rst:68
 msgid ""
@@ -203,10 +253,13 @@ msgid ""
 "permissions it grants (inherited ones are not counted) and how many members "
 "have it. System roles are flagged as such."
 msgstr ""
+"Rollistan visar varje roll, rollen den ärver från, antalet behörigheter den "
+"ger (ärvda räknas inte) och hur många medlemmar som har den. Systemroller är "
+"markerade som sådana."
 
 #: ../usermanual/roles.rst:70
 msgid "Roles list"
-msgstr ""
+msgstr "Rollista"
 
 #: ../usermanual/roles.rst:75
 msgid ""
@@ -215,6 +268,10 @@ msgid ""
 "or from another role you have created; a parent that would make the role "
 "inherit from itself is refused."
 msgstr ""
+"Skriv ett namn längst ned i listan och använd **Lägg till** för att skapa en "
+"roll. Du kan välja vilken roll den ärver från. En roll kan ärva från en "
+"systemroll eller en annan roll du skapat. En överordnad roll som skulle få "
+"rollen att ärva från sig själv godtas inte."
 
 #: ../usermanual/roles.rst:77
 msgid ""
@@ -229,10 +286,20 @@ msgid ""
 "here: change the parent role instead. For a system role, only its "
 "permissions can be changed."
 msgstr ""
+"När du redigerar en roll visas dess namn, hur många behörigheter den ger "
+"inklusive ärvda, hur många den ärver och hur många medlemmar som har den. "
+"Pennikonerna byter namn på rollen och ändrar dess överordnade roll. "
+"Behörigheterna är samlade efter område, som medlemmar, bidrag, "
+"transaktioner, grupper, utskick och konfiguration. Varje avsnitt visar hur "
+"många behörigheter som beviljats och avsnitt med beviljade behörigheter är "
+"öppna. Aktivera de behörigheter rollen ska ge och välj **Spara**. Ärva "
+"behörigheter är aktiverade och kan inte stängas av här. Ändra den "
+"överordnade rollen i stället. För en systemroll kan bara behörigheterna "
+"ändras."
 
 #: ../usermanual/roles.rst:79
 msgid "Role edition, permissions by domain"
-msgstr ""
+msgstr "Redigera roll, behörigheter efter område"
 
 #: ../usermanual/roles.rst:84
 msgid ""
@@ -240,6 +307,9 @@ msgid ""
 "of a plugin you disable are kept, and come back when the plugin is enabled "
 "again."
 msgstr ""
+"Insticksmoduler kan lägga till egna behörigheter inom ett eget område. "
+"Behörigheterna för en inaktiverad insticksmodul bevaras och återkommer när "
+"den aktiveras igen."
 
 #: ../usermanual/roles.rst:86
 msgid ""
@@ -247,10 +317,14 @@ msgid ""
 "version of Galette, system roles get it once, as their default permissions "
 "would. If you remove it from a role afterwards, it is not given back."
 msgstr ""
+"När en ny behörighet tillkommer genom en senare aktiverad insticksmodul "
+"eller en ny Galette-version får systemrollerna den en gång enligt sina "
+"standardbehörigheter. Om du sedan tar bort den från en roll återställs den "
+"inte."
 
 #: ../usermanual/roles.rst:89
 msgid "Giving a role"
-msgstr ""
+msgstr "Tilldela en roll"
 
 #: ../usermanual/roles.rst:91
 msgid ""
@@ -260,14 +334,19 @@ msgid ""
 "groups. The trash icon takes a role back. Roles can also be given when "
 "editing a member, see below."
 msgstr ""
+"Egna roller tilldelas från respektive redigeringssida i blocket "
+"**Medlemmar** bredvid behörigheterna. Välj en medlem, en grupp eller **Alla "
+"grupper** och använd **Tilldela roll**. Samma roll kan tilldelas en medlem "
+"för flera grupper. Papperskorgsikonen tar tillbaka en roll. Roller kan också "
+"tilldelas när du redigerar en medlem, se nedan."
 
 #: ../usermanual/roles.rst:93
 msgid "Members a role has been given to"
-msgstr ""
+msgstr "Medlemmar som tilldelats en roll"
 
 #: ../usermanual/roles.rst:98
 msgid "Changes apply at once: there is no need for the member to log in again."
-msgstr ""
+msgstr "Ändringarna gäller direkt. Medlemmen behöver inte logga in igen."
 
 #: ../usermanual/roles.rst:100
 msgid ""
@@ -275,10 +354,13 @@ msgid ""
 "computed from member information, with a cog icon, and those you have given, "
 "in blue. Each one links to the role page."
 msgstr ""
+"Användare som får hantera roller ser dem på medlemskortet. Roller som "
+"beräknats från medlemsuppgifter har en kugghjulsikon och tilldelade roller "
+"visas i blått. Varje roll länkar till sin sida."
 
 #: ../usermanual/roles.rst:102
 msgid "Roles on a member card"
-msgstr ""
+msgstr "Roller på ett medlemskort"
 
 #: ../usermanual/roles.rst:107
 msgid ""
@@ -290,14 +372,21 @@ msgid ""
 "stored when the member is saved. The block is not displayed when creating a "
 "member: give roles once the member has been saved."
 msgstr ""
+"När du redigerar en befintlig medlem listar blocket **Roller** samma roller "
+"och varifrån de beräknade rollerna kommer. De kan inte ändras där. "
+"**Administratör** följer fältet *Galette Admin* i formuläret. Välj en egen "
+"roll, en grupp eller **Alla grupper** och använd **Lägg till**. Krysset tar "
+"tillbaka en tilldelad roll och **Avbryt** behåller den. Ändringarna sparas "
+"när medlemmen sparas. Blocket visas inte när du skapar en medlem. Tilldela "
+"roller när medlemmen har sparats."
 
 #: ../usermanual/roles.rst:109
 msgid "Roles when editing a member"
-msgstr ""
+msgstr "Roller när en medlem redigeras"
 
 #: ../usermanual/roles.rst:117
 msgid "Roles for one group"
-msgstr ""
+msgstr "Roller för en grupp"
 
 #: ../usermanual/roles.rst:119
 msgid ""
@@ -307,6 +396,11 @@ msgid ""
 "only display those members. Groups are not inherited: a role for a group "
 "does not cover its subgroups."
 msgstr ""
+"En roll för en grupp ger behörigheter bara för gruppens medlemmar, som för "
+"gruppansvariga, och gäller deras uppgifter, bidrag och transaktioner. "
+"Listorna över medlemmar, bidrag och transaktioner visar bara dessa "
+"medlemmar. Grupper ärvs inte. En roll för en grupp omfattar inte dess "
+"undergrupper."
 
 #: ../usermanual/roles.rst:123
 msgid ""
@@ -318,12 +412,21 @@ msgid ""
 "flags them **Not on a group**. Give such permissions in roles you give for "
 "all groups."
 msgstr ""
+"Vissa behörigheter gäller inte medlemmar: skapa grupper, bläddra bland "
+"skickade utskick, hantera dokument, inställningar, fältkonfiguration, "
+"referenslistor, e-postinnehåll och PDF-mallar, loggar, systeminformation, "
+"autentiseringsbegränsningar, insticksmoduler och roller. De saknar betydelse "
+"för en grupp och **tilldelas inte** genom en roll för en grupp. På rollsidan "
+"märks de **Inte för en grupp**. Tilldela sådana behörigheter i roller för "
+"alla grupper."
 
 #: ../usermanual/roles.rst:125
 msgid ""
 "Managing :ref:`webhooks <webhooks>` does not apply to members either, and is "
 "not granted for one group."
 msgstr ""
+"Att hantera :ref:`webhooks <webhooks>` gäller heller inte medlemmar och "
+"tilldelas inte för en grupp."
 
 #: ../usermanual/roles.rst:127
 msgid ""
@@ -331,12 +434,18 @@ msgid ""
 "either: granting administrator rights, sending reminders to late members, "
 "importing members and exporting data. The role page flags them the same way."
 msgstr ""
+"Vissa andra behörigheter skulle omfatta mer än gruppen och tilldelas inte "
+"heller för en grupp: att ge administratörsrättigheter, skicka påminnelser "
+"till medlemmar med utgånget medlemskap, importera medlemmar och exportera "
+"data. Rollsidan märker dem på samma sätt."
 
 #: ../usermanual/roles.rst:129
 msgid ""
 "The lists also display the user and their children, as their own information "
 "is always reachable."
 msgstr ""
+"Listorna visar också användaren och dennes barn, eftersom de egna "
+"uppgifterna alltid är åtkomliga."
 
 #: ../usermanual/roles.rst:131
 msgid ""
@@ -346,6 +455,11 @@ msgid ""
 "groups. When editing a member, the groups they manage can only be changed "
 "for the groups the role is given for."
 msgstr ""
+"Med *Hantera medlemmars administrativa uppgifter* för en grupp kan "
+"medlemsstatus ändras, men personalstatusar (ordförande, kassör, sekreterare "
+"...) kan bara tilldelas eller tas tillbaka genom en roll för alla grupper. "
+"När du redigerar en medlem kan du bara ändra grupper som personen ansvarar "
+"för om rollen gäller dessa grupper."
 
 #: ../usermanual/roles.rst:133
 msgid ""
@@ -353,14 +467,17 @@ msgid ""
 "outside the group. Such a transaction is not displayed: the contribution "
 "stays attached to it when saved, and its amount cannot be changed."
 msgstr ""
+"Ett bidrag från en gruppmedlem kan ingå i en transaktion för någon utanför "
+"gruppen. Transaktionen visas inte. Bidraget förblir kopplat till den när det "
+"sparas och beloppet kan inte ändras."
 
 #: ../usermanual/roles.rst:136
 msgid "Examples"
-msgstr ""
+msgstr "Exempel"
 
 #: ../usermanual/roles.rst:138
 msgid "A treasurer"
-msgstr ""
+msgstr "En kassör"
 
 #: ../usermanual/roles.rst:139
 msgid ""
@@ -369,10 +486,14 @@ msgid ""
 "chosen in forms. Give this to the member in charge, onto all groups. They "
 "will not be able to edit members."
 msgstr ""
+"Skapa en roll **Kassör** med alla behörigheter inom **Bidrag** och "
+"**Transaktioner** samt *Visa medlemmar* så att medlemmar kan väljas i "
+"formulär. Tilldela den till den ansvariga medlemmen för alla grupper. "
+"Personen kan inte redigera medlemmar."
 
 #: ../usermanual/roles.rst:141
 msgid "A secretary for a section"
-msgstr ""
+msgstr "En sekreterare för en sektion"
 
 #: ../usermanual/roles.rst:142
 msgid ""
@@ -381,10 +502,14 @@ msgid ""
 "member can update the information of the section members and write to them, "
 "and nobody else."
 msgstr ""
+"Skapa rollen *Sektionssekreterare* med *Visa medlemmar*, *Redigera "
+"medlemmar*, *Visa grupper* och *Skicka utskick*. Tilldela den för "
+"sektionsgruppen. Medlemmen kan uppdatera uppgifterna för sektionens "
+"medlemmar och skriva till dem, men ingen annan."
 
 #: ../usermanual/roles.rst:144
 msgid "Members who register their children"
-msgstr ""
+msgstr "Medlemmar som registrerar sina barn"
 
 #: ../usermanual/roles.rst:145
 msgid ""
@@ -392,20 +517,25 @@ msgid ""
 "gets an **Add a child member** entry; created members are attached to them "
 "as children."
 msgstr ""
+"Markera *Skapa barnmedlemmar* i rollen **Medlem**. Alla inloggade medlemmar "
+"får då menyposten **Lägg till ett barn som medlem**. Skapade medlemmar "
+"kopplas till dem som barn."
 
 #: ../usermanual/roles.rst:147
 msgid "Group managers who update their members"
-msgstr ""
+msgstr "Gruppansvariga som uppdaterar sina medlemmar"
 
 #: ../usermanual/roles.rst:148
 msgid ""
 "Check *Edit members* in the **Group manager** role: every group manager can "
 "then edit the members of the groups they manage."
 msgstr ""
+"Markera *Redigera medlemmar* i rollen **Gruppansvarig**. Varje gruppansvarig "
+"kan då redigera medlemmarna i grupperna de ansvarar för."
 
 #: ../usermanual/roles.rst:153
 msgid "Upgrading from 1.3"
-msgstr ""
+msgstr "Uppgradering från 1.3"
 
 #: ../usermanual/roles.rst:155
 msgid ""
@@ -414,26 +544,30 @@ msgid ""
 "each setting that was enabled is turned into permissions of the matching "
 "system role, then the setting is removed:"
 msgstr ""
+"Före 1.4 gav några inställningar på :ref:`fliken för rättigheter "
+"<pref_rights>` gruppansvariga och medlemmar extra rättigheter. Vid "
+"uppgradering omvandlas varje aktiverad inställning till behörigheter för "
+"motsvarande systemroll och tas sedan bort:"
 
 #: ../usermanual/roles.rst:161
 msgid "Former setting"
-msgstr ""
+msgstr "Tidigare inställning"
 
 #: ../usermanual/roles.rst:163
 msgid "Permissions"
-msgstr ""
+msgstr "Behörigheter"
 
 #: ../usermanual/roles.rst:164
 msgid "Can members create child members?"
-msgstr ""
+msgstr "Får medlemmar skapa barnmedlemmar?"
 
 #: ../usermanual/roles.rst:166
 msgid "Create child members"
-msgstr ""
+msgstr "Skapa barnmedlemmar"
 
 #: ../usermanual/roles.rst:167
 msgid "Can group managers edit their groups?"
-msgstr ""
+msgstr "Får gruppansvariga redigera sina grupper?"
 
 #: ../usermanual/roles.rst:168 ../usermanual/roles.rst:171
 #: ../usermanual/roles.rst:174 ../usermanual/roles.rst:177
@@ -441,77 +575,79 @@ msgstr ""
 #: ../usermanual/roles.rst:186 ../usermanual/roles.rst:189
 #: ../usermanual/roles.rst:192
 msgid "Group manager"
-msgstr ""
+msgstr "Gruppansvarig"
 
 #: ../usermanual/roles.rst:169
 msgid "Edit groups"
-msgstr ""
+msgstr "Redigera grupper"
 
 #: ../usermanual/roles.rst:170
 msgid "Can group managers create members?"
-msgstr ""
+msgstr "Får gruppansvariga skapa medlemmar?"
 
 #: ../usermanual/roles.rst:172
 msgid "Create members"
-msgstr ""
+msgstr "Skapa medlemmar"
 
 #: ../usermanual/roles.rst:173
 msgid "Can group managers edit members?"
-msgstr ""
+msgstr "Får gruppansvariga redigera medlemmar?"
 
 #: ../usermanual/roles.rst:175
 msgid "Edit members"
-msgstr ""
+msgstr "Redigera medlemmar"
 
 #: ../usermanual/roles.rst:176
 msgid "Can group managers send mailings?"
-msgstr ""
+msgstr "Får gruppansvariga skicka utskick?"
 
 #: ../usermanual/roles.rst:178
 msgid "Send mailings"
-msgstr ""
+msgstr "Skicka utskick"
 
 #: ../usermanual/roles.rst:179
 msgid "Can group managers do exports?"
-msgstr ""
+msgstr "Får gruppansvariga exportera?"
 
 #: ../usermanual/roles.rst:181
 msgid ""
 "Export members as CSV; print members cards, labels and attendance sheets; "
 "export groups as PDF"
 msgstr ""
+"Exportera medlemmar som CSV, skriva ut medlemskort, etiketter och "
+"närvarolistor samt exportera grupper som PDF"
 
 #: ../usermanual/roles.rst:182
 msgid "Can group managers see contributions?"
-msgstr ""
+msgstr "Får gruppansvariga se bidrag?"
 
 #: ../usermanual/roles.rst:184
 msgid "Display contributions; attach contributions to transactions"
-msgstr ""
+msgstr "Visa bidrag, koppla bidrag till transaktioner"
 
 #: ../usermanual/roles.rst:185
 msgid "Can group managers create contributions?"
-msgstr ""
+msgstr "Får gruppansvariga skapa bidrag?"
 
 #: ../usermanual/roles.rst:187
 msgid "Create contributions; attach contributions to transactions"
-msgstr ""
+msgstr "Skapa bidrag, koppla bidrag till transaktioner"
 
 #: ../usermanual/roles.rst:188
 msgid "Can group managers see transactions?"
-msgstr ""
+msgstr "Får gruppansvariga se transaktioner?"
 
 #: ../usermanual/roles.rst:190
 msgid "Display transactions"
-msgstr ""
+msgstr "Visa transaktioner"
 
 #: ../usermanual/roles.rst:191
 msgid "Can group managers create transactions?"
-msgstr ""
+msgstr "Får gruppansvariga skapa transaktioner?"
 
 #: ../usermanual/roles.rst:193
 msgid "Create transactions"
-msgstr ""
+msgstr "Skapa transaktioner"
 
 #: ../usermanual/roles.rst:195
 msgid ""
@@ -519,48 +655,61 @@ msgid ""
 "After the upgrade, open **Configuration**, then **Roles**, and check that "
 "**Group manager** and **Member** roles match what you expect."
 msgstr ""
+"För användarna ändras inget. Alla behåller sina tidigare möjligheter. Öppna "
+"efter uppgraderingen **Konfiguration**, sedan **Roller**, och kontrollera "
+"att rollerna **Gruppansvarig** och **Medlem** motsvarar dina förväntningar."
 
 #: ../usermanual/roles.rst:197
 msgid "A few differences with previous versions:"
-msgstr ""
+msgstr "Några skillnader mot tidigare versioner:"
 
 #: ../usermanual/roles.rst:199
 msgid ""
 "staff members now see the **Configuration** menu, with the references lists "
 "and the emails and PDF models they could already reach,"
 msgstr ""
+"personalen ser nu menyn **Konfiguration**, med referenslistorna samt de e-"
+"posttexter och PDF-mallar de redan hade åtkomst till,"
 
 #: ../usermanual/roles.rst:200
 msgid ""
 "*Create members* and *Create child members* are two permissions: a member "
 "allowed to register their children no longer sees **Add a member**."
 msgstr ""
+"*Skapa medlemmar* och *Skapa barnmedlemmar* är två behörigheter. En medlem "
+"som får registrera sina barn ser inte längre **Lägg till en medlem**."
 
 #: ../usermanual/roles.rst:203
 msgid "What roles do not cover"
-msgstr ""
+msgstr "Vad roller inte omfattar"
 
 #: ../usermanual/roles.rst:205
 msgid ""
 "which fields of member cards each level can see or change, still set "
 "in :ref:`fields configuration <fields_acls>`,"
 msgstr ""
+"vilka fält på medlemskort som varje nivå får visa eller ändra, vilket "
+"fortfarande anges i :ref:`fältkonfigurationen <fields_acls>`,"
 
 #: ../usermanual/roles.rst:206
 msgid "documents visibility, set on each document,"
-msgstr ""
+msgstr "dokumentens synlighet, som anges för varje dokument,"
 
 #: ../usermanual/roles.rst:207
 msgid "public pages, set in preferences,"
-msgstr ""
+msgstr "offentliga sidor, som anges i inställningarna,"
 
 #: ../usermanual/roles.rst:208
 msgid ""
 "pages reserved to the super administrator, such as the advanced "
 "configuration,"
 msgstr ""
+"sidor reserverade för superadministratören, till exempel avancerad "
+"konfiguration,"
 
 #: ../usermanual/roles.rst:209
 msgid ""
 "plugins that have not been updated yet: they keep working with access levels."
 msgstr ""
+"insticksmoduler som ännu inte uppdaterats. De fortsätter använda "
+"åtkomstnivåer."
