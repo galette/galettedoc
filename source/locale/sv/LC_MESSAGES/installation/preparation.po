@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: 2026-12-20 08:14+0000\n"
-"Last-Translator: Johan Cwiklinski <trasher@users.noreply.hosted.weblate.org>"
-"\n"
+"PO-Revision-Date: 2026-12-21 08:30+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-"
 "install-prepare/sv/>\n"
 "Language: sv\n"
@@ -22,49 +22,58 @@ msgstr ""
 
 #: ../installation/preparation.rst:8
 msgid "Preparation"
-msgstr ""
+msgstr "Förberedelser"
 
 #: ../installation/preparation.rst:10
 msgid ""
 "You have to follow some preparation steps for Galette installation. The way "
 "to go differs on what you want to achieve."
 msgstr ""
+"Du behöver göra vissa förberedelser för att installera Galette. "
+"Tillvägagångssättet beror på vad du vill göra."
 
 #: ../installation/preparation.rst:15
 msgid "Archive contents"
-msgstr ""
+msgstr "Arkivets innehåll"
 
 #: ../installation/preparation.rst:17
 msgid ""
 "The archive contains a single ``galette-1.3.1`` directory, laid out as "
 "follows:"
 msgstr ""
+"Arkivet innehåller en enda katalog, ``galette-1.3.1``, med följande struktur:"
 
 #: ../installation/preparation.rst:35
 msgid "What you have to copy on your server:"
-msgstr ""
+msgstr "Det här behöver du kopiera till servern:"
 
 #: ../installation/preparation.rst:37
 msgid ""
 "the |folder| ``galette`` directory, **mandatory**: it holds the whole "
 "application;"
 msgstr ""
+"katalogen |folder| ``galette``, **obligatorisk**. Den innehåller hela "
+"applikationen,"
 
 #: ../installation/preparation.rst:38
 msgid ""
 "the |folder| ``bin`` directory, **recommended**: it provides "
 "the :doc:`command line interface <../command-line>`;"
 msgstr ""
+"katalogen |folder| ``bin``, **rekommenderad**. Den tillhandahåller "
+":doc:`kommandoradsgränssnittet <../command-line>`,"
 
 #: ../installation/preparation.rst:39
 msgid ""
 "the remaining files at the root of the archive are informational only; "
 "Galette does not need them."
 msgstr ""
+"övriga filer i arkivets rotkatalog är endast information och behövs inte av "
+"Galette."
 
 #: ../installation/preparation.rst:44
 msgid "Installation directory"
-msgstr ""
+msgstr "Installationskatalog"
 
 #: ../installation/preparation.rst:46
 msgid ""
@@ -75,6 +84,12 @@ msgid ""
 "to its |folder| ``galette`` subdirectory: ``data`` stands for ``/var/www/"
 "galette-1.3.1/galette/data``."
 msgstr ""
+"I :ref:`installationsexemplet <installation>` packas arkivet upp i ``/var/"
+"www/galette-1.3.1``. Den här katalogen, som innehåller ``bin`` och "
+"``galette``, kallas **installationskatalogen** i dokumentationen. Om inget "
+"annat anges är sökvägar som ``config`` och ``data`` relativa till dess "
+"underkatalog |folder| ``galette``. ``data`` betyder alltså ``/var/www/"
+"galette-1.3.1/galette/data``."
 
 #: ../installation/preparation.rst:48
 msgid ""
@@ -84,6 +99,11 @@ msgid ""
 "directory, then pointing the web server to it - the previous version stays "
 "untouched until you remove it. See :doc:`update <update>`."
 msgstr ""
+"Det är inget krav att ha versionsnumret i katalognamnet, men det underlättar "
+"uppdateringar. Varje version får en egen katalog bredvid den föregående. Vid "
+"en uppdatering kopierar du konfigurationen och dina data till den nya "
+"katalogen och pekar sedan webbservern dit. Den tidigare versionen lämnas "
+"orörd tills du tar bort den. Se :doc:`uppdatering <update>`."
 
 #: ../installation/preparation.rst:50
 msgid ""
@@ -91,6 +111,9 @@ msgid ""
 "root (often ``/var/www/html``), on purpose: only the |folder| ``galette/"
 "webroot`` directory should be reachable from the web."
 msgstr ""
+"Installationskatalogen skapas **utanför** webbserverns dokumentrot (ofta ``/"
+"var/www/html``) med avsikt. Bara katalogen |folder| ``galette/webroot`` ska "
+"vara åtkomlig från webben."
 
 #: ../installation/preparation.rst:52
 msgid ""
@@ -98,6 +121,9 @@ msgid ""
 "point it to ``galette/webroot``, as explained in :ref:`web server directory "
 "exposition <installationsubdir>`."
 msgstr ""
+"Om webbhotellet låter dig välja vilken katalog en domän eller underdomän "
+"pekar på, ange ``galette/webroot`` enligt :ref:`exponering av webbserverns "
+"katalog <installationsubdir>`."
 
 #: ../installation/preparation.rst:54
 msgid ""
@@ -108,10 +134,16 @@ msgid ""
 "contents from being downloaded, but only with Apache: this is less secure "
 "than exposing ``webroot`` alone."
 msgstr ""
+"Annars, på vissa delade webbhotell, kopierar du ``galette`` till den "
+"publicerade katalogen. Galette blir då tillgängligt på en adress som "
+"``https://mydomain.tld/galette/``, som omdirigerar till ``https://"
+"mydomain.tld/galette/webroot/``. Filerna ``.htaccess`` i katalogerna "
+"``data`` hindrar nedladdning av innehållet, men bara med Apache. Det här är "
+"mindre säkert än att enbart exponera ``webroot``."
 
 #: ../installation/preparation.rst:59
 msgid "File permissions"
-msgstr ""
+msgstr "Filbehörigheter"
 
 #: ../installation/preparation.rst:63
 msgid ""
@@ -119,6 +151,8 @@ msgid ""
 "directory (``chmod 777``). This is a very very bad idea from a security "
 "point of view. Please do not use that hack, you've been warned ;)"
 msgstr ""
+"Ett vanligt knep är att ge alla alla rättigheter rekursivt i katalogen "
+"(``chmod 777``). Det är mycket olämpligt ur säkerhetssynpunkt. Gör inte så ;)"
 
 #: ../installation/preparation.rst:65
 msgid ""
@@ -126,6 +160,8 @@ msgid ""
 "write in some of them, you have to ensure it will be possible. Here are "
 "directories that need a write access:"
 msgstr ""
+"Vissa Galette-kataloger behöver särskilda rättigheter. Applikationen måste "
+"kunna skriva i några av dem. Här är katalogerna som behöver skrivrättigheter:"
 
 #: ../installation/preparation.rst:67
 msgid "|folder| `config` [#configdirperms]_,"
@@ -177,14 +213,16 @@ msgid ""
 "installation, we advice you to remove the write access once Galette has been "
 "installed :)"
 msgstr ""
+"Skrivrättigheter till katalogen ``config`` behövs bara vid installationen. "
+"Vi rekommenderar att du tar bort dem när Galette har installerats :)"
 
 #: ../installation/preparation.rst:82
 msgid "Create database"
-msgstr ""
+msgstr "Skapa databas"
 
 #: ../installation/preparation.rst:86
 msgid "**Never use database root user!**"
-msgstr ""
+msgstr "**Använd aldrig databasens root-konto!**"
 
 #: ../installation/preparation.rst:88
 msgid ""
@@ -192,20 +230,24 @@ msgid ""
 "Galette database, and give him only requested access on the single Galette "
 "database."
 msgstr ""
+"Av säkerhetsskäl rekommenderar vi en särskild användare för Galettes databas "
+"med enbart nödvändiga rättigheter i just den databasen."
 
 #: ../installation/preparation.rst:90
 msgid ""
 "For the example, we will use a database named `mygalette` with a user "
 "`mygaletteuser` with `mypass` as password."
 msgstr ""
+"I exemplet använder vi databasen `mygalette`, användaren `mygaletteuser` och "
+"lösenordet `mypass`."
 
 #: ../installation/preparation.rst:92
 msgid "MariaDB"
-msgstr ""
+msgstr "MariaDB"
 
 #: ../installation/preparation.rst:101
 msgid "PostgreSQL"
-msgstr ""
+msgstr "PostgreSQL"
 
 #: ../installation/preparation.rst:109
 msgid ""
@@ -213,18 +255,21 @@ msgid ""
 "library/documentation/>`_ or `PostgreSQL <https://docs.postgresqlfr.org>`_ "
 "documentations, or use a graphical tool:"
 msgstr ""
+"Kommandona kan variera. Se dokumentationen för `MariaDB <https://mariadb.com/"
+"kb/en/library/documentation/>`_ eller `PostgreSQL <https://"
+"docs.postgresqlfr.org>`_, eller använd ett grafiskt verktyg:"
 
 #: ../installation/preparation.rst:111
 msgid "`phpMyAdmin <https://www.phpmyadmin.net>`_ for MariaDB ;"
-msgstr ""
+msgstr "`phpMyAdmin <https://www.phpmyadmin.net>`_ för MariaDB,"
 
 #: ../installation/preparation.rst:112
 msgid "`pgAdmin <https://www.pgadmin.org/>`_ for PostgreSQL."
-msgstr ""
+msgstr "`pgAdmin <https://www.pgadmin.org/>`_ för PostgreSQL."
 
 #: ../installation/preparation.rst:117
 msgid "Web server directory exposition"
-msgstr ""
+msgstr "Exponera webbserverns katalog"
 
 #: ../installation/preparation.rst:121
 msgid ""
@@ -232,6 +277,9 @@ msgid ""
 "location the web server can read. This method may work, but this exposes "
 "from the web files and directories that should not be available this way."
 msgstr ""
+"Att installera Galette kan innebära att kopiera en hel katalog till en plats "
+"som webbservern kan läsa. Det kan fungera, men då blir filer och kataloger "
+"åtkomliga från webben trots att de borde vara skyddade."
 
 #: ../installation/preparation.rst:123
 msgid ""
@@ -239,83 +287,102 @@ msgid ""
 "other directories are more safe: it is not possible to reach them from the "
 "web server!"
 msgstr ""
+"Du kan begränsa åtkomsten genom att bara exponera katalogen ``webroot``. "
+"Övriga kataloger är då bättre skyddade och kan inte nås från webben."
 
 #: ../installation/preparation.rst:125
 msgid ""
 "The examples below use ``/var/www/galette-1.3.1`` as :ref:`installation "
 "directory <installationdir>`."
 msgstr ""
+"I exemplen nedan används ``/var/www/galette-1.3.1`` som "
+":ref:`installationskatalog <installationdir>`."
 
 #: ../installation/preparation.rst:129
 msgid ""
 "Exposing only ``webroot`` directory is the recommended, and only secured way."
 msgstr ""
+"Att bara exponera katalogen ``webroot`` är det rekommenderade och enda säkra "
+"sättet."
 
 #: ../installation/preparation.rst:132
 msgid "Using a subdomain"
-msgstr ""
+msgstr "Använda en underdomän"
 
 #: ../installation/preparation.rst:134
 msgid ""
 "Here is a virtual host configuration example, including the hide of "
 "`index.php`:"
 msgstr ""
+"Här är ett exempel på konfiguration av en virtuell värd, inklusive hur du "
+"döljer `index.php`:"
 
 #: ../installation/preparation.rst:161
 msgid "Nginx would be:"
-msgstr ""
+msgstr "För Nginx blir det:"
 
 #: ../installation/preparation.rst:202
 msgid "Using an alias"
-msgstr ""
+msgstr "Använda ett alias"
 
 #: ../installation/preparation.rst:204
 msgid ""
 "An alternative secured configuration, if you do not have a specific "
 "subdomain for Galette is to use an ``alias`` in your existing virtual host:"
 msgstr ""
+"Ett annat säkert alternativ om du saknar en särskild underdomän för Galette "
+"är att använda ett ``alias`` i den befintliga virtuella värden:"
 
 #: ../installation/preparation.rst:223
 msgid ""
 "Do not forget with that solution you have to setup correctly your "
 "``RewriteBase`` directive."
 msgstr ""
+"Glöm inte att konfigurera direktivet ``RewriteBase`` rätt med den här "
+"lösningen."
 
 #: ../installation/preparation.rst:228
 msgid "Linux/Unix"
-msgstr ""
+msgstr "Linux/Unix"
 
 #: ../installation/preparation.rst:230
 msgid ""
 "Installing Galette on Linux implies you have an access to the terminal on "
 "the server and required ACLs on directories."
 msgstr ""
+"För att installera Galette på Linux behöver du åtkomst till serverns "
+"terminal och nödvändiga åtkomsträttigheter till katalogerna."
 
 #: ../installation/preparation.rst:232
 msgid ""
 "As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as "
 "root):"
 msgstr ""
+"På exempelvis `Fedora <https://fedoraproject.org>`_ kör du följande som root:"
 
 #: ../installation/preparation.rst:239
 msgid ""
 "Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with "
 "``www-data:www-data``."
 msgstr ""
+"På `Debian <https://debian.org/>`_ ersätter vi ``apache:apache`` med ``www-"
+"data:www-data``."
 
 #: ../installation/preparation.rst:241
 msgid "On SELinux enabled systems, we'll also add:"
-msgstr ""
+msgstr "På system med SELinux aktiverat lägger vi också till:"
 
 #: ../installation/preparation.rst:249
 msgid ""
 "You will also have to authorize webserver to connect to the network, with a "
 "SELinux boolean:"
 msgstr ""
+"Du behöver också tillåta webbservern att ansluta till nätverket med en "
+"boolesk SELinux-inställning:"
 
 #: ../installation/preparation.rst:258
 msgid "FTP"
-msgstr ""
+msgstr "FTP"
 
 #: ../installation/preparation.rst:262
 msgid ""
@@ -323,6 +390,9 @@ msgid ""
 "you use windows that you use `7zip <https://www.7-zip.org/>`_ to uncompress "
 "and `FileZilla <https://filezilla-project.org/>`_ for FTP transfers."
 msgstr ""
+"Vissa arkiv- eller FTP-program kan skada filer. Om du använder Windows "
+"rekommenderar vi starkt `7zip <https://www.7-zip.org/>`_ för att packa upp "
+"och `FileZilla <https://filezilla-project.org/>`_ för FTP-överföringar."
 
 #: ../installation/preparation.rst:264
 msgid ""
@@ -330,12 +400,17 @@ msgid ""
 "{galette.tar.bz2}` command under Linux/Unix/MacOS or a graphical tool under "
 "Windows."
 msgstr ""
+"När källkoden har hämtats lokalt använder du kommandot :samp:`tar xjvf "
+"{galette.tar.bz2}` under Linux/Unix/macOS eller ett grafiskt verktyg under "
+"Windows."
 
 #: ../installation/preparation.rst:266
 msgid ""
 "Just copy the |folder| ``galette`` directory of the uncompressed directory "
 "obtained, and all its sub directories and files, with your FTP client."
 msgstr ""
+"Kopiera bara katalogen |folder| ``galette`` från det uppackade arkivet, med "
+"alla underkataloger och filer, via din FTP-klient."
 
 #: ../installation/preparation.rst:268
 msgid ""
@@ -343,20 +418,25 @@ msgid ""
 "your host; if so, copy it next to ``galette``. Other files are not needed, "
 "see :ref:`archive contents <archivecontents>`."
 msgstr ""
+"Katalogen |folder| ``bin`` är bara användbar om du har skalåtkomst till "
+"värden. Kopiera den då bredvid ``galette``. Övriga filer behövs inte. Se "
+":ref:`arkivets innehåll <archivecontents>`."
 
 #: ../installation/preparation.rst:274
 msgid ""
 "Where to copy it on your host is explained in the :ref:`installation "
 "directory <installationdir>` section."
 msgstr ""
+"I avsnittet :ref:`installationskatalog <installationdir>` beskrivs var du "
+"ska kopiera den på värden."
 
 #: ../installation/preparation.rst:277
 msgid "Specific cases"
-msgstr ""
+msgstr "Särskilda fall"
 
 #: ../installation/preparation.rst:280
 msgid "Ionos"
-msgstr ""
+msgstr "Ionos"
 
 #: ../installation/preparation.rst:282
 msgid ""
@@ -365,10 +445,14 @@ msgid ""
 "``webroot`` directory. You also have to edit the ``.htaccess`` file it "
 "contains, and uncomment the ``RewriteBase /`` directive."
 msgstr ""
+"Om du använder Ionos och vill ha en särskild underdomän för Galette måste du "
+"skapa den i Ionos gränssnitt och låta den peka på katalogen ``webroot``. "
+"Redigera också filen ``.htaccess`` där och avkommentera direktivet "
+"``RewriteBase /``."
 
 #: ../installation/preparation.rst:285
 msgid "OVH"
-msgstr ""
+msgstr "OVH"
 
 #: ../installation/preparation.rst:287
 msgid ""
@@ -376,6 +460,9 @@ msgid ""
 "customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/"
 "configure-your-web-hosting>`_."
 msgstr ""
+"Hos det här webbhotellet kan du `ändra PHP-version från ditt kundkonto "
+"<https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/configure-your-"
+"web-hosting>`_."
 
 #: ../installation/preparation.rst:291
 msgid ""
@@ -383,10 +470,13 @@ msgid ""
 "solution to this issue is to create a ``.ovhconfig`` file at your hosting "
 "root with the following contents:"
 msgstr ""
+"Många användare har problem med att visa bilder eller närvarolistor på OVH. "
+"Lösningen är att skapa filen ``.ovhconfig`` i webbhotellets rotkatalog med "
+"följande innehåll:"
 
 #: ../installation/preparation.rst:298
 msgid "Nginx"
-msgstr ""
+msgstr "Nginx"
 
 #: ../installation/preparation.rst:300
 msgid ""
@@ -394,34 +484,44 @@ msgid ""
 "Apache one (see `Nginx documentation for a more complete explanation "
 "<https://nginx.org/en/docs/http/converting_rewrite_rules.html>`_)."
 msgstr ""
+"Konfigurationen av `webbservern Nginx <https://nginx.org>`_ skiljer sig från "
+"Apaches. Se `Nginx-dokumentationen för en utförligare förklaring <https://"
+"nginx.org/en/docs/http/converting_rewrite_rules.html>`_."
 
 #: ../installation/preparation.rst:302
 msgid ""
 "So you have to convert restriction access files in Nginx configuration, as "
 "for example:"
 msgstr ""
+"Du behöver därför översätta åtkomstbegränsningarna i filerna till Nginx-"
+"konfiguration, till exempel:"
 
 #: ../installation/preparation.rst:313
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: ../installation/preparation.rst:315
 msgid ""
 "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
 ">`_; other installation methods exist but are not listed here."
 msgstr ""
+"Installationen som beskrivs här bygger på `XAMPP <https://"
+"www.apachefriends.org/>`_. Det finns andra installationsmetoder som inte tas "
+"upp här."
 
 #: ../installation/preparation.rst:317
 msgid ""
 "First of all, download XAMPP on your computer. Let's install it under ``C:"
 "\\xampp``."
-msgstr ""
+msgstr "Hämta först XAMPP till datorn. Vi installerar det i ``C:\\\\xampp``."
 
 #: ../installation/preparation.rst:323
 msgid ""
 "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), "
 "so you can start Apache and MySQL services."
 msgstr ""
+"Starta den körbara filen ``xampp-control`` (den finns i ``C:\\\\xampp``) så "
+"att du kan starta Apache och MySQL."
 
 #: ../installation/preparation.rst:329
 msgid ""
@@ -430,6 +530,10 @@ msgid ""
 "application will be available from http://127.0.0.1/galette/. Just visit "
 "this URL so the installation process begin."
 msgstr ""
+"När stegen är klara hämtar du Galette, packar upp det och flyttar katalogen "
+"|folder| ``galette`` till ``C:\\\\xampp\\\\htdocs\\\\galette``. "
+"Webbapplikationen finns då på http://127.0.0.1/galette/. Besök adressen för "
+"att starta installationen."
 
 #: ../installation/preparation.rst:333
 msgid ""
@@ -437,9 +541,14 @@ msgid ""
 "the required extensions are already present, but commented (line begins with "
 "a \";\"), just uncomment them and restart XAMPP."
 msgstr ""
+"PHP-moduler aktiveras i ``xampp/php/php.ini`` i XAMPP. De flesta nödvändiga "
+"tillägg finns redan men är kommenterade med ett ”;” i början av raden. "
+"Avkommentera dem och starta om XAMPP."
 
 #: ../installation/preparation.rst:335
 msgid ""
 "`openssl` extension is missing in the file, to activate it just add the "
 "following to your `php.ini`: ``extension=php_openssl.dll``"
 msgstr ""
+"Tillägget `openssl` saknas i filen. Aktivera det genom att lägga till "
+"``extension=php_openssl.dll`` i din `php.ini`."
