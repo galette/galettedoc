@@ -28,6 +28,17 @@ A contribution can be a membership, a donation, a gift, ... Galette allows you t
    :align: center
    :alt: Contributions list and its filters
 
+.. _amounts:
+
+Amounts
+^^^^^^^
+
+.. versionadded:: 1.4.0
+
+Amounts are displayed with the :ref:`currency of the association <pref_currency>`, written the way the language of each user expects: ``€1,234.50`` in English, ``1 234,50 €`` in French.
+
+In the forms of contributions, transactions, scheduled payments and contributions types, the amount is entered next to the symbol of the currency. A dot or a comma can separate the decimals. An amount cannot have more decimals than the currency has, nor more than two: none for the Japanese yen, for example. Amounts already stored with more decimals are kept as they are.
+
 .. _contributions_mass_changes:
 
 Mass changes
