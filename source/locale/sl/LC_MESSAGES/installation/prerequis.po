@@ -10,9 +10,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-21 18:01+0100\n"
-"PO-Revision-Date: 2026-12-20 08:39+0000\n"
-"Last-Translator: Johan Cwiklinski "
-"<trasher@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-21 18:00+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "install-prerequisites/sl/>\n"
 "Language: sl\n"
@@ -40,6 +40,8 @@ msgid ""
 "Apache and `Nginx <https://nginx.org>`_ both have :ref:`configuration "
 "examples <installationsubdir>`. Apache needs its ``mod_rewrite`` module."
 msgstr ""
+"Apache in `Nginx <https://nginx.org>`_ imata na voljo :ref:`primere "
+"konfiguracije <installationsubdir>`. Apache zahteva modul ``mod_rewrite``."
 
 #: ../installation/prerequis.rst:16
 msgid "PHP 8.3 or more recent,"
@@ -64,6 +66,8 @@ msgstr "`openssl` je priporočen, vendar ni obvezen."
 #: ../installation/prerequis.rst:22
 msgid "Applications that connect to the :ref:`API <api>` with OAuth 2 need it."
 msgstr ""
+"Aplikacije, ki se povezujejo na :ref:`API <api>` prek protokola OAuth 2, ta "
+"modul potrebujejo."
 
 #: ../installation/prerequis.rst:24
 msgid ""
@@ -71,6 +75,10 @@ msgid ""
 "<openid_connect>` exist in Galette: their pages, settings and commands are "
 "not there. Everything else works, personal API tokens included."
 msgstr ""
+"Brez njega v sistemu Galette te aplikacije niso na voljo, prav tako pa ni "
+"mogoča :ref:`prijava na drugih spletnih mestih <openid_connect>` – ustrezne "
+"strani, nastavitve in ukazi preprosto manjkajo. Vse ostalo deluje, vključno "
+"z osebnimi žetoni za API."
 
 #: ../installation/prerequis.rst:26
 msgid ""
@@ -100,16 +108,20 @@ msgid ""
 "The installer checks the PHP version, the extensions and the database "
 "version, and tells you what is missing."
 msgstr ""
+"Namestitveni program preveri različico PHP-ja, razširitve in različico "
+"podatkovne zbirke ter vas opozori na morebitne manjkajoče komponente."
 
 #: ../installation/prerequis.rst:37
 msgid "PHP settings"
-msgstr ""
+msgstr "Nastavitve PHP-ja"
 
 #: ../installation/prerequis.rst:39
 msgid ""
 "Galette works with the default settings of most PHP installations. A few of "
 "them are still worth a check:"
 msgstr ""
+"Galette deluje s privzetimi nastavitvami večine namestitev PHP-ja. Vseeno je "
+"priporočljivo preveriti naslednje:"
 
 #: ../installation/prerequis.rst:41
 msgid ""
@@ -117,6 +129,11 @@ msgid ""
 "size of the files sent to Galette (pictures, documents, attachments, "
 "imports), whatever its own :ref:`maximum upload sizes <upload_sizes>` say,"
 msgstr ""
+"**Omejitve nalaganja**: parametra ``upload_max_filesize`` in "
+"``post_max_size`` določata največjo dovoljeno velikost datotek, ki jih "
+"nalagate v sistem Galette (slike, dokumenti, priloge, uvozi). To velja ne "
+"glede na to, kakšne so :ref:`največje dovoljene velikosti <upload_sizes>`, "
+"določene v samem sistemu Galette,"
 
 #: ../installation/prerequis.rst:42
 msgid ""
@@ -125,38 +142,55 @@ msgid ""
 "host does not allow it, use a SMTP server, see :ref:`e-mail settings "
 "<pref_email>`,"
 msgstr ""
+"**Pošiljanje e-pošte**: če uporabljate metodo s funkcijo *PHP mail()*, mora "
+"biti PHP konfiguriran tako, da lahko pošilja sporočila; v sistemih Linux "
+"parameter ``sendmail_path`` ne sme biti prazen. Če vaš ponudnik gostovanja "
+"tega ne omogoča, uporabite strežnik SMTP (glejte :ref:`nastavitve e-pošte "
+"<pref_email>`),"
 
 #: ../installation/prerequis.rst:43
 msgid ""
 "**News**: the news shown on the dashboard are only loaded when "
 "``allow_url_fopen`` is enabled,"
 msgstr ""
+"**Novice**: novice, prikazane na nadzorni plošči, se naložijo le, če je "
+"omogočena možnost ``allow_url_fopen``,"
 
 #: ../installation/prerequis.rst:44
 msgid ""
 "**OPcache** (optional): Galette is faster with it. PHP must be reloaded "
 "after an :ref:`update <update>`,"
 msgstr ""
+"**OPcache** (izbirno): z njim Galette deluje hitreje. Po :ref:`posodobitvi "
+"<update>` je treba PHP ponovno naložiti,"
 
 #: ../installation/prerequis.rst:45
 msgid ""
 "**sodium** (optional): :ref:`stored secrets <stored_secrets>` are encrypted "
 "with a slower implementation written in PHP if not present."
 msgstr ""
+"**sodium** (izbirno): če ta razširitev ni na voljo, se :ref:`shranjeni "
+"skrivni podatki <stored_secrets>` šifrirajo z počasnejšo izvedbo, napisano v "
+"jeziku PHP."
 
 #: ../installation/prerequis.rst:50
 msgid "Choosing a hosting"
-msgstr ""
+msgstr "Izbira gostovanja"
 
 #: ../installation/prerequis.rst:52
 msgid ""
 "Galette runs on a dedicated or virtual server as well as on many shared "
 "hostings. Before choosing one, check that it provides:"
 msgstr ""
+"Galette lahko deluje na namenskem ali virtualnem strežniku, pa tudi pri "
+"številnih ponudnikih deljenega gostovanja. Pred izbiro preverite, ali "
+"ponudnik zagotavlja:"
 
 #: ../installation/prerequis.rst:54
 msgid "**the versions above**: PHP, its extensions, and the database server,"
 msgstr ""
+"**zgoraj navedene različice**: ustrezno različico PHP-ja, potrebne "
+"razširitve in ustrezno različico podatkovne zbirke,"
 
 #: ../installation/prerequis.rst:55
 msgid ""
@@ -164,30 +198,41 @@ msgid ""
 "``galette/webroot`` directory. Galette can run from a subdirectory instead, "
 "but it is less secure, see :ref:`installation directory <installationdir>`,"
 msgstr ""
+"**namenski imenik**: domeno ali poddomeno, ki jo lahko usmerite v imenik "
+"``galette/webroot``. Galette lahko deluje tudi iz podimenika, vendar je to "
+"manj varno; glejte :ref:`namestitveni imenik <installationdir>`,"
 
 #: ../installation/prerequis.rst:56
 msgid ""
 "**HTTPS**: without it, passwords and members data are sent in clear text "
 "over the internet,"
 msgstr ""
+"**HTTPS**: brez njega se gesla in podatki o članih po internetu prenašajo v "
+"nešifrirani obliki (kot navadno besedilo),"
 
 #: ../installation/prerequis.rst:57
 msgid ""
 "**scheduled tasks** (``cron``), for :ref:`automatic reminders and background "
 "sending <cron_tasks>`; Galette works without them,"
 msgstr ""
+"**Načrtovana opravila** (``cron``) za :ref:`samodejne opomnike in pošiljanje "
+"v ozadju <cron_tasks>`; Galette sicer deluje tudi brez njih,"
 
 #: ../installation/prerequis.rst:58
 msgid ""
 "**a shell access** (SSH), optional: it gives you the :doc:`command line <../"
 "command-line>`."
 msgstr ""
+"**Dostop do lupine** (SSH) – neobvezno: omogoča uporabo :doc:`ukazne vrstice "
+"<../command-line>`."
 
 #: ../installation/prerequis.rst:60
 msgid ""
 "Some hosting companies need a specific setup, see :ref:`specific cases "
 "<installation_specific_cases>`."
 msgstr ""
+"Nekateri ponudniki gostovanja zahtevajo posebno konfiguracijo; glejte "
+":ref:`posebne primere <installation_specific_cases>`."
 
 #~ msgid "Galette does not work on the following hostings:"
 #~ msgstr "Galette ne deluje na naslednjih gostovanjih:"
