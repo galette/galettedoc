@@ -39,6 +39,11 @@ A member only appears on the public lists of members when **all** the following 
 
 The staff lists show the members whose status makes them :ref:`staff members <man_generalites>`, if they agreed to be visible as well. The **Include groups managers with staff?** setting adds the group managers to them.
 
+.. image:: ../_styles/static/images/usermanual/public_staff_list.png
+   :scale: 50%
+   :align: center
+   :alt: Public staff list
+
 Only some information is displayed: the name, the nickname, the picture, and the text of the **Other information** field of the member card.
 
 On the list of members, the name also links to the member's website when they gave one, and staff members are displayed with their status. Logged in users see the email address of the members as well.
