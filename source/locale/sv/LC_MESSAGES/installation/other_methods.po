@@ -7,8 +7,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-21 08:58+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-"
 "install-other_methods/sv/>\n"
 "Language: sv\n"
@@ -16,10 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../installation/other_methods.rst:5
 msgid "Other installation methods"
-msgstr ""
+msgstr "Andra installationsmetoder"
 
 #: ../installation/other_methods.rst:7
 msgid ""
@@ -30,16 +32,23 @@ msgid ""
 "package. Refer to its own documentation, and report packaging issues to its "
 "repository."
 msgstr ""
+"I stället för att installera Galette från arkivet kan du använda något av "
+"paketen nedan. De underhålls av gemenskapen utanför Galettes "
+"utgivningsprocess. Ett paket kan publiceras en tid efter en ny Galette-"
+"utgåva, och dess egna rutiner gäller för installation och uppdatering. Se "
+"paketets dokumentation och rapportera paketeringsproblem i dess arkiv."
 
 #: ../installation/other_methods.rst:9
 msgid ""
 "Whatever the method, keep regular backups of your database and of Galette "
 "data directories."
 msgstr ""
+"Oavsett metod bör du regelbundet säkerhetskopiera databasen och Galettes "
+"datakataloger."
 
 #: ../installation/other_methods.rst:12
 msgid "Docker"
-msgstr ""
+msgstr "Docker"
 
 #: ../installation/other_methods.rst:14
 msgid ""
@@ -47,6 +56,9 @@ msgid ""
 "built from the `galette/docker repository <https://github.com/galette/"
 "docker>`_. It embeds Galette with a selection of official plugins."
 msgstr ""
+"`Docker-avbildningen för Galette <https://hub.docker.com/r/galette/galette>"
+"`_ byggs från `arkivet galette/docker <https://github.com/galette/docker>`_. "
+"Den innehåller Galette och ett urval officiella insticksmoduler."
 
 #: ../installation/other_methods.rst:16
 msgid ""
@@ -55,10 +67,14 @@ msgid ""
 "and data files are stored on volumes, so they are kept when you upgrade to a "
 "newer image."
 msgstr ""
+"Avbildningen innehåller ingen databasserver. Du måste köra MariaDB, MySQL "
+"eller PostgreSQL separat, exempelvis i en annan container. Konfigurations- "
+"och datafiler lagras i volymer så att de bevaras när du uppgraderar till en "
+"nyare avbildning."
 
 #: ../installation/other_methods.rst:19
 msgid "YunoHost"
-msgstr ""
+msgstr "YunoHost"
 
 #: ../installation/other_methods.rst:21
 msgid ""
@@ -67,6 +83,10 @@ msgid ""
 "<https://apps.yunohost.org/app/galette>`_; the package sources are in the "
 "`galette_ynh repository <https://github.com/YunoHost-Apps/galette_ynh>`_."
 msgstr ""
+"`YunoHost <https://yunohost.org>`_ är ett serveroperativsystem som gör det "
+"enkelt att driva egna tjänster. Galette finns i dess `programkatalog "
+"<https://apps.yunohost.org/app/galette>`_ och paketets källkod finns i "
+"`arkivet galette_ynh <https://github.com/YunoHost-Apps/galette_ynh>`_."
 
 #: ../installation/other_methods.rst:23
 msgid ""
@@ -74,10 +94,13 @@ msgid ""
 "the packaged Galette version in the catalog before installing: it may not be "
 "the latest release yet."
 msgstr ""
+"YunoHost sköter webbservern, databasen och uppdateringarna. Kontrollera "
+"vilken Galette-version som finns i katalogen innan du installerar. Det "
+"behöver inte vara den senaste utgåvan."
 
 #: ../installation/other_methods.rst:26
 msgid "Hosted instances"
-msgstr ""
+msgstr "Driftade instanser"
 
 #: ../installation/other_methods.rst:28
 msgid ""
@@ -88,6 +111,12 @@ msgid ""
 "lists its members offering Galette in its `service directory <https://"
 "www.chatons.org/search/by-service?field_software_target_id=311>`_."
 msgstr ""
+"Om du inte vill installera Galette själv erbjuder vissa driftleverantörer "
+"Galette-instanser till ideella organisationer. Kollektivet `CHATONS <https://"
+"www.chatons.org>`_, som främst består av franskspråkiga alternativa "
+"driftleverantörer med fokus på fri programvara, öppenhet och dataskydd, "
+"listar medlemmar som erbjuder Galette i sin `tjänstekatalog <https://"
+"www.chatons.org/search/by-service?field_software_target_id=311>`_."
 
 #: ../installation/other_methods.rst:30
 msgid ""
@@ -95,3 +124,6 @@ msgid ""
 "plugins and the support are under their responsibility. Before choosing one, "
 "ask how you can retrieve your data if you leave."
 msgstr ""
+"Leverantörerna driver egna instanser och ansvarar för Galette-versionen, "
+"tillgängliga insticksmoduler och supporten. Fråga hur du kan hämta dina data "
+"om du lämnar tjänsten innan du väljer leverantör."
