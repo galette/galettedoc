@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: 2026-12-21 08:35+0000\n"
+"PO-Revision-Date: 2026-12-21 08:42+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-user-"
@@ -21,7 +21,7 @@ msgstr ""
 
 #: ../usermanual/pdf_models.rst:5
 msgid "PDF models"
-msgstr ""
+msgstr "PDF-mallar"
 
 #: ../usermanual/pdf_models.rst:7
 msgid ""
@@ -29,30 +29,32 @@ msgid ""
 "model and a membership form model are currently available. All of them "
 "inherit from a `Main` model."
 msgstr ""
+"PDF-mallar finns för flera ändamål. För närvarande finns en fakturamall, en "
+"kvittomall och en medlemsblankett. Alla ärver från en mall som heter `Main`."
 
 #: ../usermanual/pdf_models.rst:9
 msgid "PDF models management"
-msgstr ""
+msgstr "Hantera PDF-mallar"
 
 #: ../usermanual/pdf_models.rst:15
 msgid "Models inheritance"
-msgstr ""
+msgstr "Arv mellan mallar"
 
 #: ../usermanual/pdf_models.rst:17
 msgid "The `Main` model defines three distinct parts:"
-msgstr ""
+msgstr "Mallen `Main` definierar tre skilda delar:"
 
 #: ../usermanual/pdf_models.rst:19
 msgid "header,"
-msgstr ""
+msgstr "sidhuvud,"
 
 #: ../usermanual/pdf_models.rst:20
 msgid "footer,"
-msgstr ""
+msgstr "sidfot,"
 
 #: ../usermanual/pdf_models.rst:21
 msgid "CSS styles."
-msgstr ""
+msgstr "CSS-stilar."
 
 #: ../usermanual/pdf_models.rst:23
 msgid ""
@@ -60,6 +62,9 @@ msgid ""
 "and footer except if the new model redefines them, in which case only "
 "specific values will be applied."
 msgstr ""
+"Varje mall som ärver från `Main` får automatiskt samma sidhuvud och sidfot, "
+"såvida den nya mallen inte definierar om dem. Då används bara de angivna "
+"värdena."
 
 #: ../usermanual/pdf_models.rst:25
 msgid ""
@@ -67,6 +72,9 @@ msgid ""
 "always be applied, and specific model properties will be appended (just like "
 "real CSS stylesheets)."
 msgstr ""
+"För CSS-egenskaper fungerar det lite annorlunda. Egenskaperna från `Main` "
+"tillämpas alltid och mallens egna egenskaper läggs till, precis som i "
+"vanliga CSS-formatmallar."
 
 #: ../usermanual/pdf_models.rst:28
 msgid "Generalities"
@@ -77,6 +85,8 @@ msgid ""
 "In addition of header, footer and CSS styles, a model defines a title, a sub "
 "title and a body."
 msgstr ""
+"Utöver sidhuvud, sidfot och CSS-stilar anger en mall en titel, en undertitel "
+"och en brödtext."
 
 #: ../usermanual/pdf_models.rst:32
 msgid ""
@@ -85,6 +95,10 @@ msgid ""
 "internationalized texts like `_T(\"My text\")` that rely on Galette standard "
 "translation capacities."
 msgstr ""
+"Vart och ett av dessa fält kan innehålla ersättningsvärden. Se hjälpen i "
+"användargränssnittet för detaljer. De kan också innehålla översättningsbara "
+"texter som `_T(\"My text\")` som använder Galettes vanliga "
+"översättningsfunktioner."
 
 #: ../usermanual/pdf_models.rst:34
 msgid ""
@@ -92,12 +106,17 @@ msgid ""
 "`` the logo for printing set in the **Cards** tab of the preferences, which "
 "is often better suited to paper."
 msgstr ""
+"``{ASSO_LOGO}`` infogar föreningens logotyp och ``{ASSO_PRINT_LOGO}`` den "
+"logotyp för utskrift som anges på fliken **Kort** i inställningarna och som "
+"ofta passar bättre på papper."
 
 #: ../usermanual/pdf_models.rst:36
 msgid ""
 "Links to download :ref:`documents <documents>` can be inserted as well; "
 "see :ref:`links in emails and PDF <documents_replacements>`."
 msgstr ""
+"Länkar för att ladda ned :ref:`dokument <documents>` kan också infogas, se "
+":ref:`länkar i e-post och PDF <documents_replacements>`."
 
 #: ../usermanual/pdf_models.rst:38
 msgid ""
@@ -105,6 +124,9 @@ msgid ""
 "file, and not displaying a page in a recent browser; there are many "
 "limitations."
 msgstr ""
+"Mallarna bygger på HTML och CSS-stilar, men tänk på att vi skapar en PDF-fil "
+"och att det finns många begränsningar jämfört med en sida i en modern "
+"webbläsare."
 
 #: ../usermanual/pdf_models.rst:42
 msgid ""
@@ -114,14 +136,20 @@ msgid ""
 "**Reinitialize PDF models** from the :ref:`administration tools "
 "<admintools>` - this drops the changes made to every model."
 msgstr ""
+"PDF-filer genereras med ett annat bibliotek. Standardmallarna använder "
+"vanlig HTML. Vid uppdatering behålls mallar från en tidigare version som de "
+"är. Kontrollera att de fortfarande visas som väntat eller börja om med "
+"standardmallarna via **Återställ PDF-mallar** i "
+":ref:`administrationsverktygen <admintools>`. Då försvinner ändringarna i "
+"alla mallar."
 
 #: ../usermanual/pdf_models.rst:44
 msgid "Some limitations to keep in mind:"
-msgstr ""
+msgstr "Några begränsningar att tänka på:"
 
 #: ../usermanual/pdf_models.rst:46
 msgid "text is written with one font only, DejaVu Sans,"
-msgstr ""
+msgstr "text skrivs med ett enda typsnitt, DejaVu Sans,"
 
 #: ../usermanual/pdf_models.rst:47
 msgid ""
@@ -129,47 +157,55 @@ msgid ""
 "with ``{ASSO_LOGO}`` or ``{ASSO_PRINT_LOGO}``, and any other picture as a "
 "``data:`` URI,"
 msgstr ""
+"bilder på servern kan inte användas direkt från en mall. Infoga logotypen "
+"med ``{ASSO_LOGO}`` eller ``{ASSO_PRINT_LOGO}`` och andra bilder som en "
+"``data:``-URI,"
 
 #: ../usermanual/pdf_models.rst:48
 msgid ""
 "a ``hr`` element styled with a ``border`` hides everything that follows it,"
 msgstr ""
+"ett ``hr``-element med en ``border``-stil döljer allt som följer efter det,"
 
 #: ../usermanual/pdf_models.rst:49
 msgid ""
 "widths given to ``th`` cells of a ``<thead>`` are ignored: set them with a "
 "``<colgroup>`` instead,"
 msgstr ""
+"bredder för ``th``-celler i en ``<thead>`` ignoreras. Ange dem med en "
+"``<colgroup>`` i stället,"
 
 #: ../usermanual/pdf_models.rst:50
 msgid "``max-width`` and ``max-height`` are ignored on pictures,"
-msgstr ""
+msgstr "``max-width`` och ``max-height`` ignoreras för bilder,"
 
 #: ../usermanual/pdf_models.rst:51
 msgid "tables are not mirrored in right-to-left languages."
-msgstr ""
+msgstr "tabeller spegelvänds inte för språk som skrivs från höger till vänster."
 
 #: ../usermanual/pdf_models.rst:54
 msgid "Invoices and receipts"
-msgstr ""
+msgstr "Fakturor och kvitton"
 
 #: ../usermanual/pdf_models.rst:56
 msgid "Invoice and receipt models are the same, except for their titles."
-msgstr ""
+msgstr "Mallar för fakturor och kvitton är likadana förutom titlarna."
 
 #: ../usermanual/pdf_models.rst:58
 msgid "Invoice PDF model"
-msgstr ""
+msgstr "PDF-mall för fakturor"
 
 #: ../usermanual/pdf_models.rst:63
 msgid ""
 "As you can see in the above screenshot, invoice model does not define any "
 "header, footer or CSS styles, the ones from the `Main` model are used."
 msgstr ""
+"Som framgår av skärmbilden ovan definierar fakturamallen inget sidhuvud, "
+"ingen sidfot och inga CSS-stilar. I stället används de från mallen `Main`."
 
 #: ../usermanual/pdf_models.rst:66
 msgid "Adhesion form"
-msgstr ""
+msgstr "Medlemsblankett"
 
 #: ../usermanual/pdf_models.rst:68
 msgid ""
@@ -177,3 +213,6 @@ msgid ""
 "(to print some of them for any event for example) or filled with one member "
 "information."
 msgstr ""
+"Det är en mall som kan användas för att skriva ut en medlemsblankett. Den "
+"kan vara tom, exempelvis om du vill skriva ut flera inför ett evenemang, "
+"eller ifylld med uppgifter om en medlem."
