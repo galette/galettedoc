@@ -20,7 +20,7 @@ Before you start
 ================
 
 * **Check PHP**: the ``openssl`` PHP extension must be loaded, see :ref:`prerequisites <prerequis>`. Without it, signing in on other sites does not exist in Galette: neither its setting, nor the applications page, nor its commands are there,
-* **Enable signing in**: check **Enable signing in on other sites** in the security parameters of the :ref:`preferences <man_preferences>`, or run ``galette:openid:enable`` from the :ref:`command line <cli_openid>`. Unchecking it later deletes nothing: nobody can sign in on these sites any more, until it is checked again,
+* **Enable signing in**: check **Enable signing in on other sites** in the security parameters of the :ref:`preferences <man_preferences>`, or run ``openid:enable`` from the :ref:`command line <cli_openid>`. Unchecking it later deletes nothing: nobody can sign in on these sites any more, until it is checked again,
 * **Set the address of Galette**: fill in **Galette base URL** in the :ref:`preferences <man_preferences>`. It must start with ``https``. Sites remember it: do not change it afterwards,
 * **Check your web server**: open ``https://galette.example.org/.well-known/openid-configuration``, with the address of your own instance. You must get a page of technical data. If you get an error, see :ref:`the web server configuration <openid_connect_server>`.
 

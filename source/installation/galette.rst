@@ -54,7 +54,7 @@ Requirements check
 
 .. note::
 
-   You can also open the ``/compat_test.php`` URL of your instance (ex: https://your.domain.name/compat_test.php) in your browser, or use the ``bin/console galette:checks`` command.
+   You can also open the ``/compat_test.php`` URL of your instance (ex: https://your.domain.name/compat_test.php) in your browser, or use the ``bin/console checks`` command.
 
 Please check the following if you want Galette to install without problems:
 

@@ -68,7 +68,7 @@ Experimental features
 
 Some features are complete, but new enough to stay off until you decide to try them. The **Experimental features** tab lists them, with what each one requires: **Enable** turns one on for the whole instance, **Disable** turns it off again. The tab is only displayed when Galette offers such features; the only one for now is ``two-factor-required``, which offers the :ref:`compulsory two-factor authentication policies <pref_2fa>`.
 
-A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant (see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can only be changed there. The ``galette:feature:enable``, ``galette:feature:disable`` and ``galette:feature:status`` commands do the same from the command line.
+A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant (see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can only be changed there. The ``feature:enable``, ``feature:disable`` and ``feature:status`` commands do the same from the command line.
 
 .. _advanced_config_cache:
 
@@ -98,7 +98,7 @@ The **Previous versions** card only shows when the cache sits in its default dir
 
    OPcache memory is shared by every application of the same PHP pool: resetting it applies to all of them, not only to Galette.
 
-Some caches are not cleared along with the others, since clearing them is not free: the towns located for the :ref:`maps <maps>`, the date telemetry data were last sent, and the requests recorded by the debug bar. They can only be cleared one by one, with the :ref:`galette:cache:clear command <cli_cache_clear>`, which also lists what each cache holds.
+Some caches are not cleared along with the others, since clearing them is not free: the towns located for the :ref:`maps <maps>`, the date telemetry data were last sent, and the requests recorded by the debug bar. They can only be cleared one by one, with the :ref:`cache:clear command <cli_cache_clear>`, which also lists what each cache holds.
 
 .. _advanced_config_emergency:
 

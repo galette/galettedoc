@@ -30,7 +30,7 @@ Webhooks are disabled by default. To enable them, check **Enable webhooks** in t
 
 ::
 
-    $ php bin/console galette:webhooks:enable
+    $ php bin/console webhooks:enable
 
 Uncheck the setting to stop everything at once, if a service gets data it should not for example. Nothing is sent to any service then, test events included, and the webhooks page tells so.
 
@@ -189,7 +189,9 @@ Or use the console command, :doc:`from the command line </command-line>`:
 
 ::
 
-   $ php bin/console galette:webhooks:process
+   $ php bin/console webhooks:process
+
+The :ref:`cron command <cli_cron>` sends them as well, along with the other scheduled tasks of Galette: a single cron task is then enough for the whole instance.
 
 Then set ``pref_webhooks_cron`` from the :ref:`advanced configuration <advanced_config>`: Galette stops sending at the end of requests, and leaves it all to the cron task.
 

@@ -8,9 +8,9 @@ Galette now proposes a command line interface to manage some tasks. This is acce
 
 ::
 
-    $ cd /var/www/galette-1.3.1
+    $ cd /var/www/galette-1.4.0
     $ php bin/console
-    Galette v1.3.0
+    Galette v1.4.0
 
     Usage:
       command [options] [arguments]
@@ -25,55 +25,77 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       -v|vv|vvv, --verbose  Increase the verbosity of messages: 1 for normal output, 2 for more verbose output and 3 for debug
 
     Available commands:
-      completion                     Dump the shell completion script
-      help                           Display help for a command
-      list                           List commands
-     galette
-      galette:api:disable            Disable the REST API; tokens and applications are kept
-      galette:api:enable             Enable the REST API
-      galette:api:status             Tell whether the REST API is enabled
-      galette:api:token:create       Create an API token for a member
-      galette:api:token:list         List API tokens
-      galette:api:token:revoke       Revoke an API token
-      galette:cache:clear            Clear Galette cache, or some of its parts only
-      galette:check-routes           Check Galette routes naming conventions
-      galette:checks                 Check Galette requirements
-      galette:compile-locales        Compile translation files (PO) into MO files, for the core and plugins
-      galette:feature:disable        Turn off experimental features
-      galette:feature:enable         Turn on an experimental feature
-      galette:feature:status         List all feature flags and their status
-      galette:headers:check          Check Galette files headers
-      galette:install                Install Galette
-      galette:mailing:process-queue  Process the pending mass mailing queue, respecting configured limits
-      galette:oauth:import-plugin    Import the applications of the OAuth2 plugin
-      galette:oauth:key:rotate       Replace the key OpenID Connect identity tokens are signed with
-      galette:openid:disable         Disable signing in on other sites with OpenID Connect; applications are kept
-      galette:openid:enable          Enable signing in on other sites with OpenID Connect
-      galette:plugins:disable        Disable Galette plugins
-      galette:plugins:enable         Enable Galette plugins
-      galette:plugins:install-db     Install Galette plugins database
-      galette:plugins:list           List existing Galette plugins
-      galette:secrets:encrypt        Encrypt the secrets still stored in clear, such as the SMTP password
-      galette:secrets:status         Tell how secrets such as the SMTP password are stored
-      galette:seed-fixtures          Seed database with E2E test fixtures (fictional members, contributions, groups, etc.)
-      galette:superadmin:password    Change the super administrator password
-      galette:twofactor:reset        Reset two-factor authentication of the super administrator or of a member
-      galette:twofactor:suspend      Stop asking for a second factor for a few hours, on the whole instance
-      galette:twig-cache             Compile Twig templates in cache
-      galette:twig-pot-references    Point POT file references to Twig templates instead of compiled ones
-      galette:webhooks:disable       Stop sending webhooks on the whole instance; notifications are kept
-      galette:webhooks:enable        Send webhooks to external services
-      galette:webhooks:process       Send pending webhooks deliveries, and retry failed ones that are due
+      checks               Check Galette requirements
+      completion           Dump the shell completion script
+      cron                 Run the scheduled tasks: reminders, mailings, webhooks, and those of plugins
+      help                 Display help for a command
+      install              Install Galette
+      list                 List commands
+      status               Tell what is enabled on this instance, and what needs attention
+     api
+      api:disable          Disable the REST API; tokens and applications are kept
+      api:enable           Enable the REST API
+      api:status           Tell whether the REST API is enabled
+      api:token:create     Create an API token for a member
+      api:token:list       List API tokens
+      api:token:revoke     Revoke an API token
+     cache
+      cache:clear          Clear Galette cache, or some of its parts only
+     feature
+      feature:disable      Turn off experimental features
+      feature:enable       Turn on an experimental feature
+      feature:status       List all feature flags and their status
+     mailing
+      mailing:process      Process the pending mass mailing queue, respecting configured limits
+     oauth
+      oauth:import-plugin  Import the applications of the OAuth2 plugin
+      oauth:key:rotate     Replace the key OpenID Connect identity tokens are signed with
+     openid
+      openid:disable       Disable signing in on other sites with OpenID Connect; applications are kept
+      openid:enable        Enable signing in on other sites with OpenID Connect
+     plugins
+      plugins:disable      Disable Galette plugins
+      plugins:enable       Enable Galette plugins
+      plugins:install-db   Install Galette plugins database
+      plugins:list         List existing Galette plugins
+     secrets
+      secrets:encrypt      Encrypt the secrets still stored in clear, such as the SMTP password
+      secrets:status       Tell how secrets such as the SMTP password are stored
+     sessions
+      sessions:close       Sign everybody out: every session is closed at its next request
+     superadmin
+      superadmin:password  Change the super administrator password
+     twofactor
+      twofactor:reset      Reset two-factor authentication of the super administrator or of a member
+      twofactor:suspend    Stop asking for a second factor for a few hours, on the whole instance
+     webhooks
+      webhooks:disable     Stop sending webhooks on the whole instance; notifications are kept
+      webhooks:enable      Send webhooks to external services
+      webhooks:process     Send pending webhooks deliveries, and retry failed ones that are due
+
+Commands of :ref:`plugins <plugins>` are listed along, in a group named after the plugin, such as ``objectslend:reminders``.
 
 The script finds Galette from its own location, not from the current directory: it can be run from anywhere, from a scheduled task for example, as ``php /var/www/galette/bin/console``. If the ``galette`` directory has been renamed and several directories next to it hold Galette, set the ``GALETTE_DIR`` environment variable to the one to use.
 
-Some of those commands are meant for developers only (``galette:check-routes``, ``galette:headers:check``, ``galette:seed-fixtures``, ``galette:twig-cache``, ``galette:twig-pot-references``), and are not described here.
+Commands meant for developers are grouped under ``dev:``, such as ``dev:seed-fixtures``. They are not described here, and are hidden from the list, except in a Git checkout of Galette; they can be run anyway.
+
+.. versionchanged:: 1.4.0
+
+   Commands are no longer prefixed with ``galette:``: ``galette:plugins:list`` is now ``plugins:list``, for example. The former names still work, with a warning; update your scripts and scheduled tasks. A few commands have been renamed as well:
+
+   * ``galette:mailing:process-queue`` is now ``mailing:process``,
+   * ``galette:compile-locales`` is now ``dev:compile-locales``,
+   * ``galette:check-routes`` is now ``dev:routes``,
+   * ``galette:headers:check`` is now ``dev:headers``,
+   * ``galette:seed-fixtures`` is now ``dev:seed-fixtures``,
+   * ``galette:twig-cache`` is now ``dev:twig-cache``,
+   * ``galette:twig-pot-references`` is now ``dev:pot-references``.
 
 You can obtain help for a specific command by using the ``help`` command:
 
 ::
 
-    $ php bin/console help galette:checks
+    $ php bin/console help checks
 
 Requirements check
 ==================
@@ -84,6 +106,35 @@ This only check for Galette prerequisites, and has no specific arguments.
 
     On some systems, PHP configuration may differ between cli and web; therefore it's recommended to check for requirements from the web script ``compat_test.php``.
 
+.. _cli_status:
+
+Status
+======
+
+.. versionadded:: 1.4.0
+
+Tells at a glance what is enabled on the instance, and whether something needs attention:
+
+::
+
+    $ sudo -u apache php bin/console status
+
+    Galette status
+    ==============
+
+     --------------------------- -----------------------------------------------------------------------
+      Version                     v1.4.0
+      REST API                    enabled
+      Webhooks                    disabled
+      Sign in on other sites      enabled
+      Two-factor authentication   asked for
+      Secrets                     encrypted with the current key
+      Experimental features       none
+      Plugins                     3 active out of 4: plugin-activities, plugin-events, plugin-objectslend
+     --------------------------- -----------------------------------------------------------------------
+
+Each line is detailed by its own command: ``api:status``, ``secrets:status``, ``feature:status``, ``plugins:list``... Run it as the user of the web server, like ``secrets:status``: the command fails when :ref:`stored secrets <cli_secrets>` need attention, so it can be used for monitoring.
+
 Install
 =======
 
@@ -91,12 +142,12 @@ This command obviously installs Galette :)
 
 ::
 
-    $ php bin/console help galette:install
+    $ php bin/console help install
     Description:
       Install Galette
 
     Usage:
-      galette:install [options]
+      install [options]
 
     Options:
           --dbtype=DBTYPE        Database type (mysql, pgsql)
@@ -125,7 +176,7 @@ Required options that have not been provided on script call will be asked intera
 
 ::
 
-    $ php bin/console galette:install -vvv
+    $ php bin/console install -vvv
     Welcome to Galette installer!
     =============================
 
@@ -179,12 +230,12 @@ This command is the way back in. It runs on the machine hosting Galette, and tha
 
 ::
 
-    $ php bin/console help galette:superadmin:password
+    $ php bin/console help superadmin:password
     Description:
       Change the super administrator password
 
     Usage:
-      galette:superadmin:password
+      superadmin:password
 
     Options:
       -h, --help            Display help for the given command. When no command is given display help for the list command
@@ -199,7 +250,7 @@ There is no option to pass the password with: it is only ever read from a hidden
 
 ::
 
-    $ php bin/console galette:superadmin:password
+    $ php bin/console superadmin:password
 
     Change the super administrator password
     =======================================
@@ -225,16 +276,16 @@ Two-factor authentication reset
 
 .. versionadded:: 1.3.1
 
-The super administrator has no recovery codes, and nobody above it to reset its :ref:`second factor <pref_2fa>` from the interface. This command is the way back in when its device is lost; like ``galette:superadmin:password``, it runs on the machine hosting Galette, and that access stands as the authentication.
+The super administrator has no recovery codes, and nobody above it to reset its :ref:`second factor <pref_2fa>` from the interface. This command is the way back in when its device is lost; like ``superadmin:password``, it runs on the machine hosting Galette, and that access stands as the authentication.
 
 ::
 
-    $ php bin/console help galette:twofactor:reset
+    $ php bin/console help twofactor:reset
     Description:
       Reset two-factor authentication of the super administrator or of a member
 
     Usage:
-      galette:twofactor:reset [options]
+      twofactor:reset [options]
 
     Options:
           --login=LOGIN     Login of the member to reset; the super administrator when omitted
@@ -246,7 +297,7 @@ Without option, the command removes the second factor of the super administrator
 
 ::
 
-    $ php bin/console galette:twofactor:reset
+    $ php bin/console twofactor:reset
 
     Reset two-factor authentication
     ===============================
@@ -280,12 +331,12 @@ When nobody can give a code the server accepts -- its clock drifted, an update w
 
 ::
 
-    $ php bin/console help galette:twofactor:suspend
+    $ php bin/console help twofactor:suspend
     Description:
       Stop asking for a second factor for a few hours, on the whole instance
 
     Usage:
-      galette:twofactor:suspend [options]
+      twofactor:suspend [options]
 
     Options:
           --hours=HOURS     How long the suspension lasts, from 1 to 72 hours [default: 24]
@@ -294,7 +345,7 @@ When nobody can give a code the server accepts -- its clock drifted, an update w
 
 ::
 
-    $ php bin/console galette:twofactor:suspend --hours=4
+    $ php bin/console twofactor:suspend --hours=4
 
     Suspend two-factor authentication
     =================================
@@ -314,11 +365,11 @@ Stored secrets
 
 .. versionadded:: 1.4.0
 
-:ref:`Secrets such as the SMTP password <stored_secrets>` are stored encrypted. ``galette:secrets:status`` tells whether everything is in order, without ever displaying a secret. Run it as the user of your web server, the only one able to read the encryption key:
+:ref:`Secrets such as the SMTP password <stored_secrets>` are stored encrypted. ``secrets:status`` tells whether everything is in order, without ever displaying a secret. Run it as the user of your web server, the only one able to read the encryption key:
 
 ::
 
-    $ sudo -u apache php bin/console galette:secrets:status
+    $ sudo -u apache php bin/console secrets:status
 
     Stored secrets
     ==============
@@ -345,11 +396,11 @@ Stored secrets
 
 The command fails when there is no valid key, or when a secret is in clear or unreadable, so it can be used for monitoring.
 
-``galette:secrets:encrypt`` encrypts the secrets still in clear. The update to Galette 1.4 already does it: you only need this command if the key could not be created at that time.
+``secrets:encrypt`` encrypts the secrets still in clear. The update to Galette 1.4 already does it: you only need this command if the key could not be created at that time.
 
 ::
 
-    $ sudo -u apache php bin/console galette:secrets:encrypt
+    $ sudo -u apache php bin/console secrets:encrypt
 
 .. _cli_features:
 
@@ -358,12 +409,12 @@ Experimental features
 
 .. versionadded:: 1.4.0
 
-:ref:`Experimental features <experimental_features>` can be turned on and off from the command line as well as from the advanced configuration page. ``galette:feature:status`` lists them with their status, ``galette:feature:enable`` turns one on, along with the features it requires, and ``galette:feature:disable`` turns one off, along with the features that require it; ``--all`` turns them all off:
+:ref:`Experimental features <experimental_features>` can be turned on and off from the command line as well as from the advanced configuration page. ``feature:status`` lists them with their status, ``feature:enable`` turns one on, along with the features it requires, and ``feature:disable`` turns one off, along with the features that require it; ``--all`` turns them all off:
 
 ::
 
-    $ php bin/console galette:feature:enable two-factor-required
-    $ php bin/console galette:feature:disable --all
+    $ php bin/console feature:enable two-factor-required
+    $ php bin/console feature:disable --all
 
 A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant cannot be changed from there.
 
@@ -376,9 +427,48 @@ Translations are compiled into files Galette reads. Release archives ship them c
 
 ::
 
-    $ php bin/console galette:compile-locales
+    $ php bin/console dev:compile-locales
 
 Only outdated files are compiled again, unless ``--force`` is passed. A plugin directory can be given to compile the translations of that plugin only.
+
+.. _cli_cron:
+
+Scheduled tasks
+===============
+
+.. versionadded:: 1.4.0
+
+Some work is done in the background: sending :ref:`reminders <reminders>`, draining the :ref:`mailing queue <mailing_queue_cron>`, sending :ref:`webhooks <webhooks_cron>`, and the tasks of plugins, such as the reminders of the Objects Lend plugin. The ``cron`` command runs all of them; a single cron task is enough for the whole instance:
+
+::
+
+   */5  *  *  *  *  apache /usr/bin/php /var/www/galette/bin/console cron
+
+Use the user of your web server, ``apache`` or ``www-data`` depending on your system. Each task decides by itself what is due, so running the command often sends nothing twice: reminders still go out once, and webhooks are attempted again only when their time has come.
+
+The command stays silent unless something failed, so cron only writes to you when there is a reason to. A failing task does not prevent the others from running, and the command ends in error once they all ran. ``-v`` tells what each task did.
+
+Two runs never overlap: when a run lasts longer than the interval, the next one stops at once and reports it.
+
+``--list`` shows the tasks, those of plugins included, and ``--only`` runs one of them:
+
+::
+
+    $ php bin/console cron --list
+     ----------------------- ------------------------------------------------------------------------------
+      Task                    Description
+     ----------------------- ------------------------------------------------------------------------------
+      reminders               Send due membership reminders
+      mailing                 Send the pending mass mailing queue, respecting configured limits
+      webhooks                Send pending webhooks deliveries, and retry failed ones that are due
+      objectslend:reminders   Remind borrowers of objects expected back tomorrow, and tell about late ones
+     ----------------------- ------------------------------------------------------------------------------
+
+    $ php bin/console cron --only=webhooks -v
+
+Reminders and the mailing queue need the address of your instance, since there is no incoming request to guess it from: set ``pref_galette_url`` from the :ref:`advanced configuration <advanced_config>`, or keep the ``GALETTE_URI`` constant.
+
+The scripts of the ``cron`` directory, and the commands below, still work; there is no need to schedule them along with the ``cron`` command.
 
 .. _cli_mailing_queue:
 
@@ -391,7 +481,7 @@ When :ref:`sending limits <mail_throttling>` are configured, mass mailings and r
 
 ::
 
-    $ php bin/console galette:mailing:process-queue
+    $ php bin/console mailing:process
 
      [WARNING] Spreading a sending over time is an alpha feature: it works, but it
                has seen little use. Watch what actually reaches your members, and
@@ -406,7 +496,7 @@ Nothing is sent until that question is answered. Pass ``--force`` to skip it, wh
 
 ::
 
-    $ php bin/console galette:mailing:process-queue --force
+    $ php bin/console mailing:process --force
 
 For more complete documentation, see :ref:`draining the mail queue <mailing_queue_cron>`, and the :ref:`progress page <mailing_queue>` it drains alongside.
 
@@ -423,7 +513,7 @@ Files are removed as the user running the command. Run it as the user of the web
 
 ::
 
-    $ sudo -u apache php bin/console galette:cache:clear
+    $ sudo -u apache php bin/console cache:clear
 
      [OK] Cache has been cleared.
 
@@ -434,7 +524,7 @@ Without argument, the command clears what the advanced configuration page clears
 
 ::
 
-    $ sudo -u apache php bin/console galette:cache:clear --list
+    $ sudo -u apache php bin/console cache:clear --list
      -------------- -------------------- ------- ----------- ---------------------
       Cache          Cleared by default   Files   Size        Last change
      -------------- -------------------- ------- ----------- ---------------------
@@ -456,7 +546,7 @@ Name one or several caches to clear only them, including those that are not clea
 
 ::
 
-    $ sudo -u apache php bin/console galette:cache:clear nominatim old_versions
+    $ sudo -u apache php bin/console cache:clear nominatim old_versions
 
      [OK] Cache cleared: nominatim, old_versions.
 
@@ -473,13 +563,13 @@ Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones and th
 
 ::
 
-    $ php bin/console galette:webhooks:process
+    $ php bin/console webhooks:process
 
      [OK] Webhooks processed: 3 delivered, 1 to be retried, 0 failed.
 
 At most 50 notifications are sent per run; ``--limit`` changes that number. For more complete documentation, see :ref:`sending webhooks in the background <webhooks_cron>`.
 
-``galette:webhooks:enable`` and ``galette:webhooks:disable`` turn webhooks on and off for the whole instance, as the :ref:`setting <webhooks_enable>` does. Nothing is sent while they are off, and notifications are kept: once webhooks are enabled again, run ``galette:webhooks:process`` to send them.
+``webhooks:enable`` and ``webhooks:disable`` turn webhooks on and off for the whole instance, as the :ref:`setting <webhooks_enable>` does. Nothing is sent while they are off, and notifications are kept: once webhooks are enabled again, run ``webhooks:process`` to send them.
 
 .. _cli_api:
 
@@ -488,25 +578,25 @@ REST API
 
 .. versionadded:: 1.4.0
 
-``galette:api:enable`` and ``galette:api:disable`` turn the :ref:`REST API <api>` on and off, as the setting does; tokens and applications are kept. ``galette:api:status`` tells whether requests are answered: both the setting and the ``api`` :ref:`experimental feature <experimental_features>` must be on.
+``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and off, as the setting does; tokens and applications are kept. ``api:status`` tells whether requests are answered: both the setting and the ``api`` :ref:`experimental feature <experimental_features>` must be on.
 
 ::
 
-    $ php bin/console galette:api:disable
+    $ php bin/console api:disable
 
-:ref:`Tokens of the REST API <api_tokens>` can be managed from the command line as well. ``galette:api:token:create`` creates one for the member whose login is given, and displays it once; ``--name`` tells what it is used for, and ``--expires`` sets an expiration date, such as ``2027-06-30`` or ``"+90 days"``:
+:ref:`Tokens of the REST API <api_tokens>` can be managed from the command line as well. ``api:token:create`` creates one for the member whose login is given, and displays it once; ``--name`` tells what it is used for, and ``--expires`` sets an expiration date, such as ``2027-06-30`` or ``"+90 days"``:
 
 ::
 
-    $ php bin/console galette:api:token:create jdoe --name="Association website" --expires="+1 year"
+    $ php bin/console api:token:create jdoe --name="Association website" --expires="+1 year"
 
 ``--allow-ip`` limits the token to an IP address or range; repeat it to allow several ones:
 
 ::
 
-    $ php bin/console galette:api:token:create jdoe --name="Association website" --allow-ip=192.0.2.10 --allow-ip=2001:db8::/32
+    $ php bin/console api:token:create jdoe --name="Association website" --allow-ip=192.0.2.10 --allow-ip=2001:db8::/32
 
-``galette:api:token:list`` lists the tokens, those of one member only with ``--login``, and ``galette:api:token:revoke`` revokes the token whose identifier is given, as shown by the list.
+``api:token:list`` lists the tokens, those of one member only with ``--login``, and ``api:token:revoke`` revokes the token whose identifier is given, as shown by the list.
 
 .. _cli_openid:
 
@@ -515,28 +605,28 @@ Applications members sign in on
 
 .. versionadded:: 1.4.0
 
-``galette:openid:enable`` lets members :ref:`sign in on other sites <openid_connect>`, and ``galette:openid:disable`` stops it without deleting anything. The security parameters of the preferences do the same.
+``openid:enable`` lets members :ref:`sign in on other sites <openid_connect>`, and ``openid:disable`` stops it without deleting anything. The security parameters of the preferences do the same.
 
-These commands, and the ``galette:oauth:*`` ones below, only exist when the ``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`.
+These commands, and the ``oauth:*`` ones below, only exist when the ``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`.
 
-``galette:oauth:import-plugin`` imports the :ref:`applications of the OAuth2 plugin <openid_connect_plugin>`. With ``--dry-run``, it only tells what would be imported, and why some applications cannot be; ``--file`` tells where the ``config.yml`` file is, if it is not in the plugin directory:
+``oauth:import-plugin`` imports the :ref:`applications of the OAuth2 plugin <openid_connect_plugin>`. With ``--dry-run``, it only tells what would be imported, and why some applications cannot be; ``--file`` tells where the ``config.yml`` file is, if it is not in the plugin directory:
 
 ::
 
-    $ php bin/console galette:oauth:import-plugin --dry-run
+    $ php bin/console oauth:import-plugin --dry-run
 
-``galette:oauth:key:rotate`` replaces the key Galette signs its answers to :ref:`other sites <openid_connect>` with. There is no need to run it, unless you think that someone else may have read your database and your configuration files. Sites get the new key by themselves.
+``oauth:key:rotate`` replaces the key Galette signs its answers to :ref:`other sites <openid_connect>` with. There is no need to run it, unless you think that someone else may have read your database and your configuration files. Sites get the new key by themselves.
 
 .. _cli_plugins:
 
 Plugins commands
 ================
 
-You can list existing plugins using the ``galette:plugins:list`` command:
+You can list existing plugins using the ``plugins:list`` command:
 
 ::
 
-    $ php bin/console galette:plugins:list
+    $ php bin/console plugins:list
     Galette plugins
     ===============
 
@@ -551,9 +641,9 @@ You can list existing plugins using the ``galette:plugins:list`` command:
 
 Available commands are:
 
-* ``galette:plugins:disable``: disable a plugin
-* ``galette:plugins:enable``: enable a plugin
-* ``galette:plugins:install-db``: install a plugin database, or update it when the plugin needs it
+* ``plugins:disable``: disable a plugin
+* ``plugins:enable``: enable a plugin
+* ``plugins:install-db``: install a plugin database, or update it when the plugin needs it
 
 .. warning::
 
@@ -563,7 +653,7 @@ For every plugin related command, you can precise which plugin(s) you want to ac
 
 ::
 
-    $ php bin/console galette:plugins:disable
+    $ php bin/console plugins:disable
 
     Galette plugins management
     ==========================

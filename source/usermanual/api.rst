@@ -23,7 +23,7 @@ The API is disabled by default. To enable it, check **Enable the REST API** in t
 
 ::
 
-    $ php bin/console galette:api:enable
+    $ php bin/console api:enable
 
 Uncheck the setting to close the API at once, if you suspect that a token has leaked for example. Every request is then refused, and no token can be created. Nothing is deleted: tokens and applications work again once the API is back on, so revoke beforehand those you no longer trust.
 
