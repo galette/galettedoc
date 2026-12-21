@@ -10,9 +10,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: 2026-12-18 15:50+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-21 16:46+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "command-line/sl/>\n"
 "Language: sl\n"
@@ -299,7 +299,7 @@ msgstr ""
 
 #: ../command-line.rst:301
 msgid "Stored secrets"
-msgstr ""
+msgstr "Shranjene skrivnosti"
 
 #: ../command-line.rst:305
 msgid ""
@@ -308,28 +308,42 @@ msgid ""
 "without ever displaying a secret. Run it as the user of your web server, the "
 "only one able to read the encryption key:"
 msgstr ""
+":ref:`Skrivnosti, kot je geslo za SMTP <stored_secrets>`, so shranjene v "
+"šifrirani obliki. Ukaz ``galette:secrets:status`` preveri, ali je vse v "
+"redu, ne da bi pri tem razkril katero koli skrivnost. Zaženite ga kot "
+"uporabnik, pod katerim deluje vaš spletni strežnik – to je namreč edini "
+"uporabnik, ki lahko prebere šifrirni ključ:"
 
 #: ../command-line.rst:330
 msgid "**In clear** counts the secrets that are not encrypted yet,"
 msgstr ""
+"**V nešifrirani obliki (In clear)** – prikazuje število skrivnosti, ki še "
+"niso šifrirane,"
 
 #: ../command-line.rst:331
 msgid ""
 "**Unreadable** counts those encrypted with another key: restore it, or "
 "see :ref:`what to do when the key is lost <lost_encryption_key>`,"
 msgstr ""
+"**Neberljive (Unreadable)** – prikazuje število skrivnosti, ki so šifrirane "
+"z drugim ključem; v tem primeru obnovite pravi ključ ali preverite, "
+":ref:`kaj storiti, če ste ključ izgubili <lost_encryption_key>`,"
 
 #: ../command-line.rst:332
 msgid ""
 "**Provided by environment** lists the :ref:`passwords provided by the server "
 "<provided_secrets>`."
 msgstr ""
+"**Zagotovljene prek okolja (Provided by environment)** – navaja :ref:`gesla, "
+"ki jih zagotavlja strežnik <provided_secrets>`."
 
 #: ../command-line.rst:334
 msgid ""
 "The command fails when there is no valid key, or when a secret is in clear "
 "or unreadable, so it can be used for monitoring."
 msgstr ""
+"Če veljavnega ključa ni, ali pa so nekatere skrivnosti nešifrirane oziroma "
+"neberljive, ukaz javi napako, zato ga je mogoče uporabiti za namene nadzora."
 
 #: ../command-line.rst:336
 msgid ""
@@ -337,6 +351,10 @@ msgid ""
 "to Galette 1.4 already does it: you only need this command if the key could "
 "not be created at that time."
 msgstr ""
+"Ukaz ``galette:secrets:encrypt`` šifrira skrivnosti, ki so še vedno v "
+"nešifrirani obliki. Pri posodobitvi na različico Galette 1.4 se to izvede "
+"samodejno; ta ukaz boste torej potrebovali le, če ključa takrat ni bilo "
+"mogoče ustvariti."
 
 #: ../command-line.rst:345
 msgid "Experimental features"
