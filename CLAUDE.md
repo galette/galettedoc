@@ -32,6 +32,11 @@ To build for a specific language (e.g. French):
 sphinx-build -b html -D language=fr source build/html/fr
 ```
 
+The `Build` workflow builds English and every translation on pull requests, warnings failing the build. To check one language as it does:
+```bash
+sphinx-build -b html -n -W --keep-going -D language=fr_FR -D suppress_warnings=sitemap.configuration,i18n.babel source build/html/fr
+```
+
 ## Architecture
 
 ### Source Structure

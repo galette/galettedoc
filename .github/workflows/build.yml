@@ -1,0 +1,53 @@
+name: Build
+
+on:
+  push:
+    branches:
+      - develop
+      - master
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  languages:
+    name: List languages
+    runs-on: ubuntu-latest
+    outputs:
+      languages: ${{ steps.list.outputs.languages }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: list
+        # English, and every translation; symbolic links are aliases
+        run: |
+          languages=$(find source/locale -mindepth 2 -maxdepth 2 -type d -name LC_MESSAGES -printf '%h\n' \
+            | while read -r dir; do [ -L "$dir" ] || basename "$dir"; done | sort)
+          echo "languages=$(printf '%s\n' en $languages | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+
+  build:
+    name: Build (${{ matrix.language }})
+    needs: languages
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        language: ${{ fromJSON(needs.languages.outputs.languages) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: pip install -r requirements.txt
+      # Warnings fail the build. Not ignored: a sitemap needs the Read the Docs
+      # address, and Babel does not know every language Weblate does.
+      - run: >
+          sphinx-build -b html -n -W --keep-going
+          -D language=${{ matrix.language }}
+          -D suppress_warnings=sitemap.configuration,i18n.babel
+          source build/html
