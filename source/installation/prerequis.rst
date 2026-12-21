@@ -38,9 +38,9 @@ Galette works with the default settings of most PHP installations. A few of them
 
 * **Upload limits**: ``upload_max_filesize`` and ``post_max_size`` limit the size of the files sent to Galette (pictures, documents, attachments, imports), whatever its own :ref:`maximum upload sizes <upload_sizes>` say,
 * **Sending e-mails**: the *PHP mail() function* method needs PHP to be able to send messages; on Linux, ``sendmail_path`` must not be empty. If your host does not allow it, use a SMTP server, see :ref:`e-mail settings <pref_email>`,
-* **News**: the news from galette.eu shown on the dashboard are only loaded when ``allow_url_fopen`` is enabled,
-* **OPcache**: not required, but Galette is faster with it. PHP must be reloaded after an :ref:`update <update>`,
-* **sodium**: not required. Without this extension, :ref:`stored secrets <stored_secrets>` are encrypted with a slower implementation written in PHP.
+* **News**: the news shown on the dashboard are only loaded when ``allow_url_fopen`` is enabled,
+* **OPcache** (optional): Galette is faster with it. PHP must be reloaded after an :ref:`update <update>`,
+* **sodium** (optional): :ref:`stored secrets <stored_secrets>` are encrypted with a slower implementation written in PHP if not present.
 
 .. _prerequis_hosting:
 
