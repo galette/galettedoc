@@ -9,9 +9,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-21 18:01+0100\n"
-"PO-Revision-Date: 2026-12-21 16:46+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-21 18:00+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-preferences/sl/>\n"
 "Language: sl\n"
@@ -231,6 +231,9 @@ msgid ""
 "list :ref:`members with the same name <member_homonyms>` before a member is "
 "added or renamed, and in CSV imports. Checked by default,"
 msgstr ""
+"**Opozori pred shranjevanjem člana z enakim imenom kot drugega**: seznam "
+":ref:`članov z istim imenom <member_homonyms>`, preden je član dodan ali "
+"preimenovan, in pri uvozih CSV. Privzeto označeno,"
 
 #: ../usermanual/preferences.rst:73
 msgid ""
@@ -309,6 +312,11 @@ msgid ""
 "15th starts on April 1st; paid in July, it starts on the payment date. None "
 "by default,"
 msgstr ""
+"**Kontinuiteta članstva**: ko se članstvo podaljša za nekaj mesecev, se "
+"prispevek, plačan največ to število mesecev po koncu članstva, nadaljuje, "
+"namesto da se začne na dan plačila. Pri 2 mesecih in članstvu, ki se konča "
+"31. marca, se prispevek, plačan 15. maja, začne 1. aprila; plačana julija, "
+"začne teči na dan plačila. Privzeto nič,"
 
 #: ../usermanual/preferences.rst:88
 msgid ""
@@ -628,6 +636,8 @@ msgid ""
 "disabled when the password is :ref:`provided by the server "
 "<provided_secrets>`."
 msgstr ""
+"Geslo je shranjeno :ref:`šifrirano <stored_secrets>`. Njegovo polje je "
+"onemogočeno, ko geslo :ref:`zagotovi strežnik <provided_secrets>`."
 
 #: ../usermanual/preferences.rst:170
 msgid "**Use TLS for SMTP?**: enable SSL support,"
@@ -1330,25 +1340,31 @@ msgstr ""
 
 #: ../usermanual/preferences.rst:394
 msgid "Webhooks and REST API"
-msgstr ""
+msgstr "Webhooks in REST API"
 
 #: ../usermanual/preferences.rst:398
 msgid ""
 "Three settings, at the bottom of the tab, let Galette exchange data with "
 "other applications. All are disabled by default:"
 msgstr ""
+"Tri nastavitve na dnu zavihka omogočajo Galette izmenjavo podatkov z drugimi "
+"aplikacijami. Vsi so privzeto onemogočeni:"
 
 #: ../usermanual/preferences.rst:400
 msgid ""
 "**Enable webhooks**: Galette notifies the services set up from "
 "the :ref:`webhooks page <webhooks_enable>`,"
 msgstr ""
+"**Omogoči webhooks**: Galette obvesti storitve, nastavljene na :ref:`strani "
+"webhooks <webhooks_enable>`,"
 
 #: ../usermanual/preferences.rst:401
 msgid ""
 "**Enable the REST API**: other applications read Galette data, on behalf of "
 "the members who allow them to, see :ref:`the REST API <api>`,"
 msgstr ""
+"**Omogoči REST API**: druge aplikacije berejo podatke Galette v imenu "
+"članov, ki jim to dovolijo, glejte :ref:`REST API <api>`,"
 
 #: ../usermanual/preferences.rst:402
 msgid ""
@@ -1356,12 +1372,17 @@ msgid ""
 "from the applications page with their Galette account, see :ref:`signing in "
 "on other sites <openid_connect>`."
 msgstr ""
+"**Omogoči prijavo na drugih spletnih mestih**: člani se prijavijo na "
+"spletnih mestih, nastavljenih na strani z aplikacijami s svojim računom "
+"Galette, glejte :ref:`prijava na drugih spletnih mestih <openid_connect>`."
 
 #: ../usermanual/preferences.rst:404
 msgid ""
 "These features are marked as experimental: they may still change in the next "
 "versions."
 msgstr ""
+"Te funkcije so označene kot poskusne: v naslednjih različicah se lahko še "
+"spremenijo."
 
 #: ../usermanual/preferences.rst:406
 msgid ""
@@ -1369,6 +1390,9 @@ msgid ""
 "loaded: without it, signing in on other sites does not exist, "
 "see :ref:`prerequisites <prerequis>`."
 msgstr ""
+"Zadnja nastavitev je prikazana samo, ko je naložena razširitev PHP "
+"``openssl``: brez nje prijava na drugih spletnih mestih ne obstaja, glejte "
+":ref:`prerequisites <prerequis>`."
 
 #: ../usermanual/preferences.rst:408
 msgid ""
@@ -1377,6 +1401,10 @@ msgid ""
 "is back on. The :doc:`command line <../command-line>` can change them too, "
 "should Galette pages be out of reach."
 msgstr ""
+"So tudi najhitrejši način za zaustavitev vsega, če gre kaj narobe: webhooki, "
+"žetoni in aplikacije se ohranijo in znova delujejo, ko je nastavitev znova "
+"vklopljena. :doc:`ukazna vrstica <../command-line>` jih lahko tudi spremeni, "
+"če strani Galette niso dosegljive."
 
 #: ../usermanual/preferences.rst:413
 msgid "Authentication attempts"
