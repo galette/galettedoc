@@ -14,11 +14,11 @@ You have to follow some preparation steps for Galette installation. The way to g
 Archive contents
 ================
 
-The archive contains a single ``galette-1.3.1`` directory, laid out as follows:
+The archive contains a single ``galette-1.3.5`` directory, laid out as follows:
 
 ::
 
-   galette-1.3.1/
+   galette-1.3.5/
    ├── bin/
    │   └── console        command line interface
    ├── galette/           the application itself
@@ -43,7 +43,7 @@ What you have to copy on your server:
 Installation directory
 ======================
 
-The :ref:`installation example <installation>` extracts the archive in ``/var/www/galette-1.3.1``. This directory, which holds ``bin`` and ``galette``, is called the **installation directory** in this documentation. Unless stated otherwise, paths such as ``config`` or ``data`` are relative to its |folder| ``galette`` subdirectory: ``data`` stands for ``/var/www/galette-1.3.1/galette/data``.
+The :ref:`installation example <installation>` extracts the archive in ``/var/www/galette-1.3.5``. This directory, which holds ``bin`` and ``galette``, is called the **installation directory** in this documentation. Unless stated otherwise, paths such as ``config`` or ``data`` are relative to its |folder| ``galette`` subdirectory: ``data`` stands for ``/var/www/galette-1.3.5/galette/data``.
 
 Keeping the version in the directory name is not mandatory, but it makes updates easier: each release gets its own directory, next to the previous one. Updating consists in copying your configuration and data into the new directory, then pointing the web server to it - the previous version stays untouched until you remove it. See :doc:`update <update>`.
 
@@ -85,7 +85,7 @@ Create database
 
    **Never use database root user!**
 
-   For security reasons, it is strongly advised to rely on a specific user for Galette database, and give him only requested access on the single Galette database.
+   For security reasons, it is strongly advised to rely on a specific user for Galette database, and give it only the access it needs, on the Galette database alone.
 
 For the example, we will use a database named `mygalette` with a user `mygaletteuser` with `mypass` as password.
 
@@ -106,7 +106,7 @@ For the example, we will use a database named `mygalette` with a user `mygalette
      $ createuser -P mygaletteuser
      $ createdb -O mygaletteuser mygalette
 
-Those commands may vary, please refer to `MariaDB <https://mariadb.com/kb/en/library/documentation/>`_ or `PostgreSQL <https://docs.postgresqlfr.org>`_ documentations, or use a graphical tool:
+Those commands may vary, please refer to `MariaDB <https://mariadb.com/docs>`_ or `PostgreSQL <https://www.postgresql.org/docs/>`_ documentations, or use a graphical tool:
 
 * `phpMyAdmin <https://www.phpmyadmin.net>`_ for MariaDB ;
 * `pgAdmin <https://www.pgadmin.org/>`_ for PostgreSQL.
@@ -122,7 +122,7 @@ Galette installation may consist in copying a complete directory to a location t
 
 It is possible to limit that by exposing only the ``webroot`` directory. All other directories are more safe: it is not possible to reach them from the web server!
 
-The examples below use ``/var/www/galette-1.3.1`` as :ref:`installation directory <installationdir>`.
+The examples below use ``/var/www/galette-1.3.5`` as :ref:`installation directory <installationdir>`.
 
 .. warning::
 
@@ -147,8 +147,8 @@ Here is a virtual host configuration example, including the hide of `index.php`:
        #SSLCertificateChainFile /etc/pki/tls/certs/galette.localhost.chain.crt
        #SSLCertificateKeyFile /etc/pki/tls/private/galette.localhost.key
 
-       DocumentRoot /var/www/galette-1.3.1/galette/webroot/
-       <Directory /var/www/galette-1.3.1/galette/webroot/>
+       DocumentRoot /var/www/galette-1.3.5/galette/webroot/
+       <Directory /var/www/galette-1.3.5/galette/webroot/>
            RewriteEngine On
            #You may need to set RewriteBase if you setup
            #rewriting in a .htaccess file for example.
@@ -175,7 +175,7 @@ Nginx would be:
 
        server_name galette.localhost;
 
-       root /var/www/galette-1.3.1/galette/webroot;
+       root /var/www/galette-1.3.5/galette/webroot;
 
        index index.html index.php;
 
@@ -212,8 +212,8 @@ An alternative secured configuration, if you do not have a specific subdomain fo
 
        DocumentRoot /var/www/mydomain.tld
 
-       Alias /mygalette/ /var/www/galette-1.3.1/galette/webroot/
-       <Directory /var/www/galette-1.3.1/galette/webroot/>
+       Alias /mygalette/ /var/www/galette-1.3.5/galette/webroot/
+       <Directory /var/www/galette-1.3.5/galette/webroot/>
            RewriteEngine On
            #You need to set RewriteBase to Alias path
            RewriteBase /mygalette/
@@ -235,7 +235,7 @@ As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as root):
 
 ::
 
-   # cd /var/www/galette-1.3.1/galette/
+   # cd /var/www/galette-1.3.5/galette/
    # chown -R apache:apache config data
 
 Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with ``www-data:www-data``.
@@ -244,9 +244,9 @@ On SELinux enabled systems, we'll also add:
 
 ::
 
-   # semanage fcontext -a -t httpd_sys_rw_content_t '/var/www/galette-1.3.1/galette/config(/.*)?'
-   # semanage fcontext -a -t httpd_sys_rw_content_t '/var/www/galette-1.3.1/galette/data(/.*)?'
-   # restorecon -R -v /var/www/galette-1.3.1/
+   # semanage fcontext -a -t httpd_sys_rw_content_t '/var/www/galette-1.3.5/galette/config(/.*)?'
+   # semanage fcontext -a -t httpd_sys_rw_content_t '/var/www/galette-1.3.5/galette/data(/.*)?'
+   # restorecon -R -v /var/www/galette-1.3.5/
 
 You will also have to authorize webserver to connect to the network, with a SELinux boolean:
 
@@ -330,4 +330,4 @@ Once those steps done, download Galette, uncompress it and move the |folder| ``g
 
    Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of the required extensions are already present, but commented (line begins with a ";"), just uncomment them and restart XAMPP.
 
-   `openssl` extension is missing in the file, to activate it just add the following to your `php.ini`: ``extension=php_openssl.dll``
+   If the ``openssl`` extension is not listed in the file, add the ``extension=openssl`` line to it.
