@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-21 18:01+0100\n"
 "PO-Revision-Date: 2026-12-20 08:39+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -230,10 +230,15 @@ msgid "**Never use database root user!**"
 msgstr "**Nikoli ne uporabljajte uporabnika root baze podatkov!**"
 
 #: ../installation/preparation.rst:88
+#, fuzzy
+#| msgid ""
+#| "For security reasons, it is strongly advised to rely on a specific user "
+#| "for Galette database, and give him only requested access on the single "
+#| "Galette database."
 msgid ""
 "For security reasons, it is strongly advised to rely on a specific user for "
-"Galette database, and give him only requested access on the single Galette "
-"database."
+"Galette database, and give it only the access it needs, on the Galette "
+"database alone."
 msgstr ""
 "Zaradi varnostnih razlogov je zelo priporočljivo, da se za podatkovno zbirko "
 "Galette zanesete na določenega uporabnika in mu omogočite dostop le do ene "
@@ -327,11 +332,18 @@ msgstr ""
 msgid "Nginx would be:"
 msgstr "Nginx bi bil:"
 
-#: ../installation/preparation.rst:202
+#: ../installation/preparation.rst:201
+msgid ""
+"If you refuse hidden files, and want members to :ref:`sign in on other sites "
+"<openid_connect>` with their Galette account, see :ref:`what must remain "
+"reachable <openid_connect_server>`."
+msgstr ""
+
+#: ../installation/preparation.rst:204
 msgid "Using an alias"
 msgstr "Uporaba vzdevka"
 
-#: ../installation/preparation.rst:204
+#: ../installation/preparation.rst:206
 msgid ""
 "An alternative secured configuration, if you do not have a specific "
 "subdomain for Galette is to use an ``alias`` in your existing virtual host:"
@@ -339,7 +351,7 @@ msgstr ""
 "Alternativna varna konfiguracija – če za Galette nimate posebne poddomene – "
 "je uporaba vzdevka ``alias`` v obstoječem navideznem gostitelju:"
 
-#: ../installation/preparation.rst:223
+#: ../installation/preparation.rst:225
 msgid ""
 "Do not forget with that solution you have to setup correctly your "
 "``RewriteBase`` directive."
@@ -347,11 +359,11 @@ msgstr ""
 "Ne pozabite, da morate pri tej rešitvi pravilno nastaviti direktivo "
 "``RewriteBase``."
 
-#: ../installation/preparation.rst:228
+#: ../installation/preparation.rst:230
 msgid "Linux/Unix"
 msgstr "Linux/Unix"
 
-#: ../installation/preparation.rst:230
+#: ../installation/preparation.rst:232
 msgid ""
 "Installing Galette on Linux implies you have an access to the terminal on "
 "the server and required ACLs on directories."
@@ -359,13 +371,13 @@ msgstr ""
 "Namestitev Galette v Linux pomeni, da imate dostop do terminala na strežniku "
 "in zahtevane ACL-je v imenikih."
 
-#: ../installation/preparation.rst:232
+#: ../installation/preparation.rst:234
 msgid ""
 "As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as "
 "root):"
 msgstr "Na primer, v `Fedori <https://fedora.org>`_ boste zagnali (kot root):"
 
-#: ../installation/preparation.rst:239
+#: ../installation/preparation.rst:241
 msgid ""
 "Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with "
 "``www-data:www-data``."
@@ -373,11 +385,11 @@ msgstr ""
 "V imeniku `Debian <https://debian.org/>`_ bomo ``apache:apache`` zamenjali z "
 "``www-data:www-data``."
 
-#: ../installation/preparation.rst:241
+#: ../installation/preparation.rst:243
 msgid "On SELinux enabled systems, we'll also add:"
 msgstr "V sistemih, ki podpirajo SELinux, bomo dodali tudi:"
 
-#: ../installation/preparation.rst:249
+#: ../installation/preparation.rst:251
 msgid ""
 "You will also have to authorize webserver to connect to the network, with a "
 "SELinux boolean:"
@@ -385,11 +397,11 @@ msgstr ""
 "Prav tako boste morali pooblastiti spletni strežnik za povezavo z omrežjem z "
 "logično vrednostjo SELinux:"
 
-#: ../installation/preparation.rst:258
+#: ../installation/preparation.rst:260
 msgid "FTP"
 msgstr "FTP"
 
-#: ../installation/preparation.rst:262
+#: ../installation/preparation.rst:264
 msgid ""
 "Some archive or FTP software may corrupt files... It is strongly advised if "
 "you use windows that you use `7zip <https://www.7-zip.org/>`_ to uncompress "
@@ -400,7 +412,7 @@ msgstr ""
 "`7zip <https://www.7-zip.fr>`_ in `FileZilla <https://filezilla-project.org/"
 ">`_ za prenose TFP."
 
-#: ../installation/preparation.rst:264
+#: ../installation/preparation.rst:266
 msgid ""
 "Once source code has been retrieved locally, use :samp:`tar xjvf "
 "{galette.tar.bz2}` command under Linux/Unix/MacOS or a graphical tool under "
@@ -410,7 +422,7 @@ msgstr ""
 "{galette.tar.bz2}` v sistemih Linux/Unix/MacOS ali grafično orodje v sistemu "
 "Windows."
 
-#: ../installation/preparation.rst:266
+#: ../installation/preparation.rst:268
 msgid ""
 "Just copy the |folder| ``galette`` directory of the uncompressed directory "
 "obtained, and all its sub directories and files, with your FTP client."
@@ -418,7 +430,7 @@ msgstr ""
 "Samo kopirajte |folder| Imenik ``galette`` pridobljenega nestisnjenega "
 "imenika in vseh njegovih podimenikov in datotek z vašim odjemalcem FTP."
 
-#: ../installation/preparation.rst:268
+#: ../installation/preparation.rst:270
 msgid ""
 "The |folder| ``bin`` directory is only useful if you have a shell access on "
 "your host; if so, copy it next to ``galette``. Other files are not needed, "
@@ -428,7 +440,7 @@ msgstr ""
 "gostitelju; če je tako, ga kopirajte poleg ``galette``. Druge datoteke niso "
 "potrebne, glejte :ref:`archive contents <archivecontents>`."
 
-#: ../installation/preparation.rst:274
+#: ../installation/preparation.rst:276
 msgid ""
 "Where to copy it on your host is explained in the :ref:`installation "
 "directory <installationdir>` section."
@@ -436,31 +448,37 @@ msgstr ""
 "Kam ga kopirati na vašem gostitelju, je razloženo v "
 "razdelku :ref:`namestitveni imenik <installationdir>`."
 
-#: ../installation/preparation.rst:277
+#: ../installation/preparation.rst:281
 msgid "Specific cases"
 msgstr "Posebni primeri"
 
-#: ../installation/preparation.rst:280
+#: ../installation/preparation.rst:284
 msgid "Ionos"
 msgstr "Ionos"
 
-#: ../installation/preparation.rst:282
+#: ../installation/preparation.rst:286
+#, fuzzy
+#| msgid ""
+#| "If you're hosted on Ionos; and want to use a specific subdomain for "
+#| "Galette, you must create your subdomain from their UI, and make it points "
+#| "to the ``webroot`` directory. You also have to edit the ``.htaccess`` "
+#| "file it contains, and uncomment the ``RewriteBase /`` directive."
 msgid ""
-"If you're hosted on Ionos; and want to use a specific subdomain for Galette, "
-"you must create your subdomain from their UI, and make it points to the "
-"``webroot`` directory. You also have to edit the ``.htaccess`` file it "
-"contains, and uncomment the ``RewriteBase /`` directive."
+"If you're hosted on Ionos and want to use a specific subdomain for Galette, "
+"create the subdomain from their UI, and make it point to the ``webroot`` "
+"directory. Ionos also requires a ``RewriteBase /`` line in the ``.htaccess`` "
+"file of that directory: add it right after ``RewriteEngine On``."
 msgstr ""
 "Če gostujete na Ionosu in želite za Galette uporabiti določeno poddomeno, "
 "morate ustvariti svojo poddomeno iz njihovega uporabniškega vmesnika in jo "
 "usmeriti na imenik ``webroot``. Urediti morate tudi datoteko ``.htaccess``, "
 "ki jo vsebuje, in odstraniti komentarje iz direktive ``RewriteBase /``."
 
-#: ../installation/preparation.rst:285
+#: ../installation/preparation.rst:289
 msgid "OVH"
 msgstr "OVH"
 
-#: ../installation/preparation.rst:287
+#: ../installation/preparation.rst:291
 msgid ""
 "This hosting company offers to `change PHP version you use from your "
 "customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/"
@@ -470,21 +488,11 @@ msgstr ""
 "svojem računu stranke <https://docs.ovh.com/fr/hosting/configurer-le-php-sur-"
 "son-hebergement-web-mutu-2014/>`_."
 
-#: ../installation/preparation.rst:291
-msgid ""
-"Many users have display images or attendance sheet issues on OVH hosts. The "
-"solution to this issue is to create a ``.ovhconfig`` file at your hosting "
-"root with the following contents:"
-msgstr ""
-"Mnogi uporabniki imajo težave s prikazom slik ali listom prisotnosti na "
-"gostiteljih OVH. Rešitev te težave je ustvariti datoteko ``.ovhconfig`` v "
-"korenskem imeniku vašega gostovanja z naslednjo vsebino:"
-
-#: ../installation/preparation.rst:298
+#: ../installation/preparation.rst:294
 msgid "Nginx"
 msgstr "Nginx"
 
-#: ../installation/preparation.rst:300
+#: ../installation/preparation.rst:296
 msgid ""
 "`Nginx webserver <https://nginx.org>`_ configuration is different from "
 "Apache one (see `Nginx documentation for a more complete explanation "
@@ -495,7 +503,7 @@ msgstr ""
 "<https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-"
 "htaccess/>`_)."
 
-#: ../installation/preparation.rst:302
+#: ../installation/preparation.rst:298
 msgid ""
 "So you have to convert restriction access files in Nginx configuration, as "
 "for example:"
@@ -503,11 +511,18 @@ msgstr ""
 "Torej morate pretvoriti datoteke z omejitvami dostopa v konfiguraciji Nginx, "
 "na primer:"
 
-#: ../installation/preparation.rst:313
+#: ../installation/preparation.rst:306
+msgid ""
+"This is only needed when the whole ``galette`` directory is published, "
+"see :ref:`installation directory <installationdir>`. When the server only "
+"exposes ``webroot``, the other directories cannot be reached anyway."
+msgstr ""
+
+#: ../installation/preparation.rst:311
 msgid "Windows"
 msgstr "Windows"
 
-#: ../installation/preparation.rst:315
+#: ../installation/preparation.rst:313
 msgid ""
 "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
 ">`_; other installation methods exist but are not listed here."
@@ -516,7 +531,7 @@ msgstr ""
 "xampp-windows.html>`_; obstajajo tudi drugi načini namestitve, vendar tukaj "
 "niso navedeni."
 
-#: ../installation/preparation.rst:317
+#: ../installation/preparation.rst:315
 msgid ""
 "First of all, download XAMPP on your computer. Let's install it under ``C:"
 "\\xampp``."
@@ -524,7 +539,7 @@ msgstr ""
 "Najprej prenesite XAMPP na svoj računalnik. Namestimo ga v mapo ``C:"
 "\\xampp``."
 
-#: ../installation/preparation.rst:323
+#: ../installation/preparation.rst:321
 msgid ""
 "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), "
 "so you can start Apache and MySQL services."
@@ -532,7 +547,7 @@ msgstr ""
 "Zaženite izvedljivo datoteko ``xampp-control`` (najdete jo v mapi ``C:"
 "\\xampp``), da lahko zaženete storitve Apache in MySQL."
 
-#: ../installation/preparation.rst:329
+#: ../installation/preparation.rst:327
 msgid ""
 "Once those steps done, download Galette, uncompress it and move the |folder| "
 "``galette`` directory it contains to ``C:\\xampp\\htdocs\\galette``; web "
@@ -544,7 +559,7 @@ msgstr ""
 "spletna aplikacija bo na voljo na http://127.0.0.1/galette/. Preprosto "
 "obiščite ta URL, da se začne postopek namestitve."
 
-#: ../installation/preparation.rst:333
+#: ../installation/preparation.rst:331
 msgid ""
 "Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of "
 "the required extensions are already present, but commented (line begins with "
@@ -554,13 +569,27 @@ msgstr ""
 "Večina potrebnih razširitev je že prisotnih, vendar komentiranih (vrstica se "
 "začne z \";\"), zato jih preprosto odkomentirajte in znova zaženite XAMPP."
 
-#: ../installation/preparation.rst:335
+#: ../installation/preparation.rst:333
 msgid ""
-"`openssl` extension is missing in the file, to activate it just add the "
-"following to your `php.ini`: ``extension=php_openssl.dll``"
+"If the ``openssl`` extension is not listed in the file, add the "
+"``extension=openssl`` line to it."
 msgstr ""
-"V datoteki manjka razširitev `openssl`. Za aktivacijo preprosto dodajte v "
-"datoteko `php.ini` naslednje: ``extension=php_openssl.dll``"
+
+#~ msgid ""
+#~ "Many users have display images or attendance sheet issues on OVH hosts. "
+#~ "The solution to this issue is to create a ``.ovhconfig`` file at your "
+#~ "hosting root with the following contents:"
+#~ msgstr ""
+#~ "Mnogi uporabniki imajo težave s prikazom slik ali listom prisotnosti na "
+#~ "gostiteljih OVH. Rešitev te težave je ustvariti datoteko ``.ovhconfig`` v "
+#~ "korenskem imeniku vašega gostovanja z naslednjo vsebino:"
+
+#~ msgid ""
+#~ "`openssl` extension is missing in the file, to activate it just add the "
+#~ "following to your `php.ini`: ``extension=php_openssl.dll``"
+#~ msgstr ""
+#~ "V datoteki manjka razširitev `openssl`. Za aktivacijo preprosto dodajte v "
+#~ "datoteko `php.ini` naslednje: ``extension=php_openssl.dll``"
 
 #~ msgid "|folder| `data/templates_c`"
 #~ msgstr "|folder| `data/templates_c`"
