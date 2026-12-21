@@ -1172,11 +1172,19 @@ msgstr ""
 "requiert, et permet aux adhérents d'y donner accès à des :ref:`applications "
 "<api_applications>`."
 
-#: ../usermanual/avancee.rst:389
+#: ../usermanual/avancee.rst:386
+msgid ""
+"The ``openid-connect`` feature lets members :ref:`sign in on other sites "
+"<openid_connect>` with their Galette account."
+msgstr ""
+"La fonctionnalité ``openid-connect`` permet aux adhérents de :ref:`se "
+"connecter à d'autres sites <openid_connect>` avec leur compte Galette."
+
+#: ../usermanual/avancee.rst:391
 msgid "Cache"
 msgstr "Cache"
 
-#: ../usermanual/avancee.rst:393
+#: ../usermanual/avancee.rst:395
 msgid ""
 "Galette keeps in its cache files it can build again whenever it needs them: "
 "compiled pages, the news feed, the list of available releases, and a few "
@@ -1188,7 +1196,7 @@ msgstr ""
 "disponibles, et quelques autres. Le vider est la première chose à essayer "
 "quand une modification ne s'affiche pas, après une mise à jour par exemple."
 
-#: ../usermanual/avancee.rst:395
+#: ../usermanual/avancee.rst:397
 msgid ""
 "The **Cache** tab of the advanced configuration page sums the cache up in "
 "cards, each with its own button:"
@@ -1196,7 +1204,7 @@ msgstr ""
 "L'onglet **Cache** de la page de configuration avancée résume le cache en "
 "cartes, chacune avec son propre bouton :"
 
-#: ../usermanual/avancee.rst:397
+#: ../usermanual/avancee.rst:399
 msgid ""
 "**Galette cache**: what the running version keeps. **Clear cache** removes "
 "it. No data is lost, the next pages are only slower to display,"
@@ -1205,7 +1213,7 @@ msgstr ""
 "cache** le supprime. Aucune donnée n'est perdue, les pages suivantes sont "
 "seulement plus lentes à s'afficher,"
 
-#: ../usermanual/avancee.rst:398
+#: ../usermanual/avancee.rst:400
 msgid ""
 "**Previous versions**: caches left behind by updates, no longer used. "
 "**Delete previous versions** removes them,"
@@ -1213,7 +1221,7 @@ msgstr ""
 "**Versions précédentes** : caches laissés par les mises à jour, qui ne "
 "servent plus. **Supprimer les versions précédentes** les supprime,"
 
-#: ../usermanual/avancee.rst:399
+#: ../usermanual/avancee.rst:401
 msgid ""
 "**OPcache used**: the memory PHP uses to keep its scripts compiled. **Reset "
 "OPcache** empties it."
@@ -1221,11 +1229,11 @@ msgstr ""
 "**OPcache utilisé** : la mémoire que PHP utilise pour garder ses scripts "
 "compilés. **Réinitialiser OPcache** la vide."
 
-#: ../usermanual/avancee.rst:401
+#: ../usermanual/avancee.rst:403
 msgid "The cache tab of the advanced configuration"
 msgstr "L'onglet cache de la configuration avancée"
 
-#: ../usermanual/avancee.rst:406
+#: ../usermanual/avancee.rst:408
 msgid ""
 "Files are removed by the web server itself, so none of them is left behind "
 "with the wrong owner, as happens when they are removed by hand from another "
@@ -1235,7 +1243,7 @@ msgstr ""
 "avec le mauvais propriétaire, comme cela arrive quand on les supprime à la "
 "main depuis un autre compte."
 
-#: ../usermanual/avancee.rst:408
+#: ../usermanual/avancee.rst:410
 msgid ""
 "The **Previous versions** card only shows when the cache sits in its default "
 "directory, ``galette/data/cache``. The **OPcache used** card only shows when "
@@ -1247,7 +1255,7 @@ msgstr ""
 "utilisé** ne s'affiche que si OPcache est activé, et si ses fonctions ne "
 "sont pas réservées à d'autres scripts par ``opcache.restrict_api``."
 
-#: ../usermanual/avancee.rst:412
+#: ../usermanual/avancee.rst:414
 msgid ""
 "OPcache memory is shared by every application of the same PHP pool: "
 "resetting it applies to all of them, not only to Galette."
@@ -1255,7 +1263,7 @@ msgstr ""
 "La mémoire d'OPcache est partagée par toutes les applications du même pool "
 "PHP : la réinitialiser les concerne toutes, pas seulement Galette."
 
-#: ../usermanual/avancee.rst:414
+#: ../usermanual/avancee.rst:416
 msgid ""
 "Some caches are not cleared along with the others, since clearing them is "
 "not free: the towns located for the :ref:`maps <maps>`, the date telemetry "
@@ -1270,11 +1278,11 @@ msgstr ""
 "galette:cache:clear <cli_cache_clear>`, qui liste aussi ce que contient "
 "chaque cache."
 
-#: ../usermanual/avancee.rst:419
+#: ../usermanual/avancee.rst:421
 msgid "Galette modes"
 msgstr "Modes de galette"
 
-#: ../usermanual/avancee.rst:421
+#: ../usermanual/avancee.rst:423
 msgid ""
 "Several modes are provided in Galette you can configure with "
 "``GALETTE_MODE`` constant (:ref:`see Galette behavior configuration "
@@ -1284,7 +1292,7 @@ msgstr ""
 "cnstante ``GALETTE_MODE`` (:ref:`voir la configuration du comportement de "
 "Galette <behavior>`). Cette directive peut prendre les valeurs suivantes :"
 
-#: ../usermanual/avancee.rst:423
+#: ../usermanual/avancee.rst:425
 msgid ""
 "``PROD``: production mode (non production instance should be on another "
 "mode). This is the default mode for releases, but it may change in "
@@ -1294,7 +1302,7 @@ msgstr ""
 "sur un autre mode). C'est le mode par défaut pour les versions, mais il peut "
 "changer sur la branche de développement."
 
-#: ../usermanual/avancee.rst:424
+#: ../usermanual/avancee.rst:426
 msgid ""
 "``DEMO``: demonstration mode, the same as ``PROD`` but with some features "
 "disabled like sending emails, modifying superadmin data, ..."
@@ -1303,19 +1311,19 @@ msgstr ""
 "fonctionnalités désactivées comme l'envoi de courriels, la modification des "
 "informations du super administrateur, ..."
 
-#: ../usermanual/avancee.rst:425
+#: ../usermanual/avancee.rst:427
 msgid "``TEST``: reserved for unit tests."
 msgstr "``TEST`` : réservé aux tests unitaires."
 
-#: ../usermanual/avancee.rst:426
+#: ../usermanual/avancee.rst:428
 msgid "``MAINT``: maintenance mode. Only super admin will be able to login."
 msgstr "``MAINT`` : mode maintenance. Seul le super admin pourra se connecter."
 
-#: ../usermanual/avancee.rst:431
+#: ../usermanual/avancee.rst:433
 msgid "Galette Debug"
 msgstr "Déboguer Galette"
 
-#: ../usermanual/avancee.rst:435
+#: ../usermanual/avancee.rst:437
 msgid ""
 "A dedicated constant name ``GALETTE_DEBUG`` can be used to enable debug "
 "mode. With this mode on:"
@@ -1323,36 +1331,36 @@ msgstr ""
 "Une constante dédiée nommée ``GALETTE_DEBUG`` peut-être utilisée pour "
 "activer le mode déboguage. Avec ce mode actif :"
 
-#: ../usermanual/avancee.rst:437
+#: ../usermanual/avancee.rst:439
 msgid "some data will not be stored in session,"
 msgstr "certaines données ne seront pas stockées en session,"
 
-#: ../usermanual/avancee.rst:438
+#: ../usermanual/avancee.rst:440
 msgid "default log level is set to ``DEBUG``, and SQL queries are logged,"
 msgstr ""
 "le niveau de verbosité des logs est défini à ``DEBUG``, et les requêtes SQL "
 "sont journalisées,"
 
-#: ../usermanual/avancee.rst:439
+#: ../usermanual/avancee.rst:441
 msgid "nothing is cached (news, reference data, ...),"
 msgstr "rien n'est mis en cache (actualités, données de référence, ...),"
 
-#: ../usermanual/avancee.rst:440
+#: ../usermanual/avancee.rst:442
 msgid "error pages show the details of the error,"
 msgstr "les pages d'erreur affichent le détail de l'erreur,"
 
-#: ../usermanual/avancee.rst:441
+#: ../usermanual/avancee.rst:443
 msgid "templates refuse undefined variables, instead of displaying nothing,"
 msgstr ""
 "les gabarits refusent les variables non définies, au lieu de ne rien "
 "afficher,"
 
-#: ../usermanual/avancee.rst:442
+#: ../usermanual/avancee.rst:444
 msgid "database version check will not be done."
 msgstr ""
 "la vérification de la version de la base de données ne sera pas effectuée."
 
-#: ../usermanual/avancee.rst:444
+#: ../usermanual/avancee.rst:446
 msgid ""
 "When development dependencies are installed, the super administrator can "
 "also turn on a debug bar from their user menu (**Enable debug bar**), which "
@@ -1363,11 +1371,11 @@ msgstr ""
 "utilisateur (**Activer la barre de débogage**), qui affiche les requêtes, "
 "les requêtes SQL, les logs et les temps de chaque page."
 
-#: ../usermanual/avancee.rst:450
+#: ../usermanual/avancee.rst:452
 msgid "Behavior configuration"
 msgstr "Configuration du comportement"
 
-#: ../usermanual/avancee.rst:452
+#: ../usermanual/avancee.rst:454
 msgid ""
 "Some of Galette behaviors are set by declaring constants in the ``galette/"
 "config/behavior.inc.php`` file. A commented example of every one of them "
@@ -1378,11 +1386,11 @@ msgstr ""
 "chacune d'entre elles est fourni dans ``behavior.inc.php.dist``, juste à "
 "côté."
 
-#: ../usermanual/avancee.rst:454
+#: ../usermanual/avancee.rst:456
 msgid "For example:"
 msgstr "Par exemple :"
 
-#: ../usermanual/avancee.rst:463
+#: ../usermanual/avancee.rst:465
 msgid ""
 "Only the settings Galette needs **before it can reach database** are still "
 "declared here. The others became regular settings, editable from "
@@ -1392,23 +1400,23 @@ msgstr ""
 "sont encore déclarées là. Les autres deviennent des préférences standard, "
 "éditables depuis la page :ref:`configuration avancée <advanced_config>`."
 
-#: ../usermanual/avancee.rst:465
+#: ../usermanual/avancee.rst:467
 msgid "The following settings can be set:"
 msgstr "Les paramètres suivants peuvent être définis :"
 
-#: ../usermanual/avancee.rst:467
+#: ../usermanual/avancee.rst:469
 msgid "``GALETTE_DEBUG``: enable debug mode, :ref:`see Galette debug <debug>`,"
 msgstr ""
 "``GALETTE_DEBUG`` : activer le mode debug, :ref:`voir Galette debug <debug>`,"
 
-#: ../usermanual/avancee.rst:468
+#: ../usermanual/avancee.rst:470
 msgid ""
 "``GALETTE_MODE``: instance mode, :ref:`see Galette modes <galettemodes>`,"
 msgstr ""
 "``GALETTE_MODE`` mode de l'instance, : :ref:`voir les modes de Galette "
 "<galettemodes>` ,"
 
-#: ../usermanual/avancee.rst:469
+#: ../usermanual/avancee.rst:471
 msgid ""
 "``GALETTE_LOG_LVL``: verbosity of the logs, as an `Analog <https://"
 "github.com/jbroadway/analog>`_ level. Defaults to ``WARNING``, or ``DEBUG`` "
@@ -1418,14 +1426,14 @@ msgstr ""
 "github.com/jbroadway/analog>`_. Défaut ``WARNING``, ou ``DEBUG`` en mode de "
 "débogage,"
 
-#: ../usermanual/avancee.rst:470
+#: ../usermanual/avancee.rst:472
 msgid ""
 "``GALETTE_SQL_DEBUG``: dump every SQL query to ``data/logs/galette_sql.log``,"
 msgstr ""
 "``GALETTE_SQL_DEBUG`` : écris chaque requête SQL dans ``data/logs/"
 "galette_sql.log``,"
 
-#: ../usermanual/avancee.rst:471
+#: ../usermanual/avancee.rst:473
 msgid ""
 "``GALETTE_FEATURE_FLAGS``: :ref:`experimental features "
 "<experimental_features>` to enable, as an array. Declaring it takes "
@@ -1437,7 +1445,7 @@ msgstr ""
 "le pas sur ce qui est défini depuis la configuration avancée ou en ligne de "
 "commande."
 
-#: ../usermanual/avancee.rst:472
+#: ../usermanual/avancee.rst:474
 msgid ""
 "``GALETTE_DEMO_ACCOUNTS``: in ``DEMO`` :ref:`mode <galettemodes>` only, "
 "accounts offered on the login page, each with its login, its password and an "
@@ -1448,11 +1456,11 @@ msgstr ""
 "identifiant, son mot de passe et un libellé facultatif ; chacun a un bouton "
 "qui se connecte avec lui."
 
-#: ../usermanual/avancee.rst:475
+#: ../usermanual/avancee.rst:477
 msgid "Settings that moved"
 msgstr "Paramètres qui ont été déplacés"
 
-#: ../usermanual/avancee.rst:479
+#: ../usermanual/avancee.rst:481
 msgid ""
 "Three settings that used to be declared here are now stored in database, and "
 "edited from the :ref:`advanced configuration <advanced_config>` page:"
@@ -1461,11 +1469,11 @@ msgstr ""
 "base de données, et modifiés à partir de la page :ref:`configuration avancée "
 "<advanced_config>` :"
 
-#: ../usermanual/avancee.rst:481
+#: ../usermanual/avancee.rst:483
 msgid "``GALETTE_URI`` became ``pref_galette_url``,"
 msgstr "``GALETTE_URI`` est devenu ``pref_galette_url``,"
 
-#: ../usermanual/avancee.rst:482
+#: ../usermanual/avancee.rst:484
 msgid ""
 "``GALETTE_X_FORWARDED_FOR_INDEX`` became "
 "``pref_x_forwarded_for_index``, :ref:`see logging IP addresses behind a "
@@ -1475,11 +1483,11 @@ msgstr ""
 "``pref_x_forwarded_for_index``, :ref:`voir log des adresses IP derrière un "
 "proxy <proxy_ip>`,"
 
-#: ../usermanual/avancee.rst:483
+#: ../usermanual/avancee.rst:485
 msgid "``GALETTE_TIMEOUT`` became ``pref_session_timeout``."
 msgstr "``GALETTE_TIMEOUT`` est devenu ``pref_session_timeout``."
 
-#: ../usermanual/avancee.rst:485
+#: ../usermanual/avancee.rst:487
 msgid ""
 "Declaring one of them still works, and **still takes precedence over the "
 "stored value**: nothing breaks on upgrade. Galette then writes a warning in "
@@ -1494,7 +1502,7 @@ msgstr ""
 "responsable. Retirez-la de ``behavior.inc.php`` pour gérer le réglage de la "
 "page."
 
-#: ../usermanual/avancee.rst:489
+#: ../usermanual/avancee.rst:491
 msgid ""
 "``pref_galette_url`` is the one setting the :ref:`reminders cron script "
 "<reminders>` cannot do without: it runs with no incoming request, so it has "

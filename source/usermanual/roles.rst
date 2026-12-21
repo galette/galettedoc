@@ -53,6 +53,8 @@ On a new installation, system roles get what access levels allowed before:
 
 *Manage API applications, and the tokens of all members* is given to administrators only as well: it shows the :ref:`REST API <api>` tokens of every member, revokes them, and manages the :ref:`applications <api_applications>` members can give an access to. Each member manages their own tokens without any permission.
 
+The same permission gives access to the :ref:`applications members sign in on <openid_connect_add>`: it is then named *Manage API applications, and the tokens of all members*.
+
 When upgrading, they get what your former settings allowed, see :ref:`roles_upgrade`.
 
 The **super administrator** is not a member, and has no role: it is always granted everything.

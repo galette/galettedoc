@@ -383,6 +383,8 @@ A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant (see :ref:`behavior
 
 The ``api`` feature offers the :ref:`REST API <api>`, which then has to be enabled in the settings. The ``api-oauth2`` one requires it, and lets members give :ref:`applications <api_applications>` an access to it.
 
+The ``openid-connect`` feature lets members :ref:`sign in on other sites <openid_connect>` with their Galette account.
+
 .. _advanced_config_cache:
 
 Cache

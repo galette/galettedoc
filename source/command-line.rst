@@ -45,6 +45,10 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       galette:headers:check          Check Galette files headers
       galette:install                Install Galette
       galette:mailing:process-queue  Process the pending mass mailing queue, respecting configured limits
+      galette:oauth:import-plugin    Import the applications of the OAuth2 plugin
+      galette:oauth:key:rotate       Replace the key OpenID Connect identity tokens are signed with
+      galette:openid:disable         Disable signing in on other sites with OpenID Connect; applications are kept
+      galette:openid:enable          Enable signing in on other sites with OpenID Connect
       galette:plugins:disable        Disable Galette plugins
       galette:plugins:enable         Enable Galette plugins
       galette:plugins:install-db     Install Galette plugins database
@@ -503,6 +507,23 @@ REST API
     $ php bin/console galette:api:token:create jdoe --name="Association website" --allow-ip=192.0.2.10 --allow-ip=2001:db8::/32
 
 ``galette:api:token:list`` lists the tokens, those of one member only with ``--login``, and ``galette:api:token:revoke`` revokes the token whose identifier is given, as shown by the list.
+
+.. _cli_openid:
+
+Applications members sign in on
+===============================
+
+.. versionadded:: 1.4.0
+
+``galette:openid:enable`` lets members :ref:`sign in on other sites <openid_connect>`, and ``galette:openid:disable`` stops it without deleting anything. The security parameters of the preferences do the same.
+
+``galette:oauth:import-plugin`` imports the :ref:`applications of the OAuth2 plugin <openid_connect_plugin>`. With ``--dry-run``, it only tells what would be imported, and why some applications cannot be; ``--file`` tells where the ``config.yml`` file is, if it is not in the plugin directory:
+
+::
+
+    $ php bin/console galette:oauth:import-plugin --dry-run
+
+``galette:oauth:key:rotate`` replaces the key Galette signs its answers to :ref:`other sites <openid_connect>` with. There is no need to run it, unless you think that someone else may have read your database and your configuration files. Sites get the new key by themselves.
 
 .. _cli_plugins:
 

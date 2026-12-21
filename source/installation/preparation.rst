@@ -198,6 +198,8 @@ Nginx would be:
        }
    }
 
+If you refuse hidden files, and want members to :ref:`sign in on other sites <openid_connect>` with their Galette account, see :ref:`what must remain reachable <openid_connect_server>`.
+
 Using an alias
 --------------
 

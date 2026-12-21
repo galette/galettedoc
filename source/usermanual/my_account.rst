@@ -65,6 +65,8 @@ The same pages are listed in the **My Account** menu, on the left:
 
 When your association offers the :ref:`REST API <api>`, **API tokens** lets other applications read your data on your behalf; see :ref:`tokens <api_tokens>`.
 
+When your association lets you :ref:`sign in on other sites <openid_connect>` with your Galette account, **Connected applications** lists those you use, and lets you disconnect them.
+
 When your association uses :ref:`maps <maps>`, **My localization** lets you set your position on the members map; see :ref:`members positions <maps_positions>`.
 
 .. _my_account_information:
