@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-21 18:01+0100\n"
 "PO-Revision-Date: 2026-12-21 09:26+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -35,8 +35,8 @@ msgid ""
 "administrators."
 msgstr ""
 "Inställningarna nås via **Konfiguration**, sedan **Inställningar**, med "
-"behörigheten *Ändra inställningar*, som administratörer har som standard. Se "
-":ref:`roller <roles>`. Fliken **Säkerhetsparametrar** visas bara för "
+"behörigheten *Ändra inställningar*, som administratörer har som standard. "
+"Se :ref:`roller <roles>`. Fliken **Säkerhetsparametrar** visas bara för "
 "administratörer."
 
 #: ../usermanual/preferences.rst:12
@@ -152,8 +152,8 @@ msgid ""
 "<emails_contents>` and in :ref:`PDF models <pdf_models>`."
 msgstr ""
 "Föreningens namn, adress, telefonnummer, e-postadress och webbplats kan "
-"användas som variabler i :ref:`e-postinnehåll <emails_contents>` och i "
-":ref:`PDF-mallar <pdf_models>`."
+"användas som variabler i :ref:`e-postinnehåll <emails_contents>` och "
+"i :ref:`PDF-mallar <pdf_models>`."
 
 #: ../usermanual/preferences.rst:45
 msgid "Social networks"
@@ -225,9 +225,9 @@ msgid ""
 "list :ref:`members with the same name <member_homonyms>` before a member is "
 "added or renamed, and in CSV imports. Checked by default,"
 msgstr ""
-"**Varna innan en medlem med samma namn som en annan sparas**: lista "
-":ref:`medlemmar med samma namn <member_homonyms>` innan en medlem läggs till "
-"eller byter namn, samt vid CSV-import. Markerat som standard,"
+"**Varna innan en medlem med samma namn som en annan sparas**: "
+"lista :ref:`medlemmar med samma namn <member_homonyms>` innan en medlem "
+"läggs till eller byter namn, samt vid CSV-import. Markerat som standard,"
 
 #: ../usermanual/preferences.rst:73
 msgid ""
@@ -420,7 +420,8 @@ msgstr ""
 
 #: ../usermanual/preferences.rst:105
 msgid "**RSS feed URL**: link to the RSS feed to display on dashboard,"
-msgstr "**RSS-flödets URL**: länk till RSS-flödet som visas på kontrollpanelen,"
+msgstr ""
+"**RSS-flödets URL**: länk till RSS-flödet som visas på kontrollpanelen,"
 
 #: ../usermanual/preferences.rst:106
 msgid ""
@@ -522,7 +523,8 @@ msgstr ""
 
 #: ../usermanual/preferences.rst:143
 msgid "**Emailing method**: method used to send emails:"
-msgstr "**Metod för e-postutskick**: metoden som används för att skicka e-post:"
+msgstr ""
+"**Metod för e-postutskick**: metoden som används för att skicka e-post:"
 
 #: ../usermanual/preferences.rst:145
 msgid "**Emailing disabled**: no email will be sent from Galette,"
@@ -561,8 +563,8 @@ msgid ""
 "Links to download :ref:`documents <documents>` can be inserted as well; "
 "see :ref:`links in emails and PDF <documents_replacements>`."
 msgstr ""
-"Länkar för att ladda ned :ref:`dokument <documents>` kan också infogas, se "
-":ref:`länkar i e-post och PDF <documents_replacements>`."
+"Länkar för att ladda ned :ref:`dokument <documents>` kan också infogas, "
+"se :ref:`länkar i e-post och PDF <documents_replacements>`."
 
 #: ../usermanual/preferences.rst:156
 msgid ""
@@ -704,8 +706,8 @@ msgid ""
 msgstr ""
 "E-postservrar begränsar ofta antalet mottagare per meddelande, antalet "
 "meddelanden per anslutning eller antalet meddelanden per timme eller dygn. "
-"Galette kan följa dessa begränsningar via fem inställningar på sidan för "
-":ref:`avancerad konfiguration <advanced_config>`:"
+"Galette kan följa dessa begränsningar via fem inställningar på sidan "
+"för :ref:`avancerad konfiguration <advanced_config>`:"
 
 #: ../usermanual/preferences.rst:207
 msgid ""
@@ -1317,10 +1319,60 @@ msgstr ""
 "den har förlorats."
 
 #: ../usermanual/preferences.rst:394
+msgid "Webhooks and REST API"
+msgstr ""
+
+#: ../usermanual/preferences.rst:398
+msgid ""
+"Three settings, at the bottom of the tab, let Galette exchange data with "
+"other applications. All are disabled by default:"
+msgstr ""
+
+#: ../usermanual/preferences.rst:400
+msgid ""
+"**Enable webhooks**: Galette notifies the services set up from "
+"the :ref:`webhooks page <webhooks_enable>`,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:401
+msgid ""
+"**Enable the REST API**: other applications read Galette data, on behalf of "
+"the members who allow them to, see :ref:`the REST API <api>`,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:402
+msgid ""
+"**Enable signing in on other sites**: members sign in on the sites set up "
+"from the applications page with their Galette account, see :ref:`signing in "
+"on other sites <openid_connect>`."
+msgstr ""
+
+#: ../usermanual/preferences.rst:404
+msgid ""
+"These features are marked as experimental: they may still change in the next "
+"versions."
+msgstr ""
+
+#: ../usermanual/preferences.rst:406
+msgid ""
+"The last setting is only displayed when the ``openssl`` PHP extension is "
+"loaded: without it, signing in on other sites does not exist, "
+"see :ref:`prerequisites <prerequis>`."
+msgstr ""
+
+#: ../usermanual/preferences.rst:408
+msgid ""
+"They are also the quickest way to stop everything if something goes wrong: "
+"webhooks, tokens and applications are kept, and work again once the setting "
+"is back on. The :doc:`command line <../command-line>` can change them too, "
+"should Galette pages be out of reach."
+msgstr ""
+
+#: ../usermanual/preferences.rst:413
 msgid "Authentication attempts"
 msgstr "Autentiseringsförsök"
 
-#: ../usermanual/preferences.rst:398
+#: ../usermanual/preferences.rst:417
 msgid ""
 "To protect accounts against people trying passwords one after the other, "
 "Galette counts the failed logins. After too many failures, further attempts "
@@ -1332,37 +1384,38 @@ msgstr ""
 "en tid, även med rätt lösenord. Detsamma gäller begäranden om "
 "lösenordsåterställning och självregistreringar."
 
-#: ../usermanual/preferences.rst:400
+#: ../usermanual/preferences.rst:419
 msgid "By default:"
 msgstr "Som standard:"
 
-#: ../usermanual/preferences.rst:402
+#: ../usermanual/preferences.rst:421
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
-msgstr "5 misslyckade inloggningar på ett konto från en adress inom 15 minuter,"
+msgstr ""
+"5 misslyckade inloggningar på ett konto från en adress inom 15 minuter,"
 
-#: ../usermanual/preferences.rst:403
+#: ../usermanual/preferences.rst:422
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 "30 misslyckade inloggningar från en adress på valfritt konto inom 15 minuter,"
 
-#: ../usermanual/preferences.rst:404
+#: ../usermanual/preferences.rst:423
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr ""
 "100 misslyckade inloggningar på ett konto från valfri adress inom ett dygn,"
 
-#: ../usermanual/preferences.rst:405
+#: ../usermanual/preferences.rst:424
 msgid "3 password recovery requests within an hour,"
 msgstr "3 begäranden om lösenordsåterställning inom en timme,"
 
-#: ../usermanual/preferences.rst:406
+#: ../usermanual/preferences.rst:425
 msgid "5 self registrations from one address within an hour,"
 msgstr "5 självregistreringar från en adress inom en timme,"
 
-#: ../usermanual/preferences.rst:407
+#: ../usermanual/preferences.rst:426
 msgid "5 wrong second factor codes on one account within 15 minutes,"
 msgstr "5 felaktiga koder för den andra faktorn på ett konto inom 15 minuter,"
 
-#: ../usermanual/preferences.rst:409
+#: ../usermanual/preferences.rst:428
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
@@ -1370,7 +1423,7 @@ msgstr ""
 "leder till att fler försök avvisas i 15 minuter. Trösklarna och tiderna kan "
 "ändras i :ref:`avancerad konfiguration <advanced_config>`."
 
-#: ../usermanual/preferences.rst:411
+#: ../usermanual/preferences.rst:430
 msgid ""
 "**Management**, then **Authentication attempts** lists what is refused right "
 "now: what is counted, the account, the address, the number of failures and "
@@ -1380,11 +1433,11 @@ msgstr ""
 "avvisas, vad som räknas, konto, adress, antal misslyckanden och hur länge "
 "försöken avvisas."
 
-#: ../usermanual/preferences.rst:413
+#: ../usermanual/preferences.rst:432
 msgid "Authentication attempts currently refused"
 msgstr "Autentiseringsförsök som för närvarande avvisas"
 
-#: ../usermanual/preferences.rst:418
+#: ../usermanual/preferences.rst:437
 msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
@@ -1393,11 +1446,11 @@ msgstr ""
 "**Häv** låter personen försöka igen direkt och **Häv alla** tömmer hela "
 "listan."
 
-#: ../usermanual/preferences.rst:421
+#: ../usermanual/preferences.rst:440
 msgid "Super administrator credentials"
 msgstr "Superadministratörens inloggningsuppgifter"
 
-#: ../usermanual/preferences.rst:425
+#: ../usermanual/preferences.rst:444
 msgid ""
 "The super administrator login and password are no longer in the preferences. "
 "Once logged in as super administrator, go to **My account**, then **My "
@@ -1408,7 +1461,7 @@ msgstr ""
 "sedan **Mina uppgifter**. Galette frågar efter det nuvarande lösenordet "
 "innan ett nytt sparas."
 
-#: ../usermanual/preferences.rst:427
+#: ../usermanual/preferences.rst:446
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."
