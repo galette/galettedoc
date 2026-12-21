@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-21 18:01+0100\n"
-"PO-Revision-Date: 2026-12-21 16:52+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-21 18:00+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "install-update/sl/>\n"
 "Language: sl\n"
@@ -40,18 +40,13 @@ msgstr ""
 "sicer lahko izgubite vse ali del svojih podatkov."
 
 #: ../installation/update.rst:13
-#, fuzzy
-#| msgid ""
-#| "A backup of all Galette files is also recommended it would be helpful if "
-#| "you find a bug that prevent you to migrate and have to restore an old "
-#| "version;"
 msgid ""
 "A backup of all Galette files is also recommended: it will help if a bug "
 "prevents the update and you have to restore the previous version."
 msgstr ""
-"Priporočljiva je tudi varnostna kopija vseh datotek Galette, kar bi bilo "
-"koristno, če bi odkrili napako, ki vam preprečuje selitev in morate obnoviti "
-"staro različico;"
+"Priporočljivo je tudi izdelati varnostno kopijo vseh datotek sistema "
+"Galette; to vam bo prišlo prav, če bi zaradi napake v programski kodi "
+"posodobitev spodletela in bi morali obnoviti prejšnjo različico."
 
 #: ../installation/update.rst:17
 msgid ""
@@ -92,6 +87,12 @@ msgid ""
 "configuration <behavior>`). Enable it before you back up the database, so no "
 "one changes the data after the backup."
 msgstr ""
+"Galette ima lasten :ref:`način vzdrževanja <galettemodes>`: v sistem se "
+"lahko prijavi le glavni skrbnik. Če ga želite omogočiti, v datoteko ``config/"
+"behavior.inc.php`` dodajte vrstico ``define('GALETTE_MODE', 'MAINT');`` "
+"(glejte :ref:`konfiguracijo delovanja <behavior>`). Način vzdrževanja "
+"vklopite pred izdelavo varnostne kopije zbirke podatkov, da po izdelavi "
+"kopije nihče ne bi več spreminjal podatkov."
 
 #: ../installation/update.rst:28
 msgid ""
@@ -156,10 +157,8 @@ msgid "``data/exports`` contains CSV exports,"
 msgstr "``data/exports`` vsebuje izvoze CSV,"
 
 #: ../installation/update.rst:38
-#, fuzzy
-#| msgid "``data/exports`` contains CSV exports,"
 msgid "``data/imports`` contains the CSV files uploaded to be imported,"
-msgstr "``data/exports`` vsebuje izvoze CSV,"
+msgstr "Mapa ``data/imports`` vsebuje datoteke CSV, naložene za uvoz,"
 
 #: ../installation/update.rst:39
 msgid "``data/files`` contains files from dynamic fields of type file,"
@@ -350,18 +349,12 @@ msgid "Updating database"
 msgstr "Posodabljanje baze podatkov"
 
 #: ../installation/update.rst:86
-#, fuzzy
-#| msgid ""
-#| "Installing a new Galette release does not strictly means a database "
-#| "update will be required! Sometimes, only updating the files will be "
-#| "enough; even for a major release."
 msgid ""
 "A new Galette release does not always need a database update: sometimes, "
 "updating the files is enough, even for a major release."
 msgstr ""
-"Namestitev nove izdaje Galette ne pomeni nujno, da bo potrebna posodobitev "
-"baze podatkov! Včasih je dovolj le posodobitev datotek; tudi pri večji "
-"izdaji."
+"Nova različica sistema Galette ne zahteva vedno posodobitve zbirke podatkov; "
+"včasih zadostuje le posodobitev datotek, kar velja tudi za večje izdaje."
 
 #: ../installation/update.rst:88
 msgid ""
@@ -448,13 +441,15 @@ msgstr ""
 
 #: ../installation/update.rst:129
 msgid "After the update"
-msgstr ""
+msgstr "Po posodobitvi"
 
 #: ../installation/update.rst:131
 msgid ""
 "Each plugin has its own database version. Once Galette is updated, open "
 "the :ref:`plugins management interface <plugins_managment>`:"
 msgstr ""
+"Vsak vtičnik ima svojo različico v zbirki podatkov. Ko posodobite sistem "
+"Galette, odprite :ref:`vmesnik za upravljanje vtičnikov <plugins_managment>`:"
 
 #: ../installation/update.rst:133
 msgid ""
@@ -462,12 +457,19 @@ msgid ""
 "icon. The ``galette:plugins:install-db`` :ref:`command <cli_plugins>` does "
 "the same from the command line,"
 msgstr ""
+"za vtičnik, označen z *Need update* (potrebuje posodobitev), zaženite "
+"skripte za posodobitev s klikom na ikono zbirke podatkov. Enako lahko "
+"storite v ukazni vrstici z uporabo ukaza ``galette:plugins:install-db`` "
+"(:ref:`glejte ukaz <cli_plugins>`),"
 
 #: ../installation/update.rst:134
 msgid ""
 "a plugin marked as *Incompatible with current version* is made for another "
 "Galette release: download a more recent version of it."
 msgstr ""
+"vtičnik, označen z *Incompatible with current version* (nezdružljiv s "
+"trenutno različico), je namenjen drugi izdaji sistema Galette – poiščite in "
+"prenesite njegovo novejšo različico."
 
 #: ../installation/update.rst:136
 msgid ""
@@ -475,11 +477,14 @@ msgid ""
 "the ``config/behavior.inc.php`` file of the new installation directory: it "
 "has been copied along with the configuration."
 msgstr ""
+"Če ste omogočili način vzdrževanja, iz datoteke ``config/behavior.inc.php`` "
+"v novem namestitvenem imeniku odstranite vrstico ``GALETTE_MODE``; ta je "
+"bila namreč prenesena skupaj s konfiguracijo."
 
 #: ../installation/update.rst:138
 msgid ""
 "Once everything works, you can remove the previous installation directory."
-msgstr ""
+msgstr "Ko vse deluje, lahko izbrišete imenik s prejšnjo namestitvijo."
 
 #~ msgid ""
 #~ "``config/config.inc.php``. If this file is missing, Galette update "
