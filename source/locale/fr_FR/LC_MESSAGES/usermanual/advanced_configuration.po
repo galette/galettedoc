@@ -352,10 +352,79 @@ msgstr ""
 "chaque cache."
 
 #: ../usermanual/advanced_configuration.rst:106
+msgid "Emergency"
+msgstr "Urgence"
+
+#: ../usermanual/advanced_configuration.rst:110
+msgid ""
+"When an account or an access is compromised - a stolen password or a leaked "
+"API token, for example - the **Emergency** tab cuts what is open, without "
+"waiting for sessions or tokens to expire. Change the compromised passwords "
+"first: otherwise, whoever holds them signs in again."
+msgstr ""
+"Quand un compte ou un accès est compromis - un mot de passe volé ou un jeton "
+"d'API divulgué, par exemple - l'onglet **Urgence** coupe ce qui est ouvert, "
+"sans attendre que les sessions ou les jetons expirent. Changez d'abord les "
+"mots de passe compromis : sinon, qui les détient se reconnecte."
+
+#: ../usermanual/advanced_configuration.rst:112
+msgid "The emergency tab of the advanced configuration"
+msgstr "L'onglet urgence de la configuration avancée"
+
+#: ../usermanual/advanced_configuration.rst:117
+msgid ""
+"Two actions are offered. Neither can be undone, and your password is asked "
+"again for each of them:"
+msgstr ""
+"Deux actions sont proposées. Aucune ne peut être annulée, et votre mot de "
+"passe est redemandé pour chacune :"
+
+#: ../usermanual/advanced_configuration.rst:119
+msgid ""
+"**Sign everybody out**: every session is closed at its next request; "
+"everybody but you has to sign in again,"
+msgstr ""
+"**Déconnecter tout le monde** : chaque session est fermée à sa prochaine "
+"requête ; tout le monde sauf vous doit se reconnecter,"
+
+#: ../usermanual/advanced_configuration.rst:120
+msgid ""
+"**Revoke all API accesses**: every :ref:`personal token <api_tokens>` and "
+"every access given to :ref:`applications <api_applications>` is revoked; the "
+"tab tells how many are open. Applications stay declared, but members have to "
+"give them access again."
+msgstr ""
+"**Révoquer tous les accès à l'API** : chaque :ref:`jeton personnel "
+"<api_tokens>` et chaque accès donné à des :ref:`applications "
+"<api_applications>` est révoqué ; l'onglet indique combien sont ouverts. Les "
+"applications restent déclarées, mais les adhérents doivent de nouveau leur "
+"donner accès."
+
+#: ../usermanual/advanced_configuration.rst:122
+msgid ""
+"Both actions are recorded in the :ref:`history <history>`. The "
+"``sessions:close`` and ``api:token:revoke --all`` commands do the same from "
+"the :doc:`command line </command-line>`."
+msgstr ""
+"Les deux actions sont inscrites dans l':ref:`historique <history>`. Les "
+"commandes ``sessions:close`` et ``api:token:revoke --all`` font la même "
+"chose depuis la :doc:`ligne de commande </command-line>`."
+
+#: ../usermanual/advanced_configuration.rst:124
+msgid ""
+"The tab also tells whether :ref:`webhooks <webhooks>` and the :ref:`REST API "
+"<api>` are enabled, and links to the **Security parameters** of the "
+"preferences, where they are turned off and on again."
+msgstr ""
+"L'onglet indique aussi si les :ref:`webhooks <webhooks>` et l':ref:`API REST "
+"<api>` sont activés, et renvoie vers les **Paramètres de sécurité** des "
+"préférences, où on les désactive et les réactive."
+
+#: ../usermanual/advanced_configuration.rst:129
 msgid "Change allowed file extensions"
 msgstr "Modifier les extensions de fichiers autorisées"
 
-#: ../usermanual/advanced_configuration.rst:110
+#: ../usermanual/advanced_configuration.rst:133
 msgid ""
 "Documents, files attached to an :ref:`e-mailing <emailing>` and files stored "
 "in a :ref:`dynamic field <dynamic_fields>` are only accepted when their "
@@ -368,7 +437,7 @@ msgstr ""
 "``pref_upload_extensions``, accessible depuis la page de :ref:`configuration "
 "avancée <advanced_config>`."
 
-#: ../usermanual/advanced_configuration.rst:112
+#: ../usermanual/advanced_configuration.rst:135
 msgid ""
 "Extensions are separated by spaces, without their dot. The default list "
 "holds office documents, pictures, text and zip archives:"
@@ -377,7 +446,7 @@ msgstr ""
 "défaut contient les documents bureautiques, les images, le texte et les "
 "archives zip :"
 
-#: ../usermanual/advanced_configuration.rst:118
+#: ../usermanual/advanced_configuration.rst:141
 msgid ""
 "Add the extensions your association needs, or remove those it does not want "
 "to receive. An empty list lets any extension in."
@@ -386,7 +455,7 @@ msgstr ""
 "qu'elle ne souhaite pas recevoir. Une liste vide accepte toutes les "
 "extensions."
 
-#: ../usermanual/advanced_configuration.rst:120
+#: ../usermanual/advanced_configuration.rst:143
 msgid ""
 "Member pictures, logos and CSV imports are not concerned: they keep the "
 "fixed list of formats they can work with."
@@ -394,7 +463,7 @@ msgstr ""
 "Les photos des membres, les logos et les imports CSV ne sont pas concernés : "
 "ils gardent la liste fixe des formats qu'ils savent traiter."
 
-#: ../usermanual/advanced_configuration.rst:124
+#: ../usermanual/advanced_configuration.rst:147
 msgid ""
 "Files a web server could run, such as ``.php`` ones, are always refused, "
 "whatever the list says. Adding such an extension to the list is refused as "
@@ -404,11 +473,11 @@ msgstr ""
 "``.php``, sont toujours refusés, quelle que soit la liste. Ajouter une telle "
 "extension à la liste est refusé également."
 
-#: ../usermanual/advanced_configuration.rst:129
+#: ../usermanual/advanced_configuration.rst:152
 msgid "Administration tools"
 msgstr "Outils d'administration"
 
-#: ../usermanual/advanced_configuration.rst:133
+#: ../usermanual/advanced_configuration.rst:156
 msgid ""
 "All the admin tools operations are destructive, use them with caution, and "
 "**make sure you did a database backup** before!"
@@ -417,13 +486,13 @@ msgstr ""
 "parcimonie et **assurez-vous de faire une sauvegarde de votre base de "
 "données** auparavant !"
 
-#: ../usermanual/advanced_configuration.rst:135
+#: ../usermanual/advanced_configuration.rst:158
 msgid "There are a few tools provided for Galette admin that permits to:"
 msgstr ""
 "Quelques outils d'administration sont fournis par galette, qui permettent "
 "de :"
 
-#: ../usermanual/advanced_configuration.rst:137
+#: ../usermanual/advanced_configuration.rst:160
 msgid ""
 "**reinitialize mailings contents** will reset all emails contents to default "
 "values,"
@@ -431,7 +500,7 @@ msgstr ""
 "**réinitialiser les contenus des courriels** réinitialisera tous les "
 "contenus des courriels administratifs à leurs valeurs par défaut,"
 
-#: ../usermanual/advanced_configuration.rst:138
+#: ../usermanual/advanced_configuration.rst:161
 msgid ""
 "**reinitialize fields configuration** will reset all members core fields to "
 "their default value. This does not imply dynamic fields,"
@@ -440,14 +509,14 @@ msgstr ""
 "du cœur à leurs valeurs par défaut ; Cela n'implique pas les champs "
 "dynamiques,"
 
-#: ../usermanual/advanced_configuration.rst:139
+#: ../usermanual/advanced_configuration.rst:162
 msgid ""
 "**reinitialize PDF models** will reset all PDF models to default values,"
 msgstr ""
 "**réinitialiser les modèles PDF** réinitialisera les modèles PDF à leurs "
 "valeurs par défaut,"
 
-#: ../usermanual/advanced_configuration.rst:140
+#: ../usermanual/advanced_configuration.rst:163
 msgid ""
 "**generate empty logins and passwords** those information are required to "
 "improve security, but sometimes missing (if you import a CSV for example). "
@@ -458,7 +527,7 @@ msgstr ""
 "pour améliorer la sécurité, mais elles sont parfois manquantes (si vous "
 "importez un CSV par exemple)."
 
-#: ../usermanual/advanced_configuration.rst:141
+#: ../usermanual/advanced_configuration.rst:164
 msgid ""
 "**Fix dynamic fields dates format** will convert all dynamic fields dates to "
 "the new format (see :ref:`dynamic fields <dynamic_fields>`)."
