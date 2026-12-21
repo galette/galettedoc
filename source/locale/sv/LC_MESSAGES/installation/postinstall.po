@@ -7,8 +7,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2026-12-21 08:28+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/galette/doc-"
 "install-postinstall/sv/>\n"
 "Language: sv\n"
@@ -16,23 +17,24 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ../installation/postinstall.rst:5
 msgid "Post installation"
-msgstr ""
+msgstr "Efter installationen"
 
 #: ../installation/postinstall.rst:11
 msgid "Various tasks"
-msgstr ""
+msgstr "Övriga uppgifter"
 
 #: ../installation/postinstall.rst:13
 msgid ""
 "Once Galette is properly installed, you still have a couple of things to do:"
-msgstr ""
+msgstr "När Galette är installerat återstår några saker att göra:"
 
 #: ../installation/postinstall.rst:15
 msgid "remove write access to the ``config`` directory,"
-msgstr ""
+msgstr "ta bort skrivrättigheterna till katalogen ``config``,"
 
 #: ../installation/postinstall.rst:16
 msgid ""
@@ -41,16 +43,21 @@ msgid ""
 "silently when it cannot - see :ref:`enabling the installer "
 "<enableinstaller>`."
 msgstr ""
+"kontrollera att filen ``data/ENABLE_INSTALL`` är borta. Galette tar själv "
+"bort den när installationen är klar, men varnar om det inte går. Se "
+":ref:`aktivera installationsprogrammet <enableinstaller>`."
 
 #: ../installation/postinstall.rst:21
 msgid "Configure paths"
-msgstr ""
+msgstr "Konfigurera sökvägar"
 
 #: ../installation/postinstall.rst:23
 msgid ""
 "Some galette paths may be changed from a configuration parameter, such as "
 "exports, photos, etc"
 msgstr ""
+"Vissa av Galettes sökvägar, till exempel för exporter och foton, kan ändras "
+"med en konfigurationsparameter."
 
 #: ../installation/postinstall.rst:25
 msgid ""
@@ -60,6 +67,11 @@ msgid ""
 "galette/data/photos/``, and so on. Default configuration is done in "
 "``includes/sys_config/paths.inc.php`` file that should not be changed."
 msgstr ""
+"Som standard finns alla dessa kataloger i Galettes installationskatalog. Om "
+"installationen finns i ``/var/www/galette`` hamnar exporter i ``/var/www/"
+"galette/data/exports``, foton i ``/var/www/galette/data/photos/`` och så "
+"vidare. Standardinställningarna finns i ``includes/sys_config/"
+"paths.inc.php``, som inte ska ändras."
 
 #: ../installation/postinstall.rst:28
 msgid ""
@@ -67,6 +79,9 @@ msgid ""
 "local_paths.inc.php``, with paths you want declared as PHP constants. For "
 "example, to define a different path for photos:"
 msgstr ""
+"Du kan i stället åsidosätta några eller alla värden i en ``config/"
+"local_paths.inc.php`` genom att ange önskade sökvägar som PHP-konstanter. Så "
+"här anger du till exempel en annan sökväg för foton:"
 
 #: ../installation/postinstall.rst:36
 msgid ""
@@ -75,96 +90,117 @@ msgid ""
 "only, the web server should not have to write in them. Here is the complete "
 "list:"
 msgstr ""
+"Alla sökvägar som ursprungligen finns i katalogen ``data`` måste förbli läs- "
+"och skrivbara för webbservern. Övriga kataloger bör vara skrivskyddade "
+"eftersom webbservern inte behöver skriva i dem. Här är hela listan:"
 
 #: ../installation/postinstall.rst:38
 msgid "`GALETTE_CONFIG_PATH` : path to Galette configuration files,"
-msgstr ""
+msgstr "`GALETTE_CONFIG_PATH` : sökväg till Galettes konfigurationsfiler,"
 
 #: ../installation/postinstall.rst:39
 msgid "`GALETTE_DATA_PATH` : path to Galette data directory,"
-msgstr ""
+msgstr "`GALETTE_DATA_PATH` : sökväg till Galettes datakatalog,"
 
 #: ../installation/postinstall.rst:40
 msgid "`GALETTE_LOGS_PATH` : Galette logs path, change it as you want,"
 msgstr ""
+"`GALETTE_LOGS_PATH` : sökväg till Galettes loggar, ändra den som du vill,"
 
 #: ../installation/postinstall.rst:41
 msgid "`GALETTE_CACHE_DIR` : caching directory, including compiled templates,"
-msgstr ""
+msgstr "`GALETTE_CACHE_DIR` : cachekatalog, inklusive kompilerade mallar,"
 
 #: ../installation/postinstall.rst:42
 msgid "`GALETTE_EXPORTS_PATH` : path to the directory to store CSV exports,"
-msgstr ""
+msgstr "`GALETTE_EXPORTS_PATH` : sökväg till katalogen för CSV-exporter,"
 
 #: ../installation/postinstall.rst:43
 msgid ""
 "`GALETTE_IMPORTS_PATH` : path to the directory that contains CSV files to "
 "import,"
 msgstr ""
+"`GALETTE_IMPORTS_PATH` : sökväg till katalogen med CSV-filer att importera,"
 
 #: ../installation/postinstall.rst:44
 msgid "`GALETTE_ATTACHMENTS_PATH` : path to attached documents in mailing,"
-msgstr ""
+msgstr "`GALETTE_ATTACHMENTS_PATH` : sökväg till bifogade dokument i utskick,"
 
 #: ../installation/postinstall.rst:45
 msgid ""
 "`GALETTE_DOCUMENTS_PATH` : path to the :ref:`documents <documents>` of the "
 "association,"
 msgstr ""
+"`GALETTE_DOCUMENTS_PATH` : sökväg till föreningens :ref:`dokument <documents>"
+"`,"
 
 #: ../installation/postinstall.rst:46
 msgid ""
 "`GALETTE_FILES_PATH` : path to the dynamic files directory storage (from "
 "dynamic fields),"
 msgstr ""
+"`GALETTE_FILES_PATH` : sökväg till lagringskatalogen för dynamiska filer "
+"från dynamiska fält,"
 
 #: ../installation/postinstall.rst:47
 msgid "`GALETTE_PHOTOS_PATH` : path to store members photos and logos,"
 msgstr ""
+"`GALETTE_PHOTOS_PATH` : sökväg för lagring av medlemmarnas foton och "
+"logotyper,"
 
 #: ../installation/postinstall.rst:48
 msgid "`GALETTE_TEMPIMAGES_PATH` : path to temporary images, such as captchas,"
 msgstr ""
+"`GALETTE_TEMPIMAGES_PATH` : sökväg till tillfälliga bilder, som captcha-"
+"bilder,"
 
 #: ../installation/postinstall.rst:49
 msgid "`GALETTE_PLUGINS_PATH` : path to the plugins,"
-msgstr ""
+msgstr "`GALETTE_PLUGINS_PATH` : sökväg till insticksmodulerna,"
 
 #: ../installation/postinstall.rst:50
 msgid ""
 "`GALETTE_PLUGINS_DATA_PATH` : path where Galette remembers which plugins "
 "have been disabled."
 msgstr ""
+"`GALETTE_PLUGINS_DATA_PATH` : sökväg där Galette sparar vilka "
+"insticksmoduler som har inaktiverats."
 
 #: ../installation/postinstall.rst:55
 msgid "Scheduled tasks"
-msgstr ""
+msgstr "Schemalagda uppgifter"
 
 #: ../installation/postinstall.rst:57
 msgid ""
 "Some features need a script to run regularly, from your server's ``cron`` "
 "for instance:"
 msgstr ""
+"Vissa funktioner behöver ett skript som körs regelbundet, till exempel via "
+"serverns ``cron``:"
 
 #: ../installation/postinstall.rst:59
 msgid "``cron/reminder.php`` sends the :ref:`reminders <reminders>`,"
-msgstr ""
+msgstr "``cron/reminder.php`` skickar :ref:`påminnelser <reminders>`,"
 
 #: ../installation/postinstall.rst:60
 msgid ""
 "``cron/mailing_queue.php`` sends :ref:`mailings spread over time "
 "<mailing_queue_cron>`,"
 msgstr ""
+"``cron/mailing_queue.php`` skickar :ref:`utskick över tid "
+"<mailing_queue_cron>`,"
 
 #: ../installation/postinstall.rst:61
 msgid ""
 "``cron/webhooks.php`` sends the :ref:`webhooks notifications "
 "<webhooks_cron>`, when they are not sent at the end of the requests."
 msgstr ""
+"``cron/webhooks.php`` skickar :ref:`webhookaviseringar <webhooks_cron>` när "
+"de inte skickas när förfrågningarna avslutas."
 
 #: ../installation/postinstall.rst:64
 msgid "Data security"
-msgstr ""
+msgstr "Datasäkerhet"
 
 #: ../installation/postinstall.rst:66
 msgid ""
@@ -172,6 +208,9 @@ msgid ""
 "You must be aware that those information are transmitted as is to the "
 "server; and someone may intercept and read them sniffing your exchanges."
 msgstr ""
+"Du och dina medlemmar loggar in i Galette med användarnamn och lösenord. "
+"Uppgifterna överförs oförändrade till servern och någon kan fånga upp och "
+"läsa dem under överföringen."
 
 #: ../installation/postinstall.rst:68
 msgid ""
@@ -180,6 +219,9 @@ msgid ""
 "will tell you), when you enter any sensitive information such as login, "
 "passwords, credit card number, ..."
 msgstr ""
+"Det här problemet återkommer när du skickar data över internet. Kontrollera "
+"därför att sidan är HTTPS-säkrad, vilket webbläsaren visar, när du anger "
+"känsliga uppgifter som användarnamn, lösenord eller kortnummer."
 
 #: ../installation/postinstall.rst:70
 msgid ""
@@ -187,12 +229,16 @@ msgid ""
 "All data that will be transmitted to the server will be a bit more "
 "confidential and secured :)"
 msgstr ""
+"Det gäller även Galette, som du kan använda med SSL. Då får alla uppgifter "
+"som skickas till servern bättre skydd och konfidentialitet :)"
 
 #: ../installation/postinstall.rst:72
 msgid ""
 "Since Galette 1.3.0, you can also ask for :ref:`a second factor at login "
 "<pref_2fa>`, so that a password that leaked is not enough on its own."
 msgstr ""
+"Sedan Galette 1.3.0 kan du också kräva :ref:`en andra faktor vid inloggning "
+"<pref_2fa>`, så att ett röjt lösenord inte räcker på egen hand."
 
 #: ../installation/postinstall.rst:76
 msgid ""
@@ -200,6 +246,9 @@ msgid ""
 "right, and kept right (NTP). A server drifting away refuses every code, "
 "without saying why."
 msgstr ""
+"Koderna beräknas utifrån aktuell tid. Se till att serverns klocka går rätt "
+"och fortsätter göra det (NTP). Om den går fel avvisas alla koder utan "
+"förklaring."
 
 #: ../installation/postinstall.rst:78
 msgid ""
@@ -208,6 +257,10 @@ msgid ""
 "of your server. That account has no recovery codes, and :ref:`clearing its "
 "second factor <faq_2fa>` is done there."
 msgstr ""
+"Innan du aktiverar en andra faktor för superadministratörens konto bör du "
+"kontrollera att du når :ref:`kommandoraden <cli_twofactor_reset>` eller "
+"serverns databas. Kontot saknar återställningskoder och :ref:`den andra "
+"faktorn nollställs <faq_2fa>` där."
 
 #: ../installation/postinstall.rst:80
 msgid ""
@@ -215,10 +268,13 @@ msgid ""
 "Whoever can write in your database or in your configuration file can turn it "
 "off. Keep both out of reach."
 msgstr ""
+"En andra faktor skyddar alltså inloggningsformuläret. Den skyddar inte "
+"servern. Den som kan skriva till databasen eller konfigurationsfilen kan "
+"stänga av den. Skydda båda från obehörig åtkomst."
 
 #: ../installation/postinstall.rst:85
 msgid "Stored secrets"
-msgstr ""
+msgstr "Lagrade hemligheter"
 
 #: ../installation/postinstall.rst:89
 msgid ""
@@ -228,6 +284,11 @@ msgid ""
 "stored encrypted in the database, so a copy of the database is not enough to "
 "use them."
 msgstr ""
+"Vissa hemligheter kan inte hashberäknas som medlemmarnas lösenord eftersom "
+"Galette måste kunna läsa dem igen. Det gäller SMTP-lösenordet, :ref:`de "
+"andra faktorerna <pref_2fa>` och signeringshemligheterna för :ref:`webhooks "
+"<webhooks>`. De lagras krypterade i databasen, så en kopia av databasen "
+"räcker inte för att använda dem."
 
 #: ../installation/postinstall.rst:91
 msgid ""
@@ -237,6 +298,11 @@ msgid ""
 "additional PHP extension is required either; encryption is only faster with "
 "the ``sodium`` one."
 msgstr ""
+"De krypteras med en nyckel som lagras utanför databasen i filen |phpfile| "
+"``config/encryption.key``. Installationsprogrammet skapar den vid både "
+"nyinstallation och uppdatering. Du behöver inte konfigurera något. Ingen "
+"ytterligare PHP-insticksmodul krävs heller, men krypteringen går snabbare "
+"med ``sodium``."
 
 #: ../installation/postinstall.rst:95
 msgid ""
@@ -244,12 +310,17 @@ msgid ""
 "the key, the secrets of a restored database cannot be read anymore, by "
 "anyone."
 msgstr ""
+"**Säkerhetskopiera** ``config/encryption.key`` **tillsammans med "
+"databasen.** Utan nyckeln kan ingen längre läsa hemligheterna i en "
+"återställd databas."
 
 #: ../installation/postinstall.rst:97
 msgid ""
 "Keep both copies in different places if you can: together, they give the "
 "secrets away."
 msgstr ""
+"Förvara om möjligt kopiorna på olika platser. Tillsammans ger de tillgång "
+"till hemligheterna."
 
 #: ../installation/postinstall.rst:99
 msgid ""
@@ -258,6 +329,10 @@ msgid ""
 "the :ref:`scheduled tasks <cron_tasks>` as that same user, or they will not "
 "be able to read the secrets."
 msgstr ""
+"Bara användaren som äger nyckeln kan läsa den, och det ska vara användaren "
+"som kör PHP för webbservern. Kör :doc:`kommandoraden <../command-line>` och "
+":ref:`de schemalagda uppgifterna <cron_tasks>` som samma användare, annars "
+"kan de inte läsa hemligheterna."
 
 #: ../installation/postinstall.rst:101
 msgid ""
@@ -266,10 +341,14 @@ msgid ""
 "also tell when any user of the server can read the configuration file or the "
 "key: restrict their permissions if your hosting allows it."
 msgstr ""
+"Kontrollera hur hemligheter lagras med :ref:`kommandoraden <cli_secrets>` "
+"eller avsnittet **Hemligheter** på sidan med systeminformation. Båda visar "
+"också om någon annan användare på servern kan läsa konfigurationsfilen eller "
+"nyckeln. Begränsa rättigheterna om webbhotellet tillåter det."
 
 #: ../installation/postinstall.rst:106
 msgid "If the key is lost"
-msgstr ""
+msgstr "Om nyckeln försvinner"
 
 #: ../installation/postinstall.rst:108
 msgid ""
@@ -279,11 +358,17 @@ msgid ""
 "as it can write in the ``config`` directory. Secrets then have to be set "
 "again:"
 msgstr ""
+"Återställ ``config/encryption.key`` från en säkerhetskopia om du har en, så "
+"fungerar allt genast igen. Annars tar du bort filen om den finns kvar men är "
+"skadad. Galette skapar en ny nyckel nästa gång en hemlighet lagras, "
+"förutsatt att programmet kan skriva i katalogen ``config``. Därefter måste "
+"hemligheterna anges på nytt:"
 
 #: ../installation/postinstall.rst:110
 msgid ""
 "**SMTP password**: enter it again in the :ref:`email settings <pref_email>`,"
 msgstr ""
+"**SMTP-lösenord**: ange det igen i :ref:`e-postinställningarna <pref_email>`,"
 
 #: ../installation/postinstall.rst:111
 msgid ""
@@ -292,16 +377,22 @@ msgid ""
 "<cli_twofactor_reset>`, and those of members :ref:`from their page "
 "<member_2fa_reset>`; they can then enable a new one,"
 msgstr ""
+"**Andra faktorer**: koder efterfrågas fortfarande men ingen godtas. "
+"Återställ superadministratörens :ref:`från kommandoraden "
+"<cli_twofactor_reset>` och medlemmarnas :ref:`från deras sida "
+"<member_2fa_reset>`. Sedan kan de aktivera en ny,"
 
 #: ../installation/postinstall.rst:112
 msgid ""
 "**Webhooks**: generate a new signing secret for each :ref:`webhook "
 "<webhooks>`, and give it to the service receiving the notifications."
 msgstr ""
+"**Webhooks**: skapa en ny signeringshemlighet för varje :ref:`webhook "
+"<webhooks>` och ge den till tjänsten som tar emot aviseringarna."
 
 #: ../installation/postinstall.rst:117
 msgid "Passwords provided by the server"
-msgstr ""
+msgstr "Lösenord som servern tillhandahåller"
 
 #: ../installation/postinstall.rst:121
 msgid ""
@@ -309,22 +400,29 @@ msgid ""
 "SMTP passwords can be provided by environment variables. Galette then does "
 "not need to store them. This is optional."
 msgstr ""
+"Om du hanterar servern eller kör Galette i en container kan databasens och "
+"SMTP:s lösenord anges med miljövariabler. Då behöver Galette inte lagra dem. "
+"Detta är valfritt."
 
 #: ../installation/postinstall.rst:123
 msgid "For each password, set one of these variables:"
-msgstr ""
+msgstr "Ange en av följande variabler för varje lösenord:"
 
 #: ../installation/postinstall.rst:125
 msgid ""
 "**Database password**: ``GALETTE_DB_PASSWORD``, or "
 "``GALETTE_DB_PASSWORD_FILE``,"
 msgstr ""
+"**Databaslösenord**: ``GALETTE_DB_PASSWORD`` eller "
+"``GALETTE_DB_PASSWORD_FILE``,"
 
 #: ../installation/postinstall.rst:126
 msgid ""
 "**SMTP password**: ``GALETTE_SMTP_PASSWORD``, or "
 "``GALETTE_SMTP_PASSWORD_FILE``."
 msgstr ""
+"**SMTP-lösenord**: ``GALETTE_SMTP_PASSWORD`` eller "
+"``GALETTE_SMTP_PASSWORD_FILE``."
 
 #: ../installation/postinstall.rst:128
 msgid ""
@@ -332,10 +430,13 @@ msgid ""
 "the path of a file containing the password, which suits Docker secrets for "
 "example. When both are set, the first one is used."
 msgstr ""
+"Den första innehåller själva lösenordet. Variabeln som slutar på ``_FILE`` "
+"innehåller sökvägen till en fil med lösenordet, vilket till exempel passar "
+"för Docker-hemligheter. Om båda är angivna används den första."
 
 #: ../installation/postinstall.rst:130
 msgid "With PHP-FPM, variables are set in the pool configuration:"
-msgstr ""
+msgstr "Med PHP-FPM anges variablerna i poolkonfigurationen:"
 
 #: ../installation/postinstall.rst:137
 msgid ""
@@ -344,15 +445,23 @@ msgid ""
 "is provided, you can remove the ``PWD_DB`` line from |phpfile| ``config/"
 "config.inc.php``."
 msgstr ""
+"Ett tillhandahållet lösenord har alltid företräde framför ett lagrat och "
+"dess fält inaktiveras i inställningarna och installationsprogrammet. När "
+"databaslösenordet tillhandahålls kan du ta bort raden ``PWD_DB`` från "
+"|phpfile| ``config/config.inc.php``."
 
 #: ../installation/postinstall.rst:141
 msgid ""
 "The command line and the scheduled tasks do not go through your web server: "
 "set the same variables for them too."
 msgstr ""
+"Kommandoraden och de schemalagda uppgifterna går inte genom webbservern. "
+"Ange samma variabler även för dem."
 
 #: ../installation/postinstall.rst:143
 msgid ""
 "If the file cannot be read, Galette does not fall back on the stored "
 "password: the connection fails, and the reason is written in the logs."
 msgstr ""
+"Om filen inte kan läsas använder Galette inte det lagrade lösenordet. "
+"Anslutningen misslyckas och orsaken skrivs i loggarna."
