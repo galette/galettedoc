@@ -168,6 +168,8 @@ Finally, it is possible to automate reminders with a cron task which will call t
 
 The script queues the reminders that are due, then drains the queue itself, respecting the same limits. It stays silent unless something failed, so cron only writes to you when there is a reason to.
 
+The :ref:`cron command <cli_cron>` sends the reminders as well, along with the other scheduled tasks of Galette: a single cron task is then enough for the whole instance.
+
 Invoices and receipts
 ^^^^^^^^^^^^^^^^^^^^^
 

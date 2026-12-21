@@ -521,6 +521,16 @@ msgstr ""
 
 #: ../usermanual/webhooks.rst:194
 msgid ""
+"The :ref:`cron command <cli_cron>` sends them as well, along with the other "
+"scheduled tasks of Galette: a single cron task is then enough for the whole "
+"instance."
+msgstr ""
+"La :ref:`commande cron <cli_cron>` les envoie aussi, avec les autres tâches "
+"planifiées de Galette : une seule tâche cron suffit alors pour toute "
+"l'instance."
+
+#: ../usermanual/webhooks.rst:196
+msgid ""
 "Then set ``pref_webhooks_cron`` from the :ref:`advanced configuration "
 "<advanced_config>`: Galette stops sending at the end of requests, and leaves "
 "it all to the cron task."
@@ -529,7 +539,7 @@ msgstr ""
 "<advanced_config>` : Galette cesse d'envoyer en fin de requête, et laisse "
 "tout à la tâche cron."
 
-#: ../usermanual/webhooks.rst:196
+#: ../usermanual/webhooks.rst:198
 msgid ""
 "The command ends in error when it gave up on a notification during its run - "
 "after its last failed attempt - so that a monitored cron task reports it."
@@ -538,11 +548,11 @@ msgstr ""
 "pendant son exécution - après sa dernière tentative en échec - afin qu'une "
 "tâche cron surveillée le signale."
 
-#: ../usermanual/webhooks.rst:201
+#: ../usermanual/webhooks.rst:203
 msgid "Local services"
 msgstr "Services locaux"
 
-#: ../usermanual/webhooks.rst:203
+#: ../usermanual/webhooks.rst:205
 msgid ""
 "Galette refuses webhooks to loopback, private, link-local or reserved "
 "addresses, such as ``127.0.0.1``, ``localhost``, ``192.168.1.10`` or "
@@ -561,7 +571,7 @@ msgstr ""
 "journal des envois. Les adresses sont vérifiées quand le webhook est "
 "enregistré, et à nouveau avant chaque envoi de notification."
 
-#: ../usermanual/webhooks.rst:205
+#: ../usermanual/webhooks.rst:207
 msgid ""
 "A webhook stored inactive with its address unchanged is not checked again: a "
 "webhook whose address is no longer accepted can still be deactivated."
@@ -570,7 +580,7 @@ msgstr ""
 "à nouveau : un webhook dont l'adresse n'est plus acceptée peut toujours être "
 "désactivé."
 
-#: ../usermanual/webhooks.rst:207
+#: ../usermanual/webhooks.rst:209
 msgid ""
 "If the receiving service runs on the same server or the same private network "
 "- an automation tool installed next to Galette, for instance - set "
@@ -584,7 +594,7 @@ msgstr ""
 "<advanced_config>`. Ne le faites que si tous ceux qui peuvent gérer les "
 "webhooks peuvent aussi atteindre ces services."
 
-#: ../usermanual/webhooks.rst:211
+#: ../usermanual/webhooks.rst:213
 msgid ""
 "Webhooks ignore proxies, such as those set with the ``HTTPS_PROXY`` or "
 "``HTTP_PROXY`` environment variables: a proxy resolves the address of the "

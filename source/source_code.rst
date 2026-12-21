@@ -53,7 +53,7 @@ Once you have updated your copy of the sources, build these files again:
 
 ::
 
-   $ ./bin/console galette:compile-locales
+   $ ./bin/console dev:compile-locales
    $ ./bin/mail-texts-sums
 
 If your copy has no Git tags (a shallow clone, for example), retrieve them first with ``git fetch --tags``. Without this list, an upgrade does not lose any text: they are all kept as customized ones, and the upgrade report warns you.

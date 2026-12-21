@@ -48,13 +48,13 @@ Set the server clock right first. Then, for the account concerned, from the mach
 
 ::
 
-   $ php bin/console galette:twofactor:reset --clock --login=<member login>
+   $ php bin/console twofactor:reset --clock --login=<member login>
 
 and, for the super administrator:
 
 ::
 
-   $ php bin/console galette:twofactor:reset --clock
+   $ php bin/console twofactor:reset --clock
 
 Without access to the command line, the same can be done in database:
 
@@ -82,7 +82,7 @@ That account is not a member, so nobody can reset it from the interface, and it 
 
 ::
 
-   $ php bin/console galette:twofactor:reset
+   $ php bin/console twofactor:reset
 
 Its second factor lives in the preferences, so without access to the command line, it can be cleared in database:
 
@@ -97,7 +97,7 @@ To stop asking for codes on the whole instance -- the way out when something goe
 
 ::
 
-   $ php bin/console galette:twofactor:suspend
+   $ php bin/console twofactor:suspend
 
 or, in database, for 24 hours (the first line for MariaDB and MySQL, the second for PostgreSQL):
 

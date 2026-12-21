@@ -261,7 +261,9 @@ And a console command, :doc:`from the command line </command-line>`:
 
 ::
 
-   $ php bin/console galette:mailing:process-queue
+   $ php bin/console mailing:process
+
+The :ref:`cron command <cli_cron>` drains the queue as well, along with the other scheduled tasks of Galette, and without asking anything: a single cron task is then enough for the whole instance.
 
 The command asks for confirmation before sending anything, since the feature is still in alpha. Add ``--force`` to skip the question, which is what a cron entry calling the command would need.
 
