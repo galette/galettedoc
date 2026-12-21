@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-19 22:35+0100\n"
-"PO-Revision-Date: 2026-12-21 16:46+0000\n"
+"PO-Revision-Date: 2026-12-21 16:52+0000\n"
 "Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
@@ -287,6 +287,12 @@ msgid ""
 "stored encrypted in the database, so a copy of the database is not enough to "
 "use them."
 msgstr ""
+"Nekaterih skrivnosti ni mogoče shraniti v obliki zgoščene vrednosti (kot so "
+"gesla članov), saj jih mora Galette znati ponovno prebrati. To velja za "
+"geslo za SMTP, :ref:`druge dejavnike preverjanja <pref_2fa>` in skrivne "
+"ključe za podpisovanje :ref:`spletnih kljukic (webhooks) <webhooks>`. V "
+"podatkovni zbirki so shranjene v šifrirani obliki, zato zgolj kopija "
+"podatkovne zbirke ne zadostuje za njihovo uporabo."
 
 #: ../installation/postinstall.rst:91
 msgid ""
@@ -296,6 +302,12 @@ msgid ""
 "additional PHP extension is required either; encryption is only faster with "
 "the ``sodium`` one."
 msgstr ""
+"Šifrirane so s ključem, ki ni shranjen v podatkovni zbirki, temveč v "
+"datoteki |phpfile| ``config/encryption.key``. Namestitveni postopek to "
+"datoteko ustvari samodejno – tako ob novi namestitvi kot ob posodobitvi – "
+"zato vam ni treba ničesar nastavljati. Prav tako ni potrebna nobena dodatna "
+"razširitev za PHP, čeprav je šifriranje hitrejše, če je na voljo razširitev "
+"``sodium``."
 
 #: ../installation/postinstall.rst:95
 msgid ""
@@ -303,12 +315,17 @@ msgid ""
 "the key, the secrets of a restored database cannot be read anymore, by "
 "anyone."
 msgstr ""
+"**Izdelajte varnostno kopijo** datoteke ``config/encryption.key`` **skupaj s "
+"podatkovno zbirko.** Brez tega ključa skrivnosti v obnovljeni podatkovni "
+"zbirki ne bo mogel prebrati nihče več."
 
 #: ../installation/postinstall.rst:97
 msgid ""
 "Keep both copies in different places if you can: together, they give the "
 "secrets away."
 msgstr ""
+"Če je le mogoče, hranite obe kopiji na različnih mestih; če sta na istem "
+"mestu, razkrivata skrivne podatke."
 
 #: ../installation/postinstall.rst:99
 msgid ""
@@ -317,6 +334,10 @@ msgid ""
 "the :ref:`scheduled tasks <cron_tasks>` as that same user, or they will not "
 "be able to read the secrets."
 msgstr ""
+"Ključ lahko prebere le uporabnik, ki mu pripada – torej tisti, v imenu "
+"katerega na spletnem strežniku teče PHP. Ukaze v :doc:`ukazni vrstici <../"
+"command-line>` in :ref:`načrtovana opravila <cron_tasks>` izvajajte kot isti "
+"uporabnik; v nasprotnem primeru dostop do skrivnih podatkov ne bo mogoč."
 
 #: ../installation/postinstall.rst:101
 msgid ""
@@ -325,10 +346,16 @@ msgid ""
 "also tell when any user of the server can read the configuration file or the "
 "key: restrict their permissions if your hosting allows it."
 msgstr ""
+"Če želite preveriti, kako so skrivnosti shranjene v vaši namestitvi, "
+"uporabite :ref:`ukazno vrstico <cli_secrets>` ali razdelek **Skrivnosti "
+"(Secrets)** na strani s sistemskimi informacijami. Oba vira vas tudi "
+"opozorita, če lahko kateri koli uporabnik strežnika prebere konfiguracijsko "
+"datoteko ali ključ – če to vaš ponudnik gostovanja omogoča, ustrezno omejite "
+"dovoljenja za dostop."
 
 #: ../installation/postinstall.rst:106
 msgid "If the key is lost"
-msgstr ""
+msgstr "Če ključ izgubite"
 
 #: ../installation/postinstall.rst:108
 msgid ""
@@ -338,11 +365,18 @@ msgid ""
 "as it can write in the ``config`` directory. Secrets then have to be set "
 "again:"
 msgstr ""
+"Če imate varnostno kopijo, obnovite datoteko ``config/encryption.key``; vse "
+"bo takoj spet delovalo. Če datoteka še vedno obstaja, a je poškodovana, jo "
+"izbrišite. Galette bo ob naslednjem shranjevanju skrivnosti ustvaril nov "
+"ključ (pod pogojem, da ima pravico pisanja v imenik ``config``). Nato je "
+"treba skrivnosti ponovno vnesti:"
 
 #: ../installation/postinstall.rst:110
 msgid ""
 "**SMTP password**: enter it again in the :ref:`email settings <pref_email>`,"
 msgstr ""
+"**Geslo za SMTP**: ponovno ga vnesite v :ref:`nastavitvah e-pošte "
+"<pref_email>`,"
 
 #: ../installation/postinstall.rst:111
 msgid ""
@@ -351,16 +385,24 @@ msgid ""
 "<cli_twofactor_reset>`, and those of members :ref:`from their page "
 "<member_2fa_reset>`; they can then enable a new one,"
 msgstr ""
+"**Drugi dejavniki preverjanja**: sistem bo še vedno zahteval kode, vendar "
+"nobena ne bo sprejeta. Ponastavite nastavitev za enega od "
+"superadministratorjev :ref:`prek ukazne vrstice <cli_twofactor_reset>`, za "
+"člane pa :ref:`prek njihove strani <member_2fa_reset>`; ti lahko nato "
+"nastavijo novo,"
 
 #: ../installation/postinstall.rst:112
 msgid ""
 "**Webhooks**: generate a new signing secret for each :ref:`webhook "
 "<webhooks>`, and give it to the service receiving the notifications."
 msgstr ""
+"**Spletni kljuki (Webhooks)**: za vsak :ref:`spletni kljuk <webhooks>` "
+"ustvarite novo skrivnost za podpisovanje (signing secret) in jo posredujte "
+"storitvi, ki prejema obvestila."
 
 #: ../installation/postinstall.rst:117
 msgid "Passwords provided by the server"
-msgstr ""
+msgstr "Gesla, ki jih zagotovi strežnik"
 
 #: ../installation/postinstall.rst:121
 msgid ""
@@ -368,22 +410,29 @@ msgid ""
 "SMTP passwords can be provided by environment variables. Galette then does "
 "not need to store them. This is optional."
 msgstr ""
+"Če upravljate svoj strežnik ali poganjate Galette v vsebniku (kontejnerju), "
+"lahko gesla za zbirko podatkov in SMTP zagotovite prek spremenljivk okolja. "
+"V tem primeru Galette gesel ne potrebuje shranjevati. To je neobvezno."
 
 #: ../installation/postinstall.rst:123
 msgid "For each password, set one of these variables:"
-msgstr ""
+msgstr "Za vsako geslo nastavite eno od naslednjih spremenljivk:"
 
 #: ../installation/postinstall.rst:125
 msgid ""
 "**Database password**: ``GALETTE_DB_PASSWORD``, or "
 "``GALETTE_DB_PASSWORD_FILE``,"
 msgstr ""
+"**Geslo za zbirko podatkov**: ``GALETTE_DB_PASSWORD`` ali "
+"``GALETTE_DB_PASSWORD_FILE``,"
 
 #: ../installation/postinstall.rst:126
 msgid ""
 "**SMTP password**: ``GALETTE_SMTP_PASSWORD``, or "
 "``GALETTE_SMTP_PASSWORD_FILE``."
 msgstr ""
+"**Geslo za SMTP**: ``GALETTE_SMTP_PASSWORD`` ali "
+"``GALETTE_SMTP_PASSWORD_FILE``."
 
 #: ../installation/postinstall.rst:128
 msgid ""
@@ -391,10 +440,16 @@ msgid ""
 "the path of a file containing the password, which suits Docker secrets for "
 "example. When both are set, the first one is used."
 msgstr ""
+"Prva spremenljivka vsebuje samo geslo. Spremenljivka, ki se konča z "
+"``_FILE``, vsebuje pot do datoteke, v kateri je zapisano geslo – to je na "
+"primer primerno za uporabo s skrivnostmi v Dockerju (Docker secrets). Če sta "
+"nastavljeni obe, ima prednost prva."
 
 #: ../installation/postinstall.rst:130
 msgid "With PHP-FPM, variables are set in the pool configuration:"
 msgstr ""
+"Pri uporabi PHP-FPM se spremenljivke nastavijo v konfiguraciji sklada (pool "
+"configuration):"
 
 #: ../installation/postinstall.rst:137
 msgid ""
@@ -403,18 +458,26 @@ msgid ""
 "is provided, you can remove the ``PWD_DB`` line from |phpfile| ``config/"
 "config.inc.php``."
 msgstr ""
+"Zagotovljeno geslo ima vedno prednost pred shranjenim, ustrezno polje v "
+"nastavitvah in namestitvenem programu pa je onemogočeno. Ko je geslo za "
+"zbirko podatkov zagotovljeno na ta način, lahko iz datoteke |phpfile| "
+"``config/config.inc.php`` odstranite vrstico ``PWD_DB``."
 
 #: ../installation/postinstall.rst:141
 msgid ""
 "The command line and the scheduled tasks do not go through your web server: "
 "set the same variables for them too."
 msgstr ""
+"Ukazi v ukazni vrstici in načrtovana opravila ne potekajo prek vašega "
+"spletnega strežnika; zato zanje prav tako nastavite enake spremenljivke."
 
 #: ../installation/postinstall.rst:143
 msgid ""
 "If the file cannot be read, Galette does not fall back on the stored "
 "password: the connection fails, and the reason is written in the logs."
 msgstr ""
+"Če datoteke ni mogoče prebrati, Galette ne uporabi shranjenega gesla, temveč "
+"povezava spodleti, razlog za napako pa je zabeležen v dnevnikih (logih)."
 
 #~ msgid ""
 #~ "`GALETTE_COMPILE_DIR` : path for Smarty templating system compilation,"
