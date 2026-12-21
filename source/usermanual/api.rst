@@ -19,21 +19,11 @@ The API only reads data for now: nothing can be created, changed or removed thro
 Enabling the API
 ================
 
-The API is disabled by default. Enabling it takes two steps:
+The API is disabled by default. To enable it, check **Enable the REST API** in the **Security parameters** tab of the :ref:`settings <pref_services>`, and save. The tab then shows the address of the API, to give to the applications that use it. The :ref:`command line <cli_api>` does the same:
 
-1. Turn on the ``api`` :ref:`experimental feature <experimental_features>`, from the advanced configuration page or with the :ref:`command line <cli_features>`:
+::
 
-   ::
-
-       $ php bin/console galette:feature:enable api
-
-   Until then, every API address answers that it does not exist, and neither the pages to manage tokens nor the setting below are displayed.
-
-2. Check **Enable the REST API** in the **Security parameters** tab of the :ref:`settings <pref_services>`, and save. The tab then shows the address of the API, to give to the applications that use it. The :ref:`command line <cli_api>` does the same:
-
-   ::
-
-       $ php bin/console galette:api:enable
+    $ php bin/console galette:api:enable
 
 Uncheck the setting to close the API at once, if you suspect that a token has leaked for example. Every request is then refused, and no token can be created. Nothing is deleted: tokens and applications work again once the API is back on, so revoke beforehand those you no longer trust.
 
@@ -75,13 +65,7 @@ Applications
 
 Copying a token suits a script or a website you manage yourself. An application meant for many members, on a phone for instance, can rather ask each of them for an access, with the OAuth 2 standard: members log in on Galette itself, and the application never knows their password.
 
-This requires the API to be enabled, and the ``api-oauth2`` :ref:`experimental feature <experimental_features>` as well:
-
-::
-
-    $ php bin/console galette:feature:enable api-oauth2
-
-Those granted the **Manage API applications, and the tokens of all members** permission then choose which applications can ask for an access, from **Configuration > Applications**. The **Galette Mobile** application is there from the start. To add another one, click on **Add an application**, and fill in:
+This requires the API to be enabled. Those granted the **Manage API applications, and the tokens of all members** permission then choose which applications can ask for an access, from **Configuration > Applications**. The **Galette Mobile** application is there from the start. To add another one, click on **Add an application**, and fill in:
 
 * **Name**: members see it when the application asks for an access,
 * **Redirect URIs**: where members are sent back to, one per line, exactly as the author of the application gives them. They start with ``https://``, with ``http://127.0.0.1`` for an application running on a computer, or with a scheme of its own such as ``org.example.app:/`` for a mobile one,

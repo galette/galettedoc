@@ -1393,11 +1393,11 @@ msgstr "Webhooks et API REST"
 
 #: ../usermanual/preferences.rst:398
 msgid ""
-"Two settings, at the bottom of the tab, let Galette exchange data with other "
-"applications. Both are disabled by default:"
+"Three settings, at the bottom of the tab, let Galette exchange data with "
+"other applications. All are disabled by default:"
 msgstr ""
-"Deux paramètres, en bas de l'onglet, permettent à Galette d'échanger des "
-"données avec d'autres applications. Tous deux sont désactivés par défaut :"
+"Trois paramètres, en bas de l'onglet, permettent à Galette d'échanger des "
+"données avec d'autres applications. Tous sont désactivés par défaut :"
 
 #: ../usermanual/preferences.rst:400
 msgid ""
@@ -1410,16 +1410,31 @@ msgstr ""
 #: ../usermanual/preferences.rst:401
 msgid ""
 "**Enable the REST API**: other applications read Galette data, on behalf of "
-"the members who allow them to. This setting is only displayed once the "
-"``api`` :ref:`experimental feature <experimental_features>` is on, "
-"see :ref:`the REST API <api>`."
+"the members who allow them to, see :ref:`the REST API <api>`,"
 msgstr ""
 "**Activer l'API REST** : d'autres applications lisent les données de "
-"Galette, pour le compte des adhérents qui les y autorisent. Ce paramètre "
-"n'est affiché qu'une fois la :ref:`fonctionnalité expérimentale "
-"<experimental_features>` ``api`` activée, voir l':ref:`API REST <api>`."
+"Galette, pour le compte des adhérents qui les y autorisent, voir l':ref:`API "
+"REST <api>`,"
 
-#: ../usermanual/preferences.rst:403
+#: ../usermanual/preferences.rst:402
+msgid ""
+"**Enable signing in on other sites**: members sign in on the sites set up "
+"from the applications page with their Galette account, see :ref:`signing in "
+"on other sites <openid_connect>`."
+msgstr ""
+"**Activer la connexion à d'autres sites** : les adhérents se connectent avec "
+"leur compte Galette sur les sites déclarés depuis la page des applications, "
+"voir la :ref:`connexion à d'autres sites <openid_connect>`."
+
+#: ../usermanual/preferences.rst:404
+msgid ""
+"These features are marked as experimental: they may still change in the next "
+"versions."
+msgstr ""
+"Ces fonctionnalités sont marquées comme expérimentales : elles peuvent "
+"encore changer dans les prochaines versions."
+
+#: ../usermanual/preferences.rst:406
 msgid ""
 "They are also the quickest way to stop everything if something goes wrong: "
 "webhooks, tokens and applications are kept, and work again once the setting "
@@ -1432,11 +1447,11 @@ msgstr ""
 "command-line>` permet également de les modifier, si les pages de Galette "
 "sont inaccessibles."
 
-#: ../usermanual/preferences.rst:408
+#: ../usermanual/preferences.rst:411
 msgid "Authentication attempts"
 msgstr "Tentatives d'authentification"
 
-#: ../usermanual/preferences.rst:412
+#: ../usermanual/preferences.rst:415
 msgid ""
 "To protect accounts against people trying passwords one after the other, "
 "Galette counts the failed logins. After too many failures, further attempts "
@@ -1449,39 +1464,39 @@ msgstr ""
 "moment, même avec le bon mot de passe. Il en va de même pour les demandes de "
 "récupération de mot de passe et pour les auto-inscriptions."
 
-#: ../usermanual/preferences.rst:414
+#: ../usermanual/preferences.rst:417
 msgid "By default:"
 msgstr "Par défaut :"
 
-#: ../usermanual/preferences.rst:416
+#: ../usermanual/preferences.rst:419
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
 msgstr ""
 "5 échecs de connexion sur un compte, depuis une adresse, en 15 minutes,"
 
-#: ../usermanual/preferences.rst:417
+#: ../usermanual/preferences.rst:420
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 "30 échecs de connexion depuis une adresse, sur n'importe quel compte, en 15 "
 "minutes,"
 
-#: ../usermanual/preferences.rst:418
+#: ../usermanual/preferences.rst:421
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr ""
 "100 échecs de connexion sur un compte, depuis n'importe où, en une journée,"
 
-#: ../usermanual/preferences.rst:419
+#: ../usermanual/preferences.rst:422
 msgid "3 password recovery requests within an hour,"
 msgstr "3 demandes de récupération de mot de passe en une heure,"
 
-#: ../usermanual/preferences.rst:420
+#: ../usermanual/preferences.rst:423
 msgid "5 self registrations from one address within an hour,"
 msgstr "5 auto-inscriptions depuis une adresse en une heure,"
 
-#: ../usermanual/preferences.rst:421
+#: ../usermanual/preferences.rst:424
 msgid "5 wrong second factor codes on one account within 15 minutes,"
 msgstr "5 codes de second facteur erronés sur un compte en 15 minutes,"
 
-#: ../usermanual/preferences.rst:423
+#: ../usermanual/preferences.rst:426
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
@@ -1490,7 +1505,7 @@ msgstr ""
 "et ces durées se modifient depuis la :ref:`configuration avancée "
 "<advanced_config>`."
 
-#: ../usermanual/preferences.rst:425
+#: ../usermanual/preferences.rst:428
 msgid ""
 "**Management**, then **Authentication attempts** lists what is refused right "
 "now: what is counted, the account, the address, the number of failures and "
@@ -1500,11 +1515,11 @@ msgstr ""
 "en ce moment : ce qui est compté, le compte, l'adresse, le nombre d'échecs "
 "et jusqu'à quand les tentatives sont refusées."
 
-#: ../usermanual/preferences.rst:427
+#: ../usermanual/preferences.rst:430
 msgid "Authentication attempts currently refused"
 msgstr "Tentatives d'authentification actuellement refusées"
 
-#: ../usermanual/preferences.rst:432
+#: ../usermanual/preferences.rst:435
 msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
@@ -1513,11 +1528,11 @@ msgstr ""
 "**Lever** lui permet de réessayer tout de suite, et **Les lever toutes** "
 "vide toute la liste."
 
-#: ../usermanual/preferences.rst:435
+#: ../usermanual/preferences.rst:438
 msgid "Super administrator credentials"
 msgstr "Identifiants super administrateur"
 
-#: ../usermanual/preferences.rst:439
+#: ../usermanual/preferences.rst:442
 msgid ""
 "The super administrator login and password are no longer in the preferences. "
 "Once logged in as super administrator, go to **My account**, then **My "
@@ -1528,7 +1543,7 @@ msgstr ""
 "compte**, puis **Mes informations**. Galette demande le mot de passe actuel "
 "avant d'en enregistrer un nouveau."
 
-#: ../usermanual/preferences.rst:441
+#: ../usermanual/preferences.rst:444
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."

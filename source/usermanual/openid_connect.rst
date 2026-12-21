@@ -19,7 +19,6 @@ Galette uses the OpenID Connect standard, which a lot of applications know.
 Before you start
 ================
 
-* **Enable the feature**: turn on the ``openid-connect`` :ref:`experimental feature <experimental_features>`, from the advanced configuration page or with the :ref:`command line <cli_features>`. The REST API is not needed,
 * **Enable signing in**: check **Enable signing in on other sites** in the security parameters of the :ref:`preferences <man_preferences>`, or run ``galette:openid:enable`` from the :ref:`command line <cli_openid>`. Unchecking it later deletes nothing: nobody can sign in on these sites any more, until it is checked again,
 * **Set the address of Galette**: fill in **Galette base URL** in the :ref:`preferences <man_preferences>`. It must start with ``https``. Sites remember it: do not change it afterwards,
 * **Check your web server**: open ``https://galette.example.org/.well-known/openid-configuration``, with the address of your own instance. You must get a page of technical data. If you get an error, see :ref:`the web server configuration <openid_connect_server>`.
@@ -166,6 +165,8 @@ This feature replaces the OAuth2 plugin. Sites that use it can be imported, with
 3. Update the plugin to version 4: it keeps the former addresses alive, so that sites go on working without any change.
 
 Members have to sign in again on each site, and agree once. Addresses that start with ``http`` are not imported: sites must use ``https``.
+
+While the plugin is active, signing in on other sites stays enabled, whatever the setting says: the sites that still use its former addresses rely on it.
 
 Once every site uses the addresses of Galette given above, remove the plugin.
 

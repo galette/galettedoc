@@ -381,10 +381,6 @@ Some features are complete, but new enough to stay off until you decide to try t
 
 A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant (see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can only be changed there. The ``galette:feature:enable``, ``galette:feature:disable`` and ``galette:feature:status`` commands do the same from the command line.
 
-The ``api`` feature offers the :ref:`REST API <api>`, which then has to be enabled in the settings. The ``api-oauth2`` one requires it, and lets members give :ref:`applications <api_applications>` an access to it.
-
-The ``openid-connect`` feature lets members :ref:`sign in on other sites <openid_connect>` with their Galette account.
-
 .. _advanced_config_cache:
 
 Cache

@@ -395,10 +395,13 @@ Webhooks and REST API
 
 .. versionadded:: 1.4.0
 
-Two settings, at the bottom of the tab, let Galette exchange data with other applications. Both are disabled by default:
+Three settings, at the bottom of the tab, let Galette exchange data with other applications. All are disabled by default:
 
 * **Enable webhooks**: Galette notifies the services set up from the :ref:`webhooks page <webhooks_enable>`,
-* **Enable the REST API**: other applications read Galette data, on behalf of the members who allow them to. This setting is only displayed once the ``api`` :ref:`experimental feature <experimental_features>` is on, see :ref:`the REST API <api>`.
+* **Enable the REST API**: other applications read Galette data, on behalf of the members who allow them to, see :ref:`the REST API <api>`,
+* **Enable signing in on other sites**: members sign in on the sites set up from the applications page with their Galette account, see :ref:`signing in on other sites <openid_connect>`.
+
+These features are marked as experimental: they may still change in the next versions.
 
 They are also the quickest way to stop everything if something goes wrong: webhooks, tokens and applications are kept, and work again once the setting is back on. The :doc:`command line <../command-line>` can change them too, should Galette pages be out of reach.
 
