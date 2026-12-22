@@ -9,9 +9,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-21 18:01+0100\n"
-"PO-Revision-Date: 2026-12-22 14:20+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"PO-Revision-Date: 2026-12-22 14:21+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-api/sl/>\n"
 "MIME-Version: 1.0\n"
@@ -63,7 +63,7 @@ msgstr ""
 ":ref:`nastavitve <pref_services>` na zavihku **Varnostni parametri** "
 "označite možnost **Omogoči REST API** in shranite spremembe. Na zavihku se "
 "bo nato prikazal naslov API-ja, ki ga posredujete aplikacijam, ki ga bodo "
-"uporabljale. Enako lahko storite prek :ref:`ukazne vrstice <cli_api>`."
+"uporabljale. Enako lahko storite prek :ref:`ukazne vrstice <cli_api>`:"
 
 #: ../usermanual/api.rst:28
 msgid "Uncheck the setting to close the API at once, if you suspect that a token has leaked for example. Every request is then refused, and no token can be created. Nothing is deleted: tokens and applications work again once the API is back on, so revoke beforehand those you no longer trust."
@@ -92,16 +92,10 @@ msgstr ""
 #: ../usermanual/api.rst:37
 msgid "Members manage their tokens from **My Account > API tokens**. To create one, give it a **Name** that tells what it is used for, and an **Expiration date** if it should stop working at some point; leave the date empty for a token that never expires. Then click on **Create token**."
 msgstr ""
-"Člani upravljajo svoje žetone v razdelku **Moj račun > API žetoni**. Pri "
-"ustvarjanju žetona vnesite **ime**, ki pojasnjuje njegov namen, in določite "
-"**datum poteka**, če želite, da žeton po določenem času preneha delovati. Če "
-"želite, da žeton nikoli ne poteče, polje za datum pustite prazno. Nato "
-"kliknite **Ustvari žeton**. **Dovoljeni naslovi IP** omejujejo uporabo "
-"žetona na strežnike, ki ga uporabljajo: vnesite njihove naslove ali obsege, "
-"enega v vsako vrstico, na primer ``192.0.2.10``, ``192.0.2.0/24`` ali "
-"``2001:db8::/32``. Če žeton pride v napačne roke, bo z drugih lokacij "
-"neuporaben. Strežnik ima pogosto naslov IPv4 in naslov IPv6 – vnesite oba. "
-"Če polje pustite prazno, bodo dovoljeni vsi naslovi."
+"Člani upravljajo svoje žetone iz **Moj račun > Žetoni API-ja**. Če ga želite "
+"ustvariti, mu dajte **Ime**, ki pove, za kaj se uporablja, in **Datum "
+"izteka**, če na neki točki preneha delovati; pustite datum prazen za žeton, "
+"ki nikoli ne poteče. Nato kliknite **Ustvari žeton**."
 
 #: ../usermanual/api.rst:39
 msgid "**Allowed IP addresses** limits the token to the servers that use it: enter their addresses or ranges, one per line, such as ``192.0.2.10``, ``192.0.2.0/24`` or ``2001:db8::/32``. If the token leaks, it is then useless from anywhere else. A server often has both an IPv4 and an IPv6 address: enter both. Leave the field empty to allow any address."
@@ -122,10 +116,10 @@ msgstr ""
 #: ../usermanual/api.rst:43
 msgid "If Galette is behind a proxy, :ref:`its depth must be set <proxy_ip>` for this limit to work: the form shows the address Galette sees you with, which must be yours and not the one of the proxy."
 msgstr ""
-"Če je Galette za posredniškim strežnikom (proxy), je treba nastaviti njegovo "
-"globino (:ref:`glejte :ref:`proxy_ip<proxy_ip>``), da bo ta omejitev "
-"delovala: obrazec prikazuje naslov, pod katerim vas vidi Galette; ta mora "
-"biti vaš dejanski naslov in ne naslov posredniškega strežnika."
+"Če se Galette nahaja za posredniškim strežnikom (proxyjem), je treba "
+":ref:`nastaviti njegovo globino <proxy_ip>`, da bo ta omejitev delovala: "
+"obrazec prikazuje naslov, pod katerim vas vidi Galette – ta mora biti vaš, "
+"ne pa naslov posredniškega strežnika."
 
 #: ../usermanual/api.rst:45
 msgid "The token is displayed **only once**, right after its creation, with a button to copy it: Galette only keeps a fingerprint of it, and cannot show it again. If it is lost, revoke it and create another one."
@@ -204,7 +198,7 @@ msgstr ""
 
 #: ../usermanual/api.rst:72
 msgid "**Name**: members see it when the application asks for an access,"
-msgstr "**Ime**: to ime vidijo člani, ko aplikacija zahteva dostop."
+msgstr "**Ime**: to ime vidijo člani, ko aplikacija zahteva dostop,"
 
 #: ../usermanual/api.rst:73
 msgid "**Redirect URIs**: where members are sent back to, one per line, exactly as the author of the application gives them. They start with ``https://``, with ``http://127.0.0.1`` for an application running on a computer, or with a scheme of its own such as ``org.example.app:/`` for a mobile one,"
@@ -213,7 +207,7 @@ msgstr ""
 "preusmerjeni po prijavi (en naslov v vsako vrstico). Vpisati jih je treba "
 "natančno tako, kot jih navede avtor aplikacije. Začnejo se z ``https://``, z "
 "``http://127.0.0.1`` (za aplikacije, ki tečejo na računalniku) ali z lastno "
-"shemo, kot je npr. ``org.example.app:/`` (za mobilne aplikacije)."
+"shemo, kot je npr. ``org.example.app:/`` (za mobilne aplikacije),"
 
 #: ../usermanual/api.rst:74
 msgid "**The application runs on a server**: check it for a website, which then gets a secret. Leave it unchecked for an application running on a phone, a computer or in a browser, since it cannot keep a secret. This cannot be changed afterwards,"
@@ -222,7 +216,7 @@ msgstr ""
 "prejmejo t. i. »skrivnost« (secret). Za aplikacije, ki delujejo na telefonu, "
 "računalniku ali v brskalniku, te možnosti ne označujte, saj takšne "
 "aplikacije ne morejo varno hraniti skrivnosti. Te nastavitve kasneje ni "
-"mogoče spremeniti."
+"mogoče spremeniti,"
 
 #: ../usermanual/api.rst:75
 msgid "**Active**: an application that is not active cannot get any access. Turning it off also revokes all those members gave it."
@@ -314,30 +308,25 @@ msgstr ""
 #: ../usermanual/api.rst:106
 msgid "``field``: where ``q`` is searched: ``name`` (the default one), ``number``, ``company_name``, ``address``, ``email``, ``job``, ``infos`` or ``id``,"
 msgstr ""
-"``field``: določa polje, v katerem poteka iskanje (parameter ``q``). Možne "
-"vrednosti so: ``name`` (privzeta vrednost), ``number``, ``company_name``, "
-"``address``, ``email``, ``job``, ``infos`` ali ``id``."
+"``field``: kjer se išče ``q``: ``name`` (privzeto), ``number``, "
+"``company_name``, ``address``, ``e-pošta``, ``job``, ``infos`` ali ``id``,"
 
 #: ../usermanual/api.rst:107
 msgid "``membership``: ``up_to_date``, ``close_expiry``, ``late``, ``never``, ``staff``, ``admin`` or ``none`` for non members,"
 msgstr ""
-"``membership``: določa status članstva. Možne vrednosti so: ``up_to_date`` "
-"(urejeno članstvo), ``close_expiry`` (članstvo se kmalu izteče), ``late`` "
-"(zamuda pri plačilu), ``never`` (nikoli član), ``staff`` (osebje), ``admin`` "
-"(administrator) ali ``none`` (za osebe, ki niso člani)."
+"``membership``: ``up_to_date``, ``close_expiry``, ``late``, ``never``, "
+"``staff``, ``admin`` ali ``none`` za osebe, ki niso članice,"
 
 #: ../usermanual/api.rst:108
 msgid "``account``: ``active``, ``inactive`` or ``all``; when it is missing, the default accounts filter set in the preferences applies, as on the members list,"
 msgstr ""
-"``account``: določa status računa (``active``, ``inactive`` ali ``all``). Če "
-"parameter ni podan, se uporabi privzeti filter za račune, določen v "
-"nastavitvah – enako kot na seznamu članov."
+"``account``: ``active``, ``inactive`` ali ``all``; če manjka, se uporabi "
+"privzeti filter za račune, določen v nastavitvah – enako kot na seznamu "
+"članov,"
 
 #: ../usermanual/api.rst:109
 msgid "``email``: ``with`` or ``without`` an email address,"
-msgstr ""
-"``email``: določa, ali ima član e-poštni naslov (``with``) ali ne "
-"(``without``)."
+msgstr "``e-pošta``: ``z`` ali ``brez`` e-poštnega naslova,"
 
 #: ../usermanual/api.rst:110
 msgid "``group``: a group identifier, its direct subgroups being included, or ``none`` for members who are in no group."
@@ -347,7 +336,7 @@ msgstr ""
 
 #: ../usermanual/api.rst:112
 msgid "For example, active members whose membership has expired:"
-msgstr "Primer: aktivni člani, katerim je poteklo članstvo."
+msgstr "Na primer, aktivni člani, katerim je poteklo članstvo:"
 
 #: ../usermanual/api.rst:118
 msgid "A filter with an unknown value is refused with a 400 error, rather than ignored."
@@ -360,15 +349,15 @@ msgid "Lists are split in pages, with the ``page`` and ``per_page`` parameters: 
 msgstr ""
 "Seznami so razdeljeni na strani s pomočjo parametrov ``page`` in "
 "``per_page``: privzeto je na stran vključenih 20 vnosov, največ pa 100. "
-"Odgovor v polju ``data`` vsebuje same vnose, v polju ``meta`` pa je navedeno "
-"skupno število vnosov na celotnem seznamu."
+"Odgovor vsebuje same vnose v polju ``data``, v polju ``meta`` pa je navedeno "
+"skupno število vnosov v celotnem seznamu:"
 
 #: ../usermanual/api.rst:131
 msgid "Data is the same as the one :ref:`webhooks send <webhooks_payload>`: members fields follow the :ref:`core fields access rights <fields_acls>` for the token owner, and the password is never sent."
 msgstr ""
-"Podatki so enaki tistim, ki jih pošiljajo spletni kljuki (angl. *webhooks*): "
-"polja članov so podvržena pravilom za dostop do osnovnih polj (angl. *core "
-"fields access rights*) za lastnika žetona, geslo pa ni nikoli posredovano."
+"Podatki so enaki tistim, ki jih pošiljajo :ref:`spletni kljuki (webhooks) "
+"<webhooks_payload>`: polja članov sledijo :ref:`pravicam dostopa do osnovnih "
+"polj <fields_acls>` za lastnika žetona, geslo pa se nikoli ne pošlje."
 
 #: ../usermanual/api.rst:133
 msgid "What cannot be seen is answered as not found: a member asking for the information of another one gets the same answer as for a member that does not exist."
@@ -380,9 +369,9 @@ msgstr ""
 #: ../usermanual/api.rst:135
 msgid "Errors are JSON documents too, following the `RFC 9457 <https://www.rfc-editor.org/rfc/rfc9457>`_: the HTTP status, its title and, most of the time, an explanation:"
 msgstr ""
-"Tudi napake so podane v obliki dokumentov JSON, skladnih s standardom `RFC "
-"9457 <https://www.rfc-editor.org/rfc/rfc9457>`_; vsebujejo status HTTP, "
-"naslov napake in običajno tudi pojasnilo."
+"Tudi napake so dokumenti JSON, ki sledijo standardu `RFC 9457 <https://"
+"www.rfc-editor.org/rfc/rfc9457>`_: vključujejo status HTTP, naslov in – v "
+"večini primerov – pojasnilo:"
 
 #: ../usermanual/api.rst:146
 msgid "While the API is disabled in the settings, every request gets a 403 error whose ``type`` is ``tag:galette.eu,2026:api-disabled``. An application can tell it from a missing right that way, and must keep its token: it will work again."
@@ -402,9 +391,9 @@ msgstr ""
 #: ../usermanual/api.rst:150
 msgid "Too many requests with an invalid token from the same address are refused for a while: the answer then gives in its ``Retry-After`` header the number of seconds to wait."
 msgstr ""
-"Če z istega naslova prispe preveliko število zahtev z neveljavnim žetonom, "
-"so zahteve za določen čas zavrnjene; v tem primeru odgovor v glavi (angl. "
-"*header*) ``Retry-After`` navaja število sekund, ki jih je treba počakati."
+"Preveliko število zahtev z neveljavnim žetonom, ki prihajajo z istega "
+"naslova, se za določen čas zavrne; odgovor v glavi ``Retry-After`` nato "
+"navaja število sekund, ki jih je treba počakati."
 
 #: ../usermanual/api.rst:152
 msgid "Valid tokens keep working from this address in the meantime."
@@ -412,7 +401,7 @@ msgstr "Veljavni žetoni medtem s tega naslova še naprej delujejo."
 
 #: ../usermanual/api.rst:157
 msgid "\"A bearer token is required\""
-msgstr "Zahtevan je žeton za dostop (angl. *bearer token*)"
+msgstr "\"Zahtevan je žeton imetnika.\""
 
 #: ../usermanual/api.rst:159
 msgid "If the API gives this answer although your requests carry a token, the web server does not pass the ``Authorization`` header on to PHP. This happens with Apache when PHP runs through PHP-FPM, FastCGI or CGI."
@@ -425,12 +414,11 @@ msgstr ""
 #: ../usermanual/api.rst:161
 msgid "The ``.htaccess`` file of the ``webroot`` directory takes care of it, but many servers do not read ``.htaccess`` files (``AllowOverride None``). Add this directive to the configuration of the virtual host in that case, in the ``<Directory>`` section of Galette, then reload Apache:"
 msgstr ""
-"Za to običajno poskrbi datoteka ``.htaccess`` v korenskem imeniku spletnega "
-"mesta (``webroot``), vendar številni strežniki datotek ``.htaccess`` ne "
-"berejo (nastavitev ``AllowOverride None``). V tem primeru dodajte ustrezno "
-"direktivo v konfiguracijo navideznega gostitelja (virtual host), in sicer v "
-"razdelek ``<Directory>`` za aplikacijo Galette, nato pa ponovno naložite "
-"(reload) strežnik Apache."
+"Za to poskrbi datoteka ``.htaccess`` v korenskem imeniku spletnega mesta "
+"(``webroot``), vendar mnogi strežniki datotek ``.htaccess`` ne berejo "
+"(nastavitev ``AllowOverride None``). V tem primeru dodajte to direktivo v "
+"konfiguracijo navideznega gostitelja (virtual host), in sicer v razdelek "
+"``<Directory>`` za Galette, nato pa ponovno naložite strežnik Apache:"
 
 #: ../usermanual/api.rst:169
 msgid "It requires Apache 2.4.13 or above. On a shared hosting where you cannot change this configuration, ask your host to pass the ``Authorization`` header on to PHP."
