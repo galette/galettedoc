@@ -584,7 +584,7 @@ REST API
 
 .. versionadded:: 1.4.0
 
-``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and off, as the setting does; tokens and applications are kept. ``api:status`` tells whether requests are answered: both the setting and the ``api`` :ref:`experimental feature <experimental_features>` must be on.
+``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and off, as the setting does; tokens and applications are kept. ``api:status`` tells whether it is on.
 
 ::
 
