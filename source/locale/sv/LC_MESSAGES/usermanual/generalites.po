@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-22 18:54+0100\n"
+"POT-Creation-Date: 2026-12-22 21:20+0100\n"
 "PO-Revision-Date: 2026-12-21 08:35+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -292,6 +292,10 @@ msgstr ""
 "direkt under den."
 
 #: ../usermanual/generalites.rst:86
+msgid "QR code and key to scan or type in the authentication application"
+msgstr ""
+
+#: ../usermanual/generalites.rst:91
 msgid ""
 "Your application then starts displaying codes. Type the current one in to "
 "confirm, and it is on. That first code is asked for on purpose: it makes "
@@ -301,12 +305,19 @@ msgstr ""
 "aktiveras funktionen. Den första koden behövs för att kontrollera att appen "
 "verkligen är inställd innan Galette börjar kräva den."
 
-#: ../usermanual/generalites.rst:88
+#: ../usermanual/generalites.rst:93
 msgid ""
 "Galette then displays **ten recovery codes**, and displays them only once."
 msgstr "Galette visar sedan **tio återställningskoder**, en enda gång."
 
-#: ../usermanual/generalites.rst:92
+#: ../usermanual/generalites.rst:95
+#, fuzzy
+#| msgid ""
+#| "Galette then displays **ten recovery codes**, and displays them only once."
+msgid "The ten recovery codes, displayed only once"
+msgstr "Galette visar sedan **tio återställningskoder**, en enda gång."
+
+#: ../usermanual/generalites.rst:102
 msgid ""
 "Print those recovery codes, or save them somewhere that is not the device "
 "computing your codes. They are the way back in if you lose your phone. Each "
@@ -318,7 +329,7 @@ msgstr ""
 "telefonen. Varje kod fungerar en gång och Galette visar dem aldrig igen "
 "eftersom de inte lagras i läsbar form."
 
-#: ../usermanual/generalites.rst:94
+#: ../usermanual/generalites.rst:104
 msgid ""
 "You can get ten new ones at any time from the same page, by giving a current "
 "code; the previous ones are then void."
@@ -326,11 +337,11 @@ msgstr ""
 "Du kan när som helst få tio nya koder från samma sida genom att ange en "
 "aktuell kod. De tidigare blir då ogiltiga."
 
-#: ../usermanual/generalites.rst:97
+#: ../usermanual/generalites.rst:107
 msgid "Logging in"
 msgstr "Logga in"
 
-#: ../usermanual/generalites.rst:99
+#: ../usermanual/generalites.rst:109
 msgid ""
 "Nothing changes for the password. Once it has been accepted, Galette asks "
 "for a code. Nothing else is reachable until it is given: an account waiting "
@@ -340,7 +351,7 @@ msgstr ""
 "Inget annat är tillgängligt förrän du angett den. Ett konto som väntar på "
 "sin kod är inte inloggat."
 
-#: ../usermanual/generalites.rst:101
+#: ../usermanual/generalites.rst:111
 msgid ""
 "If you no longer have your device, use one of your recovery codes instead of "
 "a code: the same field takes both."
@@ -348,11 +359,11 @@ msgstr ""
 "Om du inte längre har enheten kan du använda en återställningskod i stället. "
 "Samma fält tar emot båda."
 
-#: ../usermanual/generalites.rst:104
+#: ../usermanual/generalites.rst:114
 msgid "Disabling it"
 msgstr "Inaktivera funktionen"
 
-#: ../usermanual/generalites.rst:106
+#: ../usermanual/generalites.rst:116
 msgid ""
 "From **My account**, then **Two-factor authentication**, a current code is "
 "required to turn it off. That is deliberate: somebody who found your session "
@@ -362,7 +373,7 @@ msgstr ""
 "kod för att stänga av funktionen. Det är avsiktligt. Den som hittar din "
 "inloggade session ska inte kunna ta bort din andra faktor med ett klick."
 
-#: ../usermanual/generalites.rst:108
+#: ../usermanual/generalites.rst:118
 msgid ""
 "If a policy makes it mandatory, you will be asked to enable it again at your "
 "next login."
@@ -370,7 +381,7 @@ msgstr ""
 "Om en policy kräver funktionen ombeds du aktivera den igen vid nästa "
 "inloggning."
 
-#: ../usermanual/generalites.rst:112
+#: ../usermanual/generalites.rst:122
 msgid ""
 "Codes are computed from the current time, so both your device and the server "
 "have to agree on it. This is by far the most common reason for codes being "
@@ -380,11 +391,11 @@ msgstr ""
 "samma tid. Det är utan jämförelse den vanligaste orsaken till att koder "
 "avvisas. Se :ref:`vanliga frågor <faq_2fa>`."
 
-#: ../usermanual/generalites.rst:117
+#: ../usermanual/generalites.rst:127
 msgid "Dashboard"
 msgstr "Instrumentpanel"
 
-#: ../usermanual/generalites.rst:119
+#: ../usermanual/generalites.rst:129
 msgid ""
 "The dashboard is the page displayed after logging in. Its tiles give a quick "
 "access to the main features; each user only sees the tiles of the features "
@@ -399,18 +410,18 @@ msgstr ""
 "Gruppansvariga får också genvägar till de berörda medlemmarnas avgifter och "
 "transaktioner om deras :ref:`roller <roles>` tillåter det."
 
-#: ../usermanual/generalites.rst:121
+#: ../usermanual/generalites.rst:131
 msgid "Next to the tiles:"
 msgstr "Bredvid rutorna:"
 
-#: ../usermanual/generalites.rst:123
+#: ../usermanual/generalites.rst:133
 msgid ""
 "administrators and staff members see the latest news of the Galette project,"
 msgstr ""
 "administratörer och funktionärer ser de senaste nyheterna om Galette-"
 "projektet,"
 
-#: ../usermanual/generalites.rst:124
+#: ../usermanual/generalites.rst:134
 msgid ""
 "everyone sees the news of your association, when an **RSS feed URL** is set "
 "in the :ref:`preferences <man_preferences>`,"
@@ -418,7 +429,7 @@ msgstr ""
 "alla ser föreningens nyheter om en **URL till ett RSS-flöde** angetts "
 "under :ref:`inställningar <man_preferences>`,"
 
-#: ../usermanual/generalites.rst:125
+#: ../usermanual/generalites.rst:135
 msgid ""
 "administrators are invited to send :ref:`telemetry <telemetry>` data, until "
 "it is sent or the panel is hidden."
@@ -426,7 +437,7 @@ msgstr ""
 "administratörer uppmanas att skicka :ref:`telemetridata <telemetry>` tills "
 "de skickats eller panelen dolts."
 
-#: ../usermanual/generalites.rst:127
+#: ../usermanual/generalites.rst:137
 msgid ""
 "Administrators and staff members can uncheck **Show dashboard on login** to "
 "go straight to the members list after logging in; this choice is kept by the "
@@ -437,17 +448,17 @@ msgstr ""
 "Webbläsaren sparar valet. Instrumentpanelen nås fortfarande via "
 "menyalternativet **Instrumentpanel**."
 
-#: ../usermanual/generalites.rst:129
+#: ../usermanual/generalites.rst:139
 msgid ""
 "At the top of every page, the language list changes the language of the "
 "interface."
 msgstr "Språklistan högst upp på varje sida ändrar gränssnittets språk."
 
-#: ../usermanual/generalites.rst:131
+#: ../usermanual/generalites.rst:141
 msgid "A few banners may also be displayed at the top of the pages:"
 msgstr "Några informationsfält kan också visas överst på sidorna:"
 
-#: ../usermanual/generalites.rst:133
+#: ../usermanual/generalites.rst:143
 msgid ""
 "**Maintenance**: the instance is in :ref:`maintenance mode <galettemodes>`; "
 "only the super administrator can log in, and is reminded of it,"
@@ -455,7 +466,7 @@ msgstr ""
 "**Underhåll**: installationen är i :ref:`underhållsläge <galettemodes>`. "
 "Bara superadministratören kan logga in och får en påminnelse,"
 
-#: ../usermanual/generalites.rst:134
+#: ../usermanual/generalites.rst:144
 msgid ""
 "**Demonstration**: the instance runs in demonstration mode, some features "
 "are disabled,"
@@ -463,7 +474,7 @@ msgstr ""
 "**Demonstration**: installationen körs i demoläge och vissa funktioner är "
 "inaktiverade,"
 
-#: ../usermanual/generalites.rst:135
+#: ../usermanual/generalites.rst:145
 msgid ""
 "**Two-factor suspended**: the second factor has been :ref:`suspended "
 "<cli_twofactor_suspend>` for the whole instance, and nobody is asked for a "
@@ -475,7 +486,7 @@ msgstr ""
 "kod förrän datumet i verktygstipset. Visas för superadministratören, "
 "administratörer och funktionärer,"
 
-#: ../usermanual/generalites.rst:136
+#: ../usermanual/generalites.rst:146
 msgid ""
 "**Superadmin**: you are logged in as super administrator, who is not a "
 "member."
@@ -483,7 +494,7 @@ msgstr ""
 "**Superadministratör**: du är inloggad som superadministratör, som inte är "
 "medlem."
 
-#: ../usermanual/generalites.rst:138
+#: ../usermanual/generalites.rst:148
 msgid ""
 "When a new Galette release is available, an icon is displayed next to the "
 "version number at the bottom of the pages, for administrators and staff "
@@ -492,11 +503,11 @@ msgstr ""
 "När en ny Galette-version finns visas en ikon bredvid versionsnumret längst "
 "ned på sidorna för administratörer och funktionärer."
 
-#: ../usermanual/generalites.rst:143
+#: ../usermanual/generalites.rst:153
 msgid "Main menu"
 msgstr ""
 
-#: ../usermanual/generalites.rst:147
+#: ../usermanual/generalites.rst:157
 msgid ""
 "The main menu, on the left of the pages, only shows what you are allowed to "
 "reach. Its menus - **My Account**, **Members**, **Contributions**, "
@@ -504,18 +515,18 @@ msgid ""
 "when you click on their title; plugins can add their own."
 msgstr ""
 
-#: ../usermanual/generalites.rst:149
+#: ../usermanual/generalites.rst:159
 msgid ""
 "Entries of **Management** and **Configuration** are grouped in sections:"
 msgstr ""
 
-#: ../usermanual/generalites.rst:151
+#: ../usermanual/generalites.rst:161
 msgid ""
 "**Management**: groups, documents, mailings and charts, then **Data** "
 "(exports and imports) and **Monitoring** (authentication attempts and logs),"
 msgstr ""
 
-#: ../usermanual/generalites.rst:152
+#: ../usermanual/generalites.rst:162
 msgid ""
 "**Configuration**: settings and maps settings, then **Administration** "
 "(advanced configuration, administration tools and setup assistant), **Forms "
@@ -524,17 +535,17 @@ msgid ""
 "applications and plugins) and **Plugin settings**."
 msgstr ""
 
-#: ../usermanual/generalites.rst:154
+#: ../usermanual/generalites.rst:164
 msgid ""
 "Turn **Compact menu** on, below the menu, to only display the icons of the "
 "menus; this choice is kept by the browser."
 msgstr ""
 
-#: ../usermanual/generalites.rst:159
+#: ../usermanual/generalites.rst:169
 msgid "Searching the menu"
 msgstr ""
 
-#: ../usermanual/generalites.rst:161
+#: ../usermanual/generalites.rst:171
 msgid ""
 "The **Search in menu** field, at the top of the menu, finds pages as you "
 "type: menu entries, but also what the menu does not display, such as the "
@@ -544,22 +555,22 @@ msgid ""
 "opens the first result."
 msgstr ""
 
-#: ../usermanual/generalites.rst:163
+#: ../usermanual/generalites.rst:173
 msgid ""
 "From any page, :kbd:`/` or :kbd:`Ctrl+K` (:kbd:`⌘+K` on a Mac) brings you to "
 "this field; :kbd:`/` only works when you are not typing in a field. With the "
 "compact menu, a search button replaces the field, and opens it in a window."
 msgstr ""
 
-#: ../usermanual/generalites.rst:165
+#: ../usermanual/generalites.rst:175
 msgid "Searching the main menu"
 msgstr ""
 
-#: ../usermanual/generalites.rst:172 ../usermanual/generalites.rst:176
+#: ../usermanual/generalites.rst:182 ../usermanual/generalites.rst:186
 msgid "Site map"
 msgstr ""
 
-#: ../usermanual/generalites.rst:174
+#: ../usermanual/generalites.rst:184
 msgid ""
 "The **Site map** entry, at the end of the menu, lists every page of the menu "
 "on a single page, with what each one is for, and direct links to their tabs "
@@ -567,33 +578,33 @@ msgid ""
 "what Galette offers, or when browsing with a screen reader."
 msgstr ""
 
-#: ../usermanual/generalites.rst:182
+#: ../usermanual/generalites.rst:192
 msgid "Interface"
 msgstr "Gränssnitt"
 
-#: ../usermanual/generalites.rst:184
+#: ../usermanual/generalites.rst:194
 msgid "We do our best for the Galette interface to be:"
 msgstr "Vi strävar efter att göra Galettes gränssnitt"
 
-#: ../usermanual/generalites.rst:186
+#: ../usermanual/generalites.rst:196
 msgid "logical and consistent (you will always find icons at familiar places),"
 msgstr "logiskt och enhetligt, med ikoner på välbekanta platser,"
 
-#: ../usermanual/generalites.rst:187
+#: ../usermanual/generalites.rst:197
 msgid "web standards compliant (HTML and CSS valid),"
 msgstr "förenligt med webbstandarder (giltig HTML och CSS),"
 
-#: ../usermanual/generalites.rst:188
+#: ../usermanual/generalites.rst:198
 msgid "HTML semantic respectful,"
 msgstr "semantiskt korrekt enligt HTML,"
 
-#: ../usermanual/generalites.rst:189
+#: ../usermanual/generalites.rst:199
 msgid "accessible (without any WCAG, WAI or equivalent tests run)."
 msgstr ""
 "tillgängligt (utan att ha genomgått tester enligt WCAG, WAI eller "
 "motsvarande)."
 
-#: ../usermanual/generalites.rst:191
+#: ../usermanual/generalites.rst:201
 msgid ""
 "If you find places where one of those points is incorrect, do not hesitate "
 "to `open an issue <https://github.com/galette/galette/issues>`_ or to tell "
@@ -604,11 +615,11 @@ msgstr ""
 "github.com/galette/galette/issues>` eller höra av dig via någon av kanalerna "
 "på `kontaktsidan <https://galette.eu/site/contact/>`_!"
 
-#: ../usermanual/generalites.rst:196
+#: ../usermanual/generalites.rst:206
 msgid "History"
 msgstr "Historik"
 
-#: ../usermanual/generalites.rst:198
+#: ../usermanual/generalites.rst:208
 msgid ""
 "Galette keeps a history of what happens: logins, failed logins, members "
 "added or changed, contributions, mailings sent... Administrators and staff "
@@ -619,11 +630,11 @@ msgstr ""
 "utskick. Administratörer och funktionärer kan läsa den under **Hantering**, "
 "sedan **Loggar**."
 
-#: ../usermanual/generalites.rst:200
+#: ../usermanual/generalites.rst:210
 msgid "Logs"
 msgstr "Loggar"
 
-#: ../usermanual/generalites.rst:205
+#: ../usermanual/generalites.rst:215
 msgid ""
 "Each line gives the date, the address the action came from, the user who did "
 "it, the action and a short description. The list can be filtered on a "
@@ -633,7 +644,7 @@ msgstr ""
 "utförde den, åtgärden och en kort beskrivning. Listan kan filtreras efter "
 "period, medlem och åtgärd."
 
-#: ../usermanual/generalites.rst:207
+#: ../usermanual/generalites.rst:217
 msgid ""
 "**Flush the logs** empties the history, after a confirmation. This cannot be "
 "undone."
@@ -641,7 +652,7 @@ msgstr ""
 "**Töm loggarna** rensar historiken efter en bekräftelse. Det går inte att "
 "ångra."
 
-#: ../usermanual/generalites.rst:211
+#: ../usermanual/generalites.rst:221
 msgid ""
 "Actions are stored in the language of the user who did them: a history can "
 "therefore mix several languages."
@@ -649,22 +660,22 @@ msgstr ""
 "Åtgärder lagras på språket som användaren hade när de utfördes. Historiken "
 "kan därför innehålla flera språk."
 
-#: ../usermanual/generalites.rst:216
+#: ../usermanual/generalites.rst:226
 msgid "Telemetry"
 msgstr "Telemetri"
 
-#: ../usermanual/generalites.rst:220
+#: ../usermanual/generalites.rst:230
 msgid "Galette proposes to send some telemetry information:"
 msgstr "Galette erbjuder sig att skicka vissa telemetriuppgifter:"
 
-#: ../usermanual/generalites.rst:222
+#: ../usermanual/generalites.rst:232
 msgid ""
 "**entirely anonymous**: no information about your association or your "
 "members is sent,"
 msgstr ""
 "**helt anonym**: inga uppgifter om föreningen eller dess medlemmar skickas,"
 
-#: ../usermanual/generalites.rst:223
+#: ../usermanual/generalites.rst:233
 msgid ""
 "**deliberately blurred**: we retrieve an estimation of members count, never "
 "a real count,"
@@ -672,12 +683,12 @@ msgstr ""
 "**avsiktligt ungefärlig**: vi hämtar en uppskattning av antalet medlemmar, "
 "aldrig det exakta antalet,"
 
-#: ../usermanual/generalites.rst:224
+#: ../usermanual/generalites.rst:234
 msgid "sent by a **secured** way (`HTTPS`) on https://telemetry.galette.eu."
 msgstr ""
 "skickas på ett **säkert** sätt (`HTTPS`) till https://telemetry.galette.eu."
 
-#: ../usermanual/generalites.rst:226
+#: ../usermanual/generalites.rst:236
 msgid ""
 "The installer offers to send telemetry data, and the option is checked by "
 "default: uncheck it if you do not want to. Once data has been sent, Galette "
@@ -691,7 +702,7 @@ msgstr ""
 "hjälper oss förstå hur Galette används, till exempel antalet medlemmar och "
 "avgifter och vilka insticksmoduler som används."
 
-#: ../usermanual/generalites.rst:228
+#: ../usermanual/generalites.rst:238
 msgid ""
 "This information is useful for the project development and promotion. When "
 "you send this information, you can review data that would be sent."
@@ -699,11 +710,11 @@ msgstr ""
 "Uppgifterna är användbara för projektets utveckling och marknadsföring. När "
 "du skickar dem kan du granska vilka uppgifter som ska skickas."
 
-#: ../usermanual/generalites.rst:230
+#: ../usermanual/generalites.rst:240
 msgid "Preview Telemetry data"
 msgstr "Förhandsvisa telemetridata"
 
-#: ../usermanual/generalites.rst:235
+#: ../usermanual/generalites.rst:245
 msgid ""
 "If the last data sent is more than a year old, Galette also offers to send "
 "it again. You can also send it from Galette preferences."
@@ -712,11 +723,11 @@ msgstr ""
 "Galette att skicka dem igen. Du kan också skicka dem från Galettes "
 "inställningar."
 
-#: ../usermanual/generalites.rst:237
+#: ../usermanual/generalites.rst:247
 msgid "Telemetry update reminder"
 msgstr "Påminnelse om uppdatering av telemetri"
 
-#: ../usermanual/generalites.rst:241
+#: ../usermanual/generalites.rst:251
 msgid ""
 "It is also possible to register your association on the website, of course, "
 "not anonymously, but it is not possible to link telemetry and registration. "
@@ -726,7 +737,7 @@ msgstr ""
 "anonymt, men det går inte att koppla telemetrin till registreringen. Nya "
 "registreringar modereras."
 
-#: ../usermanual/generalites.rst:243
+#: ../usermanual/generalites.rst:253
 msgid ""
 "You can update your registration information from Galette preferences. The "
 "form will be blank (because it is not possible to retrieve data you've sent) "
@@ -738,11 +749,11 @@ msgstr ""
 "alla uppgifter uppdateras eftersom installationen har en unik "
 "registreringsidentifierare för detta."
 
-#: ../usermanual/generalites.rst:245
+#: ../usermanual/generalites.rst:255
 msgid "Telemetry from preferences"
 msgstr "Telemetri från inställningarna"
 
-#: ../usermanual/generalites.rst:249
+#: ../usermanual/generalites.rst:259
 msgid ""
 "A new panel has been added on Galette dashboard to send telemetry "
 "information and/or register your instance. Once those steps have been "
@@ -752,6 +763,6 @@ msgstr ""
 "och registrera installationen. När stegen är klara försvinner panelen. Du "
 "kan också välja att bara inaktivera den."
 
-#: ../usermanual/generalites.rst:251
+#: ../usermanual/generalites.rst:261
 msgid "Telemetry on dashboard"
 msgstr "Telemetri på instrumentpanelen"
