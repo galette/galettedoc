@@ -10,8 +10,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-21 18:01+0100\n"
 "PO-Revision-Date: 2026-12-22 14:21+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-openid_connect/sl/>\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +24,7 @@ msgstr ""
 
 #: ../usermanual/openid_connect.rst:5
 msgid "Sign in elsewhere with Galette"
-msgstr ""
+msgstr "Prijava na drugih mestih s pomočjo sistema Galette"
 
 #: ../usermanual/openid_connect.rst:11
 msgid "This is an **experimental** feature."
@@ -40,403 +40,601 @@ msgstr ""
 #: ../usermanual/openid_connect.rst:15
 msgid "Members can use their Galette account on the other sites of your association: Nextcloud, WordPress, a wiki... They have a single password to remember, and they sign in on Galette itself: the other sites never see that password. When a membership ends, so does the access to those sites, if you want it to."
 msgstr ""
+"Člani lahko svoj račun v sistemu Galette uporabljajo tudi na drugih spletnih "
+"mestih vašega združenja: Nextcloud, WordPress, wiki ... Pomniti morajo le "
+"eno geslo, prijavijo pa se neposredno v sistemu Galette; druga spletna mesta "
+"tega gesla nikoli ne vidijo. Ko članstvo preneha, se – če tako določite – "
+"samodejno ukine tudi dostop do teh spletnih mest."
 
 #: ../usermanual/openid_connect.rst:17
 msgid "Galette uses the OpenID Connect standard, which a lot of applications know."
 msgstr ""
+"Galette uporablja standard OpenID Connect, ki ga podpira veliko aplikacij."
 
 #: ../usermanual/openid_connect.rst:20
 msgid "Before you start"
-msgstr ""
+msgstr "Pred začetkom"
 
 #: ../usermanual/openid_connect.rst:22
 msgid "**Check PHP**: the ``openssl`` PHP extension must be loaded, see :ref:`prerequisites <prerequis>`. Without it, signing in on other sites does not exist in Galette: neither its setting, nor the applications page, nor its commands are there,"
 msgstr ""
+"**Preverite PHP**: naložena mora biti razširitev PHP ``openssl``; glejte "
+":ref:`predpogoje <prerequis>`. Brez nje funkcija prijave na drugih spletnih "
+"mestih v sistemu Galette ni na voljo – ni na voljo nastavitev, strani z "
+"aplikacijami niti ustreznih ukazov,"
 
 #: ../usermanual/openid_connect.rst:23
 msgid "**Enable signing in**: check **Enable signing in on other sites** in the security parameters of the :ref:`preferences <man_preferences>`, or run ``openid:enable`` from the :ref:`command line <cli_openid>`. Unchecking it later deletes nothing: nobody can sign in on these sites any more, until it is checked again,"
 msgstr ""
+"**Omogoči prijavo**: v varnostnih parametrih :ref:`preferences "
+"<man_preferences>` označite **Omogoči prijavo na drugih spletnih mestih** "
+"ali zaženite ``openid:enable`` iz :ref:`ukazne vrstice <cli_openid>`. Če "
+"pozneje odznačite to možnost, se ne izbriše ničesar: nihče se ne more več "
+"prijaviti na teh spletnih mestih, dokler ni ponovno označena,"
 
 #: ../usermanual/openid_connect.rst:24
 msgid "**Set the address of Galette**: fill in **Galette base URL** in the :ref:`preferences <man_preferences>`. It must start with ``https``. Sites remember it: do not change it afterwards,"
 msgstr ""
+"**Nastavite naslov Galette**: v :ref:`preferences <man_preferences>` vnesite "
+"**osnovni URL Galette**. Začeti se mora s ``https``. Spletna mesta si ga "
+"zapomnijo: pozneje ga ne spreminjajte,"
 
 #: ../usermanual/openid_connect.rst:25
 msgid "**Check your web server**: open ``https://galette.example.org/.well-known/openid-configuration``, with the address of your own instance. You must get a page of technical data. If you get an error, see :ref:`the web server configuration <openid_connect_server>`."
 msgstr ""
+"**Preverite spletni strežnik**: odprite naslov ``https://galette.example.org/"
+".well-known/openid-configuration`` (pri čemer uporabite naslov svoje lastne "
+"namestitve). Prikazati se mora stran s tehničnimi podatki. Če prejmete "
+"sporočilo o napaki, preverite :ref:`konfiguracijo spletnega strežnika "
+"<openid_connect_server>`."
 
 #: ../usermanual/openid_connect.rst:30
 msgid "Add a site"
-msgstr ""
+msgstr "Dodajanje spletnega mesta"
 
 #: ../usermanual/openid_connect.rst:32
 msgid "Those granted the **Manage API applications, and the tokens of all members** permission - administrators by default, see :ref:`roles <roles>` - manage sites from **Configuration > Applications**. Click on **Add an application**, and choose the kind of site: Nextcloud, WordPress, DokuWiki, or **Another application**."
 msgstr ""
+"Uporabniki s pravico **Upravljanje aplikacij API in žetonov vseh članov** "
+"(privzeto so to administratorji; glejte :ref:`vloge <roles>`) lahko spletna "
+"mesta upravljajo v razdelku **Konfiguracija > Aplikacije**. Kliknite **Dodaj "
+"aplikacijo** in izberite vrsto spletnega mesta: Nextcloud, WordPress, "
+"DokuWiki ali **Druga aplikacija**."
 
 #: ../usermanual/openid_connect.rst:34
 msgid "For the first three, Galette only needs the **Address of the site**, as members type it. For another application, enter its **Redirect URIs**: its documentation, or its own settings page, gives them. They must be exactly the same."
 msgstr ""
+"Za prve tri možnosti sistem Galette potrebuje le **naslov spletnega mesta** "
+"(tako kot ga vnesejo člani). Za drugo aplikacijo vnesite njene **URI-je za "
+"preusmeritev** (Redirect URIs); te najdete v njeni dokumentaciji ali na "
+"njeni strani z nastavitvami. Morajo biti povsem enaki."
 
 #: ../usermanual/openid_connect.rst:36
 msgid "Then choose:"
-msgstr ""
+msgstr "Nato izberite:"
 
 #: ../usermanual/openid_connect.rst:38
 msgid "**Who can use it**: all active members, members whose dues are up to date, groups managers with staff members and administrators, or staff members and administrators only. Others are told why they are refused,"
 msgstr ""
+"**Kdo jo lahko uporablja**: vsi aktivni člani, člani s poravnanimi "
+"članarinami, vodje skupin (skupaj s člani osebja in administratorji) ali "
+"zgolj člani osebja in administratorji. Drugim bo pojasnjeno, zakaj jim je "
+"dostop zavrnjen,"
 
 #: ../usermanual/openid_connect.rst:39
 msgid "**What the application gets**: the data Galette sends about members. Only check what the site needs, see :ref:`the list <openid_connect_data>`,"
 msgstr ""
+"**Kaj aplikacija prejme**: podatke, ki jih Galette pošlje o članih. Označite "
+"le tisto, kar spletno mesto potrebuje; glejte :ref:`seznam "
+"<openid_connect_data>`,"
 
 #: ../usermanual/openid_connect.rst:40
 msgid "**Application of the association**: members are not asked whether they agree to send their data to the site. Only check it for a site your association is in charge of."
 msgstr ""
+"**Aplikacija v lasti društva**: članov se ne sprašuje za soglasje za "
+"posredovanje njihovih podatkov na spletno mesto. To možnost označite le za "
+"spletna mesta, za katera je odgovorno vaše društvo."
 
 #: ../usermanual/openid_connect.rst:42
 msgid "Once the form is saved, Galette displays the values to enter in the settings of the site: an **Identifier**, a **Secret** and the **Address of the OpenID Connect provider**. The secret is displayed **only once**. If it is lost, **Replace the secret**, at the bottom of the page of the application, gives a new one."
 msgstr ""
+"Ko obrazec shranite, Galette prikaže vrednosti, ki jih morate vnesti v "
+"nastavitve spletnega mesta: **identifikator** (Identifier), **skrivni "
+"ključ** (Secret) in **naslov ponudnika OpenID Connect**. Skrivni ključ se "
+"prikaže **samo enkrat**. Če ga izgubite, lahko na dnu strani aplikacije "
+"uporabite možnost **Zamenjaj skrivni ključ** (Replace the secret) za "
+"pridobitev novega."
 
 #: ../usermanual/openid_connect.rst:44
 msgid "Below, ``https://galette.example.org`` stands for the address of your instance."
 msgstr ""
+"V nadaljevanju ``https://galette.example.org`` predstavlja naslov vaše "
+"instance."
 
 #: ../usermanual/openid_connect.rst:47
 msgid "Nextcloud"
-msgstr ""
+msgstr "Nextcloud"
 
 #: ../usermanual/openid_connect.rst:49
 msgid "In Nextcloud, install the **OpenID Connect user backend** application."
 msgstr ""
+"V sistemu Nextcloud namestite aplikacijo **OpenID Connect user backend**."
 
 #: ../usermanual/openid_connect.rst:50
 msgid "From **Administration settings > OpenID Connect**, register a new provider."
 msgstr ""
+"V razdelku **Administrativne nastavitve > OpenID Connect** (Administration "
+"settings > OpenID Connect) registrirajte novega ponudnika."
 
 #: ../usermanual/openid_connect.rst:51
 msgid "Enter ``Galette`` as **Identifier**: it is the name members see on the login page."
 msgstr ""
+"Kot **identifikator** (Identifier) vnesite ``Galette``; to je ime, ki ga "
+"bodo člani videli na strani za prijavo."
 
 #: ../usermanual/openid_connect.rst:52
 msgid "Copy the identifier given by Galette in **Client ID**, and the secret in **Client secret**."
 msgstr ""
+"Identifikator, ki ga je podal Galette, vnesite v polje **ID odjemalca** "
+"(Client ID), skrivni ključ pa v polje **Skrivni ključ odjemalca** (Client "
+"secret)."
 
 #: ../usermanual/openid_connect.rst:53
 msgid "Enter ``https://galette.example.org/.well-known/openid-configuration`` as **Discovery endpoint**."
 msgstr ""
+"Kot **končno točko za odkrivanje** (Discovery endpoint) vnesite ``https://"
+"galette.example.org/.well-known/openid-configuration``."
 
 #: ../usermanual/openid_connect.rst:54
 msgid "To get Galette groups in Nextcloud, enter ``openid email profile groups`` as **Scope**, and check **Use group provisioning**."
 msgstr ""
+"Če želite v Nextcloudu uporabljati skupine iz sistema Galette, v polje "
+"**Obseg** (Scope) vnesite ``openid email profile groups`` in označite "
+"možnost **Uporabi dodeljevanje skupin** (Use group provisioning)."
 
 #: ../usermanual/openid_connect.rst:56
 msgid "Keep **Use unique user ID** checked: Galette members and groups then never mix up with the accounts and groups Nextcloud already has. Someone who already has a Nextcloud account gets another one."
 msgstr ""
+"Pustite označeno možnost **Uporabi enolični ID uporabnika** (Use unique user "
+"ID); tako se člani in skupine iz sistema Galette ne bodo mešali z "
+"obstoječimi računi in skupinami v sistemu Nextcloud. Uporabnik, ki že ima "
+"račun v sistemu Nextcloud, bo tako dobil še enega."
 
 #: ../usermanual/openid_connect.rst:59
 msgid "WordPress"
-msgstr ""
+msgstr "WordPress"
 
 #: ../usermanual/openid_connect.rst:61
 msgid "In WordPress, install the **OpenID Connect Generic Client** extension."
-msgstr ""
+msgstr "V WordPressu namestite razširitev **OpenID Connect Generic Client**."
 
 #: ../usermanual/openid_connect.rst:62
 msgid "From **Settings > OpenID Connect Client**, open **Quick Setup: Import from Discovery Document**, enter ``https://galette.example.org/.well-known/openid-configuration`` and click on **Load Configuration**. The addresses are filled in."
 msgstr ""
+"V meniju **Settings > OpenID Connect Client** odprite razdelek **Quick "
+"Setup: Import from Discovery Document**, vnesite ``https://"
+"galette.example.org/.well-known/openid-configuration`` in kliknite **Load "
+"Configuration**. Naslovi se samodejno izpolnijo."
 
 #: ../usermanual/openid_connect.rst:63
 msgid "Copy the identifier given by Galette in **Client ID**, and the secret in **Client Secret Key**."
 msgstr ""
+"Kopirajte identifikator, ki ga je podal Galette, v polje **Client ID**, "
+"skrivni ključ pa v polje **Client Secret Key**."
 
 #: ../usermanual/openid_connect.rst:64
 msgid "Enter ``openid profile email`` as **OpenID Scope**: it is not filled in by the import."
 msgstr ""
+"Kot **OpenID Scope** vnesite ``openid profile email``; to polje se pri uvozu "
+"ne izpolni samodejno."
 
 #: ../usermanual/openid_connect.rst:65
 msgid "Enter ``{given_name} {family_name}`` as **Display Name Formatting** to display the name of members rather than their login."
 msgstr ""
+"V polje **Display Name Formatting** vnesite ``{given_name} {family_name}``, "
+"da se namesto uporabniškega imena za prijavo prikaže ime člana."
 
 #: ../usermanual/openid_connect.rst:66
 msgid "Click on **Save Changes**."
-msgstr ""
+msgstr "Kliknite **Save Changes**."
 
 #: ../usermanual/openid_connect.rst:68
 msgid "An account is created in WordPress the first time a member signs in. If an account with the same email address already exists, the member is refused."
 msgstr ""
+"Račun v WordPressu se ustvari ob prvi prijavi člana. Če račun z istim e-"
+"poštnim naslovom že obstaja, prijava člana ni mogoča."
 
 #: ../usermanual/openid_connect.rst:72
 msgid "**Link Existing Users** lets members use that account, once they have confirmed their email address in Galette; the others are refused. Leave **Link Users Without Verified Email** unchecked: it is of no use with Galette."
 msgstr ""
+"Možnost **Link Existing Users** članom omogoča uporabo tega računa, potem ko "
+"v sistemu Galette potrdijo svoj e-poštni naslov; za ostale je prijava "
+"zavrnjena. Možnost **Link Users Without Verified Email** pustite neoznačeno, "
+"saj v povezavi s sistemom Galette ni uporabna."
 
 #: ../usermanual/openid_connect.rst:74
 msgid "When they log out, members come back to the login page of WordPress, whose address holds their language. Galette knows this address for its default language and for English. If members use other languages, add the same address with each one of them in **Addresses after logging out**, on the page of the application in Galette."
 msgstr ""
+"Ob odjavi so člani preusmerjeni na stran za prijavo v WordPress, katere "
+"naslov vključuje podatek o jeziku. Sistem Galette pozna ta naslov za svoj "
+"privzeti jezik in za angleščino. Če člani uporabljajo druge jezike, na "
+"strani aplikacije v sistemu Galette v razdelku **Addresses after logging "
+"out** dodajte ustrezen naslov za vsakega od teh jezikov."
 
 #: ../usermanual/openid_connect.rst:77
 msgid "DokuWiki"
-msgstr ""
+msgstr "DokuWiki"
 
 #: ../usermanual/openid_connect.rst:79
 msgid "In DokuWiki, install the **oauth** and **oauthgeneric** plugins."
-msgstr ""
+msgstr "V DokuWiki namestite vtičnika **oauth** in **oauthgeneric**."
 
 #: ../usermanual/openid_connect.rst:80
 msgid "In the configuration manager, choose ``oauth`` as authentication backend."
 msgstr ""
+"V upravitelju konfiguracije izberite ``oauth`` kot zaledje za preverjanje "
+"pristnosti."
 
 #: ../usermanual/openid_connect.rst:81
 msgid "Fill in the settings of the **oauthgeneric** plugin:"
-msgstr ""
+msgstr "Vnesite nastavitve za vtičnik **oauthgeneric**:"
 
 #: ../usermanual/openid_connect.rst:83
 msgid "application UID: the identifier given by Galette,"
-msgstr ""
+msgstr "UID aplikacije: identifikator, ki ga zagotovi Galette,"
 
 #: ../usermanual/openid_connect.rst:84
 msgid "application secret: the secret given by Galette,"
-msgstr ""
+msgstr "skrivni ključ aplikacije: skrivni ključ, ki ga zagotovi Galette,"
 
 #: ../usermanual/openid_connect.rst:85
 msgid "authentication endpoint: ``https://galette.example.org/oauth/authorize``,"
 msgstr ""
+"končna točka za preverjanje pristnosti: ``https://galette.example.org/oauth/"
+"authorize``,"
 
 #: ../usermanual/openid_connect.rst:86
 msgid "token endpoint: ``https://galette.example.org/oauth/token``,"
-msgstr ""
+msgstr "končna točka za žetone: ``https://galette.example.org/oauth/token``,"
 
 #: ../usermanual/openid_connect.rst:87
 msgid "user info API endpoint: ``https://galette.example.org/oauth/userinfo``,"
 msgstr ""
+"končna točka API-ja za podatke o uporabniku: ``https://galette.example.org/"
+"oauth/userinfo``,"
 
 #: ../usermanual/openid_connect.rst:88
 msgid "URL to log the user out: ``https://galette.example.org/oauth/logout``,"
-msgstr ""
+msgstr "URL za odjavo uporabnika: ``https://galette.example.org/oauth/logout``,"
 
 #: ../usermanual/openid_connect.rst:89
 msgid "authorization method: ``Bearer Header``,"
-msgstr ""
+msgstr "način avtorizacije: ``Bearer Header``,"
 
 #: ../usermanual/openid_connect.rst:90
 msgid "scopes: ``openid,profile,email,groups``,"
-msgstr ""
+msgstr "obsegi (scopes): ``openid,profile,email,groups``,"
 
 #: ../usermanual/openid_connect.rst:91
 msgid "state parameter: checked,"
-msgstr ""
+msgstr "parameter stanja (state): označeno,"
 
 #: ../usermanual/openid_connect.rst:92
 msgid "username: ``preferred_username``,"
-msgstr ""
+msgstr "uporabniško ime: ``preferred_username``,"
 
 #: ../usermanual/openid_connect.rst:93
 msgid "full name: ``name``,"
-msgstr ""
+msgstr "polno ime: ``name``,"
 
 #: ../usermanual/openid_connect.rst:94
 msgid "user email: ``email``,"
-msgstr ""
+msgstr "e-poštni naslov uporabnika: ``email``,"
 
 #: ../usermanual/openid_connect.rst:95
 msgid "user groups: ``groups``."
-msgstr ""
+msgstr "uporabniške skupine: ``groups``."
 
 #: ../usermanual/openid_connect.rst:97
 msgid "In the settings of the **oauth** plugin, allow authenticated users to be registered, unless anybody can already register on your wiki."
 msgstr ""
+"V nastavitvah vtičnika **oauth** dovolite registracijo preverjenih "
+"uporabnikov, razen če se kdo že lahko registrira na vašem wikiju."
 
 #: ../usermanual/openid_connect.rst:101
 msgid "DokuWiki uses the groups it gets as they are: members of a Galette group named ``admin`` become administrators of the wiki. If you do not need Galette groups there, uncheck them in Galette and leave the last setting empty."
 msgstr ""
+"DokuWiki uporablja skupine, ki jih dobi, takšne kot so: člani skupine "
+"Galette z imenom ``admin`` postanejo skrbniki wikija. Če tam ne potrebujete "
+"skupin Galette, jih počistite v Galette in pustite zadnjo nastavitev prazno."
 
 #: ../usermanual/openid_connect.rst:104
 msgid "Other applications"
-msgstr ""
+msgstr "Druge aplikacije"
 
 #: ../usermanual/openid_connect.rst:106
 msgid "Any application that supports OpenID Connect can be used. Most of them ask for the address of the provider, ``https://galette.example.org``, or for the one of its configuration, ``https://galette.example.org/.well-known/openid-configuration``. Others ask for each address:"
 msgstr ""
+"Uporabite lahko katero koli aplikacijo, ki podpira OpenID Connect. Večina "
+"jih zahteva naslov ponudnika, ``https://galette.example.org``, ali eno od "
+"njegovih konfiguracij, ``https://galette.example.org/.well-known/openid-"
+"configuration``. Drugi vprašajo za vsak naslov:"
 
 #: ../usermanual/openid_connect.rst:108
 msgid "**authorization**: ``https://galette.example.org/oauth/authorize``,"
-msgstr ""
+msgstr "**avtorizacija**: ``https://galette.example.org/oauth/authorize``,"
 
 #: ../usermanual/openid_connect.rst:109
 msgid "**token**: ``https://galette.example.org/oauth/token``,"
-msgstr ""
+msgstr "**žeton**: ``https://galette.example.org/oauth/token``,"
 
 #: ../usermanual/openid_connect.rst:110
 msgid "**user information**: ``https://galette.example.org/oauth/userinfo``,"
 msgstr ""
+"**podatki o uporabniku**: ``https://galette.example.org/oauth/userinfo``,"
 
 #: ../usermanual/openid_connect.rst:111
 msgid "**keys** (JWKS): ``https://galette.example.org/oauth/keys``,"
-msgstr ""
+msgstr "**ključi** (JWKS): ``https://galette.example.org/oauth/keys``,"
 
 #: ../usermanual/openid_connect.rst:112
 msgid "**logout**: ``https://galette.example.org/oauth/logout``."
-msgstr ""
+msgstr "**odjava**: ``https://galette.example.org/oauth/odjava``."
 
 #: ../usermanual/openid_connect.rst:114
 msgid "Leave **The application runs on a server** checked for a website. Uncheck it for an application that runs on a phone, on a computer or in the browser: it gets no secret, must use PKCE with the ``S256`` method, and members are always asked whether they agree."
 msgstr ""
+"Pustite **Aplikacija deluje na strežniku** označeno za spletno mesto. "
+"Odkljukajte aplikacijo, ki se izvaja na telefonu, računalniku ali v "
+"brskalniku: ne pozna nobene skrivnosti, mora uporabljati PKCE z metodo "
+"``S256``, člane pa vedno vprašamo, ali se strinjajo."
 
 #: ../usermanual/openid_connect.rst:119
 msgid "What sites get"
-msgstr ""
+msgstr "Kakšna spletna mesta dobijo"
 
 #: ../usermanual/openid_connect.rst:121
 msgid "A site gets what is checked on its page in Galette, as long as it asks for it. The technical names below are the scopes to enter in its settings, then the fields it gets:"
 msgstr ""
+"Spletno mesto v sistemu Galette prejme podatke, ki so na njegovi strani "
+"označeni – pod pogojem, da jih zahteva. Spodaj so navedena tehnična "
+"poimenovanja, ki jih je treba vnesti v nastavitve, ter polja, ki jih spletno "
+"mesto na podlagi tega prejme:"
 
 #: ../usermanual/openid_connect.rst:123
 msgid "**Sign in with the Galette account** (``openid``): ``sub``, the member identifier, that never changes,"
 msgstr ""
+"**Prijava z računom Galette** (``openid``): ``sub`` – identifikator člana, "
+"ki se nikoli ne spremeni,"
 
 #: ../usermanual/openid_connect.rst:124
 msgid "**Name, login and language** (``profile``): ``name``, ``given_name``, ``family_name``, ``preferred_username`` and ``locale``,"
 msgstr ""
+"**Ime, prijavno ime in jezik** (``profile``): ``name``, ``given_name``, "
+"``family_name``, ``preferred_username`` in ``locale``,"
 
 #: ../usermanual/openid_connect.rst:125
 msgid "**Email address** (``email``): ``email``, and ``email_verified``, which tells whether the member has confirmed it with the code Galette sends to this address,"
 msgstr ""
+"**E-poštni naslov** (``email``): ``email`` ter ``email_verified`` (podatek o "
+"tem, ali je član potrdil naslov s kodo, ki jo na ta naslov pošlje sistem "
+"Galette),"
 
 #: ../usermanual/openid_connect.rst:126
 msgid "**Phone number** (``phone``): ``phone_number``, the mobile phone one if there is one,"
 msgstr ""
+"**Telefonska številka** (``phone``): ``phone_number`` (številka mobilnega "
+"telefona, če je vnesena),"
 
 #: ../usermanual/openid_connect.rst:127
 msgid "**Postal address** (``address``): ``address``,"
-msgstr ""
+msgstr "**Poštni naslov** (``address``): ``address``,"
 
 #: ../usermanual/openid_connect.rst:128
 msgid "**Groups** (``groups``): ``groups``, the names of the groups of the member,"
 msgstr ""
+"**Skupine** (``groups``): ``groups`` – imena skupin, katerih član je oseba,"
 
 #: ../usermanual/openid_connect.rst:129
 msgid "**Role** (``roles``): ``roles``, with ``admin``, ``staff`` and ``groupmanager``,"
 msgstr ""
+"**Vloga** (``roles``): ``roles`` (vključuje vrednosti ``admin``, ``staff`` "
+"in ``groupmanager``),"
 
 #: ../usermanual/openid_connect.rst:130
 msgid "**Membership** (``membership``): ``membership_status``, ``membership_up_to_date`` and ``membership_due_date``,"
 msgstr ""
+"**Članstvo** (``membership``): ``membership_status``, "
+"``membership_up_to_date`` in ``membership_due_date``,"
 
 #: ../usermanual/openid_connect.rst:131
 msgid "**Birth date and place, gender, job and GPG key** (``personal``): ``birthdate``, ``birthplace``, ``gender``, ``job`` and ``gpg_id``,"
 msgstr ""
+"**Datum in kraj rojstva, spol, poklic ter ključ GPG** (``personal``): "
+"``birthdate``, ``birthplace``, ``gender``, ``job`` in ``gpg_id``,"
 
 #: ../usermanual/openid_connect.rst:132
 msgid "**Social networks** (``socials``): ``socials``."
-msgstr ""
+msgstr "**Družbena omrežja** (``socials``): ``socials``."
 
 #: ../usermanual/openid_connect.rst:134
 msgid "Empty information is not sent."
-msgstr ""
+msgstr "Podatki, ki niso izpolnjeni, se ne pošljejo."
 
 #: ../usermanual/openid_connect.rst:138
 msgid "An email address only belongs to the member for sure when ``email_verified`` is true: addresses entered by staff members or imported are not confirmed. Avoid the settings that link an existing account of a site from the email address alone, unless the site checks ``email_verified``."
 msgstr ""
+"E-poštni naslov z gotovostjo pripada članu le, če je vrednost "
+"``email_verified`` resnična (true); naslovi, ki jih vnese osebje ali so "
+"uvoženi, niso potrjeni. Izogibajte se nastavitvam, ki povezujejo obstoječi "
+"račun na spletnem mestu zgolj na podlagi e-poštnega naslova, razen če "
+"spletno mesto preveri vrednost ``email_verified``."
 
 #: ../usermanual/openid_connect.rst:141
 msgid "What members see"
-msgstr ""
+msgstr "Kaj vidijo člani"
 
 #: ../usermanual/openid_connect.rst:143
 msgid "Members click on the button of the site, and reach the login page of Galette, which tells where they are going. They log in as usual, with their :ref:`second factor <man_2fa>` if they have one. If they are already logged in to Galette, they have nothing to type."
 msgstr ""
+"Člani kliknejo na gumb na spletnem mestu in so preusmerjeni na stran za "
+"prijavo v sistem Galette, kjer vidijo, kam so namenjeni. Prijavijo se na "
+"običajen način, po potrebi tudi z uporabo :ref:`drugega faktorja <man_2fa>`. "
+"Če so v sistem Galette že prijavljeni, jim ni treba vnašati nobenih podatkov."
 
 #: ../usermanual/openid_connect.rst:145
 msgid "The first time, Galette lists what the site will get and asks whether they agree. It does not ask again, unless the site wants to know more."
 msgstr ""
+"Ob prvi prijavi sistem Galette prikaže, katere podatke bo spletno mesto "
+"prejelo, in zahteva potrditev. Ponovna potrditev ni potrebna, razen če "
+"spletno mesto zahteva dodatne podatke."
 
 #: ../usermanual/openid_connect.rst:147
 msgid "**Connected applications**, in the **My Account** menu, lists the sites they use. **Disconnect** ends the access of a site: it no longer gets anything from Galette, but it keeps what it already knows."
 msgstr ""
+"V meniju **Moj račun** je na voljo razdelek **Povezane aplikacije**, kjer so "
+"navedena spletna mesta, ki jih uporabniki uporabljajo. Z izbiro možnosti "
+"**Prekini povezavo** se dostop določenega spletnega mesta ukine: to mesto od "
+"sistema Galette ne prejema več nobenih podatkov, vendar obdrži tiste, ki jih "
+"je že pridobilo."
 
 #: ../usermanual/openid_connect.rst:149
 msgid "When they log out from a site that supports it, members are logged out from Galette as well. Galette may ask them first."
 msgstr ""
+"Če spletno mesto to podpira, se ob odjavi s tega mesta uporabnik samodejno "
+"odjavi tudi iz sistema Galette. Sistem Galette lahko uporabnika pred tem "
+"prosi za potrditev."
 
 #: ../usermanual/openid_connect.rst:151
 msgid "The super administrator is not a member, and cannot sign in elsewhere."
-msgstr ""
+msgstr "Superadministrator ni član in se ne more prijavljati v druge sisteme."
 
 #: ../usermanual/openid_connect.rst:155
 msgid "When an account is deactivated, or when a member no longer fulfils the conditions you have chosen, Galette refuses them from then on. A site where they are already logged in may keep their session open until it expires."
 msgstr ""
+"Če je račun deaktiviran ali če član ne izpolnjuje več določenih pogojev, mu "
+"sistem Galette od tega trenutka dalje zavrne dostop. Spletno mesto, na "
+"katerega je bil uporabnik že prijavljen, lahko ohrani aktivno sejo, dokler "
+"ta ne poteče."
 
 #: ../usermanual/openid_connect.rst:160
 msgid "Coming from the OAuth2 plugin"
-msgstr ""
+msgstr "Prehod z vtičnika OAuth2"
 
 #: ../usermanual/openid_connect.rst:162
 msgid "This feature replaces the OAuth2 plugin. Sites that use it can be imported, with their identifier and secret:"
 msgstr ""
+"Ta funkcija nadomešča vtičnik OAuth2. Spletna mesta, ki uporabljajo ta "
+"vtičnik, je mogoče uvoziti skupaj z njihovimi identifikatorji in skrivnimi "
+"ključi:"
 
 #: ../usermanual/openid_connect.rst:164
 msgid "Keep the ``config.yml`` file of the plugin, and back it up."
 msgstr ""
+"Shranite datoteko ``config.yml`` tega vtičnika in ustvarite njeno varnostno "
+"kopijo."
 
 #: ../usermanual/openid_connect.rst:165
 msgid "Click on **Import applications of the OAuth2 plugin** on the applications page, or use the :ref:`command line <cli_openid>`. Galette displays what will be imported, and why some sites cannot be."
 msgstr ""
+"Na strani z aplikacijami izberite možnost **Uvozi aplikacije iz vtičnika "
+"OAuth2** ali uporabite :ref:`ukazno vrstico <cli_openid>`. Sistem Galette "
+"prikaže seznam elementov, ki bodo uvoženi, ter pojasni, zakaj nekaterih "
+"spletnih mest ni mogoče uvoziti."
 
 #: ../usermanual/openid_connect.rst:166
 msgid "Update the plugin to version 4: it keeps the former addresses alive, so that sites go on working without any change."
 msgstr ""
+"Posodobite vtičnik na različico 4; ta ohranja delovanje prejšnjih naslovov, "
+"kar zagotavlja nemoteno delovanje spletnih mest brez potrebe po spremembah."
 
 #: ../usermanual/openid_connect.rst:168
 msgid "Members have to sign in again on each site, and agree once. Addresses that start with ``http`` are not imported: sites must use ``https``."
 msgstr ""
+"Člani se morajo na vsakem spletnem mestu znova prijaviti in enkrat potrditi "
+"dovoljenje za dostop. Naslovi, ki se začnejo z ``http``, se ne uvozijo; "
+"spletna mesta morajo uporabljati protokol ``https``."
 
 #: ../usermanual/openid_connect.rst:170
 msgid "While the plugin is active, signing in on other sites stays enabled, whatever the setting says: the sites that still use its former addresses rely on it."
 msgstr ""
+"Dokler je vtičnik aktiven, ostaja prijava na druga spletna mesta omogočena, "
+"ne glede na trenutne nastavitve, saj se spletna mesta, ki še vedno "
+"uporabljajo stare naslove, zanašajo nanj."
 
 #: ../usermanual/openid_connect.rst:172
 msgid "Once every site uses the addresses of Galette given above, remove the plugin."
 msgstr ""
+"Ko vsa spletna mesta začnejo uporabljati zgoraj navedene naslove sistema "
+"Galette, vtičnik odstranite."
 
 #: ../usermanual/openid_connect.rst:177
 msgid "Web server configuration"
-msgstr ""
+msgstr "Konfiguracija spletnega strežnika"
 
 #: ../usermanual/openid_connect.rst:179
 msgid "Some servers refuse addresses that start with a dot, which is a good thing for hidden files, but prevents sites from reading ``/.well-known/openid-configuration``."
 msgstr ""
+"Nekateri strežniki zavračajo naslove, ki se začnejo s piko. To je sicer "
+"koristno za skrite datoteke, vendar spletnim mestom preprečuje dostop do "
+"datoteke ``/.well-known/openid-configuration``."
 
 #: ../usermanual/openid_connect.rst:181
 msgid "With Nginx, add this to the configuration of Galette, next to the other ``location`` blocks:"
 msgstr ""
+"Pri strežniku Nginx dodajte naslednje v konfiguracijo za Galette, poleg "
+"drugih blokov ``location``:"
 
 #: ../usermanual/openid_connect.rst:189
 msgid "With Apache, the ``.htaccess`` file provided with Galette is enough, unless the configuration of the server refuses such addresses; ask your hosting provider."
 msgstr ""
+"Pri strežniku Apache zadostuje datoteka ``.htaccess``, ki je priložena "
+"paketu Galette – razen če konfiguracija strežnika takšne naslove zavrača; za "
+"pojasnilo se obrnite na ponudnika gostovanja."
 
 #: ../usermanual/openid_connect.rst:192
 msgid "If something goes wrong"
-msgstr ""
+msgstr "Če pride do težav"
 
 #: ../usermanual/openid_connect.rst:194
 msgid "**Nobody can sign in with Galette until its address is set**: fill in **Galette base URL** in the preferences, with an address that starts with ``https``,"
 msgstr ""
+"**Nihče se ne more prijaviti z Galette, dokler ni nastavljen njen naslov**: "
+"v nastavitvah izpolnite **osnovni URL Galette** z naslovom, ki se začne s "
+"``https``,"
 
 #: ../usermanual/openid_connect.rst:195
 msgid "**The site cannot read the configuration**: the server of the site must be able to reach Galette. Nextcloud and WordPress refuse addresses of a local network by default,"
 msgstr ""
+"**Spletno mesto ne more prebrati konfiguracije**: strežnik spletnega mesta "
+"mora imeti dostop do namestitve Galette. Nextcloud in WordPress privzeto "
+"zavračata naslove iz lokalnega omrežja,"
 
 #: ../usermanual/openid_connect.rst:196
 msgid "**The site refuses members because their email address is not verified**: they can confirm it from their card, with **Confirm this address**. Sites may also have a setting to accept other addresses,"
 msgstr ""
+"**Spletno mesto zavrača člane, ker njihov e-poštni naslov ni potrjen**: "
+"člani ga lahko potrdijo v svojem profilu z izbiro možnosti **Potrdi ta "
+"naslov** (Confirm this address). Nekatera spletna mesta omogočajo tudi "
+"sprejemanje drugih naslovov,"
 
 #: ../usermanual/openid_connect.rst:197
 msgid "**The redirect address is refused**: the one the site sends is not among the **Redirect URIs** of the application in Galette. Copy it from the settings of the site, down to the final slash,"
 msgstr ""
+"**Naslov za preusmeritev je zavrnjen**: naslov, ki ga pošlje spletno mesto, "
+"ni naveden med **URI-ji za preusmeritev** (Redirect URIs) v aplikaciji "
+"znotraj sistema Galette. Kopirajte ga iz nastavitev spletnega mesta "
+"(vključno s končno poševnico),"
 
 #: ../usermanual/openid_connect.rst:198
 msgid "**The secret is refused**: replace it from the page of the application, then enter the new one in the settings of the site,"
 msgstr ""
+"**Skrivni ključ (secret) je zavrnjen**: ustvarite novega na strani "
+"aplikacije v sistemu Galette in ga nato vnesite v nastavitve spletnega mesta,"
 
 #: ../usermanual/openid_connect.rst:199
 msgid "**Information is missing on the site**: it must be both checked in Galette and asked for by the site, in its scopes."
 msgstr ""
+"**Na spletnem mestu manjkajo podatki**: podatki morajo biti označeni v "
+"sistemu Galette, hkrati pa jih mora spletno mesto zahtevati v okviru svojih "
+"obsegov (scopes)."
