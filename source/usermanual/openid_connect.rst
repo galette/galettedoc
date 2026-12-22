@@ -62,7 +62,7 @@ WordPress
 2. From **Settings > OpenID Connect Client**, open **Quick Setup: Import from Discovery Document**, enter ``https://galette.example.org/.well-known/openid-configuration`` and click on **Load Configuration**. The addresses are filled in.
 3. Copy the identifier given by Galette in **Client ID**, and the secret in **Client Secret Key**.
 4. Enter ``openid profile email`` as **OpenID Scope**: it is not filled in by the import.
-5. Enter ``{given_name} {family_name}`` as **Display Name Formatting** to display the name of members rather than their login.
+5. Enter ``{name}`` as **Display Name Formatting** to display the name of members rather than their login.
 6. Click on **Save Changes**.
 
 An account is created in WordPress the first time a member signs in. If an account with the same email address already exists, the member is refused.
