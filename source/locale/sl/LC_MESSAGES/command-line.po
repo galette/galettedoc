@@ -9,10 +9,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-21 18:01+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: 2026-12-21 18:00+0000\n"
-"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Jože Felicijan "
+"<felicijan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "command-line/sl/>\n"
 "Language: sl\n"
@@ -37,7 +37,13 @@ msgstr ""
 "To je dostopno prek skripta ``bin/console`` iz :ref:`namestitvenega imenika "
 "<installationdir>`:"
 
-#: ../command-line.rst:68
+#: ../command-line.rst:76
+msgid ""
+"Commands of :ref:`plugins <plugins>` are listed along, in a group named "
+"after the plugin, such as ``objectslend:reminders``."
+msgstr ""
+
+#: ../command-line.rst:78
 msgid ""
 "The script finds Galette from its own location, not from the current "
 "directory: it can be run from anywhere, from a scheduled task for example, "
@@ -52,33 +58,64 @@ msgstr ""
 "imenikov z namestitvijo Galette, nastavite okoljsko spremenljivko "
 "``GALETTE_DIR`` na tistega, ki ga želite uporabiti."
 
-#: ../command-line.rst:70
+#: ../command-line.rst:80
 msgid ""
-"Some of those commands are meant for developers only (``galette:check-"
-"routes``, ``galette:headers:check``, ``galette:seed-fixtures``, "
-"``galette:twig-cache``, ``galette:twig-pot-references``), and are not "
-"described here."
+"Commands meant for developers are grouped under ``dev:``, such as ``dev:seed-"
+"fixtures``. They are not described here, and are hidden from the list, "
+"except in a Git checkout of Galette; they can be run anyway."
 msgstr ""
-"Nekateri od teh ukazov so namenjeni izključno razvijalcem (``galette:check-"
-"routes``, ``galette:headers:check``, ``galette:seed-fixtures``, "
-"``galette:twig-cache``, ``galette:twig-pot-references``) in tukaj niso "
-"opisani."
 
-#: ../command-line.rst:72
+#: ../command-line.rst:84
+msgid ""
+"Commands are no longer prefixed with ``galette:``: ``galette:plugins:list`` "
+"is now ``plugins:list``, for example. The former names still work, with a "
+"warning; update your scripts and scheduled tasks. A few commands have been "
+"renamed as well:"
+msgstr ""
+
+#: ../command-line.rst:86
+msgid "``galette:mailing:process-queue`` is now ``mailing:process``,"
+msgstr ""
+
+#: ../command-line.rst:87
+msgid "``galette:compile-locales`` is now ``dev:compile-locales``,"
+msgstr ""
+
+#: ../command-line.rst:88
+msgid "``galette:check-routes`` is now ``dev:routes``,"
+msgstr ""
+
+#: ../command-line.rst:89
+msgid "``galette:headers:check`` is now ``dev:headers``,"
+msgstr ""
+
+#: ../command-line.rst:90
+msgid "``galette:seed-fixtures`` is now ``dev:seed-fixtures``,"
+msgstr ""
+
+#: ../command-line.rst:91
+msgid "``galette:twig-cache`` is now ``dev:twig-cache``,"
+msgstr ""
+
+#: ../command-line.rst:92
+msgid "``galette:twig-pot-references`` is now ``dev:pot-references``."
+msgstr ""
+
+#: ../command-line.rst:94
 msgid ""
 "You can obtain help for a specific command by using the ``help`` command:"
 msgstr "Pomoč za določen ukaz lahko dobite z uporabo ukaza ``help``:"
 
-#: ../command-line.rst:79
+#: ../command-line.rst:101
 msgid "Requirements check"
 msgstr "Preverjanje zahtev"
 
-#: ../command-line.rst:81
+#: ../command-line.rst:103
 msgid ""
 "This only check for Galette prerequisites, and has no specific arguments."
 msgstr "To preverja samo predpogoje za Galette in nima posebnih argumentov."
 
-#: ../command-line.rst:85
+#: ../command-line.rst:107
 msgid ""
 "On some systems, PHP configuration may differ between cli and web; therefore "
 "it's recommended to check for requirements from the web script "
@@ -88,15 +125,34 @@ msgstr ""
 "spletnim vmesnikom razlikuje; zato je priporočljivo preveriti zahteve v "
 "spletnem skriptu ``compat_test.php``."
 
-#: ../command-line.rst:88
+#: ../command-line.rst:112
+msgid "Status"
+msgstr ""
+
+#: ../command-line.rst:116
+msgid ""
+"Tells at a glance what is enabled on the instance, and whether something "
+"needs attention:"
+msgstr ""
+
+#: ../command-line.rst:136
+msgid ""
+"Each line is detailed by its own command: ``api:status``, "
+"``secrets:status``, ``feature:status``, ``plugins:list``... Run it as the "
+"user of the web server, like ``secrets:status``: the command fails "
+"when :ref:`stored secrets <cli_secrets>` need attention, so it can be used "
+"for monitoring."
+msgstr ""
+
+#: ../command-line.rst:139
 msgid "Install"
 msgstr "Namesti"
 
-#: ../command-line.rst:90
+#: ../command-line.rst:141
 msgid "This command obviously installs Galette :)"
 msgstr "Ta ukaz očitno namesti Galette :)"
 
-#: ../command-line.rst:120
+#: ../command-line.rst:171
 msgid ""
 "By default, the script will check for an existing configuration file, you "
 "can ignore that using the ``--ignore-config`` option."
@@ -104,7 +160,7 @@ msgstr ""
 "Skript bo privzeto preveril obstoječo konfiguracijsko datoteko, to lahko "
 "prezrete z možnostjo ``--ignore-config``."
 
-#: ../command-line.rst:122
+#: ../command-line.rst:173
 msgid ""
 "The configuration file is only written with the ``--write-config`` option. "
 "Use it for a new installation, unless you write ``config/config.inc.php`` "
@@ -115,7 +171,7 @@ msgstr ""
 "config.inc.php`` pripravite sami; te možnosti ni mogoče kombinirati z ``--"
 "ignore-config``."
 
-#: ../command-line.rst:124
+#: ../command-line.rst:175
 msgid ""
 "Required options that have not been provided on script call will be asked "
 "interactively."
@@ -123,11 +179,11 @@ msgstr ""
 "Zahtevane možnosti, ki niso bile podane ob klicu skripte, bodo zahtevane "
 "interaktivno."
 
-#: ../command-line.rst:172
+#: ../command-line.rst:223
 msgid "Super administrator password"
 msgstr "Geslo superskrbnika"
 
-#: ../command-line.rst:176
+#: ../command-line.rst:227
 msgid ""
 "The super administrator password is normally changed from **My account**, "
 "then **My information**, or from the :ref:`advanced configuration "
@@ -141,7 +197,7 @@ msgstr ""
 "dosti, če geslo pozabite: superadministrator ni član, zato ne more uporabiti "
 "obrazca *forgotten password* za primer pozabljenega gesla."
 
-#: ../command-line.rst:178
+#: ../command-line.rst:229
 msgid ""
 "This command is the way back in. It runs on the machine hosting Galette, and "
 "that access stands as the authentication."
@@ -149,7 +205,7 @@ msgstr ""
 "Ta ukaz je pot nazaj. Zažene se na računalniku, ki gosti Galette, in ta "
 "dostop predstavlja avtentikacijo."
 
-#: ../command-line.rst:198
+#: ../command-line.rst:249
 msgid ""
 "There is no option to pass the password with: it is only ever read from a "
 "hidden prompt, so that it does not end up in your shell history nor in the "
@@ -160,7 +216,7 @@ msgstr ""
 "da ne konča v vaši zgodovini ukazne lupine ali na seznamu procesov stroja. "
 "Vpraša se dvakrat in odgovora se morata ujemati."
 
-#: ../command-line.rst:217
+#: ../command-line.rst:268
 msgid ""
 "The login is displayed so you know which account you just changed, but the "
 "command does not touch it. Change it from **My account**, then **My "
@@ -170,7 +226,7 @@ msgstr ""
 "vendar ga ukaz sam ne spreminja. Spremenite ga v razdelku **Moj račun** in "
 "nato **Moji podatki**, kot običajno."
 
-#: ../command-line.rst:219
+#: ../command-line.rst:270
 msgid ""
 "The new password must satisfy the :ref:`password rules <password_rules>` of "
 "your instance, exactly as it would from the web interface."
@@ -178,25 +234,24 @@ msgstr ""
 "Novo geslo mora izpolnjevati :ref:`pravila za gesla <password_rules>` vaše "
 "instance, povsem enako kot pri uporabi spletnega vmesnika."
 
-#: ../command-line.rst:224
+#: ../command-line.rst:275
 msgid "Two-factor authentication reset"
 msgstr "Ponastavitev dvofaktorske avtentikacije"
 
-#: ../command-line.rst:228
+#: ../command-line.rst:279
 msgid ""
 "The super administrator has no recovery codes, and nobody above it to reset "
 "its :ref:`second factor <pref_2fa>` from the interface. This command is the "
-"way back in when its device is lost; like ``superadmin:password``, "
-"it runs on the machine hosting Galette, and that access stands as the "
-"authentication."
+"way back in when its device is lost; like ``superadmin:password``, it runs "
+"on the machine hosting Galette, and that access stands as the authentication."
 msgstr ""
 "Superadministrator nima obnovitvenih kod, prav tako pa nad njim ni nikogar, "
 "ki bi lahko prek vmesnika ponastavil njegov :ref:`drugi faktor <pref_2fa>`. "
 "Ta ukaz omogoča ponoven dostop v primeru izgube naprave; podobno kot "
-"``superadmin:password`` se izvaja na strežniku, na katerem je "
-"nameščen Galette, pri čemer sam dostop do tega strežnika služi kot overitev."
+"``superadmin:password`` se izvaja na strežniku, na katerem je nameščen "
+"Galette, pri čemer sam dostop do tega strežnika služi kot overitev."
 
-#: ../command-line.rst:245
+#: ../command-line.rst:296
 msgid ""
 "Without option, the command removes the second factor of the super "
 "administrator, which then logs in with its password alone:"
@@ -204,7 +259,7 @@ msgstr ""
 "Brez dodatne možnosti ukaz odstrani drugi dejavnik za superadministratorja, "
 "ki se nato prijavi zgolj s svojim geslom:"
 
-#: ../command-line.rst:261
+#: ../command-line.rst:312
 msgid ""
 "``--login`` targets a member instead, by its login (not its email address); "
 "its recovery codes are dropped as well. Administrators and staff members can "
@@ -217,7 +272,7 @@ msgstr ""
 "strani člana <member_2fa_reset>`; ta ukaz je na voljo za primere, ko se "
 "nihče ne more prijaviti, da bi to izvedel."
 
-#: ../command-line.rst:262
+#: ../command-line.rst:313
 msgid ""
 "``--clock`` keeps the second factor, and only forgets the last code accepted "
 "for the account. This is what is needed after :ref:`the server clock went "
@@ -227,7 +282,7 @@ msgstr ""
 "sprejeta za ta račun. To je potrebno v primeru, ko :ref:`ura na strežniku "
 "teče nazaj <faq_2fa>`."
 
-#: ../command-line.rst:264
+#: ../command-line.rst:315
 msgid ""
 "Whatever the case, a lock on the account after too many wrong codes is "
 "lifted too, and the reset is recorded in the history."
@@ -235,14 +290,14 @@ msgstr ""
 "Kakorkoli že, odpravi se tudi blokada računa, do katere je prišlo zaradi "
 "prevelikega števila napačnih kod, ponastavitev pa se zabeleži v zgodovini."
 
-#: ../command-line.rst:266
+#: ../command-line.rst:317
 msgid ""
 "The command asks for confirmation; pass ``--force`` to run it without a "
 "terminal."
 msgstr ""
 "Ukaz zahteva potrditev; za izvedbo brez terminala uporabite ``--force``."
 
-#: ../command-line.rst:270
+#: ../command-line.rst:321
 msgid ""
 "``--policy-off`` has been removed, along with the policy it "
 "selected; :ref:`suspending the second factor <cli_twofactor_suspend>` "
@@ -252,11 +307,11 @@ msgstr ""
 "izbirala; nadomešča jo :ref:`začasna ustavitev drugega faktorja "
 "<cli_twofactor_suspend>`."
 
-#: ../command-line.rst:275
+#: ../command-line.rst:326
 msgid "Two-factor authentication suspension"
 msgstr "Začasna ustavitev dvofaktorske avtentikacije"
 
-#: ../command-line.rst:279
+#: ../command-line.rst:330
 msgid ""
 "When nobody can give a code the server accepts -- its clock drifted, an "
 "update went wrong -- resetting every account one after the other is the "
@@ -271,7 +326,7 @@ msgstr ""
 "zahtevanje kod na celotni instanci, pri čemer pa vsi obstoječi drugi "
 "dejavniki preverjanja ostanejo nespremenjeni."
 
-#: ../command-line.rst:306
+#: ../command-line.rst:357
 msgid ""
 "While it runs, everybody logs in with their password alone, the super "
 "administrator included, and nobody is sent to enable a second factor, "
@@ -284,7 +339,7 @@ msgstr ""
 "Administratorje in zaposlene na to opozarja pasica z napisom **Dvofaktorsko "
 "preverjanje začasno onemogočeno**."
 
-#: ../command-line.rst:308
+#: ../command-line.rst:359
 msgid ""
 "The suspension ends on its own: codes are asked for again without anybody "
 "having to do anything, so it cannot be forgotten. ``--resume`` ends it "
@@ -297,30 +352,30 @@ msgstr ""
 "pravil instance, začasna ustavitev in njen zaključek pa se zabeležita v "
 "zgodovini."
 
-#: ../command-line.rst:313
+#: ../command-line.rst:364
 msgid "Stored secrets"
 msgstr "Shranjene skrivnosti"
 
-#: ../command-line.rst:317
+#: ../command-line.rst:368
 msgid ""
 ":ref:`Secrets such as the SMTP password <stored_secrets>` are stored "
-"encrypted. ``secrets:status`` tells whether everything is in order, "
-"without ever displaying a secret. Run it as the user of your web server, the "
-"only one able to read the encryption key:"
+"encrypted. ``secrets:status`` tells whether everything is in order, without "
+"ever displaying a secret. Run it as the user of your web server, the only "
+"one able to read the encryption key:"
 msgstr ""
 ":ref:`Skrivnosti, kot je geslo za SMTP <stored_secrets>`, so shranjene v "
-"šifrirani obliki. Ukaz ``secrets:status`` preveri, ali je vse v "
-"redu, ne da bi pri tem razkril katero koli skrivnost. Zaženite ga kot "
-"uporabnik, pod katerim deluje vaš spletni strežnik – to je namreč edini "
-"uporabnik, ki lahko prebere šifrirni ključ:"
+"šifrirani obliki. Ukaz ``secrets:status`` preveri, ali je vse v redu, ne da "
+"bi pri tem razkril katero koli skrivnost. Zaženite ga kot uporabnik, pod "
+"katerim deluje vaš spletni strežnik – to je namreč edini uporabnik, ki lahko "
+"prebere šifrirni ključ:"
 
-#: ../command-line.rst:342
+#: ../command-line.rst:393
 msgid "**In clear** counts the secrets that are not encrypted yet,"
 msgstr ""
 "**V nešifrirani obliki (In clear)** – prikazuje število skrivnosti, ki še "
 "niso šifrirane,"
 
-#: ../command-line.rst:343
+#: ../command-line.rst:394
 msgid ""
 "**Unreadable** counts those encrypted with another key: restore it, or "
 "see :ref:`what to do when the key is lost <lost_encryption_key>`,"
@@ -329,7 +384,7 @@ msgstr ""
 "z drugim ključem; v tem primeru obnovite pravi ključ ali "
 "preverite, :ref:`kaj storiti, če ste ključ izgubili <lost_encryption_key>`,"
 
-#: ../command-line.rst:344
+#: ../command-line.rst:395
 msgid ""
 "**Provided by environment** lists the :ref:`passwords provided by the server "
 "<provided_secrets>`."
@@ -337,7 +392,7 @@ msgstr ""
 "**Zagotovljene prek okolja (Provided by environment)** – navaja :ref:`gesla, "
 "ki jih zagotavlja strežnik <provided_secrets>`."
 
-#: ../command-line.rst:346
+#: ../command-line.rst:397
 msgid ""
 "The command fails when there is no valid key, or when a secret is in clear "
 "or unreadable, so it can be used for monitoring."
@@ -345,39 +400,37 @@ msgstr ""
 "Če veljavnega ključa ni, ali pa so nekatere skrivnosti nešifrirane oziroma "
 "neberljive, ukaz javi napako, zato ga je mogoče uporabiti za namene nadzora."
 
-#: ../command-line.rst:348
+#: ../command-line.rst:399
 msgid ""
-"``secrets:encrypt`` encrypts the secrets still in clear. The update "
-"to Galette 2.0 already does it: you only need this command if the key could "
-"not be created at that time."
+"``secrets:encrypt`` encrypts the secrets still in clear. The update to "
+"Galette 2.0 already does it: you only need this command if the key could not "
+"be created at that time."
 msgstr ""
-"Ukaz ``secrets:encrypt`` šifrira skrivnosti, ki so še vedno v "
-"nešifrirani obliki. Pri posodobitvi na različico Galette 2.0 se to izvede "
-"samodejno; ta ukaz boste torej potrebovali le, če ključa takrat ni bilo "
-"mogoče ustvariti."
+"Ukaz ``secrets:encrypt`` šifrira skrivnosti, ki so še vedno v nešifrirani "
+"obliki. Pri posodobitvi na različico Galette 2.0 se to izvede samodejno; ta "
+"ukaz boste torej potrebovali le, če ključa takrat ni bilo mogoče ustvariti."
 
-#: ../command-line.rst:357
+#: ../command-line.rst:408
 msgid "Experimental features"
 msgstr "Eksperimentalne lastnosti"
 
-#: ../command-line.rst:361
+#: ../command-line.rst:412
 msgid ""
 ":ref:`Experimental features <experimental_features>` can be turned on and "
 "off from the command line as well as from the advanced configuration page. "
-"``feature:status`` lists them with their status, "
-"``feature:enable`` turns one on, along with the features it "
-"requires, and ``feature:disable`` turns one off, along with the "
-"features that require it; ``--all`` turns them all off:"
+"``feature:status`` lists them with their status, ``feature:enable`` turns "
+"one on, along with the features it requires, and ``feature:disable`` turns "
+"one off, along with the features that require it; ``--all`` turns them all "
+"off:"
 msgstr ""
 ":ref:`Eksperimentalne funkcije <experimental_features>` je mogoče vklopiti "
 "in izklopiti prek ukazne vrstice ali na strani z naprednimi nastavitvami. "
 "Ukaz ``feature:status`` prikaže seznam funkcij in njihovo stanje, "
-"``feature:enable`` vklopi določeno funkcijo (skupaj s funkcijami, ki "
-"jih ta potrebuje), ``feature:disable`` pa jo izklopi (skupaj s "
-"funkcijami, ki so od nje odvisne); z uporabo možnosti ``--all`` lahko "
-"izklopite vse funkcije:"
+"``feature:enable`` vklopi določeno funkcijo (skupaj s funkcijami, ki jih ta "
+"potrebuje), ``feature:disable`` pa jo izklopi (skupaj s funkcijami, ki so od "
+"nje odvisne); z uporabo možnosti ``--all`` lahko izklopite vse funkcije:"
 
-#: ../command-line.rst:368
+#: ../command-line.rst:419
 msgid ""
 "A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant cannot be "
 "changed from there."
@@ -385,11 +438,11 @@ msgstr ""
 "Funkcionalnosti, deklarirane v konstanti ``GALETTE_FEATURE_FLAGS``, na tem "
 "mestu ni mogoče spremeniti."
 
-#: ../command-line.rst:373
+#: ../command-line.rst:424
 msgid "Translations"
 msgstr "Prevodi"
 
-#: ../command-line.rst:375
+#: ../command-line.rst:426
 msgid ""
 "Translations are compiled into files Galette reads. Release archives ship "
 "them compiled; from a Git checkout, or after changing a translation file, "
@@ -399,7 +452,7 @@ msgstr ""
 "datoteke že prevedene; če pa uporabljate različico iz repozitorija Git ali "
 "ste spremenili datoteko s prevodom, jih lahko prevedete z ukazom:"
 
-#: ../command-line.rst:381
+#: ../command-line.rst:432
 msgid ""
 "Only outdated files are compiled again, unless ``--force`` is passed. A "
 "plugin directory can be given to compile the translations of that plugin "
@@ -409,11 +462,76 @@ msgstr ""
 "force``. Navesti je mogoče tudi mapo vtičnika, s čimer se prevedejo le "
 "prevodi tega vtičnika."
 
-#: ../command-line.rst:386
+#: ../command-line.rst:437
+msgid "Scheduled tasks"
+msgstr ""
+
+#: ../command-line.rst:441
+msgid ""
+"Some work is done in the background: sending :ref:`reminders <reminders>`, "
+"draining the :ref:`mailing queue <mailing_queue_cron>`, "
+"sending :ref:`webhooks <webhooks_cron>`, and the tasks of plugins, such as "
+"the reminders of the Objects Lend plugin. The ``cron`` command runs all of "
+"them; a single cron task is enough for the whole instance:"
+msgstr ""
+
+#: ../command-line.rst:447
+msgid ""
+"Use the user of your web server, ``apache`` or ``www-data`` depending on "
+"your system. Each task decides by itself what is due, so running the command "
+"often sends nothing twice: reminders still go out once, and webhooks are "
+"attempted again only when their time has come."
+msgstr ""
+
+#: ../command-line.rst:449
+msgid ""
+"The command stays silent unless something failed, so cron only writes to you "
+"when there is a reason to. A failing task does not prevent the others from "
+"running, and the command ends in error once they all ran. ``-v`` tells what "
+"each task did."
+msgstr ""
+
+#: ../command-line.rst:451
+msgid ""
+"Members are not emailed in the middle of the night: membership reminders "
+"wait for the hour set in the :ref:`email preferences <pref_email>`, 08:00 by "
+"default, and the reminders of the Objects Lend plugin for the one set in its "
+"own preferences. The hour is the one of the server, as set by the "
+"``date.timezone`` setting of PHP. ``--now`` sends what is due at once, "
+"whatever the time:"
+msgstr ""
+
+#: ../command-line.rst:457
+msgid ""
+"Two runs never overlap: when a run lasts longer than the interval, the next "
+"one stops at once and reports it."
+msgstr ""
+
+#: ../command-line.rst:459
+msgid ""
+"``--list`` shows the tasks, those of plugins included, and ``--only`` runs "
+"one of them:"
+msgstr ""
+
+#: ../command-line.rst:475
+msgid ""
+"Reminders and the mailing queue need the address of your instance, since "
+"there is no incoming request to guess it from: set ``pref_galette_url`` from "
+"the :ref:`advanced configuration <advanced_config>`, or keep the "
+"``GALETTE_URI`` constant."
+msgstr ""
+
+#: ../command-line.rst:477
+msgid ""
+"The scripts of the ``cron`` directory, and the commands below, still work; "
+"there is no need to schedule them along with the ``cron`` command."
+msgstr ""
+
+#: ../command-line.rst:482
 msgid "Mailing queue"
 msgstr "Čakalna vrsta za pošiljanje"
 
-#: ../command-line.rst:390
+#: ../command-line.rst:486
 msgid ""
 "When :ref:`sending limits <mail_throttling>` are configured, mass mailings "
 "and reminders are queued rather than sent in one go. This command drains "
@@ -423,7 +541,7 @@ msgstr ""
 "množična pošiljanja in opomniki v čakalni vrsti, namesto da bi bili poslani "
 "naenkrat. Ta ukaz črpa tisto, kar je na čakanju:"
 
-#: ../command-line.rst:405
+#: ../command-line.rst:501
 msgid ""
 "Nothing is sent until that question is answered. Pass ``--force`` to skip "
 "it, which is what an unattended run needs: without it, a non-interactive "
@@ -434,7 +552,7 @@ msgstr ""
 "neinteraktivnega klica ni mogoče potrditi in se namesto pošiljanja ustavi z "
 "napako."
 
-#: ../command-line.rst:411
+#: ../command-line.rst:507
 msgid ""
 "For more complete documentation, see :ref:`draining the mail queue "
 "<mailing_queue_cron>`, and the :ref:`progress page <mailing_queue>` it "
@@ -444,11 +562,11 @@ msgstr ""
 "vrste <mailing_queue_cron>` in :ref:`stran napredka <mailing_queue>`, ki jo "
 "izprazni."
 
-#: ../command-line.rst:416
+#: ../command-line.rst:512
 msgid "Cache"
 msgstr "Predpomnilnik"
 
-#: ../command-line.rst:420
+#: ../command-line.rst:516
 msgid ""
 "The cache can be cleared from the :ref:`advanced configuration "
 "<advanced_config_cache>` page. This command does the same from the machine "
@@ -459,7 +577,7 @@ msgstr ""
 "katerem je nameščen sistem Galette, poleg tega pa omogoča tudi brisanje "
 "posameznih predpomnilnikov."
 
-#: ../command-line.rst:422
+#: ../command-line.rst:518
 msgid ""
 "Files are removed as the user running the command. Run it as the user of the "
 "web server, ``apache`` or ``www-data`` depending on your system, or the web "
@@ -470,7 +588,7 @@ msgstr ""
 "``apache`` ali ``www-data`` – sicer spletni strežnik morda ne bo mogel "
 "odstraniti ali prepisati teh datotek:"
 
-#: ../command-line.rst:433
+#: ../command-line.rst:529
 msgid ""
 "Without argument, the command clears what the advanced configuration page "
 "clears. ``--list`` shows every cache, what it holds, and whether it is "
@@ -480,7 +598,7 @@ msgstr ""
 "nastavitve. ``--list`` prikaže vse predpomnilnike, njihovo vsebino ter "
 "podatek, ali se privzeto počistijo:"
 
-#: ../command-line.rst:455
+#: ../command-line.rst:551
 msgid ""
 "Name one or several caches to clear only them, including those that are not "
 "cleared by default:"
@@ -488,7 +606,7 @@ msgstr ""
 "Navedite enega ali več predpomnilnikov, če želite počistiti samo te – "
 "vključno s tistimi, ki se privzeto ne počistijo:"
 
-#: ../command-line.rst:463
+#: ../command-line.rst:559
 msgid ""
 "OPcache cannot be reset from here: the command line has an OPcache of its "
 "own, the one of the web server is only reset from the advanced configuration "
@@ -498,11 +616,11 @@ msgstr ""
 "OPcache, tistega na spletnem strežniku pa je mogoče ponastaviti le prek "
 "strani z naprednimi nastavitvami."
 
-#: ../command-line.rst:468
+#: ../command-line.rst:564
 msgid "Webhooks"
 msgstr "Spletni kljuke"
 
-#: ../command-line.rst:472
+#: ../command-line.rst:568
 msgid ""
 "Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones "
 "and those waiting for a new attempt:"
@@ -510,7 +628,7 @@ msgstr ""
 "Pošlje obvestila prek :ref:`spletnih kljukic (webhooks) <webhooks>`, ki so "
 "na vrsti za pošiljanje – tako nova kot tista, ki čakajo na ponovni poskus:"
 
-#: ../command-line.rst:480
+#: ../command-line.rst:576
 msgid ""
 "At most 50 notifications are sent per run; ``--limit`` changes that number. "
 "For more complete documentation, see :ref:`sending webhooks in the "
@@ -521,54 +639,58 @@ msgstr ""
 "glejte :ref:`pošiljanje spletnih kljukic (webhookov) v ozadju "
 "<webhooks_cron>`."
 
-#: ../command-line.rst:482
+#: ../command-line.rst:578
 msgid ""
-"``webhooks:enable`` and ``webhooks:disable`` turn webhooks "
-"on and off for the whole instance, as the :ref:`setting <webhooks_enable>` "
-"does. Nothing is sent while they are off, and notifications are kept: once "
-"webhooks are enabled again, run ``webhooks:process`` to send them."
+"``webhooks:enable`` and ``webhooks:disable`` turn webhooks on and off for "
+"the whole instance, as the :ref:`setting <webhooks_enable>` does. Nothing is "
+"sent while they are off, and notifications are kept: once webhooks are "
+"enabled again, run ``webhooks:process`` to send them."
 msgstr ""
-"Ukaza ``webhooks:enable`` in ``webhooks:disable`` omogočita "
-"oziroma onemogočita spletne kljuke (webhooks) za celotno instanco, podobno "
-"kot to stori :ref:`nastavitev <webhooks_enable>`. Ko so spletne kljuke "
-"onemogočene, se ne pošilja ničesar, vendar se obvestila shranijo; ko spletne "
-"kljuke znova omogočite, za njihovo pošiljanje zaženite ukaz "
-"``webhooks:process``."
+"Ukaza ``webhooks:enable`` in ``webhooks:disable`` omogočita oziroma "
+"onemogočita spletne kljuke (webhooks) za celotno instanco, podobno kot to "
+"stori :ref:`nastavitev <webhooks_enable>`. Ko so spletne kljuke onemogočene, "
+"se ne pošilja ničesar, vendar se obvestila shranijo; ko spletne kljuke znova "
+"omogočite, za njihovo pošiljanje zaženite ukaz ``webhooks:process``."
 
-#: ../command-line.rst:487
+#: ../command-line.rst:583
 msgid "REST API"
 msgstr "REST API"
 
-#: ../command-line.rst:491
+#: ../command-line.rst:587
+#, fuzzy
+#| msgid ""
+#| "``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and "
+#| "off, as the setting does; tokens and applications are kept. "
+#| "``api:status`` tells whether requests are answered: both the setting and "
+#| "the ``api`` :ref:`experimental feature <experimental_features>` must be "
+#| "on."
 msgid ""
-"``api:enable`` and ``api:disable`` turn the :ref:`REST API "
-"<api>` on and off, as the setting does; tokens and applications are kept. "
-"``api:status`` tells whether requests are answered: both the setting "
-"and the ``api`` :ref:`experimental feature <experimental_features>` must be "
-"on."
+"``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and "
+"off, as the setting does; tokens and applications are kept. ``api:status`` "
+"tells whether it is on."
 msgstr ""
 "Ukaza ``api:enable`` in ``api:disable`` vklopita oziroma "
 "izklopita :ref:`REST API <api>`, podobno kot to stori ustrezna nastavitev; "
-"žetoni in aplikacije pri tem ostanejo ohranjeni. Ukaz ``api:status`` "
-"poda informacijo o tem, ali se na zahteve odgovarja: za to morata biti "
-"vključena tako nastavitev kot tudi :ref:`eksperimentalna funkcija "
+"žetoni in aplikacije pri tem ostanejo ohranjeni. Ukaz ``api:status`` poda "
+"informacijo o tem, ali se na zahteve odgovarja: za to morata biti vključena "
+"tako nastavitev kot tudi :ref:`eksperimentalna funkcija "
 "<experimental_features>` ``api``."
 
-#: ../command-line.rst:497
+#: ../command-line.rst:593
 msgid ""
 ":ref:`Tokens of the REST API <api_tokens>` can be managed from the command "
-"line as well. ``api:token:create`` creates one for the member whose "
-"login is given, and displays it once; ``--name`` tells what it is used for, "
-"and ``--expires`` sets an expiration date, such as ``2027-06-30`` or ``\"+90 "
+"line as well. ``api:token:create`` creates one for the member whose login is "
+"given, and displays it once; ``--name`` tells what it is used for, and ``--"
+"expires`` sets an expiration date, such as ``2027-06-30`` or ``\"+90 "
 "days\"``:"
 msgstr ""
 ":ref:`Žetone za API REST <api_tokens>` je mogoče upravljati tudi prek ukazne "
-"vrstice. Ukaz ``api:token:create`` ustvari žeton za člana z "
-"navedenim uporabniškim imenom in ga enkrat prikaže; parameter ``--name`` "
-"določa namen uporabe, parameter ``--expires`` pa nastavi datum poteka "
-"veljavnosti, na primer ``2027-06-30`` ali ``\"+90 days\"``:"
+"vrstice. Ukaz ``api:token:create`` ustvari žeton za člana z navedenim "
+"uporabniškim imenom in ga enkrat prikaže; parameter ``--name`` določa namen "
+"uporabe, parameter ``--expires`` pa nastavi datum poteka veljavnosti, na "
+"primer ``2027-06-30`` ali ``\"+90 days\"``:"
 
-#: ../command-line.rst:503
+#: ../command-line.rst:599
 msgid ""
 "``--allow-ip`` limits the token to an IP address or range; repeat it to "
 "allow several ones:"
@@ -576,74 +698,73 @@ msgstr ""
 "``--allow-ip`` omeji žeton na naslov IP ali obseg naslovov IP; ponovite ga, "
 "če želite omogočiti več naslovov:"
 
-#: ../command-line.rst:509
+#: ../command-line.rst:605
 msgid ""
-"``api:token:list`` lists the tokens, those of one member only with "
-"``--login``, and ``api:token:revoke`` revokes the token whose "
-"identifier is given, as shown by the list."
+"``api:token:list`` lists the tokens, those of one member only with ``--"
+"login``, and ``api:token:revoke`` revokes the token whose identifier is "
+"given, as shown by the list."
 msgstr ""
-"``api:token:list`` izpiše žetone (z uporabo ``--login`` le žetone "
-"določenega člana), ``api:token:revoke`` pa prekliče žeton z "
-"navedenim identifikatorjem, kot je razvidno iz seznama."
+"``api:token:list`` izpiše žetone (z uporabo ``--login`` le žetone določenega "
+"člana), ``api:token:revoke`` pa prekliče žeton z navedenim identifikatorjem, "
+"kot je razvidno iz seznama."
 
-#: ../command-line.rst:514
+#: ../command-line.rst:610
 msgid "Applications members sign in on"
 msgstr "Prijava članov v aplikacije"
 
-#: ../command-line.rst:518
+#: ../command-line.rst:614
 msgid ""
 "``openid:enable`` lets members :ref:`sign in on other sites "
 "<openid_connect>`, and ``openid:disable`` stops it without deleting "
 "anything. The security parameters of the preferences do the same."
 msgstr ""
-"``openid:enable`` članom omogoča :ref:`prijavo na drugih spletnih "
-"mestih <openid_connect>`, ``openid:disable`` pa to onemogoči, ne da "
-"bi pri tem karkoli izbrisal. Enako funkcijo opravljajo tudi varnostni "
-"parametri v nastavitvah."
+"``openid:enable`` članom omogoča :ref:`prijavo na drugih spletnih mestih "
+"<openid_connect>`, ``openid:disable`` pa to onemogoči, ne da bi pri tem "
+"karkoli izbrisal. Enako funkcijo opravljajo tudi varnostni parametri v "
+"nastavitvah."
 
-#: ../command-line.rst:520
+#: ../command-line.rst:616
 msgid ""
 "These commands, and the ``oauth:*`` ones below, only exist when the "
 "``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`."
 msgstr ""
-"Ti ukazi ter spodnji ukazi ``oauth:*`` so na voljo le, če je "
-"naložena razširitev PHP ``openssl``; glejte :ref:`predpogoje <prerequis>`."
+"Ti ukazi ter spodnji ukazi ``oauth:*`` so na voljo le, če je naložena "
+"razširitev PHP ``openssl``; glejte :ref:`predpogoje <prerequis>`."
 
-#: ../command-line.rst:522
+#: ../command-line.rst:618
 msgid ""
-"``oauth:import-plugin`` imports the :ref:`applications of the OAuth2 "
-"plugin <openid_connect_plugin>`. With ``--dry-run``, it only tells what "
-"would be imported, and why some applications cannot be; ``--file`` tells "
-"where the ``config.yml`` file is, if it is not in the plugin directory:"
+"``oauth:import-plugin`` imports the :ref:`applications of the OAuth2 plugin "
+"<openid_connect_plugin>`. With ``--dry-run``, it only tells what would be "
+"imported, and why some applications cannot be; ``--file`` tells where the "
+"``config.yml`` file is, if it is not in the plugin directory:"
 msgstr ""
 "``oauth:import-plugin`` uvozi :ref:`aplikacije vtičnika OAuth2 "
 "<openid_connect_plugin>`. Z uporabo ``--dry-run`` ukaz zgolj prikaže, kaj bi "
 "bilo uvoženo in zakaj določenih aplikacij ni mogoče uvoziti; parameter ``--"
 "file`` določa lokacijo datoteke ``config.yml``, če ta ni v mapi vtičnika:"
 
-#: ../command-line.rst:528
+#: ../command-line.rst:624
 msgid ""
 "``oauth:key:rotate`` replaces the key Galette signs its answers "
 "to :ref:`other sites <openid_connect>` with. There is no need to run it, "
 "unless you think that someone else may have read your database and your "
 "configuration files. Sites get the new key by themselves."
 msgstr ""
-"Ukaz ``oauth:key:rotate`` zamenja ključ, s katerim Galette podpisuje "
-"svoje odgovore, namenjene :ref:`drugim spletnim mestom <openid_connect>`. "
-"Uporaba tega ukaza ni potrebna, razen če menite, da je nekdo drug morda "
-"pridobil dostop do vaše zbirke podatkov in konfiguracijskih datotek. Spletna "
-"mesta bodo nov ključ pridobila samodejno."
+"Ukaz ``oauth:key:rotate`` zamenja ključ, s katerim Galette podpisuje svoje "
+"odgovore, namenjene :ref:`drugim spletnim mestom <openid_connect>`. Uporaba "
+"tega ukaza ni potrebna, razen če menite, da je nekdo drug morda pridobil "
+"dostop do vaše zbirke podatkov in konfiguracijskih datotek. Spletna mesta "
+"bodo nov ključ pridobila samodejno."
 
-#: ../command-line.rst:533
+#: ../command-line.rst:629
 msgid "Plugins commands"
 msgstr "Ukazi vtičnikov"
 
-#: ../command-line.rst:535
-msgid ""
-"You can list existing plugins using the ``plugins:list`` command:"
+#: ../command-line.rst:631
+msgid "You can list existing plugins using the ``plugins:list`` command:"
 msgstr "Obstoječe vtičnike lahko naštejete z ukazom ``plugins:list``:"
 
-#: ../command-line.rst:550
+#: ../command-line.rst:646
 msgid ""
 "``--enabled`` and ``--disabled`` only list enabled or disabled plugins; ``--"
 "complete`` displays everything about each plugin, such as its description, "
@@ -654,27 +775,27 @@ msgstr ""
 "njegov opis, avtor, podatek o tem, ali vtičnik uporablja zbirko podatkov, "
 "ter razlog, zakaj je onemogočen."
 
-#: ../command-line.rst:552
+#: ../command-line.rst:648
 msgid "Available commands are:"
 msgstr "Razpoložljivi ukazi so:"
 
-#: ../command-line.rst:554
+#: ../command-line.rst:650
 msgid "``plugins:disable``: disable a plugin"
 msgstr "``plugins:disable``: onemogoči vtičnik"
 
-#: ../command-line.rst:555
+#: ../command-line.rst:651
 msgid "``plugins:enable``: enable a plugin"
 msgstr "``plugins:enable``: omogoči vtičnik"
 
-#: ../command-line.rst:556
+#: ../command-line.rst:652
 msgid ""
-"``plugins:install-db``: install a plugin database, or update it when "
-"the plugin needs it"
+"``plugins:install-db``: install a plugin database, or update it when the "
+"plugin needs it"
 msgstr ""
-"``plugins:install-db``: namesti zbirko podatkov vtičnika ali jo "
-"posodobi, ko to vtičnik zahteva"
+"``plugins:install-db``: namesti zbirko podatkov vtičnika ali jo posodobi, ko "
+"to vtičnik zahteva"
 
-#: ../command-line.rst:560
+#: ../command-line.rst:656
 msgid ""
 "Plugin database installation will remove any existing plugin tables! A "
 "plugin that needs an update keeps its data: only its update scripts are run."
@@ -683,7 +804,7 @@ msgstr ""
 "vtičnika! Vtičnik, ki potrebuje posodobitev, ohrani svoje podatke: izvedejo "
 "se le njegovi skripti za posodobitev."
 
-#: ../command-line.rst:562
+#: ../command-line.rst:658
 msgid ""
 "For every plugin related command, you can precise which plugin(s) you want "
 "to act on, use the ``--all`` flag or either rely on interactive mode:"
@@ -691,6 +812,17 @@ msgstr ""
 "Za vsak ukaz, povezan z vtičnikom, lahko določite, na katerega(e) "
 "vtičnika(e) želite ukrepati, uporabite zastavico ``--all`` ali pa se "
 "zanašate na interaktivni način:"
+
+#~ msgid ""
+#~ "Some of those commands are meant for developers only (``galette:check-"
+#~ "routes``, ``galette:headers:check``, ``galette:seed-fixtures``, "
+#~ "``galette:twig-cache``, ``galette:twig-pot-references``), and are not "
+#~ "described here."
+#~ msgstr ""
+#~ "Nekateri od teh ukazov so namenjeni izključno razvijalcem "
+#~ "(``galette:check-routes``, ``galette:headers:check``, ``galette:seed-"
+#~ "fixtures``, ``galette:twig-cache``, ``galette:twig-pot-references``) in "
+#~ "tukaj niso opisani."
 
 #~ msgid ""
 #~ "``--policy-off`` disables two-factor authentication for the whole "

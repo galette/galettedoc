@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-21 18:01+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: 2026-12-21 10:11+0000\n"
 "Last-Translator: Alexey Carterline "
 "<carterline@users.noreply.hosted.weblate.org>\n"
@@ -183,13 +183,20 @@ msgstr ""
 
 #: ../usermanual/webhooks.rst:96
 msgid ""
+"Contributions and transactions carry a ``currency`` key: the ISO 4217 code "
+"of the :ref:`currency of the association <pref_currency>`, such as ``EUR``, "
+"or ``null`` when it is not set."
+msgstr ""
+
+#: ../usermanual/webhooks.rst:98
+msgid ""
 "Members fields follow the :ref:`core fields access rights <fields_acls>`: a "
 "field is sent only if a user with the webhook **data access level** - staff "
 "member or administrator - is allowed to see it. The password is never sent, "
 "whatever the level. Choose the lowest level the service actually needs."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:98
+#: ../usermanual/webhooks.rst:100
 msgid ""
 "Since a webhook gives access to the data it sends, through its address and "
 "its deliveries log, a webhook whose access level is higher than yours is not "
@@ -197,7 +204,7 @@ msgid ""
 "permission only sees and manages staff member level webhooks."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:100
+#: ../usermanual/webhooks.rst:102
 msgid ""
 "Data is filtered when the notification is queued. If the access level of a "
 "webhook is lowered afterwards, its notifications still waiting are given up "
@@ -205,7 +212,7 @@ msgid ""
 "**Send again**."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:102
+#: ../usermanual/webhooks.rst:104
 msgid ""
 "Contributions and transactions carry their type and payment type labels as "
 "they are stored, not translated, and a short summary of the member they "
@@ -215,35 +222,35 @@ msgid ""
 "are removed."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:104
+#: ../usermanual/webhooks.rst:106
 msgid "Requests also have the following headers:"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:106
+#: ../usermanual/webhooks.rst:108
 msgid ""
 "**webhook-id**: an identifier of the notification. It stays the same when a "
 "notification is sent again, so the receiver can ignore one it already "
 "handled,"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:107
+#: ../usermanual/webhooks.rst:109
 msgid ""
 "**webhook-timestamp**: when the request was signed, as a Unix timestamp,"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:108
+#: ../usermanual/webhooks.rst:110
 msgid "**webhook-signature**: the signature of the request,"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:109
+#: ../usermanual/webhooks.rst:111
 msgid "**User-Agent**: ``Galette/`` followed by the Galette version."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:114
+#: ../usermanual/webhooks.rst:116
 msgid "Checking signatures"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:116
+#: ../usermanual/webhooks.rst:118
 msgid ""
 "Requests are signed following the `Standard Webhooks <https://"
 "www.standardwebhooks.com/>`_ specification, and libraries checking them "
@@ -252,7 +259,7 @@ msgid ""
 "signed more than a few minutes ago."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:118
+#: ../usermanual/webhooks.rst:120
 msgid ""
 "Without such a library, the check goes as follows: the secret is the part "
 "after ``whsec_``, base64 decoded. The signature is the base64 encoded HMAC-"
@@ -260,17 +267,17 @@ msgid ""
 "joined with dots, prefixed with ``v1,``. In PHP:"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:141
+#: ../usermanual/webhooks.rst:143
 msgid ""
 "Use the raw body exactly as received: decoding then encoding JSON again "
 "changes it, and the signature no longer matches."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:144
+#: ../usermanual/webhooks.rst:146
 msgid "Deliveries and retries"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:146
+#: ../usermanual/webhooks.rst:148
 msgid ""
 "A notification is delivered when the service answers with a ``2xx`` status "
 "code. Any other answer, no answer within 5 seconds, or a redirection - "
@@ -279,121 +286,128 @@ msgid ""
 "after the previous attempt. After 6 failed attempts, Galette gives up."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:148
+#: ../usermanual/webhooks.rst:150
 msgid ""
 "A ``410 Gone`` answer means the service no longer wants notifications: "
 "Galette deactivates the webhook right away. Activate it again from its form "
 "when needed."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:150
+#: ../usermanual/webhooks.rst:152
 msgid ""
 "The **Deliveries** page of each webhook lists the last notifications, with "
 "their status, the last answer received, the number of attempts and the data "
 "sent:"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:152
+#: ../usermanual/webhooks.rst:154
 msgid ""
 "**Send a test event**: sends a ``webhook.ping`` event right away, and tells "
 "whether it was delivered. Handy to check the address and the signature check "
 "of the receiver,"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:153
+#: ../usermanual/webhooks.rst:155
 msgid ""
 "**Send again**: sends a notification again right away, failed or not, with "
 "the same ``webhook-id``."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:155
+#: ../usermanual/webhooks.rst:157
 msgid ""
 "An inactive webhook does not receive new notifications. Those already "
 "waiting are kept, and sent once it is activated again. **Send a test event** "
 "and **Send again** work on an inactive webhook as well."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:157
+#: ../usermanual/webhooks.rst:159
 msgid "Webhook deliveries"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:162
+#: ../usermanual/webhooks.rst:164
 msgid ""
 "Delivered and failed notifications are removed 30 days after their last "
 "attempt, each time notifications are sent, at the end of a request "
 "or :ref:`in the background <webhooks_cron>`."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:167
+#: ../usermanual/webhooks.rst:169
 msgid "Sending in the background"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:169
+#: ../usermanual/webhooks.rst:171
 msgid ""
 "Galette only stores notifications while it records a change, and sends them "
 "afterwards: a failing service never prevents a change from being recorded."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:171
+#: ../usermanual/webhooks.rst:173
 msgid ""
 "Per default, notifications are sent at the end of the request that recorded "
 "the change:"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:173
+#: ../usermanual/webhooks.rst:175
 msgid ""
 "when PHP runs with PHP-FPM, the page goes to the browser first, then up to 5 "
 "notifications due are sent - those waiting for a new attempt included. "
 "Attempts are therefore made the next time something changes,"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:174
+#: ../usermanual/webhooks.rst:176
 msgid ""
 "otherwise, the page waits until the notifications of that change are sent, "
 "and those waiting for a new attempt are never sent again."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:176
+#: ../usermanual/webhooks.rst:178
 msgid ""
 "In both cases, Galette starts no new notification after 10 seconds. Those "
 "left are sent by the next requests that record a change with PHP-FPM, and "
 "only by the cron task otherwise."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:178
+#: ../usermanual/webhooks.rst:180
 msgid ""
 "When notifications should have been sent for more than 15 minutes, the "
 "webhooks list shows a warning: this usually means the cron task is needed, "
 "and not scheduled."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:180
+#: ../usermanual/webhooks.rst:182
 msgid "For regular attempts, schedule a cron task:"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:186
+#: ../usermanual/webhooks.rst:188
 msgid ""
 "Or use the console command, :doc:`from the command line </command-line>`:"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:192
+#: ../usermanual/webhooks.rst:194
+msgid ""
+"The :ref:`cron command <cli_cron>` sends them as well, along with the other "
+"scheduled tasks of Galette: a single cron task is then enough for the whole "
+"instance."
+msgstr ""
+
+#: ../usermanual/webhooks.rst:196
 msgid ""
 "Then set ``pref_webhooks_cron`` from the :ref:`advanced configuration "
 "<advanced_config>`: Galette stops sending at the end of requests, and leaves "
 "it all to the cron task."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:194
+#: ../usermanual/webhooks.rst:198
 msgid ""
 "The command ends in error when it gave up on a notification during its run - "
 "after its last failed attempt - so that a monitored cron task reports it."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:199
+#: ../usermanual/webhooks.rst:203
 msgid "Local services"
 msgstr ""
 
-#: ../usermanual/webhooks.rst:201
+#: ../usermanual/webhooks.rst:205
 msgid ""
 "Galette refuses webhooks to loopback, private, link-local or reserved "
 "addresses, such as ``127.0.0.1``, ``localhost``, ``192.168.1.10`` or "
@@ -404,13 +418,13 @@ msgid ""
 "stored, and again before each notification is sent."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:203
+#: ../usermanual/webhooks.rst:207
 msgid ""
 "A webhook stored inactive with its address unchanged is not checked again: a "
 "webhook whose address is no longer accepted can still be deactivated."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:205
+#: ../usermanual/webhooks.rst:209
 msgid ""
 "If the receiving service runs on the same server or the same private network "
 "- an automation tool installed next to Galette, for instance - set "
@@ -419,7 +433,7 @@ msgid ""
 "also reach those services."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:209
+#: ../usermanual/webhooks.rst:213
 msgid ""
 "Webhooks ignore proxies, such as those set with the ``HTTPS_PROXY`` or "
 "``HTTP_PROXY`` environment variables: a proxy resolves the address of the "

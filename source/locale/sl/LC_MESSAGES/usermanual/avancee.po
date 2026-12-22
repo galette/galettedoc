@@ -8,10 +8,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: 2026-12-21 17:27+0000\n"
-"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Jože Felicijan "
+"<felicijan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-advanced/sl/>\n"
 "Language: sl\n"
@@ -34,11 +34,18 @@ msgstr ""
 "Navodila uporabljajte le, če veste, kaj počnete ... \"Vodstvo ni odgovorno "
 "za noben primer [...]\" :D"
 
-#: ../usermanual/avancee.rst:12
+#: ../usermanual/avancee.rst:11
+msgid ""
+"The **Advanced configuration** and **Administration tools** pages of the "
+"**Configuration** menu are described in :ref:`advanced configuration "
+"<advanced_config>`."
+msgstr ""
+
+#: ../usermanual/avancee.rst:14
 msgid "Adapt to your graphical chart"
 msgstr "Prilagodite se svojemu grafičnemu grafikonu"
 
-#: ../usermanual/avancee.rst:14
+#: ../usermanual/avancee.rst:16
 msgid ""
 "If you are comfortable with CSS stylesheets, you can adapt Galette CSS to "
 "fit your own colors. To achieve that, it is strongly discouraged to edit "
@@ -52,7 +59,7 @@ msgstr ""
 "imeniku ``webroot/themes/default`` ustvarite datoteko ``galette_local.css`` "
 "s svojimi slogi, ki bodo samodejno vključene."
 
-#: ../usermanual/avancee.rst:16
+#: ../usermanual/avancee.rst:18
 msgid ""
 "Try to keep things as simple as possible. For example, if you want to change "
 "association name color (displayed under its logo, in the menu and on top of "
@@ -65,7 +72,7 @@ msgstr ""
 "pravilo CSS `#asso_name`, ki definira več parametrov, vključno z barvo. Nato "
 "boste v svoji slogovni datoteki potrebovali le naslednje:"
 
-#: ../usermanual/avancee.rst:24
+#: ../usermanual/avancee.rst:26
 msgid ""
 "This will be enough to display your association name in red. Note that local "
 "CSS file and all issues it may cause will not be taken into account by the "
@@ -75,7 +82,7 @@ msgstr ""
 "Galette ne bo upoštevala lokalne datoteke CSS in vseh težav, ki jih lahko "
 "povzroči, zato vam ne bo zagotovljena nobena podpora."
 
-#: ../usermanual/avancee.rst:26
+#: ../usermanual/avancee.rst:28
 msgid ""
 "You also can override the print stylesheet, just create a "
 "``galette_print_local.css`` file."
@@ -83,11 +90,11 @@ msgstr ""
 "Slogovno tabelo za tiskanje lahko tudi prepišete, samo ustvarite datoteko "
 "``galette_print_local.css``."
 
-#: ../usermanual/avancee.rst:29
+#: ../usermanual/avancee.rst:31
 msgid "Add and change strings"
 msgstr "Dodajanje in spreminjanje nizov"
 
-#: ../usermanual/avancee.rst:31
+#: ../usermanual/avancee.rst:33
 msgid ""
 "It is possible if needed to customize translated strings in Galette - "
 "without editing any Galette source file. Just create a ``galette_{mylang}"
@@ -103,7 +110,7 @@ msgstr ""
 "preprosto PHP tabelo z izvirnim nizom (tistim v izvorni kodi Galette) kot "
 "indeksom."
 
-#: ../usermanual/avancee.rst:33
+#: ../usermanual/avancee.rst:35
 msgid ""
 "As example,  we want to change the \"Password\" string on the login page in "
 "french, translated as `Mot de passe :`. The original string is `Password:` "
@@ -119,7 +126,7 @@ msgstr ""
 "zato bomo ustvarili ``galette_fr_FR.utf8_local_lang.php`` z naslednjo "
 "vsebino:"
 
-#: ../usermanual/avancee.rst:41
+#: ../usermanual/avancee.rst:43
 msgid ""
 "Since Galette uses a cache system for translations, changes may not be "
 "visible immediately; you may have to restart PHP (or to clear cache). It is "
@@ -132,7 +139,7 @@ msgstr ""
 "ločili; in pazite, da v vseh nizih uporabite enojne narekovaje (z obračalno "
 "poševnico)."
 
-#: ../usermanual/avancee.rst:43
+#: ../usermanual/avancee.rst:45
 msgid ""
 "You also can override langs for plugins using the same method, just place "
 "the file in plugins lang directory and name it ``{plugin}_{mylang}"
@@ -144,7 +151,7 @@ msgstr ""
 "_local_lang.php``, kjer je `{plugin}` ime usmerjanja, ki ga najdete v "
 "datoteki ``_define.php``."
 
-#: ../usermanual/avancee.rst:45
+#: ../usermanual/avancee.rst:47
 msgid ""
 "This will work only if you use Galette translation features, and not with "
 "native gettext."
@@ -152,11 +159,11 @@ msgstr ""
 "To bo delovalo le, če uporabljate prevajalske funkcije Galette in ne z "
 "izvornim gettextom."
 
-#: ../usermanual/avancee.rst:48
+#: ../usermanual/avancee.rst:50
 msgid "Change session lifetime"
 msgstr "Spremeni življenjsko dobo seje"
 
-#: ../usermanual/avancee.rst:52
+#: ../usermanual/avancee.rst:54
 msgid ""
 "The session lifetime is a setting stored in database, "
 "``pref_session_timeout``, reachable from the :ref:`advanced configuration "
@@ -168,7 +175,7 @@ msgstr ""
 "konfiguracije <advanced_config>`. Konstanta ``GALETTE_TIMEOUT`` še vedno "
 "deluje in jo še vedno premaga."
 
-#: ../usermanual/avancee.rst:54
+#: ../usermanual/avancee.rst:56
 msgid ""
 "Per default, Galette will create session with default lifetime duration (and "
 "it seems browsers act differently in this case). Set "
@@ -182,7 +189,7 @@ msgstr ""
 "<advanced_config>`, da jo spremenite; vrednost je število sekund, ``0`` pa "
 "pomeni, da se brskalnik zapre."
 
-#: ../usermanual/avancee.rst:56
+#: ../usermanual/avancee.rst:58
 msgid ""
 "If the ``GALETTE_TIMEOUT`` constant is still declared in :ref:`behavior "
 "configuration <behavior>`, it takes precedence and the setting shows as "
@@ -193,11 +200,11 @@ msgstr ""
 "prikazana kot *zaklenjena*. Odstranite ga iz te datoteke, da upravljate "
 "življenjsko dobo s strani."
 
-#: ../usermanual/avancee.rst:61
+#: ../usermanual/avancee.rst:63
 msgid "Change maximum upload size"
 msgstr "Spremenite največjo velikost nalaganja"
 
-#: ../usermanual/avancee.rst:65
+#: ../usermanual/avancee.rst:67
 msgid ""
 "Each kind of upload has a maximum size of its own, stored in database. It "
 "used to be a single value, the same for every one of them, that could only "
@@ -207,7 +214,7 @@ msgstr ""
 "podatkov. Včasih je bila ena sama vrednost, enaka za vsakega od njih, ki jo "
 "je bilo mogoče spremeniti samo z urejanjem izvorne datoteke Galette."
 
-#: ../usermanual/avancee.rst:67
+#: ../usermanual/avancee.rst:69
 msgid ""
 "Every file Galette accepts has a maximum size, and each kind of upload "
 "carries its own setting, reachable from the :ref:`advanced configuration "
@@ -217,7 +224,7 @@ msgstr ""
 "nalaganja ima lastno nastavitev, ki je dosegljiva na strani :ref:`napredna "
 "konfiguracija <advanced_config>`. Vrednosti so število kilobajtov:"
 
-#: ../usermanual/avancee.rst:69
+#: ../usermanual/avancee.rst:71
 msgid ""
 "``pref_upload_size_images``: member pictures, association logo and card logo "
 "- and the pictures of the plugins that rely on the same mechanism. Defaults "
@@ -227,7 +234,7 @@ msgstr ""
 "kartice - in slike vtičnikov, ki temeljijo na istem mehanizmu. Privzeto je "
 "``2048``,"
 
-#: ../usermanual/avancee.rst:70
+#: ../usermanual/avancee.rst:72
 msgid ""
 "``pref_upload_size_attachments``: files attached to an :ref:`e-mailing "
 "<emailing>`. Defaults to ``2048``,"
@@ -235,14 +242,14 @@ msgstr ""
 "``pref_upload_size_attachments``: datoteke, priložene :ref:`e-pošti "
 "<emailing>`. Privzeto je ``2048``,"
 
-#: ../usermanual/avancee.rst:71
+#: ../usermanual/avancee.rst:73
 msgid ""
 "``pref_upload_size_documents``: the documents of the association. Defaults "
 "to ``2048``,"
 msgstr ""
 "``pref_upload_size_documents``: dokumenti društva. Privzeto je ``2048``,"
 
-#: ../usermanual/avancee.rst:72
+#: ../usermanual/avancee.rst:74
 msgid ""
 "``pref_upload_size_imports``: the CSV files handed to the members import. "
 "Defaults to ``2048``,"
@@ -250,7 +257,7 @@ msgstr ""
 "``pref_upload_size_imports``: uvoz datotek CSV, predanih članom. Privzeto je "
 "``2048``,"
 
-#: ../usermanual/avancee.rst:73
+#: ../usermanual/avancee.rst:75
 msgid ""
 "``pref_upload_size_dynamic_files``: the files stored in a :ref:`dynamic "
 "field <dynamic_fields>` that declares no size of its own. A field that "
@@ -260,7 +267,7 @@ msgstr ""
 "polju <dynamic_fields>`, ki nima lastne velikosti. Polje, ki deklarira "
 "enega, ga uporablja namesto tega. Privzeto je ``1024``."
 
-#: ../usermanual/avancee.rst:75
+#: ../usermanual/avancee.rst:77
 msgid ""
 "Limits are in kilobytes; and displayed in the unit that fits, so the "
 "``2048`` above reads as *2 Mo*."
@@ -268,7 +275,7 @@ msgstr ""
 "Omejitve so v kilobajtih; in prikazano v ustrezni enoti, tako da se ``2048`` "
 "zgoraj bere kot *2 Mo*."
 
-#: ../usermanual/avancee.rst:79
+#: ../usermanual/avancee.rst:81
 msgid ""
 "PHP has the last word. A file bigger than ``upload_max_filesize``, or a form "
 "bigger than ``post_max_size``, never reaches Galette whatever these settings "
@@ -282,7 +289,7 @@ msgstr ""
 "namestitev PHP. Najprej jih dvignite v svoj ``php.ini``, sicer je edina "
 "stvar, ki jo dobite, napaka, ki je Galette nikoli ne vidi."
 
-#: ../usermanual/avancee.rst:81
+#: ../usermanual/avancee.rst:83
 msgid ""
 "Attachments deserve a thought of their own before you raise them: a heavy "
 "file is sent to **every** recipient of the mailing, it weighs on your own "
@@ -296,62 +303,11 @@ msgstr ""
 "kot vsiljena pošta. Povezava do datoteke je pogosto boljša ideja kot "
 "datoteka sama."
 
-#: ../usermanual/avancee.rst:87
-msgid "Change allowed file extensions"
-msgstr "Spremeni dovoljene končnice datotek"
-
-#: ../usermanual/avancee.rst:91
-msgid ""
-"Documents, files attached to an :ref:`e-mailing <emailing>` and files stored "
-"in a :ref:`dynamic field <dynamic_fields>` are only accepted when their "
-"extension is in the list set by ``pref_upload_extensions``, reachable from "
-"the :ref:`advanced configuration <advanced_config>` page."
-msgstr ""
-"Dokumenti in datoteke, priloženi :ref:`e-poštnemu sporočilu <emailing>` ali "
-"shranjeni v :ref:`dinamičnem polju <dynamic_fields>`, so sprejeti le, če je "
-"njihova končnica na seznamu, določenem s parametrom "
-"``pref_upload_extensions``, ki je dostopen na strani z :ref:`naprednimi "
-"nastavitvami <advanced_config>`."
-
-#: ../usermanual/avancee.rst:93
-msgid ""
-"Extensions are separated by spaces, without their dot. The default list "
-"holds office documents, pictures, text and zip archives:"
-msgstr ""
-"Končnice so ločene s presledki in zapisane brez pike. Privzeti seznam "
-"vključuje pisarniške dokumente, slike, besedila in arhive zip:"
-
-#: ../usermanual/avancee.rst:99
-msgid ""
-"Add the extensions your association needs, or remove those it does not want "
-"to receive. An empty list lets any extension in."
-msgstr ""
-"Dodajte pripone, ki jih vaše združenje potrebuje, ali odstranite tiste, ki "
-"jih ne želi prejemati. Prazen seznam omogoča sprejem vseh pripon."
-
-#: ../usermanual/avancee.rst:101
-msgid ""
-"Member pictures, logos and CSV imports are not concerned: they keep the "
-"fixed list of formats they can work with."
-msgstr ""
-"To ne velja za slike članov, logotipe in uvoze datotek CSV: zanje še naprej "
-"velja določen nabor podprtih formatov."
-
-#: ../usermanual/avancee.rst:105
-msgid ""
-"Files a web server could run, such as ``.php`` ones, are always refused, "
-"whatever the list says. Adding such an extension to the list is refused as "
-"well."
-msgstr ""
-"Datoteke, ki bi jih spletni strežnik lahko zagnal – na primer tiste s "
-"končnico ``.php`` – so vedno zavrnjene, ne glede na to, kaj navaja seznam. "
-"Prav tako je zavrnjeno dodajanje takšne končnice na seznam."
-
-#: ../usermanual/avancee.rst:111
+#: ../usermanual/avancee.rst:89
 msgid "Log IP addresses behind a proxy"
 msgstr "Beleženje IP-naslovov za posredniškim strežnikom"
 
-#: ../usermanual/avancee.rst:113
+#: ../usermanual/avancee.rst:91
 msgid ""
 "If your Galette instance is behind a proxy, IP address stored in history "
 "will be the proxy one, and not the user one :("
@@ -359,7 +315,7 @@ msgstr ""
 "Če je vaš primerek Galette za posredniškim strežnikom, bo v zgodovini "
 "shranjen IP naslov posredniškega strežnika in ne uporabniški :("
 
-#: ../usermanual/avancee.rst:117
+#: ../usermanual/avancee.rst:95
 msgid ""
 "The proxy depth is a setting stored in database, "
 "``pref_x_forwarded_for_index``, reachable from the :ref:`advanced "
@@ -371,7 +327,7 @@ msgstr ""
 "konfiguracije <advanced_config>`. Konstanta "
 "``GALETTE_X_FORWARDED_FOR_INDEX`` še vedno deluje in jo še vedno premaga."
 
-#: ../usermanual/avancee.rst:119
+#: ../usermanual/avancee.rst:97
 msgid ""
 "To fix that, set ``pref_x_forwarded_for_index`` from the :ref:`advanced "
 "configuration <advanced_config>` page. Each proxy server appends its own "
@@ -385,7 +341,7 @@ msgstr ""
 "seznama, začenši pri ``1``. Torej je ``1`` tisto, kar želite za enim "
 "povratnim proxyjem, ``0`` - privzeto - v celoti onemogoči iskanje."
 
-#: ../usermanual/avancee.rst:123
+#: ../usermanual/avancee.rst:101
 msgid ""
 "For security reasons, leave it to ``0`` if your instance is not behind a "
 "proxy! Anyone could otherwise send an ``X-Forwarded-For`` header of their "
@@ -395,7 +351,7 @@ msgstr ""
 "posrednikom! Vsakdo bi sicer lahko poslal lastno glavo ``X-Forwarded-For`` "
 "in jo zabeležil namesto svojega naslova."
 
-#: ../usermanual/avancee.rst:125
+#: ../usermanual/avancee.rst:103
 msgid ""
 "If the ``GALETTE_X_FORWARDED_FOR_INDEX`` constant is still declared "
 "in :ref:`behavior configuration <behavior>`, it takes precedence and the "
@@ -405,11 +361,11 @@ msgstr ""
 "v :ref:`konfiguraciji vedenja <behavior>`, ima prednost in je nastavitev "
 "prikazana kot *zaklenjena*."
 
-#: ../usermanual/avancee.rst:130
+#: ../usermanual/avancee.rst:108
 msgid "Display Galette in another site"
 msgstr "Prikaži Galette na drugem mestu"
 
-#: ../usermanual/avancee.rst:134
+#: ../usermanual/avancee.rst:112
 msgid ""
 "By default, browsers refuse to display Galette inside a frame (an "
 "``<iframe>``) of another website. This protects your users from "
@@ -422,7 +378,7 @@ msgstr ""
 "stran skrije sistem Galette pod lastne gumbe, s čimer uporabnike navede na "
 "klik, ne da bi se tega zavedali."
 
-#: ../usermanual/avancee.rst:136
+#: ../usermanual/avancee.rst:114
 msgid ""
 "To embed Galette pages in the website of your association - the public "
 "members list, or the subscription form - set ``pref_csp_frame_ancestors`` "
@@ -435,12 +391,12 @@ msgstr ""
 "<advanced_config>`. Vrednost določa spletna mesta, ki smejo prikazovati "
 "vsebino sistema Galette; posamezna mesta ločite s presledki:"
 
-#: ../usermanual/avancee.rst:138
+#: ../usermanual/avancee.rst:116
 msgid "``'self'``: Galette itself. This is the default, keep it in the list,"
 msgstr ""
 "``'self'``: Galette sama. To je privzeta nastavitev, naj bo na seznamu,"
 
-#: ../usermanual/avancee.rst:139
+#: ../usermanual/avancee.rst:117
 msgid ""
 "``https://www.example.org``: a website, with its scheme. A port can be "
 "added: ``https://www.example.org:8443``,"
@@ -448,17 +404,17 @@ msgstr ""
 "``https://www.example.org``: spletno mesto s svojo shemo. Dodate lahko "
 "vrata: ``https://www.example.org:8443``,"
 
-#: ../usermanual/avancee.rst:140
+#: ../usermanual/avancee.rst:118
 msgid "``https://*.example.org``: every sub-domain of a website,"
 msgstr "``https://*.example.org``: vsaka poddomena spletnega mesta,"
 
-#: ../usermanual/avancee.rst:141
+#: ../usermanual/avancee.rst:119
 msgid "``'none'``: no website at all, not even Galette. It must be used alone."
 msgstr ""
 "``'none'``: sploh nobena spletna stran, niti Galette. Uporabiti ga je treba "
 "samostojno."
 
-#: ../usermanual/avancee.rst:143
+#: ../usermanual/avancee.rst:121
 msgid ""
 "For instance, ``'self' https://www.my-association.org`` lets the website of "
 "your association embed Galette. The quotes around ``'self'`` and ``'none'`` "
@@ -468,7 +424,7 @@ msgstr ""
 "mesto vašega društva vključi sistem Galette. Narekovaji okoli ``'self'`` in "
 "``'none'`` so obvezni."
 
-#: ../usermanual/avancee.rst:147
+#: ../usermanual/avancee.rst:125
 msgid ""
 "Only list websites you trust: a website allowed here can display Galette "
 "pages to your logged in users."
@@ -477,7 +433,7 @@ msgstr ""
 "dovoljeno, lahko vašim prijavljenim uporabnikom prikaže strani sistema "
 "Galette."
 
-#: ../usermanual/avancee.rst:149
+#: ../usermanual/avancee.rst:127
 msgid ""
 "If the ``GALETTE_CSP_FRAME_ANCESTORS`` constant is declared "
 "in :ref:`behavior configuration <behavior>`, it takes precedence and the "
@@ -487,11 +443,11 @@ msgstr ""
 "v :ref:`konfiguraciji vedenja <behavior>`, ima prednost, nastavitev pa je "
 "prikazana kot *zaklenjena*."
 
-#: ../usermanual/avancee.rst:154
+#: ../usermanual/avancee.rst:132
 msgid "Script protection"
 msgstr "Zaščita skript"
 
-#: ../usermanual/avancee.rst:158
+#: ../usermanual/avancee.rst:136
 msgid ""
 "Galette tells browsers which scripts its pages are allowed to run, and which "
 "sites they may load contents from or send data to: this is its *Content "
@@ -505,7 +461,7 @@ msgstr ""
 "vrine napadalec, ni na tem seznamu; brskalnik je zato ne bo izvedel, prav "
 "tako pa ta skripta ne bo mogla poslati podatkov o vaših članih kam drugam."
 
-#: ../usermanual/avancee.rst:160
+#: ../usermanual/avancee.rst:138
 msgid ""
 "The ``pref_csp_enforce`` setting, on the :ref:`advanced configuration "
 "<advanced_config>` page, sets how strict browsers are:"
@@ -513,13 +469,13 @@ msgstr ""
 "Nastavitev ``pref_csp_enforce`` na strani :ref:`napredne konfiguracije "
 "<advanced_config>` določa, kako strogi so brskalniki:"
 
-#: ../usermanual/avancee.rst:162
+#: ../usermanual/avancee.rst:140
 msgid "on, the default: scripts and sites that are not allowed are blocked,"
 msgstr ""
 "vklopljeno, privzeto: skripte in spletna mesta, ki niso dovoljena, so "
 "blokirana,"
 
-#: ../usermanual/avancee.rst:163
+#: ../usermanual/avancee.rst:141
 msgid ""
 "off: they are not blocked, browsers only report them. Protection against "
 "framing by other websites, described above, still applies."
@@ -528,7 +484,7 @@ msgstr ""
 "v okvirje (framing) na drugih spletnih mestih, opisana zgoraj, še vedno "
 "velja."
 
-#: ../usermanual/avancee.rst:165
+#: ../usermanual/avancee.rst:143
 msgid ""
 "Whatever the mode, each problem met by a browser is written to Galette logs, "
 "as a warning starting with ``CSP violation`` - or ``CSP violation (report "
@@ -538,7 +494,7 @@ msgstr ""
 "dnevnike sistema Galette kot opozorilo, ki se začne z ``CSP violation`` - "
 "ali ``CSP violation (report only)`` kadar je nastavitev izklopljena."
 
-#: ../usermanual/avancee.rst:167
+#: ../usermanual/avancee.rst:145
 msgid ""
 "If a page stops working, for instance after an upgrade to 2.0.0, look for "
 "these warnings in the logs:"
@@ -546,7 +502,7 @@ msgstr ""
 "Če stran preneha delovati, na primer po nadgradnji na različico 2.0.0, v "
 "dnevnikih poiščite ta opozorila:"
 
-#: ../usermanual/avancee.rst:169
+#: ../usermanual/avancee.rst:147
 msgid ""
 "a site used by your ``tracking.js`` file must be :ref:`declared "
 "<external_stats>`,"
@@ -554,7 +510,7 @@ msgstr ""
 "spletno mesto, ki ga uporablja vaša datoteka ``tracking.js``, mora "
 "biti :ref:`navedeno <external_stats>`,"
 
-#: ../usermanual/avancee.rst:170
+#: ../usermanual/avancee.rst:148
 msgid ""
 "a plugin may not be ready yet: update it, or tell its authors which page "
 "fails and the warning you got."
@@ -563,7 +519,7 @@ msgstr ""
 "obvestite o tem, na kateri strani pride do težave, in jim sporočite "
 "opozorilo, ki ste ga prejeli."
 
-#: ../usermanual/avancee.rst:174
+#: ../usermanual/avancee.rst:152
 msgid ""
 "Turning the setting off removes a protection for all your users. Only do it "
 "to keep Galette working while you fix the cause, and turn it back on as soon "
@@ -573,7 +529,7 @@ msgstr ""
 "storite le zato, da sistem Galette ostane delujoč, medtem ko odpravljate "
 "vzrok težave, in nastavitev čim prej znova vklopite."
 
-#: ../usermanual/avancee.rst:176
+#: ../usermanual/avancee.rst:154
 msgid ""
 "While the setting is off, the super administrator is reminded of it on the "
 "dashboard."
@@ -581,7 +537,7 @@ msgstr ""
 "Ko je nastavitev izklopljena, je superadministrator na to opozorjen na "
 "nadzorni plošči."
 
-#: ../usermanual/avancee.rst:178
+#: ../usermanual/avancee.rst:156
 msgid ""
 "Administrators are reminded of it as well, even though only the super "
 "administrator can turn the setting back on."
@@ -589,7 +545,7 @@ msgstr ""
 "Na to so opozorjeni tudi administratorji, čeprav lahko nastavitev znova "
 "vklopi le superadministrator."
 
-#: ../usermanual/avancee.rst:180
+#: ../usermanual/avancee.rst:158
 msgid ""
 "If the ``GALETTE_CSP_ENFORCE`` constant is declared in :ref:`behavior "
 "configuration <behavior>`, it takes precedence and the setting shows as "
@@ -599,11 +555,11 @@ msgstr ""
 "vedenja <behavior>`, ima prednost, nastavitev pa je prikazana kot "
 "*zaklenjena*."
 
-#: ../usermanual/avancee.rst:185
+#: ../usermanual/avancee.rst:163
 msgid "External stats"
 msgstr "Zunanja statistika"
 
-#: ../usermanual/avancee.rst:189
+#: ../usermanual/avancee.rst:167
 msgid ""
 "Many statistics platforms rely on an extra  Javascript block to work. You "
 "can create a ``tracking.js`` file under ``webroot/themes/default`` "
@@ -613,7 +569,7 @@ msgstr ""
 "Javascript. Datoteko ``tracking.js`` lahko ustvarite v imeniku ``webroot/"
 "themes/default``, ki bo samodejno vključena."
 
-#: ../usermanual/avancee.rst:191
+#: ../usermanual/avancee.rst:169
 msgid ""
 "Galette uses Javascript to work. If the code you add in the ``tracking.js`` "
 "file is incorrect, this may break Galette!"
@@ -621,7 +577,7 @@ msgstr ""
 "Galette za delovanje uporablja Javascript. Če je koda, ki jo dodate v "
 "datoteko ``tracking.js``, napačna, lahko to povzroči okvaro Galette!"
 
-#: ../usermanual/avancee.rst:195
+#: ../usermanual/avancee.rst:173
 msgid ""
 "Galette restricts the sites its pages can load scripts from or send data to, "
 "so that a malicious script injected in a page can neither run nor send data "
@@ -642,7 +598,7 @@ msgstr ""
 "Vnesete lahko več naslovov, ločenih s presledki; zapis ``https://"
 "*.example.org`` zajema vse poddomene določenega spletnega mesta."
 
-#: ../usermanual/avancee.rst:197
+#: ../usermanual/avancee.rst:175
 msgid ""
 "Only list services you trust: the code they serve runs in Galette pages, "
 "with the rights of the logged in user."
@@ -651,7 +607,7 @@ msgstr ""
 "posredujejo, se izvaja na straneh sistema Galette s pravicami prijavljenega "
 "uporabnika."
 
-#: ../usermanual/avancee.rst:199
+#: ../usermanual/avancee.rst:177
 msgid ""
 "If the ``GALETTE_CSP_EXTERNAL_SOURCES`` constant is declared "
 "in :ref:`behavior configuration <behavior>`, it takes precedence and the "
@@ -661,11 +617,11 @@ msgstr ""
 "v :ref:`konfiguraciji vedenja <behavior>`, ima prednost in je zato "
 "nastavitev prikazana kot *zaklenjena*."
 
-#: ../usermanual/avancee.rst:204
+#: ../usermanual/avancee.rst:182
 msgid "CSV exports"
 msgstr "Izvoz v formatu CSV"
 
-#: ../usermanual/avancee.rst:208
+#: ../usermanual/avancee.rst:186
 msgid ""
 "You can setup parameted exports with a `YAML <https://yaml.org/>`_ file "
 "instead of an XML one."
@@ -673,7 +629,7 @@ msgstr ""
 "Izvoz parametrov lahko nastavite z datoteko `YAML <https://yaml.org/>`_ "
 "namesto z datoteko XML."
 
-#: ../usermanual/avancee.rst:210
+#: ../usermanual/avancee.rst:188
 msgid ""
 "Galette provides a parameted CSV exports system. Only one parameted export "
 "is provided, but you can add your own to the ``config/exports.yaml`` file."
@@ -682,7 +638,7 @@ msgstr ""
 "parametriziran izvoz, vendar lahko v datoteko ``config/exports.yaml`` dodate "
 "svojega."
 
-#: ../usermanual/avancee.rst:214
+#: ../usermanual/avancee.rst:192
 msgid ""
 "Legacy XML configuration file is still supported; if a duplicate identifier "
 "is found, YAML file takes precedence."
@@ -690,11 +646,11 @@ msgstr ""
 "Starejša konfiguracijska datoteka XML je še vedno podprta; če je najden "
 "podvojen identifikator, ima prednost datoteka YAML."
 
-#: ../usermanual/avancee.rst:216
+#: ../usermanual/avancee.rst:194
 msgid "Let's examine existing \"cotisations\" parameted export:"
 msgstr "Oglejmo si obstoječe parametrizirane izvozne storitve \"kotizacije\":"
 
-#: ../usermanual/avancee.rst:240
+#: ../usermanual/avancee.rst:218
 msgid ""
 "each array entry is a unique identifier, lowercase without spaces or special "
 "character"
@@ -702,7 +658,7 @@ msgstr ""
 "Vsak vnos v polje je enolični identifikator, napisan z malimi črkami brez "
 "presledkov ali posebnih znakov"
 
-#: ../usermanual/avancee.rst:241
+#: ../usermanual/avancee.rst:219
 msgid ""
 "`name` and `description` are mandatory as used to display each parameted "
 "export in the user interface"
@@ -710,11 +666,11 @@ msgstr ""
 "Polja `name` in `description` sta obvezna, saj se uporabljata za prikaz "
 "vsakega parametriziranega izvoza v uporabniškem vmesniku"
 
-#: ../usermanual/avancee.rst:242
+#: ../usermanual/avancee.rst:220
 msgid "`filename` sets the filename for output file"
 msgstr "`filename` nastavi ime datoteke za izhodno datoteko"
 
-#: ../usermanual/avancee.rst:243
+#: ../usermanual/avancee.rst:221
 msgid ""
 "`query` is the query to execute, it's mandatory. There is no other "
 "limitation than the SQL engine ones, except you cannot send them any "
@@ -724,15 +680,15 @@ msgstr ""
 "razen omejitev mehanizma SQL, razen da jim ne morete poslati nobenih "
 "parametrov"
 
-#: ../usermanual/avancee.rst:244
+#: ../usermanual/avancee.rst:222
 msgid "`headers` manages columns titles:"
 msgstr "`headers` upravlja naslove stolpcev:"
 
-#: ../usermanual/avancee.rst:246
+#: ../usermanual/avancee.rst:224
 msgid "like in the above example, an array of columns titles of your own"
 msgstr "kot v zgornjem primeru, polje z lastnimi naslovi stolpcev"
 
-#: ../usermanual/avancee.rst:247
+#: ../usermanual/avancee.rst:225
 msgid ""
 "if not present, Galette fields names will be exported. You can use named "
 "columns in your SQL query (``SELECT nom_adh AS \"Column title\" FROM ...``)"
@@ -741,105 +697,45 @@ msgstr ""
 "uporabite poimenovane stolpce (``SELECT nom_adh AS \"Naslov stolpca\" "
 "FROM ...``)"
 
-#: ../usermanual/avancee.rst:248
+#: ../usermanual/avancee.rst:226
 msgid "set to false (``headers: false``) to disable column headers output"
 msgstr ""
 "nastavite na false (``headers: false``), da onemogočite izpis glav stolpcev"
 
-#: ../usermanual/avancee.rst:250
+#: ../usermanual/avancee.rst:228
 msgid ""
 "`separator` is the CSV separator that will be used. Possible values are:"
 msgstr "`separator` je ločilo CSV, ki bo uporabljeno. Možne vrednosti so:"
 
-#: ../usermanual/avancee.rst:252
+#: ../usermanual/avancee.rst:230
 msgid "semicolon (``;``) - default"
 msgstr "podpičje (``;``) - privzeto"
 
-#: ../usermanual/avancee.rst:253
+#: ../usermanual/avancee.rst:231
 msgid "comma (``,``)"
 msgstr "vejica (``,``)"
 
-#: ../usermanual/avancee.rst:254
+#: ../usermanual/avancee.rst:232
 msgid "tabulation character (``\\t``)"
 msgstr "znak za tabelacijo (``\\t``)"
 
-#: ../usermanual/avancee.rst:256
+#: ../usermanual/avancee.rst:234
 msgid "`quote` either double quote - default - or simple quote character"
 msgstr "`quote` bodisi dvojni narekovaj – privzeto – bodisi preprost narekovaj"
 
-#: ../usermanual/avancee.rst:257
+#: ../usermanual/avancee.rst:235
 msgid "to disable an export, you can add ``inactive: true``"
 msgstr "Če želite onemogočiti izvoz, lahko dodate ``inactive: true``"
 
-#: ../usermanual/avancee.rst:262
-msgid "Administration tools"
-msgstr "Orodja za upravljanje"
-
-#: ../usermanual/avancee.rst:266
-msgid ""
-"All the admin tools operations are destructive, use them with caution, and "
-"**make sure you did a database backup** before!"
-msgstr ""
-"Vse operacije skrbniških orodij so uničujoče, uporabljajte jih previdno in "
-"**prepričajte se, da ste pred tem naredili varnostno kopijo baze podatkov**!"
-
-#: ../usermanual/avancee.rst:268
-msgid "There are a few tools provided for Galette admin that permits to:"
-msgstr "Za skrbnika Galette je na voljo nekaj orodij, ki omogočajo:"
-
-#: ../usermanual/avancee.rst:270
-msgid ""
-"**reinitialize mailings contents** will reset all emails contents to default "
-"values,"
-msgstr ""
-"**ponovna inicializacija vsebine e-poštnih sporočil** ponastavi vsebino vseh "
-"e-poštnih sporočil na privzete vrednosti,"
-
-#: ../usermanual/avancee.rst:271
-msgid ""
-"**reinitialize fields configuration** will reset all members core fields to "
-"their default value. This does not imply dynamic fields,"
-msgstr ""
-"**Konfiguracija ponovne inicializacije polj** bo ponastavila vsa osnovna "
-"polja članov na privzete vrednosti. To ne pomeni dinamičnih polj,"
-
-#: ../usermanual/avancee.rst:272
-msgid ""
-"**reinitialize PDF models** will reset all PDF models to default values,"
-msgstr ""
-"**Ponovna inicializacija modelov PDF** bo ponastavila vse modele PDF na "
-"privzete vrednosti,"
-
-#: ../usermanual/avancee.rst:273
-msgid ""
-"**generate empty logins and passwords** those information are required to "
-"improve security, but sometimes missing (if you import a CSV for example). "
-"This feature will set random values as login and password fields that would "
-"be empty in database."
-msgstr ""
-"**generiraj prazna uporabniška imena in gesla**. Ti podatki so potrebni za "
-"izboljšanje varnosti, vendar včasih manjkajo (na primer, če uvozite datoteko "
-"CSV). Ta funkcija bo nastavila naključne vrednosti kot polja za prijavo in "
-"geslo, ki bi bila v zbirki podatkov prazna."
-
-#: ../usermanual/avancee.rst:274
-msgid ""
-"**Fix dynamic fields dates format** will convert all dynamic fields dates to "
-"the new format (see :ref:`dynamic fields <dynamic_fields>`)."
-msgstr ""
-"**Popravi obliko datumov dinamičnih polj** bo pretvorila vse datume "
-"dinamičnih polj v novo obliko (glejte :ref:`dynamic fields "
-"<dynamic_fields>`)."
-
-#: ../usermanual/avancee.rst:279
+#: ../usermanual/avancee.rst:240
 msgid "Draining the mail queue"
 msgstr "Izčrpavanje poštne čakalne vrste"
 
-#: ../usermanual/avancee.rst:285
+#: ../usermanual/avancee.rst:246
 msgid "Use **one** drainer at a time!"
 msgstr "Uporabite **en** odcejalnik naenkrat!"
 
-#: ../usermanual/avancee.rst:287
+#: ../usermanual/avancee.rst:248
 msgid ""
 "Nothing prevents two of them from picking the same pending recipients at the "
 "same moment, message would be sent twice - and that could cause other errors "
@@ -849,7 +745,7 @@ msgstr ""
 "istem trenutku, sporočilo bi bilo poslano dvakrat - in to bi vseeno lahko "
 "povzročilo druge napake."
 
-#: ../usermanual/avancee.rst:289
+#: ../usermanual/avancee.rst:250
 msgid ""
 "As soon as an hourly or daily :ref:`sending limit <mail_throttling>` is set, "
 "Galette stops sending mass mailings and reminders in a single page load. It "
@@ -861,7 +757,7 @@ msgstr ""
 "nalaganju ene strani. V čakalno vrsto postavi en vnos na prejemnika v bazi "
 "podatkov in to čakalno vrsto postopoma izprazni."
 
-#: ../usermanual/avancee.rst:291
+#: ../usermanual/avancee.rst:252
 msgid ""
 "The progress page does it from your browser, which is enough most of the "
 "time, but it requires that page to stay open. Two other drainers are "
@@ -871,15 +767,22 @@ msgstr ""
 "vendar zahteva, da stran ostane odprta. Na voljo sta še dva odtočna sistema "
 "in pri nobenem ni treba nikogar prijaviti."
 
-#: ../usermanual/avancee.rst:293
+#: ../usermanual/avancee.rst:254
 msgid "A cron script, next to the reminders one:"
 msgstr "Cron skript, poleg opomnikov:"
 
-#: ../usermanual/avancee.rst:299
+#: ../usermanual/avancee.rst:260
 msgid "And a console command, :doc:`from the command line </command-line>`:"
 msgstr "In konzolni ukaz, :doc:`iz ukazne vrstice </command-line>`:"
 
-#: ../usermanual/avancee.rst:305
+#: ../usermanual/avancee.rst:266
+msgid ""
+"The :ref:`cron command <cli_cron>` drains the queue as well, along with the "
+"other scheduled tasks of Galette, and without asking anything: a single cron "
+"task is then enough for the whole instance."
+msgstr ""
+
+#: ../usermanual/avancee.rst:268
 msgid ""
 "The command asks for confirmation before sending anything, since the feature "
 "is still in alpha. Add ``--force`` to skip the question, which is what a "
@@ -889,7 +792,7 @@ msgstr ""
 "različici alfa. Dodajte ``--force``, da preskočite vprašanje, kar bi "
 "potreboval vnos cron, ki kliče ukaz."
 
-#: ../usermanual/avancee.rst:307
+#: ../usermanual/avancee.rst:270
 msgid ""
 "Both send batch after batch, waiting the configured delay between two "
 "messages, until the queue is empty or the quota is reached. They stop rather "
@@ -902,7 +805,7 @@ msgstr ""
 "tisto, kar ostane, gre ven pri naslednjem zagonu: bistvo je, da jih redno "
 "kličete."
 
-#: ../usermanual/avancee.rst:311
+#: ../usermanual/avancee.rst:274
 msgid ""
 "Like the reminders script, ``cron/mailing_queue.php`` needs the address of "
 "your instance, since it runs with no incoming request to guess it from. Set "
@@ -914,334 +817,11 @@ msgstr ""
 "uganil. Nastavite ``pref_galette_url`` iz :ref:`napredne konfiguracije "
 "<advanced_config>` ali ohranite ``GALETTE_URI`` konstanten."
 
-#: ../usermanual/avancee.rst:316
-msgid "Advanced configuration"
-msgstr "Napredna konfiguracija"
-
-#: ../usermanual/avancee.rst:320
-msgid ""
-"The settings form only shows a curated set of settings. The **Configuration "
-"> Advanced configuration** entry lists them **all**, one row per setting, "
-"including those that have no place on the form and those that used to be "
-"reachable only by editing a PHP file."
-msgstr ""
-"Obrazec z nastavitvami prikazuje samo izbran nabor nastavitev. Vnos "
-"**Konfiguracija > Napredna konfiguracija** navaja **vse**, po eno vrstico na "
-"nastavitev, vključno s tistimi, ki nimajo mesta na obrazcu, in tistimi, ki "
-"so bili včasih dosegljivi samo z urejanjem datoteke PHP."
-
-#: ../usermanual/avancee.rst:324
-msgid ""
-"This page can break your installation, be very careful. Values are checked, "
-"but a setting that is perfectly valid can still be wrong for your instance, "
-"and nothing asks you to confirm before storing it."
-msgstr ""
-"Ta stran lahko prekine vašo namestitev, bodite zelo previdni. Vrednosti so "
-"preverjene, vendar je nastavitev, ki je popolnoma veljavna, lahko še vedno "
-"napačna za vaš primerek in nič ne zahteva potrditve pred shranjevanjem."
-
-#: ../usermanual/avancee.rst:326
-msgid "Galette advanced configuration"
-msgstr "Napredna konfiguracija Galette"
-
-#: ../usermanual/avancee.rst:331
-msgid ""
-"Only the super administrator can reach the page, and the password is asked "
-"again before it opens. The confirmation is remembered for fifteen minutes; "
-"after that, or after a new login, it is asked again."
-msgstr ""
-"Samo superskrbnik lahko doseže stran, pred odpiranjem pa se znova vpraša za "
-"geslo. Potrditev se zapomni za petnajst minut; po tem ali po novi prijavi se "
-"ponovno vpraša."
-
-#: ../usermanual/avancee.rst:333
-msgid "Password asked before the advanced configuration page opens"
-msgstr "Zahtevano geslo, preden se odpre stran z napredno konfiguracijo"
-
-#: ../usermanual/avancee.rst:338
-msgid ""
-"Settings are saved **one at a time**: each row has its own **Save** button, "
-"and a **Reset to default** button appears as soon as the value differs from "
-"the one Galette ships with. Nothing is submitted for the whole page, so a "
-"mistake on one row cannot take the others with it."
-msgstr ""
-"Nastavitve se shranjujejo **ena za drugo**: vsaka vrstica ima svoj gumb "
-"**Shrani** in gumb **Ponastavi na privzeto** se prikaže takoj, ko se "
-"vrednost razlikuje od tiste, ki jo pošilja Galette. Nič ni predloženo za "
-"celotno stran, zato napaka v eni vrstici ne more odnesti drugih s seboj."
-
-#: ../usermanual/avancee.rst:340
-msgid ""
-"A value goes through the very same checks as the settings form, and is "
-"refused with the same messages: a number outside its bounds, a malformed "
-"email address, but also a change that would break a rule *between* settings, "
-"such as setting both a membership extension and a fixed beginning of "
-"membership."
-msgstr ""
-"Vrednost gre skozi enaka preverjanja kot obrazec za nastavitve in je "
-"zavrnjena z istimi sporočili: številka zunaj njenih meja, napačno oblikovan "
-"e-poštni naslov, pa tudi sprememba, ki bi kršila pravilo *med* nastavitvami, "
-"kot je nastavitev podaljšanja članstva in fiksnega začetka članstva."
-
-#: ../usermanual/avancee.rst:342
-msgid "A search field above the table filters the rows on the setting name."
-msgstr "Iskalno polje nad tabelo filtrira vrstice glede na ime nastavitve."
-
-#: ../usermanual/avancee.rst:344
-msgid "Each row carries a status, also recalled in the page legend:"
-msgstr "Vsaka vrstica ima status, ki je priklican tudi v legendi strani:"
-
-#: ../usermanual/avancee.rst:346
-msgid "**default**: never changed, the value Galette ships with,"
-msgstr "**privzeto**: nikoli spremenjeno, vrednost, ki jo pošilja Galette,"
-
-#: ../usermanual/avancee.rst:347
-msgid ""
-"**modified**: changed from the default, here or from the settings form. It "
-"can be reset,"
-msgstr ""
-"**spremenjeno**: spremenjeno s privzetega, tukaj ali iz obrazca za "
-"nastavitve. Lahko se ponastavi,"
-
-#: ../usermanual/avancee.rst:348
-msgid ""
-"**read-only**: Galette maintains this value itself, such as a generated "
-"identifier or a date it records. It is shown for information only,"
-msgstr ""
-"**samo za branje**: Galette sama vzdržuje to vrednost, na primer ustvarjeni "
-"identifikator ali datum, ki ga zabeleži. Prikazan je samo informativno,"
-
-#: ../usermanual/avancee.rst:349
-msgid ""
-"**secret**: a password or a token. Its value is never displayed, only "
-"whether one is set, and it is changed from the settings form,"
-msgstr ""
-"**skrivnost**: geslo ali žeton. Njena vrednost ni nikoli prikazana, samo, "
-"ali je ena nastavljena, in se spremeni iz obrazca za nastavitve,"
-
-#: ../usermanual/avancee.rst:350
-msgid ""
-"**locked**: a constant declared in :ref:`behavior.inc.php <behavior>` takes "
-"precedence over the stored value. Remove it from that file to manage the "
-"setting from here,"
-msgstr ""
-"**zaklenjeno**: konstanta, deklarirana v :ref:`behavior.inc.php <behavior>`, "
-"ima prednost pred shranjeno vrednostjo. Odstranite ga iz te datoteke, če "
-"želite upravljati nastavitev od tu,"
-
-#: ../usermanual/avancee.rst:351
-msgid ""
-"**unknown**: a row found in database that Galette does not describe. It may "
-"come from an older version or from a plugin. It is displayed, never edited."
-msgstr ""
-"**neznano**: vrstica, najdena v bazi podatkov, ki je Galette ne opisuje. "
-"Morda prihaja iz starejše različice ali iz vtičnika. Je prikazan, nikoli "
-"urejen."
-
-#: ../usermanual/avancee.rst:352
-msgid ""
-"a plugin name: the setting is declared by that plugin rather than by "
-"Galette. Once the plugin is deactivated, the setting becomes **unknown** "
-"again, and keeps its value until the plugin comes back."
-msgstr ""
-"ime vtičnika: nastavitev določi ta vtičnik in ne Galette. Ko je vtičnik "
-"deaktiviran, postane nastavitev znova **neznana**, vendar ohrani svojo "
-"vrednost, dokler se vtičnik znova ne aktivira."
-
-#: ../usermanual/avancee.rst:354
-msgid ""
-"A setting can also carry an **alpha** label, on top of its status. It drives "
-"a feature that has not been through a release yet: it works, but it has seen "
-"little use. Try it on a test instance before your production one, and "
-"`report what you find <https://github.com/galette/galette/issues/new/"
-"choose>`_."
-msgstr ""
-"Nastavitev lahko poleg statusa nosi tudi oznako **alpha**. Poganja funkcijo, "
-"ki še ni bila izdana: deluje, vendar je bila malo uporabna. Preizkusite ga "
-"na testnem primerku pred produkcijskim in `poročajte, kaj najdete <https://"
-"github.com/galette/galette/issues/new/choose>`_."
-
-#: ../usermanual/avancee.rst:356
-msgid "The statuses a setting can carry"
-msgstr "Stanja, ki jih lahko nosi nastavitev"
-
-#: ../usermanual/avancee.rst:361
-msgid ""
-"A setting only shows an input when it can be edited from there. In the "
-"example below, ``pref_x_forwarded_for_index`` is locked by a constant and "
-"only displays what applies, while ``pref_session_timeout``, right after it, "
-"is editable:"
-msgstr ""
-"Nastavitev prikaže vnos le, če ga je mogoče tam urejati. V spodnjem primeru "
-"je ``pref_x_forwarded_for_index`` zaklenjen s konstanto in prikazuje samo "
-"tisto, kar velja, medtem ko je ``pref_session_timeout``, takoj za njim, "
-"mogoče urejati:"
-
-#: ../usermanual/avancee.rst:363
-msgid "A locked setting, and an editable one"
-msgstr "Zaklenjena nastavitev in možnost urejanja"
-
-#: ../usermanual/avancee.rst:368
-msgid ""
-"The **Constants** tab lists the constants ``behavior.inc.php`` understands, "
-"whether each one is currently declared, and what it is set to. It is there "
-"so you can see how the instance is configured without opening the file. A "
-"constant a setting now replaces only appears in that table while it is "
-"declared, along with a link to the setting it overrides."
-msgstr ""
-"Zavihek **Konstante** (Constants) prikazuje konstante, ki jih datoteka "
-"``behavior.inc.php`` prepoznava, navaja, ali je posamezna konstanta trenutno "
-"deklarirana, in prikazuje njeno nastavljeno vrednost. Ta pregled omogoča "
-"vpogled v konfiguracijo instance, ne da bi morali odpreti datoteko. "
-"Konstanta, ki nadomešča določeno nastavitev, je v tej tabeli prikazana le, "
-"dokler je deklarirana; poleg nje je na voljo tudi povezava do nastavitve, ki "
-"jo ta konstanta preglasi."
-
-#: ../usermanual/avancee.rst:370
-msgid "Constants behavior.inc.php understands"
-msgstr "Konstante behavior.inc.php razume"
-
-#: ../usermanual/avancee.rst:378
-msgid "Experimental features"
-msgstr "Eksperimentalne lastnosti"
-
-#: ../usermanual/avancee.rst:380
-msgid ""
-"Some features are complete, but new enough to stay off until you decide to "
-"try them. The **Experimental features** tab lists them, with what each one "
-"requires: **Enable** turns one on for the whole instance, **Disable** turns "
-"it off again. The tab is only displayed when Galette offers such features; "
-"the only one for now is ``two-factor-required``, which offers "
-"the :ref:`compulsory two-factor authentication policies <pref_2fa>`."
-msgstr ""
-"Nekatere funkcije so sicer dokončane, a so še vedno v fazi, ko ostanejo "
-"izklopljene, dokler se sami ne odločite, da jih preizkusite. Te so navedene "
-"na zavihku **Eksperimentalne funkcije**, kjer je za vsako posebej navedeno, "
-"kaj zahteva: z možnostjo **Omogoči** jo vklopite za celotno namestitev, z "
-"možnostjo **Onemogoči** pa jo znova izklopite. Ta zavihek je prikazan le "
-"takrat, ko Galette ponuja tovrstne funkcije; trenutno je na voljo le ena, in "
-"sicer ``two-factor-required``, ki omogoča :ref:`pravila za obvezno "
-"dvostopenjsko preverjanje pristnosti <pref_2fa>`."
-
-#: ../usermanual/avancee.rst:382
-msgid ""
-"A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant "
-"(see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can "
-"only be changed there. The ``galette:feature:enable``, "
-"``galette:feature:disable`` and ``galette:feature:status`` commands do the "
-"same from the command line."
-msgstr ""
-"Funkcionalnost, določena v konstanti ``GALETTE_FEATURE_FLAGS`` "
-"(glejte :ref:`konfiguracijo delovanja <behavior>`), je prikazana kot "
-"*zaklenjena* in jo je mogoče spremeniti le na tem mestu. Ukazi "
-"``galette:feature:enable``, ``galette:feature:disable`` in "
-"``galette:feature:status`` omogočajo enako prek ukazne vrstice."
-
-#: ../usermanual/avancee.rst:387
-msgid "Cache"
-msgstr "Predpomnilnik"
-
-#: ../usermanual/avancee.rst:391
-msgid ""
-"Galette keeps in its cache files it can build again whenever it needs them: "
-"compiled pages, the news feed, the list of available releases, and a few "
-"others. Clearing it is the first thing to try when a change does not show, "
-"after an update for example."
-msgstr ""
-"Galette v predpomnilniku hrani datoteke, ki jih lahko po potrebi znova "
-"ustvari: prevedene strani, vir novic, seznam razpoložljivih izdaj in še "
-"nekatere druge. Če se sprememba ne prikaže – na primer po posodobitvi – je "
-"prvo, kar lahko poskusite, brisanje tega predpomnilnika."
-
-#: ../usermanual/avancee.rst:393
-msgid ""
-"The **Cache** tab of the advanced configuration page sums the cache up in "
-"cards, each with its own button:"
-msgstr ""
-"Zavihek **Predpomnilnik** na strani z naprednimi nastavitvami prikazuje "
-"predpomnilnik v obliki kartic, od katerih ima vsaka svoj gumb:"
-
-#: ../usermanual/avancee.rst:395
-msgid ""
-"**Galette cache**: what the running version keeps. **Clear cache** removes "
-"it. No data is lost, the next pages are only slower to display,"
-msgstr ""
-"**Predpomnilnik Galette**: kar shrani delujoča različica. **Počisti "
-"predpomnilnik** to odstrani. Podatki se ne izgubijo, naslednje strani se le "
-"počasneje prikazujejo,"
-
-#: ../usermanual/avancee.rst:396
-msgid ""
-"**Previous versions**: caches left behind by updates, no longer used. "
-"**Delete previous versions** removes them,"
-msgstr ""
-"**Prejšnje različice**: predpomnilniki, ki so jih pustile posodobitve in se "
-"ne uporabljajo več. **Izbriši prejšnje različice** jih odstrani,"
-
-#: ../usermanual/avancee.rst:397
-msgid ""
-"**OPcache used**: the memory PHP uses to keep its scripts compiled. **Reset "
-"OPcache** empties it."
-msgstr ""
-"**Uporabljen OPcache**: pomnilnik, ki ga PHP uporablja za shranjevanje "
-"prevedenih skript. Z možnostjo **Ponastavi OPcache** ga izpraznite."
-
-#: ../usermanual/avancee.rst:399
-msgid "The cache tab of the advanced configuration"
-msgstr "Zavihek predpomnilnika v naprednih nastavitvah"
-
-#: ../usermanual/avancee.rst:404
-msgid ""
-"Files are removed by the web server itself, so none of them is left behind "
-"with the wrong owner, as happens when they are removed by hand from another "
-"account."
-msgstr ""
-"Datoteke odstrani sam spletni strežnik, zato nobena ne ostane z napačnim "
-"lastnikom, kar se sicer lahko zgodi, če jih ročno odstranimo iz drugega "
-"računa."
-
-#: ../usermanual/avancee.rst:406
-msgid ""
-"The **Previous versions** card only shows when the cache sits in its default "
-"directory, ``galette/data/cache``. The **OPcache used** card only shows when "
-"OPcache is enabled, and when its functions are not restricted to other "
-"scripts by ``opcache.restrict_api``."
-msgstr ""
-"Kartica **Prejšnje različice** je prikazana le, če se predpomnilnik nahaja v "
-"svojem privzetem imeniku, ``galette/data/cache``. Kartica **Uporabljen "
-"OPcache** je prikazana le, če je OPcache omogočen in če njegove funkcije "
-"niso z ``opcache.restrict_api`` omejene na druge skripte."
-
-#: ../usermanual/avancee.rst:410
-msgid ""
-"OPcache memory is shared by every application of the same PHP pool: "
-"resetting it applies to all of them, not only to Galette."
-msgstr ""
-"Pomnilnik OPcache si delijo vse aplikacije v istem naboru PHP ; njegova "
-"ponastavitev zato vpliva na vse te aplikacije, ne le na Galette."
-
-#: ../usermanual/avancee.rst:412
-msgid ""
-"Some caches are not cleared along with the others, since clearing them is "
-"not free: the towns located for the :ref:`maps <maps>`, the date telemetry "
-"data were last sent, and the requests recorded by the debug bar. They can "
-"only be cleared one by one, with the :ref:`galette:cache:clear command "
-"<cli_cache_clear>`, which also lists what each cache holds."
-msgstr ""
-"Nekateri predpomnilniki se ne izbrišejo hkrati z drugimi, saj njihovo "
-"brisanje ni brezplačno: to so podatki o mestih, povezanih z :ref:`zemljevidi "
-"<maps>`, datum zadnjega pošiljanja telemetričnih podatkov, datoteke, "
-"posredovane skripti, ki se izvede po vnosu podatkov, ter zahtevki, "
-"zabeleženi v orodni vrstici za razhroščevanje (debug bar). Te predpomnilnike "
-"je mogoče izbrisati le posamično, z uporabo ukaza :ref:`galette:cache:clear "
-"<cli_cache_clear>`, ki hkrati prikaže tudi vsebino posameznega "
-"predpomnilnika."
-
-#: ../usermanual/avancee.rst:417
+#: ../usermanual/avancee.rst:279
 msgid "Galette modes"
 msgstr "Galettejevi načini"
 
-#: ../usermanual/avancee.rst:419
+#: ../usermanual/avancee.rst:281
 msgid ""
 "Several modes are provided in Galette you can configure with "
 "``GALETTE_MODE`` constant (:ref:`see Galette behavior configuration "
@@ -1251,7 +831,7 @@ msgstr ""
 "``GALETTE_MODE`` (:ref:`glejte konfiguracija vedenja Galette <behavior>`). "
 "Ta direktiva lahko sprejme naslednje vrednosti:"
 
-#: ../usermanual/avancee.rst:421
+#: ../usermanual/avancee.rst:283
 msgid ""
 "``PROD``: production mode (non production instance should be on another "
 "mode). This is the default mode for releases, but it may change in "
@@ -1261,7 +841,7 @@ msgstr ""
 "načinu). To je privzeti način za izdaje, vendar se lahko v razvojni veji "
 "spremeni."
 
-#: ../usermanual/avancee.rst:422
+#: ../usermanual/avancee.rst:284
 msgid ""
 "``DEMO``: demonstration mode, the same as ``PROD`` but with some features "
 "disabled like sending emails, modifying superadmin data, ..."
@@ -1270,20 +850,42 @@ msgstr ""
 "onemogočenimi funkcijami, kot so pošiljanje e-pošte, spreminjanje podatkov "
 "superadministratorja, ..."
 
-#: ../usermanual/avancee.rst:423
+#: ../usermanual/avancee.rst:285
 msgid "``TEST``: reserved for unit tests."
 msgstr "``TEST``: rezervirano za enotne teste."
 
-#: ../usermanual/avancee.rst:424
+#: ../usermanual/avancee.rst:286
 msgid "``MAINT``: maintenance mode. Only super admin will be able to login."
 msgstr ""
 "``MAINT``: vzdrževalni način. Prijavil se bo lahko samo super administrator."
 
-#: ../usermanual/avancee.rst:429
+#: ../usermanual/avancee.rst:288
+msgid ""
+"Under maintenance, every page shows a maintenance message, with a ``503`` "
+"HTTP status, except the login page. That page warns that only the super "
+"administrator can log in, and does not offer to recover a lost password. Any "
+"other account is refused, even with the right password. Users who were "
+"already logged in only get the maintenance message."
+msgstr ""
+
+#: ../usermanual/avancee.rst:290
+msgid ""
+"Once logged in, the super administrator uses Galette as usual; a banner at "
+"the top of the pages reminds them of the maintenance mode. The maintenance "
+"ends when the ``GALETTE_MODE`` line is removed."
+msgstr ""
+
+#: ../usermanual/avancee.rst:294
+msgid ""
+"The super administrator can log in under maintenance. Before, the login page "
+"itself was replaced by the maintenance message, and nobody could log in."
+msgstr ""
+
+#: ../usermanual/avancee.rst:299
 msgid "Galette Debug"
 msgstr "Odpravljanje napak v Galette"
 
-#: ../usermanual/avancee.rst:433
+#: ../usermanual/avancee.rst:303
 msgid ""
 "A dedicated constant name ``GALETTE_DEBUG`` can be used to enable debug "
 "mode. With this mode on:"
@@ -1291,35 +893,35 @@ msgstr ""
 "Za omogočanje načina za odpravljanje napak se lahko uporabi namenska "
 "konstanta z imenom ``GALETTE_DEBUG``. Ko je ta način vklopljen:"
 
-#: ../usermanual/avancee.rst:435
+#: ../usermanual/avancee.rst:305
 msgid "some data will not be stored in session,"
 msgstr "nekateri podatki ne bodo shranjeni med sejo,"
 
-#: ../usermanual/avancee.rst:436
+#: ../usermanual/avancee.rst:306
 msgid "default log level is set to ``DEBUG``, and SQL queries are logged,"
 msgstr ""
 "Privzeta raven beleženja je nastavljena na ``DEBUG``, poizvedbe SQL pa se "
 "beležijo,"
 
-#: ../usermanual/avancee.rst:437
+#: ../usermanual/avancee.rst:307
 msgid "nothing is cached (news, reference data, ...),"
 msgstr "nič ni predpomnjeno (novice, referenčni podatki, ...),"
 
-#: ../usermanual/avancee.rst:438
+#: ../usermanual/avancee.rst:308
 msgid "error pages show the details of the error,"
 msgstr "strani z napakami prikazujejo podrobnosti napake,"
 
-#: ../usermanual/avancee.rst:439
+#: ../usermanual/avancee.rst:309
 msgid "templates refuse undefined variables, instead of displaying nothing,"
 msgstr ""
 "predloge zavračajo nedefinirane spremenljivke, namesto da bi prikazale "
 "ničesar,"
 
-#: ../usermanual/avancee.rst:440
+#: ../usermanual/avancee.rst:310
 msgid "database version check will not be done."
 msgstr "Preverjanje različice baze podatkov ne bo opravljeno."
 
-#: ../usermanual/avancee.rst:442
+#: ../usermanual/avancee.rst:312
 msgid ""
 "When development dependencies are installed, the super administrator can "
 "also turn on a debug bar from their user menu (**Enable debug bar**), which "
@@ -1330,11 +932,11 @@ msgstr ""
 "orodno vrstico za razhroščevanje**), ki prikazuje zahteve, poizvedbe, "
 "dnevnike in časovne podatke za vsako stran."
 
-#: ../usermanual/avancee.rst:448
+#: ../usermanual/avancee.rst:318
 msgid "Behavior configuration"
 msgstr "Konfiguracija vedenja"
 
-#: ../usermanual/avancee.rst:450
+#: ../usermanual/avancee.rst:320
 msgid ""
 "Some of Galette behaviors are set by declaring constants in the ``galette/"
 "config/behavior.inc.php`` file. A commented example of every one of them "
@@ -1344,11 +946,11 @@ msgstr ""
 "``galette/config/behavior.inc.php``. Komentiran primer vsakega od njih je "
 "poleg ``behavior.inc.php.dist``."
 
-#: ../usermanual/avancee.rst:452
+#: ../usermanual/avancee.rst:322
 msgid "For example:"
 msgstr "Na primer:"
 
-#: ../usermanual/avancee.rst:461
+#: ../usermanual/avancee.rst:331
 msgid ""
 "Only the settings Galette needs **before it can reach database** are still "
 "declared here. The others became regular settings, editable from "
@@ -1359,24 +961,24 @@ msgstr ""
 "ki jih je mogoče urejati na strani :ref:`napredna konfiguracija "
 "<advanced_config>`."
 
-#: ../usermanual/avancee.rst:463
+#: ../usermanual/avancee.rst:333
 msgid "The following settings can be set:"
 msgstr "Nastavite lahko naslednje nastavitve:"
 
-#: ../usermanual/avancee.rst:465
+#: ../usermanual/avancee.rst:335
 msgid "``GALETTE_DEBUG``: enable debug mode, :ref:`see Galette debug <debug>`,"
 msgstr ""
 "``GALETTE_DEBUG``: omogoči način odpravljanja napak, :ref:`glejte Galette "
 "debug <debug>`,"
 
-#: ../usermanual/avancee.rst:466
+#: ../usermanual/avancee.rst:336
 msgid ""
 "``GALETTE_MODE``: instance mode, :ref:`see Galette modes <galettemodes>`,"
 msgstr ""
 "``GALETTE_MODE``: način primerka, :ref:`glejte načine Galette "
 "<galettemodes>`,"
 
-#: ../usermanual/avancee.rst:467
+#: ../usermanual/avancee.rst:337
 msgid ""
 "``GALETTE_LOG_LVL``: verbosity of the logs, as an `Analog <https://"
 "github.com/jbroadway/analog>`_ level. Defaults to ``WARNING``, or ``DEBUG`` "
@@ -1386,14 +988,14 @@ msgstr ""
 "github.com/jbroadway/analog>`_. Privzeto je ``OPOZORILO`` ali ``DEBUG`` v "
 "načinu za odpravljanje napak,"
 
-#: ../usermanual/avancee.rst:468
+#: ../usermanual/avancee.rst:338
 msgid ""
 "``GALETTE_SQL_DEBUG``: dump every SQL query to ``data/logs/galette_sql.log``,"
 msgstr ""
 "``GALETTE_SQL_DEBUG``: izpiši vsako SQL poizvedbo v ``data/logs/"
 "galette_sql.log``,"
 
-#: ../usermanual/avancee.rst:469
+#: ../usermanual/avancee.rst:339
 msgid ""
 "``GALETTE_FEATURE_FLAGS``: :ref:`experimental features "
 "<experimental_features>` to enable, as an array. Declaring it takes "
@@ -1405,7 +1007,7 @@ msgstr ""
 "nastavitev ima prednost pred tisto, ki je določena v napredni konfiguraciji "
 "ali prek ukazne vrstice."
 
-#: ../usermanual/avancee.rst:470
+#: ../usermanual/avancee.rst:340
 msgid ""
 "``GALETTE_DEMO_ACCOUNTS``: in ``DEMO`` :ref:`mode <galettemodes>` only, "
 "accounts offered on the login page, each with its login, its password and an "
@@ -1416,11 +1018,11 @@ msgstr ""
 "svoje uporabniško ime, geslo in opcijsko oznako, ob njem pa je gumb za "
 "prijavo s tem računom."
 
-#: ../usermanual/avancee.rst:473
+#: ../usermanual/avancee.rst:343
 msgid "Settings that moved"
 msgstr "Nastavitve, ki so se premaknile"
 
-#: ../usermanual/avancee.rst:477
+#: ../usermanual/avancee.rst:347
 msgid ""
 "Three settings that used to be declared here are now stored in database, and "
 "edited from the :ref:`advanced configuration <advanced_config>` page:"
@@ -1429,11 +1031,11 @@ msgstr ""
 "podatkov in se urejajo na strani :ref:`napredna konfiguracija "
 "<advanced_config>`:"
 
-#: ../usermanual/avancee.rst:479
+#: ../usermanual/avancee.rst:349
 msgid "``GALETTE_URI`` became ``pref_galette_url``,"
 msgstr "``GALETTE_URI`` je postal ``pref_galette_url``,"
 
-#: ../usermanual/avancee.rst:480
+#: ../usermanual/avancee.rst:350
 msgid ""
 "``GALETTE_X_FORWARDED_FOR_INDEX`` became "
 "``pref_x_forwarded_for_index``, :ref:`see logging IP addresses behind a "
@@ -1443,11 +1045,11 @@ msgstr ""
 "``pref_x_forwarded_for_index``, :ref:`glej beleženje naslovov IP za proxyjem "
 "<proxy_ip>`,"
 
-#: ../usermanual/avancee.rst:481
+#: ../usermanual/avancee.rst:351
 msgid "``GALETTE_TIMEOUT`` became ``pref_session_timeout``."
 msgstr "``GALETTE_TIMEOUT`` je postal ``pref_session_timeout``."
 
-#: ../usermanual/avancee.rst:483
+#: ../usermanual/avancee.rst:353
 msgid ""
 "Declaring one of them still works, and **still takes precedence over the "
 "stored value**: nothing breaks on upgrade. Galette then writes a warning in "
@@ -1461,7 +1063,7 @@ msgstr ""
 "nastavitev kot *zaklenjeno* in poimenuje odgovorno konstanto. Odstranite ga "
 "iz ``behavior.inc.php``, če želite upravljati nastavitev s strani."
 
-#: ../usermanual/avancee.rst:487
+#: ../usermanual/avancee.rst:357
 msgid ""
 "``pref_galette_url`` is the one setting the :ref:`reminders cron script "
 "<reminders>` cannot do without: it runs with no incoming request, so it has "
@@ -1472,6 +1074,396 @@ msgstr ""
 "<reminders>` brez katerega ne more: deluje brez dohodne zahteve, tako da ne "
 "more uganiti naslova vašega primerka. Če avtomatizirate opomnike, ga "
 "nastavite - ali ohranite konstantno."
+
+#~ msgid "Change allowed file extensions"
+#~ msgstr "Spremeni dovoljene končnice datotek"
+
+#~ msgid ""
+#~ "Documents, files attached to an :ref:`e-mailing <emailing>` and files "
+#~ "stored in a :ref:`dynamic field <dynamic_fields>` are only accepted when "
+#~ "their extension is in the list set by ``pref_upload_extensions``, "
+#~ "reachable from the :ref:`advanced configuration <advanced_config>` page."
+#~ msgstr ""
+#~ "Dokumenti in datoteke, priloženi :ref:`e-poštnemu sporočilu <emailing>` "
+#~ "ali shranjeni v :ref:`dinamičnem polju <dynamic_fields>`, so sprejeti le, "
+#~ "če je njihova končnica na seznamu, določenem s parametrom "
+#~ "``pref_upload_extensions``, ki je dostopen na strani z :ref:`naprednimi "
+#~ "nastavitvami <advanced_config>`."
+
+#~ msgid ""
+#~ "Extensions are separated by spaces, without their dot. The default list "
+#~ "holds office documents, pictures, text and zip archives:"
+#~ msgstr ""
+#~ "Končnice so ločene s presledki in zapisane brez pike. Privzeti seznam "
+#~ "vključuje pisarniške dokumente, slike, besedila in arhive zip:"
+
+#~ msgid ""
+#~ "Add the extensions your association needs, or remove those it does not "
+#~ "want to receive. An empty list lets any extension in."
+#~ msgstr ""
+#~ "Dodajte pripone, ki jih vaše združenje potrebuje, ali odstranite tiste, "
+#~ "ki jih ne želi prejemati. Prazen seznam omogoča sprejem vseh pripon."
+
+#~ msgid ""
+#~ "Member pictures, logos and CSV imports are not concerned: they keep the "
+#~ "fixed list of formats they can work with."
+#~ msgstr ""
+#~ "To ne velja za slike članov, logotipe in uvoze datotek CSV: zanje še "
+#~ "naprej velja določen nabor podprtih formatov."
+
+#~ msgid ""
+#~ "Files a web server could run, such as ``.php`` ones, are always refused, "
+#~ "whatever the list says. Adding such an extension to the list is refused "
+#~ "as well."
+#~ msgstr ""
+#~ "Datoteke, ki bi jih spletni strežnik lahko zagnal – na primer tiste s "
+#~ "končnico ``.php`` – so vedno zavrnjene, ne glede na to, kaj navaja "
+#~ "seznam. Prav tako je zavrnjeno dodajanje takšne končnice na seznam."
+
+#~ msgid "Administration tools"
+#~ msgstr "Orodja za upravljanje"
+
+#~ msgid ""
+#~ "All the admin tools operations are destructive, use them with caution, "
+#~ "and **make sure you did a database backup** before!"
+#~ msgstr ""
+#~ "Vse operacije skrbniških orodij so uničujoče, uporabljajte jih previdno "
+#~ "in **prepričajte se, da ste pred tem naredili varnostno kopijo baze "
+#~ "podatkov**!"
+
+#~ msgid "There are a few tools provided for Galette admin that permits to:"
+#~ msgstr "Za skrbnika Galette je na voljo nekaj orodij, ki omogočajo:"
+
+#~ msgid ""
+#~ "**reinitialize mailings contents** will reset all emails contents to "
+#~ "default values,"
+#~ msgstr ""
+#~ "**ponovna inicializacija vsebine e-poštnih sporočil** ponastavi vsebino "
+#~ "vseh e-poštnih sporočil na privzete vrednosti,"
+
+#~ msgid ""
+#~ "**reinitialize fields configuration** will reset all members core fields "
+#~ "to their default value. This does not imply dynamic fields,"
+#~ msgstr ""
+#~ "**Konfiguracija ponovne inicializacije polj** bo ponastavila vsa osnovna "
+#~ "polja članov na privzete vrednosti. To ne pomeni dinamičnih polj,"
+
+#~ msgid ""
+#~ "**reinitialize PDF models** will reset all PDF models to default values,"
+#~ msgstr ""
+#~ "**Ponovna inicializacija modelov PDF** bo ponastavila vse modele PDF na "
+#~ "privzete vrednosti,"
+
+#~ msgid ""
+#~ "**generate empty logins and passwords** those information are required to "
+#~ "improve security, but sometimes missing (if you import a CSV for "
+#~ "example). This feature will set random values as login and password "
+#~ "fields that would be empty in database."
+#~ msgstr ""
+#~ "**generiraj prazna uporabniška imena in gesla**. Ti podatki so potrebni "
+#~ "za izboljšanje varnosti, vendar včasih manjkajo (na primer, če uvozite "
+#~ "datoteko CSV). Ta funkcija bo nastavila naključne vrednosti kot polja za "
+#~ "prijavo in geslo, ki bi bila v zbirki podatkov prazna."
+
+#~ msgid ""
+#~ "**Fix dynamic fields dates format** will convert all dynamic fields dates "
+#~ "to the new format (see :ref:`dynamic fields <dynamic_fields>`)."
+#~ msgstr ""
+#~ "**Popravi obliko datumov dinamičnih polj** bo pretvorila vse datume "
+#~ "dinamičnih polj v novo obliko (glejte :ref:`dynamic fields "
+#~ "<dynamic_fields>`)."
+
+#~ msgid "Advanced configuration"
+#~ msgstr "Napredna konfiguracija"
+
+#~ msgid ""
+#~ "The settings form only shows a curated set of settings. The "
+#~ "**Configuration > Advanced configuration** entry lists them **all**, one "
+#~ "row per setting, including those that have no place on the form and those "
+#~ "that used to be reachable only by editing a PHP file."
+#~ msgstr ""
+#~ "Obrazec z nastavitvami prikazuje samo izbran nabor nastavitev. Vnos "
+#~ "**Konfiguracija > Napredna konfiguracija** navaja **vse**, po eno vrstico "
+#~ "na nastavitev, vključno s tistimi, ki nimajo mesta na obrazcu, in "
+#~ "tistimi, ki so bili včasih dosegljivi samo z urejanjem datoteke PHP."
+
+#~ msgid ""
+#~ "This page can break your installation, be very careful. Values are "
+#~ "checked, but a setting that is perfectly valid can still be wrong for "
+#~ "your instance, and nothing asks you to confirm before storing it."
+#~ msgstr ""
+#~ "Ta stran lahko prekine vašo namestitev, bodite zelo previdni. Vrednosti "
+#~ "so preverjene, vendar je nastavitev, ki je popolnoma veljavna, lahko še "
+#~ "vedno napačna za vaš primerek in nič ne zahteva potrditve pred "
+#~ "shranjevanjem."
+
+#~ msgid "Galette advanced configuration"
+#~ msgstr "Napredna konfiguracija Galette"
+
+#~ msgid ""
+#~ "Only the super administrator can reach the page, and the password is "
+#~ "asked again before it opens. The confirmation is remembered for fifteen "
+#~ "minutes; after that, or after a new login, it is asked again."
+#~ msgstr ""
+#~ "Samo superskrbnik lahko doseže stran, pred odpiranjem pa se znova vpraša "
+#~ "za geslo. Potrditev se zapomni za petnajst minut; po tem ali po novi "
+#~ "prijavi se ponovno vpraša."
+
+#~ msgid "Password asked before the advanced configuration page opens"
+#~ msgstr "Zahtevano geslo, preden se odpre stran z napredno konfiguracijo"
+
+#~ msgid ""
+#~ "Settings are saved **one at a time**: each row has its own **Save** "
+#~ "button, and a **Reset to default** button appears as soon as the value "
+#~ "differs from the one Galette ships with. Nothing is submitted for the "
+#~ "whole page, so a mistake on one row cannot take the others with it."
+#~ msgstr ""
+#~ "Nastavitve se shranjujejo **ena za drugo**: vsaka vrstica ima svoj gumb "
+#~ "**Shrani** in gumb **Ponastavi na privzeto** se prikaže takoj, ko se "
+#~ "vrednost razlikuje od tiste, ki jo pošilja Galette. Nič ni predloženo za "
+#~ "celotno stran, zato napaka v eni vrstici ne more odnesti drugih s seboj."
+
+#~ msgid ""
+#~ "A value goes through the very same checks as the settings form, and is "
+#~ "refused with the same messages: a number outside its bounds, a malformed "
+#~ "email address, but also a change that would break a rule *between* "
+#~ "settings, such as setting both a membership extension and a fixed "
+#~ "beginning of membership."
+#~ msgstr ""
+#~ "Vrednost gre skozi enaka preverjanja kot obrazec za nastavitve in je "
+#~ "zavrnjena z istimi sporočili: številka zunaj njenih meja, napačno "
+#~ "oblikovan e-poštni naslov, pa tudi sprememba, ki bi kršila pravilo *med* "
+#~ "nastavitvami, kot je nastavitev podaljšanja članstva in fiksnega začetka "
+#~ "članstva."
+
+#~ msgid "A search field above the table filters the rows on the setting name."
+#~ msgstr "Iskalno polje nad tabelo filtrira vrstice glede na ime nastavitve."
+
+#~ msgid "Each row carries a status, also recalled in the page legend:"
+#~ msgstr "Vsaka vrstica ima status, ki je priklican tudi v legendi strani:"
+
+#~ msgid "**default**: never changed, the value Galette ships with,"
+#~ msgstr "**privzeto**: nikoli spremenjeno, vrednost, ki jo pošilja Galette,"
+
+#~ msgid ""
+#~ "**modified**: changed from the default, here or from the settings form. "
+#~ "It can be reset,"
+#~ msgstr ""
+#~ "**spremenjeno**: spremenjeno s privzetega, tukaj ali iz obrazca za "
+#~ "nastavitve. Lahko se ponastavi,"
+
+#~ msgid ""
+#~ "**read-only**: Galette maintains this value itself, such as a generated "
+#~ "identifier or a date it records. It is shown for information only,"
+#~ msgstr ""
+#~ "**samo za branje**: Galette sama vzdržuje to vrednost, na primer "
+#~ "ustvarjeni identifikator ali datum, ki ga zabeleži. Prikazan je samo "
+#~ "informativno,"
+
+#~ msgid ""
+#~ "**secret**: a password or a token. Its value is never displayed, only "
+#~ "whether one is set, and it is changed from the settings form,"
+#~ msgstr ""
+#~ "**skrivnost**: geslo ali žeton. Njena vrednost ni nikoli prikazana, samo, "
+#~ "ali je ena nastavljena, in se spremeni iz obrazca za nastavitve,"
+
+#~ msgid ""
+#~ "**locked**: a constant declared in :ref:`behavior.inc.php <behavior>` "
+#~ "takes precedence over the stored value. Remove it from that file to "
+#~ "manage the setting from here,"
+#~ msgstr ""
+#~ "**zaklenjeno**: konstanta, deklarirana v :ref:`behavior.inc.php "
+#~ "<behavior>`, ima prednost pred shranjeno vrednostjo. Odstranite ga iz te "
+#~ "datoteke, če želite upravljati nastavitev od tu,"
+
+#~ msgid ""
+#~ "**unknown**: a row found in database that Galette does not describe. It "
+#~ "may come from an older version or from a plugin. It is displayed, never "
+#~ "edited."
+#~ msgstr ""
+#~ "**neznano**: vrstica, najdena v bazi podatkov, ki je Galette ne opisuje. "
+#~ "Morda prihaja iz starejše različice ali iz vtičnika. Je prikazan, nikoli "
+#~ "urejen."
+
+#~ msgid ""
+#~ "a plugin name: the setting is declared by that plugin rather than by "
+#~ "Galette. Once the plugin is deactivated, the setting becomes **unknown** "
+#~ "again, and keeps its value until the plugin comes back."
+#~ msgstr ""
+#~ "ime vtičnika: nastavitev določi ta vtičnik in ne Galette. Ko je vtičnik "
+#~ "deaktiviran, postane nastavitev znova **neznana**, vendar ohrani svojo "
+#~ "vrednost, dokler se vtičnik znova ne aktivira."
+
+#~ msgid ""
+#~ "A setting can also carry an **alpha** label, on top of its status. It "
+#~ "drives a feature that has not been through a release yet: it works, but "
+#~ "it has seen little use. Try it on a test instance before your production "
+#~ "one, and `report what you find <https://github.com/galette/galette/issues/"
+#~ "new/choose>`_."
+#~ msgstr ""
+#~ "Nastavitev lahko poleg statusa nosi tudi oznako **alpha**. Poganja "
+#~ "funkcijo, ki še ni bila izdana: deluje, vendar je bila malo uporabna. "
+#~ "Preizkusite ga na testnem primerku pred produkcijskim in `poročajte, kaj "
+#~ "najdete <https://github.com/galette/galette/issues/new/choose>`_."
+
+#~ msgid "The statuses a setting can carry"
+#~ msgstr "Stanja, ki jih lahko nosi nastavitev"
+
+#~ msgid ""
+#~ "A setting only shows an input when it can be edited from there. In the "
+#~ "example below, ``pref_x_forwarded_for_index`` is locked by a constant and "
+#~ "only displays what applies, while ``pref_session_timeout``, right after "
+#~ "it, is editable:"
+#~ msgstr ""
+#~ "Nastavitev prikaže vnos le, če ga je mogoče tam urejati. V spodnjem "
+#~ "primeru je ``pref_x_forwarded_for_index`` zaklenjen s konstanto in "
+#~ "prikazuje samo tisto, kar velja, medtem ko je ``pref_session_timeout``, "
+#~ "takoj za njim, mogoče urejati:"
+
+#~ msgid "A locked setting, and an editable one"
+#~ msgstr "Zaklenjena nastavitev in možnost urejanja"
+
+#~ msgid ""
+#~ "The **Constants** tab lists the constants ``behavior.inc.php`` "
+#~ "understands, whether each one is currently declared, and what it is set "
+#~ "to. It is there so you can see how the instance is configured without "
+#~ "opening the file. A constant a setting now replaces only appears in that "
+#~ "table while it is declared, along with a link to the setting it overrides."
+#~ msgstr ""
+#~ "Zavihek **Konstante** (Constants) prikazuje konstante, ki jih datoteka "
+#~ "``behavior.inc.php`` prepoznava, navaja, ali je posamezna konstanta "
+#~ "trenutno deklarirana, in prikazuje njeno nastavljeno vrednost. Ta pregled "
+#~ "omogoča vpogled v konfiguracijo instance, ne da bi morali odpreti "
+#~ "datoteko. Konstanta, ki nadomešča določeno nastavitev, je v tej tabeli "
+#~ "prikazana le, dokler je deklarirana; poleg nje je na voljo tudi povezava "
+#~ "do nastavitve, ki jo ta konstanta preglasi."
+
+#~ msgid "Constants behavior.inc.php understands"
+#~ msgstr "Konstante behavior.inc.php razume"
+
+#~ msgid "Experimental features"
+#~ msgstr "Eksperimentalne lastnosti"
+
+#~ msgid ""
+#~ "Some features are complete, but new enough to stay off until you decide "
+#~ "to try them. The **Experimental features** tab lists them, with what each "
+#~ "one requires: **Enable** turns one on for the whole instance, **Disable** "
+#~ "turns it off again. The tab is only displayed when Galette offers such "
+#~ "features; the only one for now is ``two-factor-required``, which offers "
+#~ "the :ref:`compulsory two-factor authentication policies <pref_2fa>`."
+#~ msgstr ""
+#~ "Nekatere funkcije so sicer dokončane, a so še vedno v fazi, ko ostanejo "
+#~ "izklopljene, dokler se sami ne odločite, da jih preizkusite. Te so "
+#~ "navedene na zavihku **Eksperimentalne funkcije**, kjer je za vsako "
+#~ "posebej navedeno, kaj zahteva: z možnostjo **Omogoči** jo vklopite za "
+#~ "celotno namestitev, z možnostjo **Onemogoči** pa jo znova izklopite. Ta "
+#~ "zavihek je prikazan le takrat, ko Galette ponuja tovrstne funkcije; "
+#~ "trenutno je na voljo le ena, in sicer ``two-factor-required``, ki "
+#~ "omogoča :ref:`pravila za obvezno dvostopenjsko preverjanje pristnosti "
+#~ "<pref_2fa>`."
+
+#~ msgid ""
+#~ "A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant "
+#~ "(see :ref:`behavior configuration <behavior>`) is shown as *locked*, and "
+#~ "can only be changed there. The ``galette:feature:enable``, "
+#~ "``galette:feature:disable`` and ``galette:feature:status`` commands do "
+#~ "the same from the command line."
+#~ msgstr ""
+#~ "Funkcionalnost, določena v konstanti ``GALETTE_FEATURE_FLAGS`` "
+#~ "(glejte :ref:`konfiguracijo delovanja <behavior>`), je prikazana kot "
+#~ "*zaklenjena* in jo je mogoče spremeniti le na tem mestu. Ukazi "
+#~ "``galette:feature:enable``, ``galette:feature:disable`` in "
+#~ "``galette:feature:status`` omogočajo enako prek ukazne vrstice."
+
+#~ msgid "Cache"
+#~ msgstr "Predpomnilnik"
+
+#~ msgid ""
+#~ "Galette keeps in its cache files it can build again whenever it needs "
+#~ "them: compiled pages, the news feed, the list of available releases, and "
+#~ "a few others. Clearing it is the first thing to try when a change does "
+#~ "not show, after an update for example."
+#~ msgstr ""
+#~ "Galette v predpomnilniku hrani datoteke, ki jih lahko po potrebi znova "
+#~ "ustvari: prevedene strani, vir novic, seznam razpoložljivih izdaj in še "
+#~ "nekatere druge. Če se sprememba ne prikaže – na primer po posodobitvi – "
+#~ "je prvo, kar lahko poskusite, brisanje tega predpomnilnika."
+
+#~ msgid ""
+#~ "The **Cache** tab of the advanced configuration page sums the cache up in "
+#~ "cards, each with its own button:"
+#~ msgstr ""
+#~ "Zavihek **Predpomnilnik** na strani z naprednimi nastavitvami prikazuje "
+#~ "predpomnilnik v obliki kartic, od katerih ima vsaka svoj gumb:"
+
+#~ msgid ""
+#~ "**Galette cache**: what the running version keeps. **Clear cache** "
+#~ "removes it. No data is lost, the next pages are only slower to display,"
+#~ msgstr ""
+#~ "**Predpomnilnik Galette**: kar shrani delujoča različica. **Počisti "
+#~ "predpomnilnik** to odstrani. Podatki se ne izgubijo, naslednje strani se "
+#~ "le počasneje prikazujejo,"
+
+#~ msgid ""
+#~ "**Previous versions**: caches left behind by updates, no longer used. "
+#~ "**Delete previous versions** removes them,"
+#~ msgstr ""
+#~ "**Prejšnje različice**: predpomnilniki, ki so jih pustile posodobitve in "
+#~ "se ne uporabljajo več. **Izbriši prejšnje različice** jih odstrani,"
+
+#~ msgid ""
+#~ "**OPcache used**: the memory PHP uses to keep its scripts compiled. "
+#~ "**Reset OPcache** empties it."
+#~ msgstr ""
+#~ "**Uporabljen OPcache**: pomnilnik, ki ga PHP uporablja za shranjevanje "
+#~ "prevedenih skript. Z možnostjo **Ponastavi OPcache** ga izpraznite."
+
+#~ msgid "The cache tab of the advanced configuration"
+#~ msgstr "Zavihek predpomnilnika v naprednih nastavitvah"
+
+#~ msgid ""
+#~ "Files are removed by the web server itself, so none of them is left "
+#~ "behind with the wrong owner, as happens when they are removed by hand "
+#~ "from another account."
+#~ msgstr ""
+#~ "Datoteke odstrani sam spletni strežnik, zato nobena ne ostane z napačnim "
+#~ "lastnikom, kar se sicer lahko zgodi, če jih ročno odstranimo iz drugega "
+#~ "računa."
+
+#~ msgid ""
+#~ "The **Previous versions** card only shows when the cache sits in its "
+#~ "default directory, ``galette/data/cache``. The **OPcache used** card only "
+#~ "shows when OPcache is enabled, and when its functions are not restricted "
+#~ "to other scripts by ``opcache.restrict_api``."
+#~ msgstr ""
+#~ "Kartica **Prejšnje različice** je prikazana le, če se predpomnilnik "
+#~ "nahaja v svojem privzetem imeniku, ``galette/data/cache``. Kartica "
+#~ "**Uporabljen OPcache** je prikazana le, če je OPcache omogočen in če "
+#~ "njegove funkcije niso z ``opcache.restrict_api`` omejene na druge skripte."
+
+#~ msgid ""
+#~ "OPcache memory is shared by every application of the same PHP pool: "
+#~ "resetting it applies to all of them, not only to Galette."
+#~ msgstr ""
+#~ "Pomnilnik OPcache si delijo vse aplikacije v istem naboru PHP ; njegova "
+#~ "ponastavitev zato vpliva na vse te aplikacije, ne le na Galette."
+
+#~ msgid ""
+#~ "Some caches are not cleared along with the others, since clearing them is "
+#~ "not free: the towns located for the :ref:`maps <maps>`, the date "
+#~ "telemetry data were last sent, and the requests recorded by the debug "
+#~ "bar. They can only be cleared one by one, with "
+#~ "the :ref:`galette:cache:clear command <cli_cache_clear>`, which also "
+#~ "lists what each cache holds."
+#~ msgstr ""
+#~ "Nekateri predpomnilniki se ne izbrišejo hkrati z drugimi, saj njihovo "
+#~ "brisanje ni brezplačno: to so podatki o mestih, povezanih "
+#~ "z :ref:`zemljevidi <maps>`, datum zadnjega pošiljanja telemetričnih "
+#~ "podatkov, datoteke, posredovane skripti, ki se izvede po vnosu podatkov, "
+#~ "ter zahtevki, zabeleženi v orodni vrstici za razhroščevanje (debug bar). "
+#~ "Te predpomnilnike je mogoče izbrisati le posamično, z uporabo "
+#~ "ukaza :ref:`galette:cache:clear <cli_cache_clear>`, ki hkrati prikaže "
+#~ "tudi vsebino posameznega predpomnilnika."
 
 #~ msgid "unstable/not finished parts will be activated,"
 #~ msgstr "aktivirani bodo nestabilni/nedokončani deli,"

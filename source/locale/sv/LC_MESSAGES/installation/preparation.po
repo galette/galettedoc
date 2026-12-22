@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-21 18:01+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: 2026-12-21 08:30+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -434,7 +434,7 @@ msgstr ""
 "värden. Kopiera den då bredvid ``galette``. Övriga filer behövs inte. "
 "Se :ref:`arkivets innehåll <archivecontents>`."
 
-#: ../installation/preparation.rst:276
+#: ../installation/preparation.rst:272
 msgid ""
 "Where to copy it on your host is explained in the :ref:`installation "
 "directory <installationdir>` section."
@@ -442,15 +442,15 @@ msgstr ""
 "I avsnittet :ref:`installationskatalog <installationdir>` beskrivs var du "
 "ska kopiera den på värden."
 
-#: ../installation/preparation.rst:281
+#: ../installation/preparation.rst:277
 msgid "Specific cases"
 msgstr "Särskilda fall"
 
-#: ../installation/preparation.rst:284
+#: ../installation/preparation.rst:280
 msgid "Ionos"
 msgstr "Ionos"
 
-#: ../installation/preparation.rst:286
+#: ../installation/preparation.rst:282
 #, fuzzy
 #| msgid ""
 #| "If you're hosted on Ionos; and want to use a specific subdomain for "
@@ -468,11 +468,11 @@ msgstr ""
 "Redigera också filen ``.htaccess`` där och avkommentera direktivet "
 "``RewriteBase /``."
 
-#: ../installation/preparation.rst:289
+#: ../installation/preparation.rst:285
 msgid "OVH"
 msgstr "OVH"
 
-#: ../installation/preparation.rst:291
+#: ../installation/preparation.rst:287
 msgid ""
 "This hosting company offers to `change PHP version you use from your "
 "customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/"
@@ -482,11 +482,11 @@ msgstr ""
 "<https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/configure-your-"
 "web-hosting>`_."
 
-#: ../installation/preparation.rst:294
+#: ../installation/preparation.rst:290
 msgid "Nginx"
 msgstr "Nginx"
 
-#: ../installation/preparation.rst:296
+#: ../installation/preparation.rst:292
 msgid ""
 "`Nginx webserver <https://nginx.org>`_ configuration is different from "
 "Apache one (see `Nginx documentation for a more complete explanation "
@@ -496,7 +496,7 @@ msgstr ""
 "Apaches. Se `Nginx-dokumentationen för en utförligare förklaring <https://"
 "nginx.org/en/docs/http/converting_rewrite_rules.html>`_."
 
-#: ../installation/preparation.rst:298
+#: ../installation/preparation.rst:294
 msgid ""
 "So you have to convert restriction access files in Nginx configuration, as "
 "for example:"
@@ -504,18 +504,18 @@ msgstr ""
 "Du behöver därför översätta åtkomstbegränsningarna i filerna till Nginx-"
 "konfiguration, till exempel:"
 
-#: ../installation/preparation.rst:306
+#: ../installation/preparation.rst:302
 msgid ""
 "This is only needed when the whole ``galette`` directory is published, "
 "see :ref:`installation directory <installationdir>`. When the server only "
 "exposes ``webroot``, the other directories cannot be reached anyway."
 msgstr ""
 
-#: ../installation/preparation.rst:311
+#: ../installation/preparation.rst:307
 msgid "Windows"
 msgstr "Windows"
 
-#: ../installation/preparation.rst:313
+#: ../installation/preparation.rst:309
 msgid ""
 "Installation described here rely on `XAMPP <https://www.apachefriends.org/"
 ">`_; other installation methods exist but are not listed here."
@@ -524,13 +524,13 @@ msgstr ""
 "www.apachefriends.org/>`_. Det finns andra installationsmetoder som inte tas "
 "upp här."
 
-#: ../installation/preparation.rst:315
+#: ../installation/preparation.rst:311
 msgid ""
 "First of all, download XAMPP on your computer. Let's install it under ``C:"
 "\\xampp``."
 msgstr "Hämta först XAMPP till datorn. Vi installerar det i ``C:\\\\xampp``."
 
-#: ../installation/preparation.rst:321
+#: ../installation/preparation.rst:313
 msgid ""
 "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), "
 "so you can start Apache and MySQL services."
@@ -538,7 +538,7 @@ msgstr ""
 "Starta den körbara filen ``xampp-control`` (den finns i ``C:\\\\xampp``) så "
 "att du kan starta Apache och MySQL."
 
-#: ../installation/preparation.rst:327
+#: ../installation/preparation.rst:315
 msgid ""
 "Once those steps done, download Galette, uncompress it and move the |folder| "
 "``galette`` directory it contains to ``C:\\xampp\\htdocs\\galette``; web "
@@ -550,7 +550,7 @@ msgstr ""
 "Webbapplikationen finns då på http://127.0.0.1/galette/. Besök adressen för "
 "att starta installationen."
 
-#: ../installation/preparation.rst:331
+#: ../installation/preparation.rst:319
 msgid ""
 "Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of "
 "the required extensions are already present, but commented (line begins with "
@@ -560,7 +560,7 @@ msgstr ""
 "tillägg finns redan men är kommenterade med ett ”;” i början av raden. "
 "Avkommentera dem och starta om XAMPP."
 
-#: ../installation/preparation.rst:333
+#: ../installation/preparation.rst:321
 msgid ""
 "If the ``openssl`` extension is not listed in the file, add the "
 "``extension=openssl`` line to it."
