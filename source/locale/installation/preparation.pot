@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Galette 1.4\n"
+"Project-Id-Version: Galette 2.0\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-21 18:01+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -260,70 +260,70 @@ msgstr ""
 msgid "The |folder| ``bin`` directory is only useful if you have a shell access on your host; if so, copy it next to ``galette``. Other files are not needed, see :ref:`archive contents <archivecontents>`."
 msgstr ""
 
-#: ../installation/preparation.rst:276
+#: ../installation/preparation.rst:272
 msgid "Where to copy it on your host is explained in the :ref:`installation directory <installationdir>` section."
 msgstr ""
 
-#: ../installation/preparation.rst:281
+#: ../installation/preparation.rst:277
 msgid "Specific cases"
 msgstr ""
 
-#: ../installation/preparation.rst:284
+#: ../installation/preparation.rst:280
 msgid "Ionos"
 msgstr ""
 
-#: ../installation/preparation.rst:286
+#: ../installation/preparation.rst:282
 msgid "If you're hosted on Ionos and want to use a specific subdomain for Galette, create the subdomain from their UI, and make it point to the ``webroot`` directory. Ionos also requires a ``RewriteBase /`` line in the ``.htaccess`` file of that directory: add it right after ``RewriteEngine On``."
 msgstr ""
 
-#: ../installation/preparation.rst:289
+#: ../installation/preparation.rst:285
 msgid "OVH"
 msgstr ""
 
-#: ../installation/preparation.rst:291
+#: ../installation/preparation.rst:287
 msgid "This hosting company offers to `change PHP version you use from your customer account <https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/configure-your-web-hosting>`_."
 msgstr ""
 
-#: ../installation/preparation.rst:294
+#: ../installation/preparation.rst:290
 msgid "Nginx"
 msgstr ""
 
-#: ../installation/preparation.rst:296
+#: ../installation/preparation.rst:292
 msgid "`Nginx webserver <https://nginx.org>`_ configuration is different from Apache one (see `Nginx documentation for a more complete explanation <https://nginx.org/en/docs/http/converting_rewrite_rules.html>`_)."
 msgstr ""
 
-#: ../installation/preparation.rst:298
+#: ../installation/preparation.rst:294
 msgid "So you have to convert restriction access files in Nginx configuration, as for example:"
 msgstr ""
 
-#: ../installation/preparation.rst:306
+#: ../installation/preparation.rst:302
 msgid "This is only needed when the whole ``galette`` directory is published, see :ref:`installation directory <installationdir>`. When the server only exposes ``webroot``, the other directories cannot be reached anyway."
 msgstr ""
 
-#: ../installation/preparation.rst:311
+#: ../installation/preparation.rst:307
 msgid "Windows"
 msgstr ""
 
-#: ../installation/preparation.rst:313
+#: ../installation/preparation.rst:309
 msgid "Installation described here rely on `XAMPP <https://www.apachefriends.org/>`_; other installation methods exist but are not listed here."
 msgstr ""
 
-#: ../installation/preparation.rst:315
+#: ../installation/preparation.rst:311
 msgid "First of all, download XAMPP on your computer. Let's install it under ``C:\\xampp``."
 msgstr ""
 
-#: ../installation/preparation.rst:321
+#: ../installation/preparation.rst:313
 msgid "Launch the ``xampp-control`` executable (you can find it in ``C:\\xampp``), so you can start Apache and MySQL services."
 msgstr ""
 
-#: ../installation/preparation.rst:327
+#: ../installation/preparation.rst:315
 msgid "Once those steps done, download Galette, uncompress it and move the |folder| ``galette`` directory it contains to ``C:\\xampp\\htdocs\\galette``; web application will be available from http://127.0.0.1/galette/. Just visit this URL so the installation process begin."
 msgstr ""
 
-#: ../installation/preparation.rst:331
+#: ../installation/preparation.rst:319
 msgid "Enabling PHP modules under XAMPP is done in ``xampp/php/php.ini``. Most of the required extensions are already present, but commented (line begins with a \";\"), just uncomment them and restart XAMPP."
 msgstr ""
 
-#: ../installation/preparation.rst:333
+#: ../installation/preparation.rst:321
 msgid "If the ``openssl`` extension is not listed in the file, add the ``extension=openssl`` line to it."
 msgstr ""
