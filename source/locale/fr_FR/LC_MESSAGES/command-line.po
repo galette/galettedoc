@@ -528,13 +528,29 @@ msgstr ""
 
 #: ../command-line.rst:451
 msgid ""
+"Members are not emailed in the middle of the night: membership reminders "
+"wait for the hour set in the :ref:`email preferences <pref_email>`, 08:00 by "
+"default, and the reminders of the Objects Lend plugin for the one set in its "
+"own preferences. The hour is the one of the server, as set by the "
+"``date.timezone`` setting of PHP. ``--now`` sends what is due at once, "
+"whatever the time:"
+msgstr ""
+"Les membres ne reçoivent pas de courriel au milieu de la nuit : les rappels "
+"d'adhésion attendent l'heure réglée dans les :ref:`préférences de courriel "
+"<pref_email>`, 08:00 par défaut, et les rappels du plugin Objects Lend celle "
+"réglée dans ses propres préférences. Il s'agit de l'heure du serveur, "
+"définie par le réglage ``date.timezone`` de PHP. ``--now`` envoie tout de "
+"suite ce qui est dû, quelle que soit l'heure :"
+
+#: ../command-line.rst:457
+msgid ""
 "Two runs never overlap: when a run lasts longer than the interval, the next "
 "one stops at once and reports it."
 msgstr ""
 "Deux exécutions ne se chevauchent jamais : quand une exécution dure plus "
 "longtemps que l'intervalle, la suivante s'arrête aussitôt et le signale."
 
-#: ../command-line.rst:453
+#: ../command-line.rst:459
 msgid ""
 "``--list`` shows the tasks, those of plugins included, and ``--only`` runs "
 "one of them:"
@@ -542,7 +558,7 @@ msgstr ""
 "``--list`` affiche les tâches, y compris celles des plugins, et ``--only`` "
 "n'en lance qu'une :"
 
-#: ../command-line.rst:469
+#: ../command-line.rst:475
 msgid ""
 "Reminders and the mailing queue need the address of your instance, since "
 "there is no incoming request to guess it from: set ``pref_galette_url`` from "
@@ -554,7 +570,7 @@ msgstr ""
 "``pref_galette_url`` dans la :ref:`configuration avancée <advanced_config>`, "
 "ou conservez la constante ``GALETTE_URI``."
 
-#: ../command-line.rst:471
+#: ../command-line.rst:477
 msgid ""
 "The scripts of the ``cron`` directory, and the commands below, still work; "
 "there is no need to schedule them along with the ``cron`` command."
@@ -562,11 +578,11 @@ msgstr ""
 "Les scripts du dossier ``cron``, et les commandes ci-dessous, fonctionnent "
 "toujours ; inutile de les planifier en plus de la commande ``cron``."
 
-#: ../command-line.rst:476
+#: ../command-line.rst:482
 msgid "Mailing queue"
 msgstr "File d'envoi"
 
-#: ../command-line.rst:480
+#: ../command-line.rst:486
 msgid ""
 "When :ref:`sending limits <mail_throttling>` are configured, mass mailings "
 "and reminders are queued rather than sent in one go. This command drains "
@@ -576,7 +592,7 @@ msgstr ""
 "envois de masse et les rappels sont mis en queue plutôt que envoyés en une "
 "seule fois. Cette commande draine ce qui est en attente :"
 
-#: ../command-line.rst:495
+#: ../command-line.rst:501
 msgid ""
 "Nothing is sent until that question is answered. Pass ``--force`` to skip "
 "it, which is what an unattended run needs: without it, a non-interactive "
@@ -587,7 +603,7 @@ msgstr ""
 "surveillance : sans cela, un script non interactif n'aurait aucun moyen de "
 "confirmer et stopper sur une erreur plutôt que d'envoyer."
 
-#: ../command-line.rst:501
+#: ../command-line.rst:507
 msgid ""
 "For more complete documentation, see :ref:`draining the mail queue "
 "<mailing_queue_cron>`, and the :ref:`progress page <mailing_queue>` it "
@@ -597,11 +613,11 @@ msgstr ""
 "<mailing_queue_cron>`, et la page :ref:`page de progression <mailing_queue>` "
 "qui draine également."
 
-#: ../command-line.rst:506
+#: ../command-line.rst:512
 msgid "Cache"
 msgstr "Cache"
 
-#: ../command-line.rst:510
+#: ../command-line.rst:516
 msgid ""
 "The cache can be cleared from the :ref:`advanced configuration "
 "<advanced_config_cache>` page. This command does the same from the machine "
@@ -611,7 +627,7 @@ msgstr ""
 "<advanced_config_cache>`. Cette commande fait de même depuis la machine qui "
 "héberge Galette, et peut aussi vider un seul cache à la fois."
 
-#: ../command-line.rst:512
+#: ../command-line.rst:518
 msgid ""
 "Files are removed as the user running the command. Run it as the user of the "
 "web server, ``apache`` or ``www-data`` depending on your system, or the web "
@@ -622,7 +638,7 @@ msgstr ""
 "système, sans quoi le serveur web risque de ne plus pouvoir les supprimer ni "
 "les réécrire :"
 
-#: ../command-line.rst:523
+#: ../command-line.rst:529
 msgid ""
 "Without argument, the command clears what the advanced configuration page "
 "clears. ``--list`` shows every cache, what it holds, and whether it is "
@@ -632,7 +648,7 @@ msgstr ""
 "avancée. ``--list`` affiche chaque cache, ce qu'il contient, et s'il est "
 "vidé par défaut :"
 
-#: ../command-line.rst:545
+#: ../command-line.rst:551
 msgid ""
 "Name one or several caches to clear only them, including those that are not "
 "cleared by default:"
@@ -640,7 +656,7 @@ msgstr ""
 "Nommez un ou plusieurs caches pour ne vider qu'eux, y compris ceux qui ne "
 "sont pas vidés par défaut :"
 
-#: ../command-line.rst:553
+#: ../command-line.rst:559
 msgid ""
 "OPcache cannot be reset from here: the command line has an OPcache of its "
 "own, the one of the web server is only reset from the advanced configuration "
@@ -650,11 +666,11 @@ msgstr ""
 "propre OPcache, celui du serveur web ne se réinitialise que depuis la page "
 "de configuration avancée."
 
-#: ../command-line.rst:558
+#: ../command-line.rst:564
 msgid "Webhooks"
 msgstr "Webhooks"
 
-#: ../command-line.rst:562
+#: ../command-line.rst:568
 msgid ""
 "Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones "
 "and those waiting for a new attempt:"
@@ -662,7 +678,7 @@ msgstr ""
 "Envoie les notifications des :ref:`webhooks <webhooks>` à échéance, les "
 "nouvelles et celles en attente d'une nouvelle tentative :"
 
-#: ../command-line.rst:570
+#: ../command-line.rst:576
 msgid ""
 "At most 50 notifications are sent per run; ``--limit`` changes that number. "
 "For more complete documentation, see :ref:`sending webhooks in the "
@@ -672,7 +688,7 @@ msgstr ""
 "ce nombre. Pour une documentation plus complète, voir :ref:`l'envoi des "
 "webhooks en arrière-plan <webhooks_cron>`."
 
-#: ../command-line.rst:572
+#: ../command-line.rst:578
 msgid ""
 "``webhooks:enable`` and ``webhooks:disable`` turn webhooks on and off for "
 "the whole instance, as the :ref:`setting <webhooks_enable>` does. Nothing is "
@@ -685,11 +701,11 @@ msgstr ""
 "notifications sont conservées : une fois les webhooks réactivés, lancez "
 "``webhooks:process`` pour les envoyer."
 
-#: ../command-line.rst:577
+#: ../command-line.rst:583
 msgid "REST API"
 msgstr "API REST"
 
-#: ../command-line.rst:581
+#: ../command-line.rst:587
 msgid ""
 "``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and "
 "off, as the setting does; tokens and applications are kept. ``api:status`` "
@@ -702,7 +718,7 @@ msgstr ""
 "paramètre et la :ref:`fonctionnalité expérimentale <experimental_features>` "
 "``api`` doivent tous deux être activés."
 
-#: ../command-line.rst:587
+#: ../command-line.rst:593
 msgid ""
 ":ref:`Tokens of the REST API <api_tokens>` can be managed from the command "
 "line as well. ``api:token:create`` creates one for the member whose login is "
@@ -716,7 +732,7 @@ msgstr ""
 "quoi il sert, et ``--expires`` fixe une date d'expiration, comme "
 "``2027-06-30`` ou ``\"+90 days\"`` :"
 
-#: ../command-line.rst:593
+#: ../command-line.rst:599
 msgid ""
 "``--allow-ip`` limits the token to an IP address or range; repeat it to "
 "allow several ones:"
@@ -724,7 +740,7 @@ msgstr ""
 "``--allow-ip`` limite le jeton à une adresse IP ou une plage d'adresses ; "
 "répétez-la pour en autoriser plusieurs :"
 
-#: ../command-line.rst:599
+#: ../command-line.rst:605
 msgid ""
 "``api:token:list`` lists the tokens, those of one member only with ``--"
 "login``, and ``api:token:revoke`` revokes the token whose identifier is "
@@ -734,11 +750,11 @@ msgstr ""
 "login``, et ``api:token:revoke`` révoque le jeton dont l'identifiant est "
 "donné, tel qu'affiché par la liste."
 
-#: ../command-line.rst:604
+#: ../command-line.rst:610
 msgid "Applications members sign in on"
 msgstr "Applications auxquelles les adhérents se connectent"
 
-#: ../command-line.rst:608
+#: ../command-line.rst:614
 msgid ""
 "``openid:enable`` lets members :ref:`sign in on other sites "
 "<openid_connect>`, and ``openid:disable`` stops it without deleting "
@@ -748,7 +764,7 @@ msgstr ""
 "<openid_connect>`, et ``openid:disable`` l'arrête sans rien supprimer. Les "
 "paramètres de sécurité des préférences font la même chose."
 
-#: ../command-line.rst:610
+#: ../command-line.rst:616
 msgid ""
 "These commands, and the ``oauth:*`` ones below, only exist when the "
 "``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`."
@@ -757,7 +773,7 @@ msgstr ""
 "l'extension PHP ``openssl`` est chargée, voir les :ref:`prérequis "
 "<prerequis>`."
 
-#: ../command-line.rst:612
+#: ../command-line.rst:618
 msgid ""
 "``oauth:import-plugin`` imports the :ref:`applications of the OAuth2 plugin "
 "<openid_connect_plugin>`. With ``--dry-run``, it only tells what would be "
@@ -770,7 +786,7 @@ msgstr ""
 "``--file`` indique où se trouve le fichier ``config.yml``, s'il n'est pas "
 "dans le dossier du plugin :"
 
-#: ../command-line.rst:618
+#: ../command-line.rst:624
 msgid ""
 "``oauth:key:rotate`` replaces the key Galette signs its answers "
 "to :ref:`other sites <openid_connect>` with. There is no need to run it, "
@@ -783,17 +799,17 @@ msgstr ""
 "de données et vos fichiers de configuration. Les sites récupèrent la "
 "nouvelle clé d'eux-mêmes."
 
-#: ../command-line.rst:623
+#: ../command-line.rst:629
 msgid "Plugins commands"
 msgstr "Commandes des plugins"
 
-#: ../command-line.rst:625
+#: ../command-line.rst:631
 msgid "You can list existing plugins using the ``plugins:list`` command:"
 msgstr ""
 "Vous pouvez lister les plugins existants à l'aide de la commande "
 "``plugins:list`` :"
 
-#: ../command-line.rst:640
+#: ../command-line.rst:646
 msgid ""
 "``--enabled`` and ``--disabled`` only list enabled or disabled plugins; ``--"
 "complete`` displays everything about each plugin, such as its description, "
@@ -804,19 +820,19 @@ msgstr ""
 "comme sa description, son auteur, s'il a une base de données, et pourquoi il "
 "est désactivé."
 
-#: ../command-line.rst:642
+#: ../command-line.rst:648
 msgid "Available commands are:"
 msgstr "Les commandes disponibles sont :"
 
-#: ../command-line.rst:644
+#: ../command-line.rst:650
 msgid "``plugins:disable``: disable a plugin"
 msgstr "``plugins:disable`` : désactive un plugin"
 
-#: ../command-line.rst:645
+#: ../command-line.rst:651
 msgid "``plugins:enable``: enable a plugin"
 msgstr "``plugins:enable`` : active un plugin"
 
-#: ../command-line.rst:646
+#: ../command-line.rst:652
 msgid ""
 "``plugins:install-db``: install a plugin database, or update it when the "
 "plugin needs it"
@@ -824,7 +840,7 @@ msgstr ""
 "``plugins:install-db`` : installe la base de données d'un plugin, ou la met "
 "à jour quand le plugin en a besoin"
 
-#: ../command-line.rst:650
+#: ../command-line.rst:656
 msgid ""
 "Plugin database installation will remove any existing plugin tables! A "
 "plugin that needs an update keeps its data: only its update scripts are run."
@@ -833,7 +849,7 @@ msgstr ""
 "tables existantes de ce plugin ! Un plugin qui a besoin d'une mise à jour "
 "garde ses données : seuls ses scripts de mise à jour sont exécutés."
 
-#: ../command-line.rst:652
+#: ../command-line.rst:658
 msgid ""
 "For every plugin related command, you can precise which plugin(s) you want "
 "to act on, use the ``--all`` flag or either rely on interactive mode:"

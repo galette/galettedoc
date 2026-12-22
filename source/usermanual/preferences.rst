@@ -153,6 +153,7 @@ Sending email parameters:
 * **Send email to administrators?**: whether to send emails to administrators on subscription,
 * **Wrap emails text?**: automatically wraps long lines in emails. If you disable this option, make sure to wrap yourself,
 * **Send email to members?**: whether to send emails to members when their information are updated or a contribution is created on their behalf,
+* **Send membership reminders from**: hour of the day before which the :ref:`cron command <cli_cron>` sends no membership :ref:`reminder <reminders>`, 08:00 by default; only shown when emailing is enabled,
 * **Activate HTML editor?**: activate HTML format when sending emails (discouraged),
 * **Emailing method**: method used to send emails:
 

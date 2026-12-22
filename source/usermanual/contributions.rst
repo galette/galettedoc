@@ -170,6 +170,10 @@ The script queues the reminders that are due, then drains the queue itself, resp
 
 The :ref:`cron command <cli_cron>` sends the reminders as well, along with the other scheduled tasks of Galette: a single cron task is then enough for the whole instance.
 
+.. versionadded:: 1.4.0
+
+   Since the ``cron`` command runs every few minutes, it does not send reminders before the hour set in the :ref:`email preferences <pref_email>`, 08:00 by default: due reminders go out on its first run after that hour, not right after midnight. The ``reminder.php`` script and the reminders page send at once.
+
 Invoices and receipts
 ^^^^^^^^^^^^^^^^^^^^^
 

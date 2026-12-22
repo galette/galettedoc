@@ -448,6 +448,12 @@ Use the user of your web server, ``apache`` or ``www-data`` depending on your sy
 
 The command stays silent unless something failed, so cron only writes to you when there is a reason to. A failing task does not prevent the others from running, and the command ends in error once they all ran. ``-v`` tells what each task did.
 
+Members are not emailed in the middle of the night: membership reminders wait for the hour set in the :ref:`email preferences <pref_email>`, 08:00 by default, and the reminders of the Objects Lend plugin for the one set in its own preferences. The hour is the one of the server, as set by the ``date.timezone`` setting of PHP. ``--now`` sends what is due at once, whatever the time:
+
+::
+
+    $ php bin/console cron --only=reminders --now
+
 Two runs never overlap: when a run lasts longer than the interval, the next one stops at once and reports it.
 
 ``--list`` shows the tasks, those of plugins included, and ``--only`` runs one of them:
