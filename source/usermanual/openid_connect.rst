@@ -232,6 +232,7 @@ If something goes wrong
 * **Nobody can sign in with Galette until its address is set**: fill in **Galette base URL** in the preferences, with an address that starts with ``https``,
 * **The site cannot read the configuration**: the server of the site must be able to reach Galette. Nextcloud and WordPress refuse addresses of a local network by default,
 * **The site refuses members because their email address is not verified**: they can confirm it from their card, with **Confirm this address**. Sites may also have a setting to accept other addresses,
+* **Members without an email address are refused**: the site asks for this address, and there is no valid one on their card. Add one. If the site can do without it, remove ``email`` from the scopes in the settings of the site. Only unchecking **Email address** in Galette is not enough: the site would be refused for all members,
 * **The redirect address is refused**: the one the site sends is not among the **Redirect URIs** of the application in Galette. Copy it from the settings of the site, down to the final slash,
 * **The secret is refused**: replace it from the page of the application, then enter the new one in the settings of the site,
 * **Information is missing on the site**: it must be both checked in Galette and asked for by the site, in its scopes.
