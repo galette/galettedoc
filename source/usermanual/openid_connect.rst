@@ -29,9 +29,9 @@ Before you start
 Add a site
 ==========
 
-Those granted the **Manage API applications, and the tokens of all members** permission - administrators by default, see :ref:`roles <roles>` - manage sites from **Configuration > Applications**. Click on **Add an application**, and choose the kind of site: Nextcloud, WordPress, DokuWiki, or **Another application**.
+Those granted the **Manage API applications, and the tokens of all members** permission - administrators by default, see :ref:`roles <roles>` - manage sites from **Configuration > Applications**. Click on **Add an application**, and choose the kind of site: Nextcloud, WordPress, DokuWiki, Drupal, Flarum, or **Another application**.
 
-For the first three, Galette only needs the **Address of the site**, as members type it. For another application, enter its **Redirect URIs**: its documentation, or its own settings page, gives them. They must be exactly the same.
+Unless you chose another application, Galette only needs the **Address of the site**, as members type it. For another application, enter its **Redirect URIs**: its documentation, or its own settings page, gives them. They must be exactly the same.
 
 Then choose:
 
@@ -99,6 +99,44 @@ DokuWiki
 .. warning::
 
    DokuWiki uses the groups it gets as they are: members of a Galette group named ``admin`` become administrators of the wiki. If you do not need Galette groups there, uncheck them in Galette and leave the last setting empty.
+
+Drupal
+------
+
+1. In Drupal, install the **OpenID Connect** module, version 1.7 or later of the 8.x-1 branch.
+2. From **Configuration > Web services > OpenID Connect**, check **Generic**.
+3. Copy the identifier given by Galette in **Client ID**, and the secret in **Client secret**.
+4. Fill in the addresses:
+
+   * **Authorization endpoint**: ``https://galette.example.org/oauth/authorize``,
+   * **Token endpoint**: ``https://galette.example.org/oauth/token``,
+   * **UserInfo endpoint**: ``https://galette.example.org/oauth/userinfo``.
+
+5. In **OpenID buttons display in user login form**, choose **Above**: the button is hidden otherwise.
+6. Check **Override registration settings**, unless visitors can already create their own account.
+7. Click on **Save configuration**.
+
+An account is created in Drupal the first time a member signs in. If an account with the same email address already exists, the member is refused.
+
+.. warning::
+
+   Leave **Automatically connect existing users** unchecked, in the **Advanced** section: Drupal does not check that the member has confirmed their email address in Galette.
+
+Drupal asks Galette for the password each time a member signs in, unless you uncheck **Login** in **Prompt**. Logging out from Drupal does not log members out from Galette.
+
+Flarum
+------
+
+1. In Flarum, install the **OIDC** extension, ``floxum/flarum-ext-oidc``: version 2 for Flarum 2, version 1.21 for Flarum 1.8.
+2. On the page of the extension, click on **Configure OIDC Providers**.
+3. Enter ``galette`` as **Unique ID**, exactly: the address members are sent back to depends on it.
+4. Enter ``https://galette.example.org`` as **Discovery URL**, and ``Galette`` as **Button Title**.
+5. Copy the identifier given by Galette in **Client ID**, and the secret in **Client Secret**.
+6. Click on **Add New Provider to List**, then on **Save All Changes to Database**: nothing is saved before.
+
+The first time they sign in, members confirm the username and the email address that Flarum suggests. Unless they have already confirmed this address in Galette, Flarum sends them an email to do so: the forum must be able to send emails.
+
+Logging out from Flarum does not log members out from Galette.
 
 Other applications
 ------------------
