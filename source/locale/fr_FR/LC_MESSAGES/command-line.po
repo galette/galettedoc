@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.1\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-21 18:01+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: 2026-10-20 08:34+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -36,7 +36,15 @@ msgstr ""
 "certaines tâches. Elle est accessible via le script ``bin/console``, "
 "depuis :ref:`le dossier d'installation <installationdir>` :"
 
-#: ../command-line.rst:68
+#: ../command-line.rst:76
+msgid ""
+"Commands of :ref:`plugins <plugins>` are listed along, in a group named "
+"after the plugin, such as ``objectslend:reminders``."
+msgstr ""
+"Les commandes des :ref:`plugins <plugins>` sont listées avec les autres, "
+"dans un groupe qui porte le nom du plugin, comme ``objectslend:reminders``."
+
+#: ../command-line.rst:78
 msgid ""
 "The script finds Galette from its own location, not from the current "
 "directory: it can be run from anywhere, from a scheduled task for example, "
@@ -51,41 +59,77 @@ msgstr ""
 "lui contiennent Galette, définissez la variable d'environnement "
 "``GALETTE_DIR`` avec celui à utiliser."
 
-#: ../command-line.rst:70
-#, fuzzy
-#| msgid ""
-#| "Some of those commands are meant for developers only (``galette:check-"
-#| "routes``, ``galette:headers:check``, ``galette:seed-fixtures``, "
-#| "``galette:twig-pot-references``), and are not described here."
+#: ../command-line.rst:80
 msgid ""
-"Some of those commands are meant for developers only (``galette:check-"
-"routes``, ``galette:headers:check``, ``galette:seed-fixtures``, "
-"``galette:twig-cache``, ``galette:twig-pot-references``), and are not "
-"described here."
+"Commands meant for developers are grouped under ``dev:``, such as ``dev:seed-"
+"fixtures``. They are not described here, and are hidden from the list, "
+"except in a Git checkout of Galette; they can be run anyway."
 msgstr ""
-"Certains de ces commandes sont destinées uniquement aux développeurs "
-"( ``galette:check-routes`` , ``galette:headers:check``, ``galette:seed-"
-"fixtures``, ``galette:twig-pot-references``), et ne sont pas décrites ici."
+"Les commandes destinées aux développeurs sont regroupées sous ``dev:``, "
+"comme ``dev:seed-fixtures``. Elles ne sont pas décrites ici, et "
+"n'apparaissent pas dans la liste, sauf dans une copie Git de Galette ; elles "
+"peuvent tout de même être lancées."
 
-#: ../command-line.rst:72
+#: ../command-line.rst:84
+msgid ""
+"Commands are no longer prefixed with ``galette:``: ``galette:plugins:list`` "
+"is now ``plugins:list``, for example. The former names still work, with a "
+"warning; update your scripts and scheduled tasks. A few commands have been "
+"renamed as well:"
+msgstr ""
+"Les commandes ne sont plus préfixées par ``galette:`` : "
+"``galette:plugins:list`` devient ``plugins:list``, par exemple. Les anciens "
+"noms fonctionnent toujours, avec un avertissement ; mettez à jour vos "
+"scripts et vos tâches planifiées. Quelques commandes ont aussi été "
+"renommées :"
+
+#: ../command-line.rst:86
+msgid "``galette:mailing:process-queue`` is now ``mailing:process``,"
+msgstr "``galette:mailing:process-queue`` devient ``mailing:process``,"
+
+#: ../command-line.rst:87
+msgid "``galette:compile-locales`` is now ``dev:compile-locales``,"
+msgstr "``galette:compile-locales`` devient ``dev:compile-locales``,"
+
+#: ../command-line.rst:88
+msgid "``galette:check-routes`` is now ``dev:routes``,"
+msgstr "``galette:check-routes`` devient ``dev:routes``,"
+
+#: ../command-line.rst:89
+msgid "``galette:headers:check`` is now ``dev:headers``,"
+msgstr "``galette:headers:check`` devient ``dev:headers``,"
+
+#: ../command-line.rst:90
+msgid "``galette:seed-fixtures`` is now ``dev:seed-fixtures``,"
+msgstr "``galette:seed-fixtures`` devient ``dev:seed-fixtures``,"
+
+#: ../command-line.rst:91
+msgid "``galette:twig-cache`` is now ``dev:twig-cache``,"
+msgstr "``galette:twig-cache`` devient ``dev:twig-cache``,"
+
+#: ../command-line.rst:92
+msgid "``galette:twig-pot-references`` is now ``dev:pot-references``."
+msgstr "``galette:twig-pot-references`` devient ``dev:pot-references``."
+
+#: ../command-line.rst:94
 msgid ""
 "You can obtain help for a specific command by using the ``help`` command:"
 msgstr ""
 "Vous pouvez obtenir de l'aide pour une commande spécifique avec la commande "
 "``help`` :"
 
-#: ../command-line.rst:79
+#: ../command-line.rst:101
 msgid "Requirements check"
 msgstr "Vérification des pré-requis"
 
-#: ../command-line.rst:81
+#: ../command-line.rst:103
 msgid ""
 "This only check for Galette prerequisites, and has no specific arguments."
 msgstr ""
 "Cela vérifie uniquement les pré-requis de Galette, il n'y a aucun argument "
 "spécifique."
 
-#: ../command-line.rst:85
+#: ../command-line.rst:107
 msgid ""
 "On some systems, PHP configuration may differ between cli and web; therefore "
 "it's recommended to check for requirements from the web script "
@@ -95,15 +139,41 @@ msgstr ""
 "console et le web ; il est donc recommandé de vérifier les pré-requis depuis "
 "le script web ``compat_test.php``."
 
-#: ../command-line.rst:88
+#: ../command-line.rst:112
+msgid "Status"
+msgstr "État"
+
+#: ../command-line.rst:116
+msgid ""
+"Tells at a glance what is enabled on the instance, and whether something "
+"needs attention:"
+msgstr ""
+"Indique d'un coup d'œil ce qui est activé sur l'instance, et si quelque "
+"chose demande votre attention :"
+
+#: ../command-line.rst:136
+msgid ""
+"Each line is detailed by its own command: ``api:status``, "
+"``secrets:status``, ``feature:status``, ``plugins:list``... Run it as the "
+"user of the web server, like ``secrets:status``: the command fails "
+"when :ref:`stored secrets <cli_secrets>` need attention, so it can be used "
+"for monitoring."
+msgstr ""
+"Chaque ligne est détaillée par sa propre commande : ``api:status``, "
+"``secrets:status``, ``feature:status``, ``plugins:list``... Lancez-la avec "
+"l'utilisateur du serveur web, comme ``secrets:status`` : la commande échoue "
+"quand les :ref:`secrets stockés <cli_secrets>` demandent votre attention, "
+"elle peut donc servir à la supervision."
+
+#: ../command-line.rst:139
 msgid "Install"
 msgstr "Installation"
 
-#: ../command-line.rst:90
+#: ../command-line.rst:141
 msgid "This command obviously installs Galette :)"
 msgstr "Cette commande installe Galette bien entendu :)"
 
-#: ../command-line.rst:120
+#: ../command-line.rst:171
 msgid ""
 "By default, the script will check for an existing configuration file, you "
 "can ignore that using the ``--ignore-config`` option."
@@ -111,7 +181,7 @@ msgstr ""
 "Par défaut, le script va vérifier la présence d'un fichier de configuration, "
 "vous pouvez l'ignorer avec l'option ``--ignore-config``."
 
-#: ../command-line.rst:122
+#: ../command-line.rst:173
 msgid ""
 "The configuration file is only written with the ``--write-config`` option. "
 "Use it for a new installation, unless you write ``config/config.inc.php`` "
@@ -122,7 +192,7 @@ msgstr ""
 "config.inc.php`` vous-même ; elle ne peut pas être combinée avec ``--ignore-"
 "config``."
 
-#: ../command-line.rst:124
+#: ../command-line.rst:175
 msgid ""
 "Required options that have not been provided on script call will be asked "
 "interactively."
@@ -130,11 +200,11 @@ msgstr ""
 "Les options requises qui n'ont pas été fournies à l'appel du script seront "
 "demandées interactivement."
 
-#: ../command-line.rst:172
+#: ../command-line.rst:223
 msgid "Super administrator password"
 msgstr "Mot de passe Super administrateur"
 
-#: ../command-line.rst:176
+#: ../command-line.rst:227
 msgid ""
 "The super administrator password is normally changed from **My account**, "
 "then **My information**, or from the :ref:`advanced configuration "
@@ -149,7 +219,7 @@ msgstr ""
 "un membre, donc il ne peut pas utiliser le formulaire *mot de passe oublié* "
 "non plus."
 
-#: ../command-line.rst:178
+#: ../command-line.rst:229
 msgid ""
 "This command is the way back in. It runs on the machine hosting Galette, and "
 "that access stands as the authentication."
@@ -157,7 +227,7 @@ msgstr ""
 "Cette commande est le moyen d'entrer à nouveau. Elle fonctionne sur la "
 "machine hébergeant Galette, et cet accès vaut authentification."
 
-#: ../command-line.rst:198
+#: ../command-line.rst:249
 msgid ""
 "There is no option to pass the password with: it is only ever read from a "
 "hidden prompt, so that it does not end up in your shell history nor in the "
@@ -169,7 +239,7 @@ msgstr ""
 "historique ni dans la liste de processus de la machine. Il est demandé deux "
 "fois, et les deux réponses doivent correspondre."
 
-#: ../command-line.rst:217
+#: ../command-line.rst:268
 msgid ""
 "The login is displayed so you know which account you just changed, but the "
 "command does not touch it. Change it from **My account**, then **My "
@@ -179,7 +249,7 @@ msgstr ""
 "changer, mais la commande ne le touche pas. Changez-le comme d'habitude "
 "depuis **Mon compte**, puis **Mes informations**."
 
-#: ../command-line.rst:219
+#: ../command-line.rst:270
 msgid ""
 "The new password must satisfy the :ref:`password rules <password_rules>` of "
 "your instance, exactly as it would from the web interface."
@@ -188,11 +258,11 @@ msgstr ""
 "<password_rules>` de votre instance, exactement comme il le serait depuis "
 "l'interface web."
 
-#: ../command-line.rst:224
+#: ../command-line.rst:275
 msgid "Two-factor authentication reset"
 msgstr "Réinitialisation de l'authentification à deux facteurs"
 
-#: ../command-line.rst:228
+#: ../command-line.rst:279
 #, fuzzy
 #| msgid ""
 #| "The super administrator has no recovery codes, and nobody above it to "
@@ -203,9 +273,8 @@ msgstr "Réinitialisation de l'authentification à deux facteurs"
 msgid ""
 "The super administrator has no recovery codes, and nobody above it to reset "
 "its :ref:`second factor <pref_2fa>` from the interface. This command is the "
-"way back in when its device is lost; like ``galette:superadmin:password``, "
-"it runs on the machine hosting Galette, and that access stands as the "
-"authentication."
+"way back in when its device is lost; like ``superadmin:password``, it runs "
+"on the machine hosting Galette, and that access stands as the authentication."
 msgstr ""
 "Le super administrateur n'a pas de codes de récupération, ni personne au-"
 "dessus de lui pour réinitialiser son :ref:`second facteur <pref_2fa>` depuis "
@@ -213,7 +282,7 @@ msgstr ""
 "appareil est perdu ; comme ``superadmin:password``, elle s'exécute sur la "
 "machine hébergeant Galette, et cet accès vaut authentification."
 
-#: ../command-line.rst:245
+#: ../command-line.rst:296
 msgid ""
 "Without option, the command removes the second factor of the super "
 "administrator, which then logs in with its password alone:"
@@ -221,7 +290,7 @@ msgstr ""
 "Sans option, la commande supprime le second facteur du super administrateur, "
 "qui se connecte alors avec son seul mot de passe :"
 
-#: ../command-line.rst:261
+#: ../command-line.rst:312
 msgid ""
 "``--login`` targets a member instead, by its login (not its email address); "
 "its recovery codes are dropped as well. Administrators and staff members can "
@@ -234,7 +303,7 @@ msgstr ""
 "la fiche de l'adhérent <member_2fa_reset>` ; la commande sert lorsque "
 "personne ne peut se connecter pour le faire."
 
-#: ../command-line.rst:262
+#: ../command-line.rst:313
 msgid ""
 "``--clock`` keeps the second factor, and only forgets the last code accepted "
 "for the account. This is what is needed after :ref:`the server clock went "
@@ -244,7 +313,7 @@ msgstr ""
 "accepté pour le compte. C'est ce qu'il faut après un :ref:`retour en arrière "
 "de l'horloge du serveur <faq_2fa>`."
 
-#: ../command-line.rst:264
+#: ../command-line.rst:315
 msgid ""
 "Whatever the case, a lock on the account after too many wrong codes is "
 "lifted too, and the reset is recorded in the history."
@@ -252,7 +321,7 @@ msgstr ""
 "Dans tous les cas, un blocage du compte après trop de mauvais codes est "
 "également levé, et la réinitialisation est enregistrée dans l'historique."
 
-#: ../command-line.rst:266
+#: ../command-line.rst:317
 msgid ""
 "The command asks for confirmation; pass ``--force`` to run it without a "
 "terminal."
@@ -260,7 +329,7 @@ msgstr ""
 "La commande demande une confirmation ; passez ``--force`` pour l'exécuter "
 "sans terminal."
 
-#: ../command-line.rst:270
+#: ../command-line.rst:321
 msgid ""
 "``--policy-off`` has been removed, along with the policy it "
 "selected; :ref:`suspending the second factor <cli_twofactor_suspend>` "
@@ -269,11 +338,11 @@ msgstr ""
 "``--policy-off`` a été supprimée, avec la politique qu'elle sélectionnait ; "
 "la :ref:`suspension du second facteur <cli_twofactor_suspend>` la remplace."
 
-#: ../command-line.rst:275
+#: ../command-line.rst:326
 msgid "Two-factor authentication suspension"
 msgstr "Suspension de l'authentification à deux facteurs"
 
-#: ../command-line.rst:279
+#: ../command-line.rst:330
 msgid ""
 "When nobody can give a code the server accepts -- its clock drifted, an "
 "update went wrong -- resetting every account one after the other is the "
@@ -288,7 +357,7 @@ msgstr ""
 "demander des codes sur toute l'instance pour un temps, et conserve tous les "
 "seconds facteurs."
 
-#: ../command-line.rst:306
+#: ../command-line.rst:357
 msgid ""
 "While it runs, everybody logs in with their password alone, the super "
 "administrator included, and nobody is sent to enable a second factor, "
@@ -301,7 +370,7 @@ msgstr ""
 "administrateurs et les membres du bureau en sont avertis par un bandeau "
 "**Two-factor suspended**."
 
-#: ../command-line.rst:308
+#: ../command-line.rst:359
 msgid ""
 "The suspension ends on its own: codes are asked for again without anybody "
 "having to do anything, so it cannot be forgotten. ``--resume`` ends it "
@@ -314,11 +383,11 @@ msgstr ""
 "modifie jamais la politique de l'instance, et la suspension comme sa fin "
 "sont enregistrées dans l'historique."
 
-#: ../command-line.rst:313
+#: ../command-line.rst:364
 msgid "Stored secrets"
 msgstr "Secrets stockés"
 
-#: ../command-line.rst:317
+#: ../command-line.rst:368
 #, fuzzy
 #| msgid ""
 #| ":ref:`Secrets such as the SMTP password <stored_secrets>` are stored "
@@ -327,20 +396,20 @@ msgstr "Secrets stockés"
 #| "the only one able to read the encryption key:"
 msgid ""
 ":ref:`Secrets such as the SMTP password <stored_secrets>` are stored "
-"encrypted. ``galette:secrets:status`` tells whether everything is in order, "
-"without ever displaying a secret. Run it as the user of your web server, the "
-"only one able to read the encryption key:"
+"encrypted. ``secrets:status`` tells whether everything is in order, without "
+"ever displaying a secret. Run it as the user of your web server, the only "
+"one able to read the encryption key:"
 msgstr ""
 ":ref:`Les secrets tels que le mot de passe SMTP <stored_secrets>` sont "
 "stockés chiffrés. ``secrets:status`` indique si tout est en ordre, sans "
 "jamais afficher de secret. Lancez-la avec l'utilisateur de votre serveur "
 "web, le seul à pouvoir lire la clé de chiffrement :"
 
-#: ../command-line.rst:342
+#: ../command-line.rst:393
 msgid "**In clear** counts the secrets that are not encrypted yet,"
 msgstr "**In clear** compte les secrets qui ne sont pas encore chiffrés,"
 
-#: ../command-line.rst:343
+#: ../command-line.rst:394
 msgid ""
 "**Unreadable** counts those encrypted with another key: restore it, or "
 "see :ref:`what to do when the key is lost <lost_encryption_key>`,"
@@ -349,7 +418,7 @@ msgstr ""
 "restaurez-la, ou voyez :ref:`que faire si la clé est perdue "
 "<lost_encryption_key>`,"
 
-#: ../command-line.rst:344
+#: ../command-line.rst:395
 msgid ""
 "**Provided by environment** lists the :ref:`passwords provided by the server "
 "<provided_secrets>`."
@@ -357,7 +426,7 @@ msgstr ""
 "**Provided by environment** liste les :ref:`mots de passe fournis par le "
 "serveur <provided_secrets>`."
 
-#: ../command-line.rst:346
+#: ../command-line.rst:397
 msgid ""
 "The command fails when there is no valid key, or when a secret is in clear "
 "or unreadable, so it can be used for monitoring."
@@ -365,26 +434,26 @@ msgstr ""
 "La commande échoue quand il n'y a pas de clé valide, ou quand un secret est "
 "en clair ou illisible : elle peut donc servir à la supervision."
 
-#: ../command-line.rst:348
+#: ../command-line.rst:399
 #, fuzzy
 #| msgid ""
 #| "``secrets:encrypt`` encrypts the secrets still in clear. The update to "
 #| "Galette 2.0 already does it: you only need this command if the key could "
 #| "not be created at that time."
 msgid ""
-"``galette:secrets:encrypt`` encrypts the secrets still in clear. The update "
-"to Galette 2.0 already does it: you only need this command if the key could "
-"not be created at that time."
+"``secrets:encrypt`` encrypts the secrets still in clear. The update to "
+"Galette 2.0 already does it: you only need this command if the key could not "
+"be created at that time."
 msgstr ""
 "``secrets:encrypt`` chiffre les secrets encore en clair. La mise à jour vers "
 "Galette 2.0 le fait déjà : cette commande n'est utile que si la clé n'a pas "
 "pu être créée à ce moment-là."
 
-#: ../command-line.rst:357
+#: ../command-line.rst:408
 msgid "Experimental features"
 msgstr "Fonctionnalités expérimentales"
 
-#: ../command-line.rst:361
+#: ../command-line.rst:412
 #, fuzzy
 #| msgid ""
 #| ":ref:`Experimental features <experimental_features>` can be turned on and "
@@ -396,10 +465,10 @@ msgstr "Fonctionnalités expérimentales"
 msgid ""
 ":ref:`Experimental features <experimental_features>` can be turned on and "
 "off from the command line as well as from the advanced configuration page. "
-"``galette:feature:status`` lists them with their status, "
-"``galette:feature:enable`` turns one on, along with the features it "
-"requires, and ``galette:feature:disable`` turns one off, along with the "
-"features that require it; ``--all`` turns them all off:"
+"``feature:status`` lists them with their status, ``feature:enable`` turns "
+"one on, along with the features it requires, and ``feature:disable`` turns "
+"one off, along with the features that require it; ``--all`` turns them all "
+"off:"
 msgstr ""
 "Les :ref:`fonctionnalités expérimentales <experimental_features>` peuvent "
 "être activées et désactivées en ligne de commande aussi bien que depuis la "
@@ -408,7 +477,7 @@ msgstr ""
 "besoin, et ``feature:disable`` en désactive une, ainsi que les "
 "fonctionnalités qui en ont besoin ; ``--all`` les désactive toutes :"
 
-#: ../command-line.rst:368
+#: ../command-line.rst:419
 msgid ""
 "A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant cannot be "
 "changed from there."
@@ -416,11 +485,11 @@ msgstr ""
 "Une fonctionnalité déclarée dans la constante ``GALETTE_FEATURE_FLAGS`` ne "
 "peut pas être modifiée par ce biais."
 
-#: ../command-line.rst:373
+#: ../command-line.rst:424
 msgid "Translations"
 msgstr "Traductions"
 
-#: ../command-line.rst:375
+#: ../command-line.rst:426
 msgid ""
 "Translations are compiled into files Galette reads. Release archives ship "
 "them compiled; from a Git checkout, or after changing a translation file, "
@@ -430,7 +499,7 @@ msgstr ""
 "archives des versions les fournissent compilées ; depuis une copie Git, ou "
 "après avoir modifié un fichier de traduction, compilez-les avec :"
 
-#: ../command-line.rst:381
+#: ../command-line.rst:432
 msgid ""
 "Only outdated files are compiled again, unless ``--force`` is passed. A "
 "plugin directory can be given to compile the translations of that plugin "
@@ -440,11 +509,106 @@ msgstr ""
 "passé. Un dossier de plugin peut être indiqué pour ne compiler que les "
 "traductions de ce plugin."
 
-#: ../command-line.rst:386
+#: ../command-line.rst:437
+msgid "Scheduled tasks"
+msgstr "Tâches planifiées"
+
+#: ../command-line.rst:441
+msgid ""
+"Some work is done in the background: sending :ref:`reminders <reminders>`, "
+"draining the :ref:`mailing queue <mailing_queue_cron>`, "
+"sending :ref:`webhooks <webhooks_cron>`, and the tasks of plugins, such as "
+"the reminders of the Objects Lend plugin. The ``cron`` command runs all of "
+"them; a single cron task is enough for the whole instance:"
+msgstr ""
+"Une partie du travail se fait en arrière-plan : l'envoi des :ref:`rappels "
+"<reminders>`, le vidage de la :ref:`file d'envoi <mailing_queue_cron>`, "
+"l'envoi des :ref:`webhooks <webhooks_cron>`, et les tâches des plugins, "
+"comme les rappels du plugin Objects Lend. La commande ``cron`` les lance "
+"toutes ; une seule tâche cron suffit pour toute l'instance :"
+
+#: ../command-line.rst:447
+msgid ""
+"Use the user of your web server, ``apache`` or ``www-data`` depending on "
+"your system. Each task decides by itself what is due, so running the command "
+"often sends nothing twice: reminders still go out once, and webhooks are "
+"attempted again only when their time has come."
+msgstr ""
+"Utilisez l'utilisateur de votre serveur web, ``apache`` ou ``www-data`` "
+"selon votre système. Chaque tâche décide elle-même de ce qui est dû, lancer "
+"souvent la commande n'envoie donc rien deux fois : les rappels ne partent "
+"toujours qu'une fois, et les webhooks ne sont retentés que lorsque leur "
+"heure est venue."
+
+#: ../command-line.rst:449
+msgid ""
+"The command stays silent unless something failed, so cron only writes to you "
+"when there is a reason to. A failing task does not prevent the others from "
+"running, and the command ends in error once they all ran. ``-v`` tells what "
+"each task did."
+msgstr ""
+"La commande reste silencieuse sauf si quelque chose a échoué, de sorte que "
+"cron ne vous écrive que s'il y a une raison. Une tâche en échec n'empêche "
+"pas les autres de s'exécuter, et la commande se termine en erreur une fois "
+"qu'elles ont toutes tourné. ``-v`` indique ce que chaque tâche a fait."
+
+#: ../command-line.rst:451
+msgid ""
+"Members are not emailed in the middle of the night: membership reminders "
+"wait for the hour set in the :ref:`email preferences <pref_email>`, 08:00 by "
+"default, and the reminders of the Objects Lend plugin for the one set in its "
+"own preferences. The hour is the one of the server, as set by the "
+"``date.timezone`` setting of PHP. ``--now`` sends what is due at once, "
+"whatever the time:"
+msgstr ""
+"Les membres ne reçoivent pas de courriel au milieu de la nuit : les rappels "
+"d'adhésion attendent l'heure réglée dans les :ref:`préférences de courriel "
+"<pref_email>`, 08:00 par défaut, et les rappels du plugin Objects Lend celle "
+"réglée dans ses propres préférences. Il s'agit de l'heure du serveur, "
+"définie par le réglage ``date.timezone`` de PHP. ``--now`` envoie tout de "
+"suite ce qui est dû, quelle que soit l'heure :"
+
+#: ../command-line.rst:457
+msgid ""
+"Two runs never overlap: when a run lasts longer than the interval, the next "
+"one stops at once and reports it."
+msgstr ""
+"Deux exécutions ne se chevauchent jamais : quand une exécution dure plus "
+"longtemps que l'intervalle, la suivante s'arrête aussitôt et le signale."
+
+#: ../command-line.rst:459
+msgid ""
+"``--list`` shows the tasks, those of plugins included, and ``--only`` runs "
+"one of them:"
+msgstr ""
+"``--list`` affiche les tâches, y compris celles des plugins, et ``--only`` "
+"n'en lance qu'une :"
+
+#: ../command-line.rst:475
+msgid ""
+"Reminders and the mailing queue need the address of your instance, since "
+"there is no incoming request to guess it from: set ``pref_galette_url`` from "
+"the :ref:`advanced configuration <advanced_config>`, or keep the "
+"``GALETTE_URI`` constant."
+msgstr ""
+"Les rappels et la file d'envoi ont besoin de l'adresse de votre instance, "
+"car il n'y a pas de requête entrante depuis laquelle la deviner : définissez "
+"``pref_galette_url`` dans la :ref:`configuration avancée <advanced_config>`, "
+"ou conservez la constante ``GALETTE_URI``."
+
+#: ../command-line.rst:477
+msgid ""
+"The scripts of the ``cron`` directory, and the commands below, still work; "
+"there is no need to schedule them along with the ``cron`` command."
+msgstr ""
+"Les scripts du dossier ``cron``, et les commandes ci-dessous, fonctionnent "
+"toujours ; inutile de les planifier en plus de la commande ``cron``."
+
+#: ../command-line.rst:482
 msgid "Mailing queue"
 msgstr "File d'envoi"
 
-#: ../command-line.rst:390
+#: ../command-line.rst:486
 msgid ""
 "When :ref:`sending limits <mail_throttling>` are configured, mass mailings "
 "and reminders are queued rather than sent in one go. This command drains "
@@ -454,7 +618,7 @@ msgstr ""
 "envois de masse et les rappels sont mis en queue plutôt que envoyés en une "
 "seule fois. Cette commande draine ce qui est en attente :"
 
-#: ../command-line.rst:405
+#: ../command-line.rst:501
 msgid ""
 "Nothing is sent until that question is answered. Pass ``--force`` to skip "
 "it, which is what an unattended run needs: without it, a non-interactive "
@@ -465,7 +629,7 @@ msgstr ""
 "surveillance : sans cela, un script non interactif n'aurait aucun moyen de "
 "confirmer et stopper sur une erreur plutôt que d'envoyer."
 
-#: ../command-line.rst:411
+#: ../command-line.rst:507
 msgid ""
 "For more complete documentation, see :ref:`draining the mail queue "
 "<mailing_queue_cron>`, and the :ref:`progress page <mailing_queue>` it "
@@ -475,11 +639,11 @@ msgstr ""
 "<mailing_queue_cron>`, et la page :ref:`page de progression <mailing_queue>` "
 "qui draine également."
 
-#: ../command-line.rst:416
+#: ../command-line.rst:512
 msgid "Cache"
 msgstr "Cache"
 
-#: ../command-line.rst:420
+#: ../command-line.rst:516
 msgid ""
 "The cache can be cleared from the :ref:`advanced configuration "
 "<advanced_config_cache>` page. This command does the same from the machine "
@@ -489,7 +653,7 @@ msgstr ""
 "<advanced_config_cache>`. Cette commande fait de même depuis la machine qui "
 "héberge Galette, et peut aussi vider un seul cache à la fois."
 
-#: ../command-line.rst:422
+#: ../command-line.rst:518
 msgid ""
 "Files are removed as the user running the command. Run it as the user of the "
 "web server, ``apache`` or ``www-data`` depending on your system, or the web "
@@ -500,7 +664,7 @@ msgstr ""
 "système, sans quoi le serveur web risque de ne plus pouvoir les supprimer ni "
 "les réécrire :"
 
-#: ../command-line.rst:433
+#: ../command-line.rst:529
 msgid ""
 "Without argument, the command clears what the advanced configuration page "
 "clears. ``--list`` shows every cache, what it holds, and whether it is "
@@ -510,7 +674,7 @@ msgstr ""
 "avancée. ``--list`` affiche chaque cache, ce qu'il contient, et s'il est "
 "vidé par défaut :"
 
-#: ../command-line.rst:455
+#: ../command-line.rst:551
 msgid ""
 "Name one or several caches to clear only them, including those that are not "
 "cleared by default:"
@@ -518,7 +682,7 @@ msgstr ""
 "Nommez un ou plusieurs caches pour ne vider qu'eux, y compris ceux qui ne "
 "sont pas vidés par défaut :"
 
-#: ../command-line.rst:463
+#: ../command-line.rst:559
 msgid ""
 "OPcache cannot be reset from here: the command line has an OPcache of its "
 "own, the one of the web server is only reset from the advanced configuration "
@@ -528,11 +692,11 @@ msgstr ""
 "propre OPcache, celui du serveur web ne se réinitialise que depuis la page "
 "de configuration avancée."
 
-#: ../command-line.rst:468
+#: ../command-line.rst:564
 msgid "Webhooks"
 msgstr "Webhooks"
 
-#: ../command-line.rst:472
+#: ../command-line.rst:568
 msgid ""
 "Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones "
 "and those waiting for a new attempt:"
@@ -540,7 +704,7 @@ msgstr ""
 "Envoie les notifications des :ref:`webhooks <webhooks>` à échéance, les "
 "nouvelles et celles en attente d'une nouvelle tentative :"
 
-#: ../command-line.rst:480
+#: ../command-line.rst:576
 msgid ""
 "At most 50 notifications are sent per run; ``--limit`` changes that number. "
 "For more complete documentation, see :ref:`sending webhooks in the "
@@ -550,7 +714,7 @@ msgstr ""
 "ce nombre. Pour une documentation plus complète, voir :ref:`l'envoi des "
 "webhooks en arrière-plan <webhooks_cron>`."
 
-#: ../command-line.rst:482
+#: ../command-line.rst:578
 #, fuzzy
 #| msgid ""
 #| "``webhooks:enable`` and ``webhooks:disable`` turn webhooks on and off for "
@@ -558,10 +722,10 @@ msgstr ""
 #| "is sent while they are off, and notifications are kept: once webhooks are "
 #| "enabled again, run ``webhooks:process`` to send them."
 msgid ""
-"``galette:webhooks:enable`` and ``galette:webhooks:disable`` turn webhooks "
-"on and off for the whole instance, as the :ref:`setting <webhooks_enable>` "
-"does. Nothing is sent while they are off, and notifications are kept: once "
-"webhooks are enabled again, run ``galette:webhooks:process`` to send them."
+"``webhooks:enable`` and ``webhooks:disable`` turn webhooks on and off for "
+"the whole instance, as the :ref:`setting <webhooks_enable>` does. Nothing is "
+"sent while they are off, and notifications are kept: once webhooks are "
+"enabled again, run ``webhooks:process`` to send them."
 msgstr ""
 "``webhooks:enable`` et ``webhooks:disable`` activent et désactivent les "
 "webhooks pour toute l'instance, comme le fait le :ref:`paramètre "
@@ -569,28 +733,26 @@ msgstr ""
 "notifications sont conservées : une fois les webhooks réactivés, lancez "
 "``webhooks:process`` pour les envoyer."
 
-#: ../command-line.rst:487
+#: ../command-line.rst:583
 msgid "REST API"
 msgstr "API REST"
 
-#: ../command-line.rst:491
+#: ../command-line.rst:587
 #, fuzzy
 #| msgid ""
 #| "``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and "
 #| "off, as the setting does; tokens and applications are kept. "
 #| "``api:status`` tells whether it is on."
 msgid ""
-"``galette:api:enable`` and ``galette:api:disable`` turn the :ref:`REST API "
-"<api>` on and off, as the setting does; tokens and applications are kept. "
-"``galette:api:status`` tells whether requests are answered: both the setting "
-"and the ``api`` :ref:`experimental feature <experimental_features>` must be "
-"on."
+"``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and "
+"off, as the setting does; tokens and applications are kept. ``api:status`` "
+"tells whether it is on."
 msgstr ""
 "``api:enable`` et ``api:disable`` activent et désactivent l':ref:`API REST "
 "<api>`, comme le fait le paramètre ; les jetons et les applications sont "
 "conservés. ``api:status`` indique si elle est activée."
 
-#: ../command-line.rst:497
+#: ../command-line.rst:593
 #, fuzzy
 #| msgid ""
 #| ":ref:`Tokens of the REST API <api_tokens>` can be managed from the "
@@ -600,9 +762,9 @@ msgstr ""
 #| "``2027-06-30`` or ``\"+90 days\"``:"
 msgid ""
 ":ref:`Tokens of the REST API <api_tokens>` can be managed from the command "
-"line as well. ``galette:api:token:create`` creates one for the member whose "
-"login is given, and displays it once; ``--name`` tells what it is used for, "
-"and ``--expires`` sets an expiration date, such as ``2027-06-30`` or ``\"+90 "
+"line as well. ``api:token:create`` creates one for the member whose login is "
+"given, and displays it once; ``--name`` tells what it is used for, and ``--"
+"expires`` sets an expiration date, such as ``2027-06-30`` or ``\"+90 "
 "days\"``:"
 msgstr ""
 ":ref:`Les jetons de l'API REST <api_tokens>` peuvent aussi être gérés en "
@@ -611,7 +773,7 @@ msgstr ""
 "quoi il sert, et ``--expires`` fixe une date d'expiration, comme "
 "``2027-06-30`` ou ``\"+90 days\"`` :"
 
-#: ../command-line.rst:503
+#: ../command-line.rst:599
 msgid ""
 "``--allow-ip`` limits the token to an IP address or range; repeat it to "
 "allow several ones:"
@@ -619,54 +781,54 @@ msgstr ""
 "``--allow-ip`` limite le jeton à une adresse IP ou une plage d'adresses ; "
 "répétez-la pour en autoriser plusieurs :"
 
-#: ../command-line.rst:509
+#: ../command-line.rst:605
 #, fuzzy
 #| msgid ""
 #| "``api:token:list`` lists the tokens, those of one member only with ``--"
 #| "login``, and ``api:token:revoke`` revokes the token whose identifier is "
 #| "given, as shown by the list."
 msgid ""
-"``galette:api:token:list`` lists the tokens, those of one member only with "
-"``--login``, and ``galette:api:token:revoke`` revokes the token whose "
-"identifier is given, as shown by the list."
+"``api:token:list`` lists the tokens, those of one member only with ``--"
+"login``, and ``api:token:revoke`` revokes the token whose identifier is "
+"given, as shown by the list."
 msgstr ""
 "``api:token:list`` liste les jetons, ceux d'un seul adhérent avec ``--"
 "login``, et ``api:token:revoke`` révoque le jeton dont l'identifiant est "
 "donné, tel qu'affiché par la liste."
 
-#: ../command-line.rst:514
+#: ../command-line.rst:610
 msgid "Applications members sign in on"
 msgstr "Applications auxquelles les adhérents se connectent"
 
-#: ../command-line.rst:518
+#: ../command-line.rst:614
 #, fuzzy
 #| msgid ""
 #| "``openid:enable`` lets members :ref:`sign in on other sites "
 #| "<openid_connect>`, and ``openid:disable`` stops it without deleting "
 #| "anything. The security parameters of the preferences do the same."
 msgid ""
-"``galette:openid:enable`` lets members :ref:`sign in on other sites "
-"<openid_connect>`, and ``galette:openid:disable`` stops it without deleting "
+"``openid:enable`` lets members :ref:`sign in on other sites "
+"<openid_connect>`, and ``openid:disable`` stops it without deleting "
 "anything. The security parameters of the preferences do the same."
 msgstr ""
 "``openid:enable`` permet aux membres de :ref:`se connecter à d'autres sites "
 "<openid_connect>`, et ``openid:disable`` l'arrête sans rien supprimer. Les "
 "paramètres de sécurité des préférences font la même chose."
 
-#: ../command-line.rst:520
+#: ../command-line.rst:616
 #, fuzzy
 #| msgid ""
 #| "These commands, and the ``oauth:*`` ones below, only exist when the "
 #| "``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`."
 msgid ""
-"These commands, and the ``galette:oauth:*`` ones below, only exist when the "
+"These commands, and the ``oauth:*`` ones below, only exist when the "
 "``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`."
 msgstr ""
 "Ces commandes, et les commandes ``oauth:*`` ci-dessous, n'existent que si "
 "l'extension PHP ``openssl`` est chargée, voir les :ref:`prérequis "
 "<prerequis>`."
 
-#: ../command-line.rst:522
+#: ../command-line.rst:618
 #, fuzzy
 #| msgid ""
 #| "``oauth:import-plugin`` imports the :ref:`applications of the OAuth2 "
@@ -674,10 +836,10 @@ msgstr ""
 #| "would be imported, and why some applications cannot be; ``--file`` tells "
 #| "where the ``config.yml`` file is, if it is not in the plugin directory:"
 msgid ""
-"``galette:oauth:import-plugin`` imports the :ref:`applications of the OAuth2 "
-"plugin <openid_connect_plugin>`. With ``--dry-run``, it only tells what "
-"would be imported, and why some applications cannot be; ``--file`` tells "
-"where the ``config.yml`` file is, if it is not in the plugin directory:"
+"``oauth:import-plugin`` imports the :ref:`applications of the OAuth2 plugin "
+"<openid_connect_plugin>`. With ``--dry-run``, it only tells what would be "
+"imported, and why some applications cannot be; ``--file`` tells where the "
+"``config.yml`` file is, if it is not in the plugin directory:"
 msgstr ""
 "``oauth:import-plugin`` importe les :ref:`applications du plugin OAuth2 "
 "<openid_connect_plugin>`. Avec ``--dry-run``, elle indique seulement ce qui "
@@ -685,7 +847,7 @@ msgstr ""
 "``--file`` indique où se trouve le fichier ``config.yml``, s'il n'est pas "
 "dans le dossier du plugin :"
 
-#: ../command-line.rst:528
+#: ../command-line.rst:624
 #, fuzzy
 #| msgid ""
 #| "``oauth:key:rotate`` replaces the key Galette signs its answers "
@@ -693,7 +855,7 @@ msgstr ""
 #| "unless you think that someone else may have read your database and your "
 #| "configuration files. Sites get the new key by themselves."
 msgid ""
-"``galette:oauth:key:rotate`` replaces the key Galette signs its answers "
+"``oauth:key:rotate`` replaces the key Galette signs its answers "
 "to :ref:`other sites <openid_connect>` with. There is no need to run it, "
 "unless you think that someone else may have read your database and your "
 "configuration files. Sites get the new key by themselves."
@@ -704,20 +866,19 @@ msgstr ""
 "de données et vos fichiers de configuration. Les sites récupèrent la "
 "nouvelle clé d'eux-mêmes."
 
-#: ../command-line.rst:533
+#: ../command-line.rst:629
 msgid "Plugins commands"
 msgstr "Commandes des plugins"
 
-#: ../command-line.rst:535
+#: ../command-line.rst:631
 #, fuzzy
 #| msgid "You can list existing plugins using the ``plugins:list`` command:"
-msgid ""
-"You can list existing plugins using the ``galette:plugins:list`` command:"
+msgid "You can list existing plugins using the ``plugins:list`` command:"
 msgstr ""
 "Vous pouvez lister les plugins existants à l'aide de la commande "
 "``plugins:list`` :"
 
-#: ../command-line.rst:550
+#: ../command-line.rst:646
 msgid ""
 "``--enabled`` and ``--disabled`` only list enabled or disabled plugins; ``--"
 "complete`` displays everything about each plugin, such as its description, "
@@ -728,35 +889,35 @@ msgstr ""
 "comme sa description, son auteur, s'il a une base de données, et pourquoi il "
 "est désactivé."
 
-#: ../command-line.rst:552
+#: ../command-line.rst:648
 msgid "Available commands are:"
 msgstr "Les commandes disponibles sont :"
 
-#: ../command-line.rst:554
+#: ../command-line.rst:650
 #, fuzzy
 #| msgid "``plugins:disable``: disable a plugin"
-msgid "``galette:plugins:disable``: disable a plugin"
+msgid "``plugins:disable``: disable a plugin"
 msgstr "``plugins:disable`` : désactive un plugin"
 
-#: ../command-line.rst:555
+#: ../command-line.rst:651
 #, fuzzy
 #| msgid "``plugins:enable``: enable a plugin"
-msgid "``galette:plugins:enable``: enable a plugin"
+msgid "``plugins:enable``: enable a plugin"
 msgstr "``plugins:enable`` : active un plugin"
 
-#: ../command-line.rst:556
+#: ../command-line.rst:652
 #, fuzzy
 #| msgid ""
 #| "``plugins:install-db``: install a plugin database, or update it when the "
 #| "plugin needs it"
 msgid ""
-"``galette:plugins:install-db``: install a plugin database, or update it when "
-"the plugin needs it"
+"``plugins:install-db``: install a plugin database, or update it when the "
+"plugin needs it"
 msgstr ""
 "``plugins:install-db`` : installe la base de données d'un plugin, ou la met "
 "à jour quand le plugin en a besoin"
 
-#: ../command-line.rst:560
+#: ../command-line.rst:656
 msgid ""
 "Plugin database installation will remove any existing plugin tables! A "
 "plugin that needs an update keeps its data: only its update scripts are run."
@@ -765,7 +926,7 @@ msgstr ""
 "tables existantes de ce plugin ! Un plugin qui a besoin d'une mise à jour "
 "garde ses données : seuls ses scripts de mise à jour sont exécutés."
 
-#: ../command-line.rst:562
+#: ../command-line.rst:658
 msgid ""
 "For every plugin related command, you can precise which plugin(s) you want "
 "to act on, use the ``--all`` flag or either rely on interactive mode:"
@@ -774,167 +935,20 @@ msgstr ""
 "plugin(s) vus souhaitez agir, utiliser le drapeau ``--all`` ou encore vous "
 "fier au mode interactif :"
 
+#, fuzzy
+#~| msgid ""
+#~| "Some of those commands are meant for developers only (``galette:check-"
+#~| "routes``, ``galette:headers:check``, ``galette:seed-fixtures``, "
+#~| "``galette:twig-pot-references``), and are not described here."
 #~ msgid ""
-#~ "Commands of :ref:`plugins <plugins>` are listed along, in a group named "
-#~ "after the plugin, such as ``objectslend:reminders``."
+#~ "Some of those commands are meant for developers only (``galette:check-"
+#~ "routes``, ``galette:headers:check``, ``galette:seed-fixtures``, "
+#~ "``galette:twig-cache``, ``galette:twig-pot-references``), and are not "
+#~ "described here."
 #~ msgstr ""
-#~ "Les commandes des :ref:`plugins <plugins>` sont listées avec les autres, "
-#~ "dans un groupe qui porte le nom du plugin, comme "
-#~ "``objectslend:reminders``."
-
-#~ msgid ""
-#~ "Commands meant for developers are grouped under ``dev:``, such as "
-#~ "``dev:seed-fixtures``. They are not described here, and are hidden from "
-#~ "the list, except in a Git checkout of Galette; they can be run anyway."
-#~ msgstr ""
-#~ "Les commandes destinées aux développeurs sont regroupées sous ``dev:``, "
-#~ "comme ``dev:seed-fixtures``. Elles ne sont pas décrites ici, et "
-#~ "n'apparaissent pas dans la liste, sauf dans une copie Git de Galette ; "
-#~ "elles peuvent tout de même être lancées."
-
-#~ msgid ""
-#~ "Commands are no longer prefixed with ``galette:``: "
-#~ "``galette:plugins:list`` is now ``plugins:list``, for example. The former "
-#~ "names still work, with a warning; update your scripts and scheduled "
-#~ "tasks. A few commands have been renamed as well:"
-#~ msgstr ""
-#~ "Les commandes ne sont plus préfixées par ``galette:`` : "
-#~ "``galette:plugins:list`` devient ``plugins:list``, par exemple. Les "
-#~ "anciens noms fonctionnent toujours, avec un avertissement ; mettez à jour "
-#~ "vos scripts et vos tâches planifiées. Quelques commandes ont aussi été "
-#~ "renommées :"
-
-#~ msgid "``galette:mailing:process-queue`` is now ``mailing:process``,"
-#~ msgstr "``galette:mailing:process-queue`` devient ``mailing:process``,"
-
-#~ msgid "``galette:compile-locales`` is now ``dev:compile-locales``,"
-#~ msgstr "``galette:compile-locales`` devient ``dev:compile-locales``,"
-
-#~ msgid "``galette:check-routes`` is now ``dev:routes``,"
-#~ msgstr "``galette:check-routes`` devient ``dev:routes``,"
-
-#~ msgid "``galette:headers:check`` is now ``dev:headers``,"
-#~ msgstr "``galette:headers:check`` devient ``dev:headers``,"
-
-#~ msgid "``galette:seed-fixtures`` is now ``dev:seed-fixtures``,"
-#~ msgstr "``galette:seed-fixtures`` devient ``dev:seed-fixtures``,"
-
-#~ msgid "``galette:twig-cache`` is now ``dev:twig-cache``,"
-#~ msgstr "``galette:twig-cache`` devient ``dev:twig-cache``,"
-
-#~ msgid "``galette:twig-pot-references`` is now ``dev:pot-references``."
-#~ msgstr "``galette:twig-pot-references`` devient ``dev:pot-references``."
-
-#~ msgid "Status"
-#~ msgstr "État"
-
-#~ msgid ""
-#~ "Tells at a glance what is enabled on the instance, and whether something "
-#~ "needs attention:"
-#~ msgstr ""
-#~ "Indique d'un coup d'œil ce qui est activé sur l'instance, et si quelque "
-#~ "chose demande votre attention :"
-
-#~ msgid ""
-#~ "Each line is detailed by its own command: ``api:status``, "
-#~ "``secrets:status``, ``feature:status``, ``plugins:list``... Run it as the "
-#~ "user of the web server, like ``secrets:status``: the command fails "
-#~ "when :ref:`stored secrets <cli_secrets>` need attention, so it can be "
-#~ "used for monitoring."
-#~ msgstr ""
-#~ "Chaque ligne est détaillée par sa propre commande : ``api:status``, "
-#~ "``secrets:status``, ``feature:status``, ``plugins:list``... Lancez-la "
-#~ "avec l'utilisateur du serveur web, comme ``secrets:status`` : la commande "
-#~ "échoue quand les :ref:`secrets stockés <cli_secrets>` demandent votre "
-#~ "attention, elle peut donc servir à la supervision."
-
-#~ msgid "Scheduled tasks"
-#~ msgstr "Tâches planifiées"
-
-#~ msgid ""
-#~ "Some work is done in the background: sending :ref:`reminders "
-#~ "<reminders>`, draining the :ref:`mailing queue <mailing_queue_cron>`, "
-#~ "sending :ref:`webhooks <webhooks_cron>`, and the tasks of plugins, such "
-#~ "as the reminders of the Objects Lend plugin. The ``cron`` command runs "
-#~ "all of them; a single cron task is enough for the whole instance:"
-#~ msgstr ""
-#~ "Une partie du travail se fait en arrière-plan : l'envoi des :ref:`rappels "
-#~ "<reminders>`, le vidage de la :ref:`file d'envoi <mailing_queue_cron>`, "
-#~ "l'envoi des :ref:`webhooks <webhooks_cron>`, et les tâches des plugins, "
-#~ "comme les rappels du plugin Objects Lend. La commande ``cron`` les lance "
-#~ "toutes ; une seule tâche cron suffit pour toute l'instance :"
-
-#~ msgid ""
-#~ "Use the user of your web server, ``apache`` or ``www-data`` depending on "
-#~ "your system. Each task decides by itself what is due, so running the "
-#~ "command often sends nothing twice: reminders still go out once, and "
-#~ "webhooks are attempted again only when their time has come."
-#~ msgstr ""
-#~ "Utilisez l'utilisateur de votre serveur web, ``apache`` ou ``www-data`` "
-#~ "selon votre système. Chaque tâche décide elle-même de ce qui est dû, "
-#~ "lancer souvent la commande n'envoie donc rien deux fois : les rappels ne "
-#~ "partent toujours qu'une fois, et les webhooks ne sont retentés que "
-#~ "lorsque leur heure est venue."
-
-#~ msgid ""
-#~ "The command stays silent unless something failed, so cron only writes to "
-#~ "you when there is a reason to. A failing task does not prevent the others "
-#~ "from running, and the command ends in error once they all ran. ``-v`` "
-#~ "tells what each task did."
-#~ msgstr ""
-#~ "La commande reste silencieuse sauf si quelque chose a échoué, de sorte "
-#~ "que cron ne vous écrive que s'il y a une raison. Une tâche en échec "
-#~ "n'empêche pas les autres de s'exécuter, et la commande se termine en "
-#~ "erreur une fois qu'elles ont toutes tourné. ``-v`` indique ce que chaque "
-#~ "tâche a fait."
-
-#~ msgid ""
-#~ "Members are not emailed in the middle of the night: membership reminders "
-#~ "wait for the hour set in the :ref:`email preferences <pref_email>`, 08:00 "
-#~ "by default, and the reminders of the Objects Lend plugin for the one set "
-#~ "in its own preferences. The hour is the one of the server, as set by the "
-#~ "``date.timezone`` setting of PHP. ``--now`` sends what is due at once, "
-#~ "whatever the time:"
-#~ msgstr ""
-#~ "Les membres ne reçoivent pas de courriel au milieu de la nuit : les "
-#~ "rappels d'adhésion attendent l'heure réglée dans les :ref:`préférences de "
-#~ "courriel <pref_email>`, 08:00 par défaut, et les rappels du plugin "
-#~ "Objects Lend celle réglée dans ses propres préférences. Il s'agit de "
-#~ "l'heure du serveur, définie par le réglage ``date.timezone`` de PHP. ``--"
-#~ "now`` envoie tout de suite ce qui est dû, quelle que soit l'heure :"
-
-#~ msgid ""
-#~ "Two runs never overlap: when a run lasts longer than the interval, the "
-#~ "next one stops at once and reports it."
-#~ msgstr ""
-#~ "Deux exécutions ne se chevauchent jamais : quand une exécution dure plus "
-#~ "longtemps que l'intervalle, la suivante s'arrête aussitôt et le signale."
-
-#~ msgid ""
-#~ "``--list`` shows the tasks, those of plugins included, and ``--only`` "
-#~ "runs one of them:"
-#~ msgstr ""
-#~ "``--list`` affiche les tâches, y compris celles des plugins, et ``--"
-#~ "only`` n'en lance qu'une :"
-
-#~ msgid ""
-#~ "Reminders and the mailing queue need the address of your instance, since "
-#~ "there is no incoming request to guess it from: set ``pref_galette_url`` "
-#~ "from the :ref:`advanced configuration <advanced_config>`, or keep the "
-#~ "``GALETTE_URI`` constant."
-#~ msgstr ""
-#~ "Les rappels et la file d'envoi ont besoin de l'adresse de votre instance, "
-#~ "car il n'y a pas de requête entrante depuis laquelle la deviner : "
-#~ "définissez ``pref_galette_url`` dans la :ref:`configuration avancée "
-#~ "<advanced_config>`, ou conservez la constante ``GALETTE_URI``."
-
-#~ msgid ""
-#~ "The scripts of the ``cron`` directory, and the commands below, still "
-#~ "work; there is no need to schedule them along with the ``cron`` command."
-#~ msgstr ""
-#~ "Les scripts du dossier ``cron``, et les commandes ci-dessous, "
-#~ "fonctionnent toujours ; inutile de les planifier en plus de la commande "
-#~ "``cron``."
+#~ "Certains de ces commandes sont destinées uniquement aux développeurs "
+#~ "( ``galette:check-routes`` , ``galette:headers:check``, ``galette:seed-"
+#~ "fixtures``, ``galette:twig-pot-references``), et ne sont pas décrites ici."
 
 #~ msgid "``galette:plugins:install-db``: install a plugin database"
 #~ msgstr ""
