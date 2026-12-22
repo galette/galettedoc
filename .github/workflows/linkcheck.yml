@@ -1,0 +1,37 @@
+name: Link check
+
+# External sites come and go: the result is for information, it blocks nothing.
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linkcheck:
+    name: Check external links
+    if: github.repository == 'galette/galettedoc'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check links
+        continue-on-error: true
+        run: >
+          sphinx-build -b linkcheck
+          -D suppress_warnings=sitemap.configuration
+          source build/linkcheck
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo '## Broken links'
+            echo
+            grep -h '\[broken\]' build/linkcheck/output.txt | sed 's/^/- /' || echo 'None.'
+          } >> "$GITHUB_STEP_SUMMARY"
