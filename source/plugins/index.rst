@@ -34,6 +34,8 @@ The `galette-plugins organization <https://github.com/galette-plugins/>`_ hosts 
 * `HelloAsso <https://galette-plugins.github.io/plugin-helloasso/>`_
 * `LegalNotices <https://galette-plugins.github.io/plugin-legalnotices/>`_
 
+To write your own plugin, see the `plugins development documentation <https://apidoc.galette.eu/en/develop/plugins.html>`_.
+
 .. toctree::
    :hidden:
 
