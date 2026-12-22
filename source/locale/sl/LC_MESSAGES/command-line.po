@@ -10,9 +10,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-22 18:54+0100\n"
-"PO-Revision-Date: 2026-12-21 18:00+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-22 23:35+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "command-line/sl/>\n"
 "Language: sl\n"
@@ -42,6 +42,8 @@ msgid ""
 "Commands of :ref:`plugins <plugins>` are listed along, in a group named "
 "after the plugin, such as ``objectslend:reminders``."
 msgstr ""
+"Ukazi :ref:`vtičnikov <plugins>` so navedeni skupaj, v skupini, poimenovani "
+"po vtičniku, na primer ``objectslend:reminders``."
 
 #: ../command-line.rst:78
 msgid ""
@@ -64,6 +66,10 @@ msgid ""
 "fixtures``. They are not described here, and are hidden from the list, "
 "except in a Git checkout of Galette; they can be run anyway."
 msgstr ""
+"Ukazi, namenjeni razvijalcem, so združeni pod oznako ``dev:``, na primer "
+"``dev:seed-fixtures``. Tukaj niso opisani in so na seznamu skriti (razen če "
+"uporabljate različico Galette, pridobljeno prek Gita), vendar jih je kljub "
+"temu mogoče zagnati."
 
 #: ../command-line.rst:84
 msgid ""
@@ -72,34 +78,39 @@ msgid ""
 "warning; update your scripts and scheduled tasks. A few commands have been "
 "renamed as well:"
 msgstr ""
+"Ukazi nimajo več predpone ``galette:``; tako je na primer "
+"``galette:plugins:list`` zdaj ``plugins:list``. Stara imena še vedno "
+"delujejo, vendar se ob njihovem izvajanju prikaže opozorilo; posodobite "
+"svoje skripte in načrtovana opravila. Nekateri ukazi so bili tudi "
+"preimenovani:"
 
 #: ../command-line.rst:86
 msgid "``galette:mailing:process-queue`` is now ``mailing:process``,"
-msgstr ""
+msgstr "``galette:mailing:process-queue`` je zdaj ``mailing:process``,"
 
 #: ../command-line.rst:87
 msgid "``galette:compile-locales`` is now ``dev:compile-locales``,"
-msgstr ""
+msgstr "``galette:compile-locales`` je zdaj ``dev:compile-locales``,"
 
 #: ../command-line.rst:88
 msgid "``galette:check-routes`` is now ``dev:routes``,"
-msgstr ""
+msgstr "``galette:check-routes`` je zdaj ``dev:dev:routes``,"
 
 #: ../command-line.rst:89
 msgid "``galette:headers:check`` is now ``dev:headers``,"
-msgstr ""
+msgstr "``galette:headers:check`` je zdaj ``dev:headers``,"
 
 #: ../command-line.rst:90
 msgid "``galette:seed-fixtures`` is now ``dev:seed-fixtures``,"
-msgstr ""
+msgstr "``galette:seed-fixtures`` je zdaj ``dev:seed-fixtures``,"
 
 #: ../command-line.rst:91
 msgid "``galette:twig-cache`` is now ``dev:twig-cache``,"
-msgstr ""
+msgstr "``galette:twig-cache`` je zdaj ``dev:twig-cache``,"
 
 #: ../command-line.rst:92
 msgid "``galette:twig-pot-references`` is now ``dev:pot-references``."
-msgstr ""
+msgstr "``galette:twig-pot-references`` je zdaj ``dev:pot-references``."
 
 #: ../command-line.rst:94
 msgid ""
@@ -127,13 +138,15 @@ msgstr ""
 
 #: ../command-line.rst:112
 msgid "Status"
-msgstr ""
+msgstr "Stanje"
 
 #: ../command-line.rst:116
 msgid ""
 "Tells at a glance what is enabled on the instance, and whether something "
 "needs attention:"
 msgstr ""
+"Omogoča hiter pregled nad tem, kaj je v trenutni namestitvi omogočeno in ali "
+"kateri del sistema zahteva pozornost:"
 
 #: ../command-line.rst:136
 msgid ""
@@ -143,6 +156,11 @@ msgid ""
 "when :ref:`stored secrets <cli_secrets>` need attention, so it can be used "
 "for monitoring."
 msgstr ""
+"Za podrobnosti o posameznih elementih so na voljo namenski ukazi: "
+"``api:status``, ``secrets:status``, ``feature:status``, ``plugins:list`` ... "
+"Te ukaze zaženite kot uporabnik, pod katerim deluje spletni strežnik (npr. "
+"``secrets:status``). Če :ref:`shranjene skrivnosti <cli_secrets>` zahtevajo "
+"pozornost, ukaz vrne napako, zato ga je mogoče uporabiti za namene nadzora."
 
 #: ../command-line.rst:139
 msgid "Install"
@@ -246,10 +264,10 @@ msgid ""
 "on the machine hosting Galette, and that access stands as the authentication."
 msgstr ""
 "Superadministrator nima obnovitvenih kod, prav tako pa nad njim ni nikogar, "
-"ki bi lahko prek vmesnika ponastavil njegov :ref:`drugi faktor <pref_2fa>`. "
-"Ta ukaz omogoča ponoven dostop v primeru izgube naprave; podobno kot "
+"ki bi lahko prek vmesnika ponastavil njegov :ref:`drugi dejavnik <pref_2fa>"
+"`. Ta ukaz omogoča ponoven dostop v primeru izgube naprave; podobno kot "
 "``superadmin:password`` se izvaja na strežniku, na katerem je nameščen "
-"Galette, pri čemer sam dostop do tega strežnika služi kot overitev."
+"sistem Galette, pri čemer ta dostop sam po sebi služi kot overitev."
 
 #: ../command-line.rst:296
 msgid ""
@@ -464,7 +482,7 @@ msgstr ""
 
 #: ../command-line.rst:437
 msgid "Scheduled tasks"
-msgstr ""
+msgstr "Načrtovana opravila"
 
 #: ../command-line.rst:441
 msgid ""
@@ -474,6 +492,12 @@ msgid ""
 "the reminders of the Objects Lend plugin. The ``cron`` command runs all of "
 "them; a single cron task is enough for the whole instance:"
 msgstr ""
+"Določena opravila se izvajajo v ozadju: pošiljanje :ref:`opomnikov "
+"<reminders>`, obdelava :ref:`čakalne vrste za e-pošto <mailing_queue_cron>`, "
+"pošiljanje :ref:`spletnih kljukic (webhooks) <webhooks_cron>` ter opravila, "
+"povezana z vtičniki (na primer opomniki vtičnika za izposojo predmetov). Vsa "
+"ta opravila sproži ukaz ``cron``; Za celotno instanco zadostuje ena sama "
+"naloga `cron`:"
 
 #: ../command-line.rst:447
 msgid ""
@@ -482,6 +506,11 @@ msgid ""
 "often sends nothing twice: reminders still go out once, and webhooks are "
 "attempted again only when their time has come."
 msgstr ""
+"Uporabite uporabniški račun svojega spletnega strežnika – odvisno od sistema "
+"je to lahko ``apache`` ali ``www-data``. Vsaka naloga sama določi, kdaj je "
+"na vrsti za izvedbo, zato pogostejši zagon ukaza ne povzroči podvajanja "
+"dejanj: opomniki so še vedno poslani le enkrat, spletne kljukice pa se "
+"ponovno sprožijo šele takrat, ko nastopi njihov čas."
 
 #: ../command-line.rst:449
 msgid ""
@@ -490,6 +519,11 @@ msgid ""
 "running, and the command ends in error once they all ran. ``-v`` tells what "
 "each task did."
 msgstr ""
+"Ukaz ostane tih, razen če pride do napake; cron vam torej piše le takrat, ko "
+"za to obstaja razlog. Če ena naloga spodleti, to ne prepreči izvedbe "
+"preostalih nalog, ukaz pa se zaključi z napako šele po tem, ko so bile vse "
+"naloge izvedene. Z uporabo možnosti ``-v`` izveste, kaj je posamezna naloga "
+"opravila."
 
 #: ../command-line.rst:451
 msgid ""
@@ -500,18 +534,29 @@ msgid ""
 "``date.timezone`` setting of PHP. ``--now`` sends what is due at once, "
 "whatever the time:"
 msgstr ""
+"Članom se e-poštna sporočila ne pošiljajo sredi noči: opomniki za članstvo "
+"počakajo na uro, določeno v :ref:`nastavitvah e-pošte <pref_email>` "
+"(privzeto ob 08.00), opomniki vtičnika »Objects Lend« pa na uro, določeno v "
+"njegovih lastnih nastavitvah. Upošteva se čas na strežniku, kot je določen z "
+"nastavitvijo ``date.timezone`` v PHP-ju. Z uporabo parametra ``--now`` se "
+"zapadle zadeve pošljejo takoj, ne glede na trenutni čas:"
 
 #: ../command-line.rst:457
 msgid ""
 "Two runs never overlap: when a run lasts longer than the interval, the next "
 "one stops at once and reports it."
 msgstr ""
+"Dva procesa se nikoli ne izvajata hkrati: če izvedba traja dlje od "
+"predvidenega intervala, se naslednji zagon takoj prekine in o tem poda "
+"obvestilo."
 
 #: ../command-line.rst:459
 msgid ""
 "``--list`` shows the tasks, those of plugins included, and ``--only`` runs "
 "one of them:"
 msgstr ""
+"``--list`` prikaže naloge, vključno s tistimi iz vtičnikov, ``--only`` pa "
+"izvede eno izmed njih:"
 
 #: ../command-line.rst:475
 msgid ""
@@ -520,12 +565,18 @@ msgid ""
 "the :ref:`advanced configuration <advanced_config>`, or keep the "
 "``GALETTE_URI`` constant."
 msgstr ""
+"Opomniki in čakalna vrsta za pošiljanje sporočil potrebujejo naslov vaše "
+"instance, saj ni na voljo nobene dohodne zahteve, iz katere bi ga bilo "
+"mogoče razbrati: določite ``pref_galette_url`` v razdelku za :ref:`napredne "
+"nastavitve <advanced_config>` ali pa ohranite konstanto ``GALETTE_URI``."
 
 #: ../command-line.rst:477
 msgid ""
 "The scripts of the ``cron`` directory, and the commands below, still work; "
 "there is no need to schedule them along with the ``cron`` command."
 msgstr ""
+"Skripte v imeniku ``cron`` ter spodaj navedeni ukazi še vedno delujejo; ni "
+"jih treba načrtovati z uporabo ukaza ``cron``."
 
 #: ../command-line.rst:482
 msgid "Mailing queue"
@@ -657,24 +708,15 @@ msgid "REST API"
 msgstr "REST API"
 
 #: ../command-line.rst:587
-#, fuzzy
-#| msgid ""
-#| "``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and "
-#| "off, as the setting does; tokens and applications are kept. "
-#| "``api:status`` tells whether requests are answered: both the setting and "
-#| "the ``api`` :ref:`experimental feature <experimental_features>` must be "
-#| "on."
 msgid ""
 "``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and "
 "off, as the setting does; tokens and applications are kept. ``api:status`` "
 "tells whether it is on."
 msgstr ""
-"Ukaza ``api:enable`` in ``api:disable`` vklopita oziroma "
-"izklopita :ref:`REST API <api>`, podobno kot to stori ustrezna nastavitev; "
-"žetoni in aplikacije pri tem ostanejo ohranjeni. Ukaz ``api:status`` poda "
-"informacijo o tem, ali se na zahteve odgovarja: za to morata biti vključena "
-"tako nastavitev kot tudi :ref:`eksperimentalna funkcija "
-"<experimental_features>` ``api``."
+"Ukaza ``api:enable`` in ``api:disable`` vklopita oziroma izklopita "
+":ref:`REST API <api>` – enako kot to stori ustrezna nastavitev; žetoni in "
+"aplikacije pri tem ostanejo ohranjeni. Ukaz ``api:status`` prikaže, ali je "
+"vmesnik vklopljen."
 
 #: ../command-line.rst:593
 msgid ""
