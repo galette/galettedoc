@@ -354,3 +354,14 @@ htmlhelp_basename = 'Galettedoc'
 # If false, no module index is generated.
 #latex_domain_indices = True
 
+
+# -- Options for link checking -------------------------------------------------
+
+linkcheck_ignore = [
+    # Examples, not real addresses
+    r'https?://your\.domain\.name/',
+    r'https?://127\.0\.0\.1/',
+    # Refuses robots
+    r'https://(www\.)?npmjs\.com/?',
+    r'https://docutils\.sourceforge\.io/',
+]
