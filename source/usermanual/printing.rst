@@ -89,6 +89,6 @@ Charts
    :align: center
    :alt: Charts
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 A last chart shows the number of members for each membership period, since the oldest membership contribution; see :ref:`members of a membership period <membership_periods>` for how they are counted.

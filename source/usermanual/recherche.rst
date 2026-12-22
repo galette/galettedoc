@@ -106,7 +106,7 @@ A relative date is computed again each time the search is run: a :ref:`saved sea
 Members of a membership period
 ------------------------------
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 The **membership over a period** part of the advanced search finds members from their membership history: who was a member during a given season, for a grant application for example, or who has been a member for long enough to vote at a general meeting.
 

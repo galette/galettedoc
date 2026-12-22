@@ -32,7 +32,7 @@ Put the new installation directory next to the current one - for example ``/var/
 Some directories keep data and/or configurations and should be copied back to the new instance:
 
 * ``config/config.inc.php``. If the file is present, the update reads everything from it - database password included - and never asks you for a credential again. If it is missing, Galette cannot know it is an update: it would offer a brand new installation instead,
-* ``config/encryption.key``, since Galette 1.4: without it, :ref:`stored secrets <stored_secrets>` such as the SMTP password cannot be read anymore,
+* ``config/encryption.key``, since Galette 2.0: without it, :ref:`stored secrets <stored_secrets>` such as the SMTP password cannot be read anymore,
 * ``data/photos`` your members photos and logos,
 * ``data/exports`` contains CSV exports,
 * ``data/imports`` contains the CSV files uploaded to be imported,
@@ -59,12 +59,12 @@ If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/ENAB
 If it asks you nothing you're just done already ;)
 
 
-.. _update_14:
+.. _update_20:
 
-Updating to Galette 1.4
+Updating to Galette 2.0
 =======================
 
-Some changes are made on update to Galette 1.4:
+Some changes are made on update to Galette 2.0:
 
 * **Roles**: the rights that were set from the preferences - members creation, and what groups managers can do on members, groups, mailings, exports, contributions and transactions - become :ref:`system roles <roles_upgrade>`, and are removed from the preferences,
 * **Maps**: maps are now part of Galette, and take over the positions the maps plugin stored. That plugin cannot be enabled anymore: do not copy it to the new installation directory. See :ref:`maps <maps>`,
@@ -73,7 +73,7 @@ Some changes are made on update to Galette 1.4:
 * **Currency**: amounts now have a currency, which an updated instance does not know. Choose it from the preferences; until then, amounts are displayed without any. See :ref:`currency <pref_currency>`,
 * **PDF**: PDF files are generated with another library. PDF models from previous versions are kept as they are on update: check your :ref:`PDF models <pdf_models>` render as expected.
 
-.. _update_14_secrets:
+.. _update_20_secrets:
 
 The SMTP password, the second factors and the signing secrets of webhooks are also encrypted during the update, with a key created in the ``config/encryption.key`` file. From then on, **back up that file along with your database**, see :ref:`stored secrets <stored_secrets>`.
 

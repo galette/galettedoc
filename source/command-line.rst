@@ -8,9 +8,9 @@ Galette now proposes a command line interface to manage some tasks. This is acce
 
 ::
 
-    $ cd /var/www/galette-1.4.0
+    $ cd /var/www/galette-2.0.0
     $ php bin/console
-    Galette v1.4.0
+    Galette v2.0.0
 
     Usage:
       command [options] [arguments]
@@ -79,7 +79,7 @@ The script finds Galette from its own location, not from the current directory: 
 
 Commands meant for developers are grouped under ``dev:``, such as ``dev:seed-fixtures``. They are not described here, and are hidden from the list, except in a Git checkout of Galette; they can be run anyway.
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
    Commands are no longer prefixed with ``galette:``: ``galette:plugins:list`` is now ``plugins:list``, for example. The former names still work, with a warning; update your scripts and scheduled tasks. A few commands have been renamed as well:
 
@@ -111,7 +111,7 @@ This only check for Galette prerequisites, and has no specific arguments.
 Status
 ======
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Tells at a glance what is enabled on the instance, and whether something needs attention:
 
@@ -123,7 +123,7 @@ Tells at a glance what is enabled on the instance, and whether something needs a
     ==============
 
      --------------------------- -----------------------------------------------------------------------
-      Version                     v1.4.0
+      Version                     v2.0.0
       REST API                    enabled
       Webhooks                    disabled
       Sign in on other sites      enabled
@@ -316,7 +316,7 @@ Whatever the case, a lock on the account after too many wrong codes is lifted to
 
 The command asks for confirmation; pass ``--force`` to run it without a terminal.
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
    ``--policy-off`` has been removed, along with the policy it selected; :ref:`suspending the second factor <cli_twofactor_suspend>` replaces it.
 
@@ -325,7 +325,7 @@ The command asks for confirmation; pass ``--force`` to run it without a terminal
 Two-factor authentication suspension
 ====================================
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 When nobody can give a code the server accepts -- its clock drifted, an update went wrong -- resetting every account one after the other is the wrong tool: each member would have to enable a second factor again. This command stops asking for codes on the whole instance for a while instead, and keeps every second factor in place.
 
@@ -363,7 +363,7 @@ The suspension ends on its own: codes are asked for again without anybody having
 Stored secrets
 ==============
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 :ref:`Secrets such as the SMTP password <stored_secrets>` are stored encrypted. ``secrets:status`` tells whether everything is in order, without ever displaying a secret. Run it as the user of your web server, the only one able to read the encryption key:
 
@@ -396,7 +396,7 @@ Stored secrets
 
 The command fails when there is no valid key, or when a secret is in clear or unreadable, so it can be used for monitoring.
 
-``secrets:encrypt`` encrypts the secrets still in clear. The update to Galette 1.4 already does it: you only need this command if the key could not be created at that time.
+``secrets:encrypt`` encrypts the secrets still in clear. The update to Galette 2.0 already does it: you only need this command if the key could not be created at that time.
 
 ::
 
@@ -407,7 +407,7 @@ The command fails when there is no valid key, or when a secret is in clear or un
 Experimental features
 =====================
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 :ref:`Experimental features <experimental_features>` can be turned on and off from the command line as well as from the advanced configuration page. ``feature:status`` lists them with their status, ``feature:enable`` turns one on, along with the features it requires, and ``feature:disable`` turns one off, along with the features that require it; ``--all`` turns them all off:
 
@@ -436,7 +436,7 @@ Only outdated files are compiled again, unless ``--force`` is passed. A plugin d
 Scheduled tasks
 ===============
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Some work is done in the background: sending :ref:`reminders <reminders>`, draining the :ref:`mailing queue <mailing_queue_cron>`, sending :ref:`webhooks <webhooks_cron>`, and the tasks of plugins, such as the reminders of the Objects Lend plugin. The ``cron`` command runs all of them; a single cron task is enough for the whole instance:
 
@@ -511,7 +511,7 @@ For more complete documentation, see :ref:`draining the mail queue <mailing_queu
 Cache
 =====
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 The cache can be cleared from the :ref:`advanced configuration <advanced_config_cache>` page. This command does the same from the machine hosting Galette, and can also clear one cache at a time.
 
@@ -563,7 +563,7 @@ OPcache cannot be reset from here: the command line has an OPcache of its own, t
 Webhooks
 ========
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones and those waiting for a new attempt:
 
@@ -582,7 +582,7 @@ At most 50 notifications are sent per run; ``--limit`` changes that number. For 
 REST API
 ========
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 ``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and off, as the setting does; tokens and applications are kept. ``api:status`` tells whether it is on.
 
@@ -609,7 +609,7 @@ REST API
 Applications members sign in on
 ===============================
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 ``openid:enable`` lets members :ref:`sign in on other sites <openid_connect>`, and ``openid:disable`` stops it without deleting anything. The security parameters of the preferences do the same.
 

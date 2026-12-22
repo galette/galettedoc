@@ -4,7 +4,7 @@
 Maps
 ****
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
    Maps were provided by the Maps plugin before, see :ref:`maps_plugin`.
 

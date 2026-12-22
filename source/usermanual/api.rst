@@ -4,7 +4,7 @@
 REST API
 ********
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 .. warning::
 

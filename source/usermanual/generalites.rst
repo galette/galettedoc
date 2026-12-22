@@ -7,7 +7,7 @@ Generalities
 Rights
 ======
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
 What each level is allowed to do is set with :ref:`roles <roles>`; therefore your instance may differ from the default configuration described here.
 
@@ -64,7 +64,7 @@ Two-factor authentication
 
 .. versionadded:: 1.3.0
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
    Every member is invited to set up a second factor, not only administrators and staff members.
 
@@ -142,7 +142,7 @@ When a new Galette release is available, an icon is displayed next to the versio
 Main menu
 =========
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
 The main menu, on the left of the pages, only shows what you are allowed to reach. Its menus - **My Account**, **Members**, **Contributions**, **Management**, **Configuration** and **Public pages** - fold and unfold when you click on their title; plugins can add their own.
 

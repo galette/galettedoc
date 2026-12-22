@@ -117,7 +117,7 @@ Galette related parameters:
 Currency
 ^^^^^^^^
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 The currency of the association is chosen in the **Parameters** tab, or at the **Memberships** step of the setup assistant. It is the euro on new installations. Every amount is displayed with it, in the format of the language of the user, and entered next to its symbol; see :ref:`amounts <amounts>`.
 
@@ -130,7 +130,7 @@ Galette does not convert amounts. Once amounts are stored - in contributions, tr
 Rights
 ======
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
 Rights are managed with :ref:`roles <roles>`; this tab only links to them. The settings it held before have been turned into permissions of the system roles when upgrading, see :ref:`roles_upgrade`.
 
@@ -389,7 +389,7 @@ Galette implements the TOTP standard (:rfc:`6238`), the one every authenticator 
 
 Two-factor authentication is always available: everybody may enable it from their own account, nobody has to. This is the **optional** policy, the default one.
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
    The **disabled** policy has been removed. Instances where it was selected switch to **optional** on update; second factors enabled before are asked for again.
 
@@ -408,7 +408,7 @@ Members enable and manage their own second factor from their account; this is de
 Webhooks and REST API
 ^^^^^^^^^^^^^^^^^^^^^
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Three settings, at the bottom of the tab, let Galette exchange data with other applications. All are disabled by default:
 

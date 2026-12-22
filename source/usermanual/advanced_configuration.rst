@@ -75,7 +75,7 @@ A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant (see :ref:`behavior
 Cache
 =====
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Galette keeps in its cache files it can build again whenever it needs them: compiled pages, the news feed, the list of available releases, and a few others. Clearing it is the first thing to try when a change does not show, after an update for example.
 
@@ -105,7 +105,7 @@ Some caches are not cleared along with the others, since clearing them is not fr
 Emergency
 =========
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 When an account or an access is compromised - a stolen password or a leaked API token, for example - the **Emergency** tab cuts what is open, without waiting for sessions or tokens to expire. Change the compromised passwords first: otherwise, whoever holds them signs in again.
 
@@ -128,7 +128,7 @@ The tab also tells whether :ref:`webhooks <webhooks>` and the :ref:`REST API <ap
 Change allowed file extensions
 ==============================
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Documents, files attached to an :ref:`e-mailing <emailing>` and files stored in a :ref:`dynamic field <dynamic_fields>` are only accepted when their extension is in the list set by ``pref_upload_extensions``, reachable from the :ref:`advanced configuration <advanced_config>` page.
 

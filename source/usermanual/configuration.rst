@@ -146,7 +146,7 @@ Single line, choice, date and file fields can hold several values; several phone
 
 On the form, the field is displayed once, with an **Add** button and the number of values that can still be added. Each click adds one more value.
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
    A repeatable choice field is a single list in which several values can be picked, rather than one list per value. Its option is named **Values that can be picked**: ``0`` lets as many values as wanted be picked.
 
@@ -231,7 +231,7 @@ Defaults are provided, but you can change them.
    :align: center
    :alt: Edit mail send to a new member in french
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
    Emails are listed with their state, and only the texts you customize are stored: the others follow Galette updates.
 

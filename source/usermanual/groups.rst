@@ -44,7 +44,7 @@ To change the organisation of your groups, choose **Move to...** in the menu of 
 
 The move is stored right away; the message displayed above the list offers to **Undo** it.
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
    Groups are moved from their menu, instead of being dragged in the list. The number of members, the managers, the search and the folding of subgroups have been added.
 
 Editing a group
@@ -81,7 +81,7 @@ Changing the members and managers from this page depends on :ref:`roles <roles>`
 .. versionchanged:: 1.3.1
    Members and managers are listed in a single table, instead of being selected in a separate window. Groups of a member card work the same way.
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
    Several persons can be added at once, and a single choice sets their role.
 
 Groups can also be changed from a member card: the **Groups** part of the member form lists the groups the member belongs to and the groups they manage, with two switches: **Member of group** and **Group manager**. Pick a group in **Add to group** and click on **Add** to attach the member to another group.

@@ -4,7 +4,7 @@
 Roles
 *****
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 What a user is allowed to do in Galette is described by **permissions**, such as *Display members*, *Create contributions* or *Send mailings*. Permissions are not given one by one to users: they are gathered in **roles**, and roles are given to members.
 
@@ -158,7 +158,7 @@ Group managers who update their members
 Upgrading from 1.3
 ==================
 
-Before 1.4, a few settings in the :ref:`rights tab of preferences <pref_rights>` gave group managers and members extra rights. When upgrading, each setting that was enabled is turned into permissions of the matching system role, then the setting is removed:
+Before 2.0, a few settings in the :ref:`rights tab of preferences <pref_rights>` gave group managers and members extra rights. When upgrading, each setting that was enabled is turned into permissions of the matching system role, then the setting is removed:
 
 .. list-table::
    :header-rows: 1

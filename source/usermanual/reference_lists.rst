@@ -64,7 +64,7 @@ Each type has:
    :align: center
    :alt: Editing a contribution type
 
-.. versionchanged:: 1.4
+.. versionchanged:: 2.0
 
    A contribution type is a membership fee or a donation. Donations never extend the membership, so the **No** membership extension is gone.
 

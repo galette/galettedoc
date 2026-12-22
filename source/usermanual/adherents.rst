@@ -41,7 +41,7 @@ Besides the information of the form, the member card lists the groups the member
 Members with the same name
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Galette checks no other member has the same name before a member is added, or when the name or surname of a member changes. Names are compared whatever their case, accents, hyphens, apostrophes or spaces, and name and surname may be swapped: "Jean-Pierre Dupont" and "DUPONT jean pierre" have the same name.
 
@@ -256,7 +256,7 @@ When you use an existing history entry, here are the information that will be us
 Public mailings
 ^^^^^^^^^^^^^^^
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 A mailing is private by default: only its recipients receive it. You can also make it public, for example to let future members read the newsletters sent before they joined. Public mailings are listed on a :ref:`public page <public_mailings_page>`.
 
@@ -353,7 +353,7 @@ When one line is incorrect, nothing from the file is stored in the database. Usi
 
 Galette displays error messages if something went wrong, in dry-run mode or not. A successful dry run says nothing has been stored.
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Rows with the same name as an existing member, or as a previous row of the file, are listed as well, compared as on the :ref:`member form <member_homonyms>`. **Rows with the same name as a member** tells what to do with them:
 

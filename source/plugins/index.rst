@@ -58,7 +58,7 @@ If plugin requires a database to work, you can play installation and update scri
 
 Unlike Galette, no information will be asked to you, since all is already available from your current instance.
 
-.. versionchanged:: 1.4.0
+.. versionchanged:: 2.0.0
 
    Installing or updating a plugin database only asks for a confirmation.
 

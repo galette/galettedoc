@@ -84,7 +84,7 @@ Since Galette 1.3.0, you can also ask for :ref:`a second factor at login <pref_2
 Stored secrets
 ==============
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Some secrets cannot be hashed like members passwords are, because Galette has to read them back: the SMTP password, the :ref:`second factors <pref_2fa>` and the signing secrets of :ref:`webhooks <webhooks>`. They are stored encrypted in the database, so a copy of the database is not enough to use them.
 
@@ -116,7 +116,7 @@ Restore ``config/encryption.key`` from a backup if you have one: everything work
 Passwords provided by the server
 --------------------------------
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 If you manage your server, or run Galette in a container, the database and SMTP passwords can be provided by environment variables. Galette then does not need to store them. This is optional.
 

@@ -19,7 +19,7 @@ A contribution can be a membership, a donation, a gift, ... Galette allows you t
 
 **Contributions**, then **List of contributions** displays all contributions. The filters at the top of the list help to find some: by begin date, end date or date of record, on a period, and by payment type or contribution type. Click on **Filter** to apply them, and on **Clear filter** to come back to the whole list. The total amount of the contributions found is displayed under the list.
 
-.. versionadded:: 1.4
+.. versionadded:: 2.0
 
    The **Contribution type** filter begins with **All membership fees** and **All donations**, then lists the types under **Membership fees** and **Donations**.
 
@@ -33,7 +33,7 @@ A contribution can be a membership, a donation, a gift, ... Galette allows you t
 Amounts
 ^^^^^^^
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Amounts are displayed with the :ref:`currency of the association <pref_currency>`, written the way the language of each user expects: ``€1,234.50`` in English, ``1 234,50 €`` in French.
 
@@ -75,7 +75,7 @@ Members can be changed in mass from the members list as well; see :ref:`members 
 CSV import
 ^^^^^^^^^^
 
-.. versionadded:: 1.4
+.. versionadded:: 2.0
 
 Contributions can be imported from a CSV file, rather than entered one by one: a list of payments sent by a federation, a bank statement or the export of a payment platform, for example. This is done from the `Imports` menu entry, also used to :ref:`import members <csv_imports>`, and requires the **Import contributions** permission.
 
@@ -170,7 +170,7 @@ The script queues the reminders that are due, then drains the queue itself, resp
 
 The :ref:`cron command <cli_cron>` sends the reminders as well, along with the other scheduled tasks of Galette: a single cron task is then enough for the whole instance.
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
    Since the ``cron`` command runs every few minutes, it does not send reminders before the hour set in the :ref:`email preferences <pref_email>`, 08:00 by default: due reminders go out on its first run after that hour, not right after midnight. The ``reminder.php`` script and the reminders page send at once.
 

@@ -54,7 +54,7 @@ On the list of members, the name also links to the member's website when they ga
 Public mailings
 ^^^^^^^^^^^^^^^
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 The **Mailings** page lists the mailings that were :ref:`made public <public_mailings>`, with their date and subject. Click on a subject to read the message and download its attachments.
 

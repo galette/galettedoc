@@ -11,7 +11,7 @@ Galette has just been installed for your association, and you wonder where to st
    :align: center
    :alt: Dashboard of the super administrator, just after installation
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
    On a new installation, a setup assistant opens the first time an administrator logs in. It covers the main settings in a few minutes: your association, emails, memberships, membership fees and public pages.
 

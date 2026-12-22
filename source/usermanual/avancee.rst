@@ -107,7 +107,7 @@ If the ``GALETTE_X_FORWARDED_FOR_INDEX`` constant is still declared in :ref:`beh
 Display Galette in another site
 ===============================
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 By default, browsers refuse to display Galette inside a frame (an ``<iframe>``) of another website. This protects your users from *clickjacking*, where a hostile page hides Galette under its own buttons to make them click without knowing it.
 
@@ -131,7 +131,7 @@ If the ``GALETTE_CSP_FRAME_ANCESTORS`` constant is declared in :ref:`behavior co
 Script protection
 =================
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Galette tells browsers which scripts its pages are allowed to run, and which sites they may load contents from or send data to: this is its *Content Security Policy*. A script injected in a page by an attacker is not part of that list; the browser refuses to run it, and it cannot send your members data elsewhere.
 
@@ -142,7 +142,7 @@ The ``pref_csp_enforce`` setting, on the :ref:`advanced configuration <advanced_
 
 Whatever the mode, each problem met by a browser is written to Galette logs, as a warning starting with ``CSP violation`` - or ``CSP violation (report only)`` when the setting is off.
 
-If a page stops working, for instance after an upgrade to 1.4.0, look for these warnings in the logs:
+If a page stops working, for instance after an upgrade to 2.0.0, look for these warnings in the logs:
 
 * a site used by your ``tracking.js`` file must be :ref:`declared <external_stats>`,
 * a plugin may not be ready yet: update it, or tell its authors which page fails and the warning you got.
@@ -168,7 +168,7 @@ Many statistics platforms rely on an extra  Javascript block to work. You can cr
 
 Galette uses Javascript to work. If the code you add in the ``tracking.js`` file is incorrect, this may break Galette!
 
-.. versionadded:: 1.4.0
+.. versionadded:: 2.0.0
 
 Galette restricts the sites its pages can load scripts from or send data to, so that a malicious script injected in a page can neither run nor send data elsewhere. The statistics platform your ``tracking.js`` file talks to must therefore be declared: set ``pref_csp_external_sources`` from the :ref:`advanced configuration <advanced_config>` page, with the address of the platform, such as ``https://stats.my-association.org``. Several addresses can be set, separated by spaces; ``https://*.example.org`` stands for every sub-domain of a website.
 
