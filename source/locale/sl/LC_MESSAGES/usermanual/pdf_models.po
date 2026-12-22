@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: 2026-12-16 19:52+0000\n"
 "Last-Translator: Jože Felicijan "
 "<felicijan@users.noreply.hosted.weblate.org>\n"
@@ -113,7 +113,18 @@ msgstr ""
 "tiskanje, nastavljen v zavihku **Kartice** v nastavitvah, ki je pogosto bolj "
 "primeren za papir."
 
-#: ../usermanual/pdf_models.rst:36
+#: ../usermanual/pdf_models.rst:38
+msgid ""
+"``{CONTRIB_AMOUNT_CURRENCY}`` inserts the amount of the contribution with "
+"the :ref:`currency <pref_currency>`, in the format of the language of the "
+"document; ``{CONTRIB_AMOUNT}`` stays a bare number. The default invoice and "
+"receipt use it, but models from a previous version are kept as they are on "
+"update: replace ``{CONTRIB_AMOUNT}`` in yours if you want the currency to be "
+"displayed. It can be used in :ref:`emails contents <emails_contents>` as "
+"well."
+msgstr ""
+
+#: ../usermanual/pdf_models.rst:40
 msgid ""
 "Links to download :ref:`documents <documents>` can be inserted as well; "
 "see :ref:`links in emails and PDF <documents_replacements>`."
@@ -122,7 +133,7 @@ msgstr ""
 "<documents>`; glejte :ref:`povezave v e-poštnih sporočilih in datotekah PDF "
 "<documents_replacements>`."
 
-#: ../usermanual/pdf_models.rst:38
+#: ../usermanual/pdf_models.rst:42
 msgid ""
 "Models rely on HTML and CSS styles, but keep in mind we are building a PDF "
 "file, and not displaying a page in a recent browser; there are many "
@@ -132,7 +143,7 @@ msgstr ""
 "datoteko PDF in ne prikazujemo strani v novejšem brskalniku; obstaja veliko "
 "omejitev."
 
-#: ../usermanual/pdf_models.rst:42
+#: ../usermanual/pdf_models.rst:46
 msgid ""
 "PDF files are generated with another library. Default models use standard "
 "HTML; models from a previous version are kept as they are on update. Check "
@@ -148,15 +159,15 @@ msgstr ""
 "razdelku :ref:`orodja za upravljanje <admintools>` – s tem se razveljavijo "
 "spremembe, opravljene na vseh predlogah."
 
-#: ../usermanual/pdf_models.rst:44
+#: ../usermanual/pdf_models.rst:48
 msgid "Some limitations to keep in mind:"
 msgstr "Nekatere omejitve, ki jih je treba upoštevati:"
 
-#: ../usermanual/pdf_models.rst:46
+#: ../usermanual/pdf_models.rst:50
 msgid "text is written with one font only, DejaVu Sans,"
 msgstr "besedilo je napisano samo z eno pisavo, DejaVu Sans,"
 
-#: ../usermanual/pdf_models.rst:47
+#: ../usermanual/pdf_models.rst:51
 msgid ""
 "pictures stored on the server cannot be used from a model: insert the logo "
 "with ``{ASSO_LOGO}`` or ``{ASSO_PRINT_LOGO}``, and any other picture as a "
@@ -166,12 +177,12 @@ msgstr ""
 "vstavite z ``{ASSO_LOGO}`` ali ``{ASSO_PRINT_LOGO}``, vse druge slike pa kot "
 "URI-je vrste ``data:``,"
 
-#: ../usermanual/pdf_models.rst:48
+#: ../usermanual/pdf_models.rst:52
 msgid ""
 "a ``hr`` element styled with a ``border`` hides everything that follows it,"
 msgstr "Element ``hr``, oblikovan z ``border``, skrije vse, kar mu sledi,"
 
-#: ../usermanual/pdf_models.rst:49
+#: ../usermanual/pdf_models.rst:53
 msgid ""
 "widths given to ``th`` cells of a ``<thead>`` are ignored: set them with a "
 "``<colgroup>`` instead,"
@@ -179,27 +190,27 @@ msgstr ""
 "Širine, določene za celice ``th`` v elementu ``<thead>``, so prezrte; "
 "namesto tega jih določite z elementom ``<colgroup>``,"
 
-#: ../usermanual/pdf_models.rst:50
+#: ../usermanual/pdf_models.rst:54
 msgid "``max-width`` and ``max-height`` are ignored on pictures,"
 msgstr "``max-width`` in ``max-height`` se na slikah prezreta,"
 
-#: ../usermanual/pdf_models.rst:51
+#: ../usermanual/pdf_models.rst:55
 msgid "tables are not mirrored in right-to-left languages."
 msgstr "Pri jezikih, ki se pišejo od desne proti levi, se tabele ne zrcalijo."
 
-#: ../usermanual/pdf_models.rst:54
+#: ../usermanual/pdf_models.rst:58
 msgid "Invoices and receipts"
 msgstr "Računi in potrdila"
 
-#: ../usermanual/pdf_models.rst:56
+#: ../usermanual/pdf_models.rst:60
 msgid "Invoice and receipt models are the same, except for their titles."
 msgstr "Vzorca računov in potrdil sta enaka, razen naslovov."
 
-#: ../usermanual/pdf_models.rst:58
+#: ../usermanual/pdf_models.rst:62
 msgid "Invoice PDF model"
 msgstr "Model računa v PDF obliki"
 
-#: ../usermanual/pdf_models.rst:63
+#: ../usermanual/pdf_models.rst:67
 msgid ""
 "As you can see in the above screenshot, invoice model does not define any "
 "header, footer or CSS styles, the ones from the `Main` model are used."
@@ -207,11 +218,11 @@ msgstr ""
 "Kot lahko vidite na zgornjem posnetku zaslona, model računa ne določa glave, "
 "noge ali slogov CSS; uporabljeni so tisti iz modela `Main`."
 
-#: ../usermanual/pdf_models.rst:66
+#: ../usermanual/pdf_models.rst:70
 msgid "Adhesion form"
 msgstr "Pdf vpisnice"
 
-#: ../usermanual/pdf_models.rst:68
+#: ../usermanual/pdf_models.rst:72
 msgid ""
 "It is a model that can be used to print a membership form. It can be empty "
 "(to print some of them for any event for example) or filled with one member "
