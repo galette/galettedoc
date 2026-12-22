@@ -24,6 +24,8 @@ Galette core and its documentation also have a maintenance branch, named after t
    Official plugins    https://github.com/galette-plugins
    =================== =============================================
 
+To fix a bug or add a feature, read `Contributing code <https://apidoc.galette.eu/en/develop/development.html>`_: branches, pull requests, organization of the code, tests. To write a plugin, see `Plugin development <https://apidoc.galette.eu/en/develop/plugins.html>`_.
+
 .. _deps:
 
 Third-party libraries
