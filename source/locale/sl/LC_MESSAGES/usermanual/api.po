@@ -8,16 +8,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-21 18:01+0100\n"
+"POT-Creation-Date: 2026-12-22 21:20+0100\n"
 "PO-Revision-Date: 2026-12-22 14:21+0000\n"
-"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Jože Felicijan "
+"<felicijan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-api/sl/>\n"
+"Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: sl\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
@@ -31,14 +31,21 @@ msgid "This is an **experimental** feature."
 msgstr "To je **eksperimentalna** funkcija."
 
 #: ../usermanual/api.rst:13
-msgid "Try it on a test instance before your production one, watch carefully, and `report what you find <https://github.com/galette/galette/issues/new/choose>`_."
+msgid ""
+"Try it on a test instance before your production one, watch carefully, and "
+"`report what you find <https://github.com/galette/galette/issues/new/"
+"choose>`_."
 msgstr ""
 "Preizkusite na testni instanci, preden to storite na produkcijski, bodite "
 "pozorni in `sporočite svoje ugotovitve <https://github.com/galette/galette/"
 "issues/new/choose>`_."
 
 #: ../usermanual/api.rst:15
-msgid "The REST API lets other applications - a script, the association website, a spreadsheet... - read Galette data: members, contributions, transactions and groups. Where :ref:`webhooks <webhooks>` notify a service when something changes, the API answers the questions the service asks."
+msgid ""
+"The REST API lets other applications - a script, the association website, a "
+"spreadsheet... - read Galette data: members, contributions, transactions and "
+"groups. Where :ref:`webhooks <webhooks>` notify a service when something "
+"changes, the API answers the questions the service asks."
 msgstr ""
 "REST API omogoča drugim aplikacijam – skriptam, spletnim stranem društev, "
 "preglednicam itd. – branje podatkov iz sistema Galette, kot so podatki o "
@@ -47,7 +54,9 @@ msgstr ""
 "odgovarja na vprašanja, ki jih postavi storitev."
 
 #: ../usermanual/api.rst:17
-msgid "The API only reads data for now: nothing can be created, changed or removed through it."
+msgid ""
+"The API only reads data for now: nothing can be created, changed or removed "
+"through it."
 msgstr ""
 "API trenutno omogoča le branje podatkov; prek njega ni mogoče ničesar "
 "ustvariti, spremeniti ali izbrisati."
@@ -57,16 +66,25 @@ msgid "Enabling the API"
 msgstr "Omogočanje API-ja"
 
 #: ../usermanual/api.rst:22
-msgid "The API is disabled by default. To enable it, check **Enable the REST API** in the **Security parameters** tab of the :ref:`settings <pref_services>`, and save. The tab then shows the address of the API, to give to the applications that use it. The :ref:`command line <cli_api>` does the same:"
+msgid ""
+"The API is disabled by default. To enable it, check **Enable the REST API** "
+"in the **Security parameters** tab of the :ref:`settings <pref_services>`, "
+"and save. The tab then shows the address of the API, to give to the "
+"applications that use it. The :ref:`command line <cli_api>` does the same:"
 msgstr ""
-"API je privzeto onemogočen. Če ga želite omogočiti, v razdelku "
-":ref:`nastavitve <pref_services>` na zavihku **Varnostni parametri** "
-"označite možnost **Omogoči REST API** in shranite spremembe. Na zavihku se "
-"bo nato prikazal naslov API-ja, ki ga posredujete aplikacijam, ki ga bodo "
-"uporabljale. Enako lahko storite prek :ref:`ukazne vrstice <cli_api>`:"
+"API je privzeto onemogočen. Če ga želite omogočiti, v "
+"razdelku :ref:`nastavitve <pref_services>` na zavihku **Varnostni "
+"parametri** označite možnost **Omogoči REST API** in shranite spremembe. Na "
+"zavihku se bo nato prikazal naslov API-ja, ki ga posredujete aplikacijam, ki "
+"ga bodo uporabljale. Enako lahko storite prek :ref:`ukazne vrstice "
+"<cli_api>`:"
 
 #: ../usermanual/api.rst:28
-msgid "Uncheck the setting to close the API at once, if you suspect that a token has leaked for example. Every request is then refused, and no token can be created. Nothing is deleted: tokens and applications work again once the API is back on, so revoke beforehand those you no longer trust."
+msgid ""
+"Uncheck the setting to close the API at once, if you suspect that a token "
+"has leaked for example. Every request is then refused, and no token can be "
+"created. Nothing is deleted: tokens and applications work again once the API "
+"is back on, so revoke beforehand those you no longer trust."
 msgstr ""
 "Če sumite, da je prišlo do razkritja žetona (tokena), lahko API takoj "
 "onemogočite tako, da počistite ustrezno nastavitev. V tem primeru bodo vse "
@@ -79,7 +97,13 @@ msgid "Tokens"
 msgstr "Žetoni"
 
 #: ../usermanual/api.rst:35
-msgid "An application reaches the API with a **personal access token**: a secret that starts with ``gal_``, created by a member. The application then acts **on behalf of this member**, with their own rights: it sees what the member sees once logged in to Galette, no more. A token given to an application by a staff member can therefore read all members data; create tokens from the account with the fewest rights that is enough."
+msgid ""
+"An application reaches the API with a **personal access token**: a secret "
+"that starts with ``gal_``, created by a member. The application then acts "
+"**on behalf of this member**, with their own rights: it sees what the member "
+"sees once logged in to Galette, no more. A token given to an application by "
+"a staff member can therefore read all members data; create tokens from the "
+"account with the fewest rights that is enough."
 msgstr ""
 "Aplikacija dostopa do API-ja s **osebnim dostopnim žetonom** – skrivnim "
 "nizom, ki se začne z ``gal_`` in ga ustvari član. Aplikacija nato deluje **v "
@@ -90,7 +114,11 @@ msgstr ""
 "potrebnih za določeno opravilo."
 
 #: ../usermanual/api.rst:37
-msgid "Members manage their tokens from **My Account > API tokens**. To create one, give it a **Name** that tells what it is used for, and an **Expiration date** if it should stop working at some point; leave the date empty for a token that never expires. Then click on **Create token**."
+msgid ""
+"Members manage their tokens from **My Account > API tokens**. To create one, "
+"give it a **Name** that tells what it is used for, and an **Expiration "
+"date** if it should stop working at some point; leave the date empty for a "
+"token that never expires. Then click on **Create token**."
 msgstr ""
 "Člani upravljajo svoje žetone iz **Moj račun > Žetoni API-ja**. Če ga želite "
 "ustvariti, mu dajte **Ime**, ki pove, za kaj se uporablja, in **Datum "
@@ -98,7 +126,16 @@ msgstr ""
 "ki nikoli ne poteče. Nato kliknite **Ustvari žeton**."
 
 #: ../usermanual/api.rst:39
-msgid "**Allowed IP addresses** limits the token to the servers that use it: enter their addresses or ranges, one per line, such as ``192.0.2.10``, ``192.0.2.0/24`` or ``2001:db8::/32``. If the token leaks, it is then useless from anywhere else. A server often has both an IPv4 and an IPv6 address: enter both. Leave the field empty to allow any address."
+msgid "API tokens of a member"
+msgstr ""
+
+#: ../usermanual/api.rst:44
+msgid ""
+"**Allowed IP addresses** limits the token to the servers that use it: enter "
+"their addresses or ranges, one per line, such as ``192.0.2.10``, "
+"``192.0.2.0/24`` or ``2001:db8::/32``. If the token leaks, it is then "
+"useless from anywhere else. A server often has both an IPv4 and an IPv6 "
+"address: enter both. Leave the field empty to allow any address."
 msgstr ""
 "**Dovoljeni naslovi IP** omejujejo uporabo žetona na strežnike, ki ga "
 "uporabljajo: vnesite njihove naslove ali obsege, enega v vsako vrstico, na "
@@ -107,29 +144,46 @@ msgstr ""
 "naslov IPv4 in naslov IPv6 – vnesite oba. Če polje pustite prazno, bodo "
 "dovoljeni vsi naslovi."
 
-#: ../usermanual/api.rst:41
-msgid "A token cannot be changed once created: if the address of your server changes, create another token."
+#: ../usermanual/api.rst:46
+msgid ""
+"A token cannot be changed once created: if the address of your server "
+"changes, create another token."
 msgstr ""
 "Žetona po ustvarjanju ni mogoče spremeniti: če se naslov vašega strežnika "
 "spremeni, ustvarite nov žeton."
 
-#: ../usermanual/api.rst:43
-msgid "If Galette is behind a proxy, :ref:`its depth must be set <proxy_ip>` for this limit to work: the form shows the address Galette sees you with, which must be yours and not the one of the proxy."
+#: ../usermanual/api.rst:48
+msgid ""
+"If Galette is behind a proxy, :ref:`its depth must be set <proxy_ip>` for "
+"this limit to work: the form shows the address Galette sees you with, which "
+"must be yours and not the one of the proxy."
 msgstr ""
-"Če se Galette nahaja za posredniškim strežnikom (proxyjem), je treba "
-":ref:`nastaviti njegovo globino <proxy_ip>`, da bo ta omejitev delovala: "
-"obrazec prikazuje naslov, pod katerim vas vidi Galette – ta mora biti vaš, "
-"ne pa naslov posredniškega strežnika."
+"Če se Galette nahaja za posredniškim strežnikom (proxyjem), je "
+"treba :ref:`nastaviti njegovo globino <proxy_ip>`, da bo ta omejitev "
+"delovala: obrazec prikazuje naslov, pod katerim vas vidi Galette – ta mora "
+"biti vaš, ne pa naslov posredniškega strežnika."
 
-#: ../usermanual/api.rst:45
-msgid "The token is displayed **only once**, right after its creation, with a button to copy it: Galette only keeps a fingerprint of it, and cannot show it again. If it is lost, revoke it and create another one."
+#: ../usermanual/api.rst:50
+msgid ""
+"The token is displayed **only once**, right after its creation, with a "
+"button to copy it: Galette only keeps a fingerprint of it, and cannot show "
+"it again. If it is lost, revoke it and create another one."
 msgstr ""
 "Žeton se prikaže **samo enkrat**, takoj po ustvarjanju, ob njem pa je gumb "
 "za kopiranje. Galette hrani le njegov prstni odtis, zato ga ne more znova "
 "prikazati. Če žeton izgubite, ga prekličite in ustvarite novega."
 
-#: ../usermanual/api.rst:47
-msgid "The list shows, for each token, its scopes, its allowed addresses, its creation and expiration dates, and when it was last used. The bin icon of the **Actions** column revokes it, after a confirmation: applications using it are refused from their next request. To revoke several tokens at once, check them, then choose **Revoke** in the actions of the list."
+#: ../usermanual/api.rst:52
+msgid "An API token, displayed once after its creation"
+msgstr ""
+
+#: ../usermanual/api.rst:57
+msgid ""
+"The list shows, for each token, its scopes, its allowed addresses, its "
+"creation and expiration dates, and when it was last used. The bin icon of "
+"the **Actions** column revokes it, after a confirmation: applications using "
+"it are refused from their next request. To revoke several tokens at once, "
+"check them, then choose **Revoke** in the actions of the list."
 msgstr ""
 "Seznam za vsak žeton prikazuje obseg dostopa (scopes), dovoljene naslove, "
 "datum ustvarjanja in poteka veljavnosti ter čas zadnje uporabe. Ikona "
@@ -138,30 +192,41 @@ msgstr ""
 "želite preklicati več žetonov hkrati, jih označite in v meniju dejanj na "
 "seznamu izberite **Prekliči**."
 
-#: ../usermanual/api.rst:49
-msgid "Those granted the **Manage API applications, and the tokens of all members** permission - administrators by default, see :ref:`roles <roles>` - see the tokens of everyone from **Configuration > API tokens**, and can revoke them, one by one or several at once."
+#: ../usermanual/api.rst:59
+msgid ""
+"Those granted the **Manage API applications, and the tokens of all members** "
+"permission - administrators by default, see :ref:`roles <roles>` - see the "
+"tokens of everyone from **Configuration > API tokens**, and can revoke them, "
+"one by one or several at once."
 msgstr ""
 "Uporabniki s pravico **Upravljanje aplikacij API in žetonov vseh članov** "
 "(privzeto so to administratorji – glejte :ref:`vloge <roles>`) lahko v "
 "razdelku **Konfiguracija > Žetoni API** vidijo žetone vseh uporabnikov ter "
 "jih prekličejo – posamično ali več hkrati."
 
-#: ../usermanual/api.rst:51
+#: ../usermanual/api.rst:61
 msgid "The super administrator is not a member, and cannot own tokens."
 msgstr "Super administrator ni član in ne more imeti lastnih žetonov."
 
-#: ../usermanual/api.rst:53
+#: ../usermanual/api.rst:63
 msgid "Tokens can also be managed from the :ref:`command line <cli_api>`."
 msgstr "Žetone je mogoče upravljati tudi prek :ref:`ukazne vrstice <cli_api>`."
 
-#: ../usermanual/api.rst:57
-msgid "A token stops working as soon as its owner can no longer log in, for example when their account is deactivated."
+#: ../usermanual/api.rst:67
+msgid ""
+"A token stops working as soon as its owner can no longer log in, for example "
+"when their account is deactivated."
 msgstr ""
 "Žeton preneha delovati v trenutku, ko se njegov lastnik ne more več "
 "prijaviti – na primer, če je njegov račun deaktiviran."
 
-#: ../usermanual/api.rst:59
-msgid "Changing your password does not revoke the tokens you created, so that your scripts keep working. If someone else may have had access to your account, revoke the tokens you do not recognize too. The accesses you gave to :ref:`applications <api_applications>` do end: allow these applications again."
+#: ../usermanual/api.rst:69
+msgid ""
+"Changing your password does not revoke the tokens you created, so that your "
+"scripts keep working. If someone else may have had access to your account, "
+"revoke the tokens you do not recognize too. The accesses you gave "
+"to :ref:`applications <api_applications>` do end: allow these applications "
+"again."
 msgstr ""
 "Sprememba gesla ne povzroči preklica žetonov, ki ste jih ustvarili, kar "
 "zagotavlja, da vaši skripti še naprej delujejo. Če je imel do vašega računa "
@@ -169,26 +234,37 @@ msgstr ""
 "Dostopi, ki ste jih omogočili :ref:`aplikacijam <api_applications>`, bodo "
 "prenehali veljati – tem aplikacijam morate dostop ponovno odobriti."
 
-#: ../usermanual/api.rst:64
+#: ../usermanual/api.rst:74
 msgid "Applications"
 msgstr "Aplikacije"
 
-#: ../usermanual/api.rst:66
-msgid "Copying a token suits a script or a website you manage yourself. An application meant for many members, on a phone for instance, can rather ask each of them for an access, with the OAuth 2 standard: members log in on Galette itself, and the application never knows their password."
+#: ../usermanual/api.rst:76
+msgid ""
+"Copying a token suits a script or a website you manage yourself. An "
+"application meant for many members, on a phone for instance, can rather ask "
+"each of them for an access, with the OAuth 2 standard: members log in on "
+"Galette itself, and the application never knows their password."
 msgstr ""
 "Kopiranje žetona je primerno za skripto ali spletno mesto, ki ga upravljate "
 "sami. Aplikacija, namenjena več članom – na primer tista na telefonu – lahko "
 "od vsakega člana zahteva dostop prek standarda OAuth 2: člani se prijavijo "
 "neposredno v sistem Galette, aplikacija pa nikoli ne izve njihovega gesla."
 
-#: ../usermanual/api.rst:68
-msgid "Applications only exist when the ``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`."
+#: ../usermanual/api.rst:78
+msgid ""
+"Applications only exist when the ``openssl`` PHP extension is loaded, "
+"see :ref:`prerequisites <prerequis>`."
 msgstr ""
-"Aplikacije delujejo le, če je naložena razširitev PHP ``openssl``; glejte "
-":ref:`predpogoje <prerequis>`."
+"Aplikacije delujejo le, če je naložena razširitev PHP ``openssl``; "
+"glejte :ref:`predpogoje <prerequis>`."
 
-#: ../usermanual/api.rst:70
-msgid "This requires the API to be enabled. Those granted the **Manage API applications, and the tokens of all members** permission then choose which applications can ask for an access, from **Configuration > Applications**. The **Galette Mobile** application is there from the start. To add another one, click on **Add an application**, and fill in:"
+#: ../usermanual/api.rst:80
+msgid ""
+"This requires the API to be enabled. Those granted the **Manage API "
+"applications, and the tokens of all members** permission then choose which "
+"applications can ask for an access, from **Configuration > Applications**. "
+"The **Galette Mobile** application is there from the start. To add another "
+"one, click on **Add an application**, and fill in:"
 msgstr ""
 "Za to mora biti omogočen API. Uporabniki s pravico **Upravljanje aplikacij "
 "API in žetonov vseh članov** lahko v razdelku **Konfiguracija > Aplikacije** "
@@ -196,12 +272,16 @@ msgstr ""
 "Mobile** je na seznamu že privzeto. Če želite dodati novo aplikacijo, "
 "kliknite **Dodaj aplikacijo** in izpolnite naslednja polja:"
 
-#: ../usermanual/api.rst:72
+#: ../usermanual/api.rst:82
 msgid "**Name**: members see it when the application asks for an access,"
 msgstr "**Ime**: to ime vidijo člani, ko aplikacija zahteva dostop,"
 
-#: ../usermanual/api.rst:73
-msgid "**Redirect URIs**: where members are sent back to, one per line, exactly as the author of the application gives them. They start with ``https://``, with ``http://127.0.0.1`` for an application running on a computer, or with a scheme of its own such as ``org.example.app:/`` for a mobile one,"
+#: ../usermanual/api.rst:83
+msgid ""
+"**Redirect URIs**: where members are sent back to, one per line, exactly as "
+"the author of the application gives them. They start with ``https://``, with "
+"``http://127.0.0.1`` for an application running on a computer, or with a "
+"scheme of its own such as ``org.example.app:/`` for a mobile one,"
 msgstr ""
 "**URI-ji za preusmeritev (Redirect URIs)**: naslovi, na katere so člani "
 "preusmerjeni po prijavi (en naslov v vsako vrstico). Vpisati jih je treba "
@@ -209,8 +289,12 @@ msgstr ""
 "``http://127.0.0.1`` (za aplikacije, ki tečejo na računalniku) ali z lastno "
 "shemo, kot je npr. ``org.example.app:/`` (za mobilne aplikacije),"
 
-#: ../usermanual/api.rst:74
-msgid "**The application runs on a server**: check it for a website, which then gets a secret. Leave it unchecked for an application running on a phone, a computer or in a browser, since it cannot keep a secret. This cannot be changed afterwards,"
+#: ../usermanual/api.rst:84
+msgid ""
+"**The application runs on a server**: check it for a website, which then "
+"gets a secret. Leave it unchecked for an application running on a phone, a "
+"computer or in a browser, since it cannot keep a secret. This cannot be "
+"changed afterwards,"
 msgstr ""
 "**Aplikacija deluje na strežniku**: to možnost označite za spletna mesta; ta "
 "prejmejo t. i. »skrivnost« (secret). Za aplikacije, ki delujejo na telefonu, "
@@ -218,31 +302,51 @@ msgstr ""
 "aplikacije ne morejo varno hraniti skrivnosti. Te nastavitve kasneje ni "
 "mogoče spremeniti,"
 
-#: ../usermanual/api.rst:75
-msgid "**Active**: an application that is not active cannot get any access. Turning it off also revokes all those members gave it."
+#: ../usermanual/api.rst:85
+msgid ""
+"**Active**: an application that is not active cannot get any access. Turning "
+"it off also revokes all those members gave it."
 msgstr ""
 "**Aktivno**: neaktivna aplikacija ne more pridobiti dostopa. Če aplikacijo "
 "deaktivirate, se s tem prekličejo tudi vsi dostopi, ki so ji jih člani "
 "predhodno odobrili."
 
-#: ../usermanual/api.rst:77
-msgid "Galette then displays the values to enter in the settings of the application: its **Identifier**, its **Secret** if it has one, and the authorization and token addresses. The secret is displayed **only once**: if it is lost, remove the application and add it again."
+#: ../usermanual/api.rst:87
+msgid ""
+"Galette then displays the values to enter in the settings of the "
+"application: its **Identifier**, its **Secret** if it has one, and the "
+"authorization and token addresses. The secret is displayed **only once**: if "
+"it is lost, remove the application and add it again."
 msgstr ""
 "Galette nato prikaže podatke, ki jih morate vnesti v nastavitve aplikacije: "
 "**identifikator** (Identifier), **skrivnost** (Secret – če obstaja) ter "
 "naslove za avtorizacijo in pridobivanje žetonov. Skrivnost se prikaže **samo "
 "enkrat**; če jo izgubite, aplikacijo odstranite in jo ponovno dodajte."
 
-#: ../usermanual/api.rst:79
-msgid "When an application asks for an access, members log in as usual, see its name and what it will be able to read, then choose **Authorize** or **Refuse**. Accept only if you have just asked to sign in from this application."
+#: ../usermanual/api.rst:89
+msgid ""
+"The same page lists the sites where members sign in with their Galette "
+"account; see :ref:`how to add a site <openid_connect_add>`."
+msgstr ""
+
+#: ../usermanual/api.rst:91
+msgid ""
+"When an application asks for an access, members log in as usual, see its "
+"name and what it will be able to read, then choose **Authorize** or "
+"**Refuse**. Accept only if you have just asked to sign in from this "
+"application."
 msgstr ""
 "Ko aplikacija zahteva dostop, se člani prijavijo kot običajno, vidijo njeno "
 "ime in podatke, do katerih bo imela dostop (kaj bo lahko brala), nato pa "
 "izberejo **Odobri** ali **Zavrni**. Dostop odobrite le, če ste pravkar sami "
 "sprožili prijavo prek te aplikacije."
 
-#: ../usermanual/api.rst:81
-msgid "The application then reads what the member sees, with their own rights, as with a token. Its access is listed along with the tokens of the member, with an **Application** label, and is revoked the same way. An application that has not been used for 90 days has to ask again."
+#: ../usermanual/api.rst:93
+msgid ""
+"The application then reads what the member sees, with their own rights, as "
+"with a token. Its access is listed along with the tokens of the member, with "
+"an **Application** label, and is revoked the same way. An application that "
+"has not been used for 90 days has to ask again."
 msgstr ""
 "Aplikacija nato – podobno kot pri uporabi žetona – z uporabo pravic člana "
 "dostopa do podatkov, ki so članu vidni. Ta dostop je na seznamu članovih "
@@ -250,131 +354,168 @@ msgstr ""
 "preklicati na enak način. Če aplikacija 90 dni ni bila uporabljena, mora ob "
 "ponovni uporabi znova zahtevati dostop."
 
-#: ../usermanual/api.rst:84
+#: ../usermanual/api.rst:96
 msgid "Using the API"
 msgstr "Uporaba API-ja"
 
-#: ../usermanual/api.rst:86
-msgid "Addresses of the API start with ``/api/v1/`` under the address of your Galette instance. Each request carries the token in its ``Authorization`` header:"
+#: ../usermanual/api.rst:98
+msgid ""
+"Addresses of the API start with ``/api/v1/`` under the address of your "
+"Galette instance. Each request carries the token in its ``Authorization`` "
+"header:"
 msgstr ""
 "Naslovi API-ja se začnejo z ``/api/v1/`` in sledijo naslovu vaše instance "
 "sistema Galette. Vsaka zahteva v glavi ``Authorization`` vsebuje žeton:"
 
-#: ../usermanual/api.rst:92
+#: ../usermanual/api.rst:104
 msgid "Answers are JSON documents. Available addresses are:"
 msgstr "Odgovori so v formatu JSON. Na voljo so naslednji naslovi:"
 
-#: ../usermanual/api.rst:94
+#: ../usermanual/api.rst:106
 msgid "``/me``: the member who owns the token, and the token itself,"
 msgstr "``/me``: član, ki je lastnik žetona, ter sam žeton,"
 
-#: ../usermanual/api.rst:95
+#: ../usermanual/api.rst:107
 msgid "``/members`` and ``/members/{id}``: members,"
 msgstr "``/members`` in ``/members/{id}``: člani,"
 
-#: ../usermanual/api.rst:96
+#: ../usermanual/api.rst:108
 msgid "``/contributions`` and ``/contributions/{id}``: contributions,"
 msgstr "``/contributions`` in ``/contributions/{id}``: prispevki,"
 
-#: ../usermanual/api.rst:97
+#: ../usermanual/api.rst:109
 msgid "``/transactions`` and ``/transactions/{id}``: transactions,"
 msgstr "``/transactions`` in ``/transactions/{id}``: transakcije,"
 
-#: ../usermanual/api.rst:98
+#: ../usermanual/api.rst:110
 msgid "``/groups`` and ``/groups/{id}``: groups."
 msgstr "``/groups`` in ``/groups/{id}``: skupine."
 
-#: ../usermanual/api.rst:100
-msgid "Members who cannot display the members list in Galette cannot read ``/members`` either: they get their own information from ``/me``."
+#: ../usermanual/api.rst:112
+msgid ""
+"Members who cannot display the members list in Galette cannot read ``/"
+"members`` either: they get their own information from ``/me``."
 msgstr ""
 "Člani, ki v sistemu Galette ne morejo prikazati seznama članov, prav tako ne "
 "morejo dostopati do razdelka ``/members``; svoje podatke lahko pridobijo "
 "prek razdelka ``/me``."
 
-#: ../usermanual/api.rst:102
-msgid "``/members`` accepts a ``q`` parameter, a simple search as from the members list. ``/contributions`` and ``/transactions`` accept a ``member`` parameter, a member identifier, to get only the entries of that member."
+#: ../usermanual/api.rst:114
+msgid ""
+"``/members`` accepts a ``q`` parameter, a simple search as from the members "
+"list. ``/contributions`` and ``/transactions`` accept a ``member`` "
+"parameter, a member identifier, to get only the entries of that member."
 msgstr ""
 "Razdelek ``/members`` podpira parameter ``q``, ki omogoča preprosto iskanje, "
 "enako kot na seznamu članov. Razdelka ``/contributions`` in ``/"
 "transactions`` podpirata parameter ``member`` (identifikator člana), s "
 "katerim lahko pridobite zapise, ki se nanašajo izključno na določenega člana."
 
-#: ../usermanual/api.rst:104
-msgid "``/members`` also takes the filters of the members list, which can be combined:"
+#: ../usermanual/api.rst:116
+msgid ""
+"``/members`` also takes the filters of the members list, which can be "
+"combined:"
 msgstr ""
 "Razdelek ``/members`` prav tako podpira filtre, ki se uporabljajo na seznamu "
 "članov in jih je mogoče kombinirati:"
 
-#: ../usermanual/api.rst:106
-msgid "``field``: where ``q`` is searched: ``name`` (the default one), ``number``, ``company_name``, ``address``, ``email``, ``job``, ``infos`` or ``id``,"
+#: ../usermanual/api.rst:118
+msgid ""
+"``field``: where ``q`` is searched: ``name`` (the default one), ``number``, "
+"``company_name``, ``address``, ``email``, ``job``, ``infos`` or ``id``,"
 msgstr ""
 "``field``: kjer se išče ``q``: ``name`` (privzeto), ``number``, "
 "``company_name``, ``address``, ``e-pošta``, ``job``, ``infos`` ali ``id``,"
 
-#: ../usermanual/api.rst:107
-msgid "``membership``: ``up_to_date``, ``close_expiry``, ``late``, ``never``, ``staff``, ``admin`` or ``none`` for non members,"
+#: ../usermanual/api.rst:119
+msgid ""
+"``membership``: ``up_to_date``, ``close_expiry``, ``late``, ``never``, "
+"``staff``, ``admin`` or ``none`` for non members,"
 msgstr ""
 "``membership``: ``up_to_date``, ``close_expiry``, ``late``, ``never``, "
 "``staff``, ``admin`` ali ``none`` za osebe, ki niso članice,"
 
-#: ../usermanual/api.rst:108
-msgid "``account``: ``active``, ``inactive`` or ``all``; when it is missing, the default accounts filter set in the preferences applies, as on the members list,"
+#: ../usermanual/api.rst:120
+msgid ""
+"``account``: ``active``, ``inactive`` or ``all``; when it is missing, the "
+"default accounts filter set in the preferences applies, as on the members "
+"list,"
 msgstr ""
 "``account``: ``active``, ``inactive`` ali ``all``; če manjka, se uporabi "
 "privzeti filter za račune, določen v nastavitvah – enako kot na seznamu "
 "članov,"
 
-#: ../usermanual/api.rst:109
+#: ../usermanual/api.rst:121
 msgid "``email``: ``with`` or ``without`` an email address,"
 msgstr "``e-pošta``: ``z`` ali ``brez`` e-poštnega naslova,"
 
-#: ../usermanual/api.rst:110
-msgid "``group``: a group identifier, its direct subgroups being included, or ``none`` for members who are in no group."
+#: ../usermanual/api.rst:122
+msgid ""
+"``group``: a group identifier, its direct subgroups being included, or "
+"``none`` for members who are in no group."
 msgstr ""
 "``group``: identifikator skupine (vključuje tudi neposredne podskupine) ali "
 "vrednost ``none`` za člane, ki niso vključeni v nobeno skupino."
 
-#: ../usermanual/api.rst:112
+#: ../usermanual/api.rst:124
 msgid "For example, active members whose membership has expired:"
 msgstr "Na primer, aktivni člani, katerim je poteklo članstvo:"
 
-#: ../usermanual/api.rst:118
-msgid "A filter with an unknown value is refused with a 400 error, rather than ignored."
+#: ../usermanual/api.rst:130
+msgid ""
+"A filter with an unknown value is refused with a 400 error, rather than "
+"ignored."
 msgstr ""
 "Če filter vsebuje neznano vrednost, sistem ne bo ignoriral filtra, temveč bo "
 "vrnil napako 400."
 
-#: ../usermanual/api.rst:120
-msgid "Lists are split in pages, with the ``page`` and ``per_page`` parameters: 20 entries per page by default, 100 at most. Their answer gives the entries in ``data``, and in ``meta`` the number of entries of the whole list:"
+#: ../usermanual/api.rst:132
+msgid ""
+"Lists are split in pages, with the ``page`` and ``per_page`` parameters: 20 "
+"entries per page by default, 100 at most. Their answer gives the entries in "
+"``data``, and in ``meta`` the number of entries of the whole list:"
 msgstr ""
 "Seznami so razdeljeni na strani s pomočjo parametrov ``page`` in "
 "``per_page``: privzeto je na stran vključenih 20 vnosov, največ pa 100. "
 "Odgovor vsebuje same vnose v polju ``data``, v polju ``meta`` pa je navedeno "
 "skupno število vnosov v celotnem seznamu:"
 
-#: ../usermanual/api.rst:131
-msgid "Data is the same as the one :ref:`webhooks send <webhooks_payload>`: members fields follow the :ref:`core fields access rights <fields_acls>` for the token owner, and the password is never sent."
+#: ../usermanual/api.rst:143
+msgid ""
+"Data is the same as the one :ref:`webhooks send <webhooks_payload>`: members "
+"fields follow the :ref:`core fields access rights <fields_acls>` for the "
+"token owner, and the password is never sent."
 msgstr ""
 "Podatki so enaki tistim, ki jih pošiljajo :ref:`spletni kljuki (webhooks) "
 "<webhooks_payload>`: polja članov sledijo :ref:`pravicam dostopa do osnovnih "
 "polj <fields_acls>` za lastnika žetona, geslo pa se nikoli ne pošlje."
 
-#: ../usermanual/api.rst:133
-msgid "What cannot be seen is answered as not found: a member asking for the information of another one gets the same answer as for a member that does not exist."
+#: ../usermanual/api.rst:145
+msgid ""
+"What cannot be seen is answered as not found: a member asking for the "
+"information of another one gets the same answer as for a member that does "
+"not exist."
 msgstr ""
 "Če določenih podatkov ni mogoče videti, sistem odgovori, da niso bili "
 "najdeni; če član zahteva podatke o drugem članu, dobi enak odgovor, kot če "
 "bi član sploh ne obstajal."
 
-#: ../usermanual/api.rst:135
-msgid "Errors are JSON documents too, following the `RFC 9457 <https://www.rfc-editor.org/rfc/rfc9457>`_: the HTTP status, its title and, most of the time, an explanation:"
+#: ../usermanual/api.rst:147
+msgid ""
+"Errors are JSON documents too, following the `RFC 9457 <https://www.rfc-"
+"editor.org/rfc/rfc9457>`_: the HTTP status, its title and, most of the time, "
+"an explanation:"
 msgstr ""
 "Tudi napake so dokumenti JSON, ki sledijo standardu `RFC 9457 <https://"
 "www.rfc-editor.org/rfc/rfc9457>`_: vključujejo status HTTP, naslov in – v "
 "večini primerov – pojasnilo:"
 
-#: ../usermanual/api.rst:146
-msgid "While the API is disabled in the settings, every request gets a 403 error whose ``type`` is ``tag:galette.eu,2026:api-disabled``. An application can tell it from a missing right that way, and must keep its token: it will work again."
+#: ../usermanual/api.rst:158
+msgid ""
+"While the API is disabled in the settings, every request gets a 403 error "
+"whose ``type`` is ``tag:galette.eu,2026:api-disabled``. An application can "
+"tell it from a missing right that way, and must keep its token: it will work "
+"again."
 msgstr ""
 "Če je API v nastavitvah onemogočen, vsaka zahteva sproži napako 403, pri "
 "čemer je vrednost polja ``type`` enaka ``tag:galette.eu,2026:api-disabled``. "
@@ -382,37 +523,49 @@ msgstr ""
 "ustrezne pravice; žeton lahko obdrži, saj bo znova deloval, ko bo API spet "
 "omogočen."
 
-#: ../usermanual/api.rst:148
-msgid "A token used from an address it is not allowed from is refused with a 403 error, and the address Galette saw is written in its logs."
+#: ../usermanual/api.rst:160
+msgid ""
+"A token used from an address it is not allowed from is refused with a 403 "
+"error, and the address Galette saw is written in its logs."
 msgstr ""
 "Če se žeton uporabi z naslova, s katerega uporaba ni dovoljena, sistem vrne "
 "napako 403, naslov, ki ga je zaznal sistem Galette, pa se zapiše v dnevnike."
 
-#: ../usermanual/api.rst:150
-msgid "Too many requests with an invalid token from the same address are refused for a while: the answer then gives in its ``Retry-After`` header the number of seconds to wait."
+#: ../usermanual/api.rst:162
+msgid ""
+"Too many requests with an invalid token from the same address are refused "
+"for a while: the answer then gives in its ``Retry-After`` header the number "
+"of seconds to wait."
 msgstr ""
 "Preveliko število zahtev z neveljavnim žetonom, ki prihajajo z istega "
 "naslova, se za določen čas zavrne; odgovor v glavi ``Retry-After`` nato "
 "navaja število sekund, ki jih je treba počakati."
 
-#: ../usermanual/api.rst:152
+#: ../usermanual/api.rst:164
 msgid "Valid tokens keep working from this address in the meantime."
 msgstr "Veljavni žetoni medtem s tega naslova še naprej delujejo."
 
-#: ../usermanual/api.rst:157
+#: ../usermanual/api.rst:169
 msgid "\"A bearer token is required\""
 msgstr "\"Zahtevan je žeton imetnika.\""
 
-#: ../usermanual/api.rst:159
-msgid "If the API gives this answer although your requests carry a token, the web server does not pass the ``Authorization`` header on to PHP. This happens with Apache when PHP runs through PHP-FPM, FastCGI or CGI."
+#: ../usermanual/api.rst:171
+msgid ""
+"If the API gives this answer although your requests carry a token, the web "
+"server does not pass the ``Authorization`` header on to PHP. This happens "
+"with Apache when PHP runs through PHP-FPM, FastCGI or CGI."
 msgstr ""
 "Če API vrne tak odgovor, čeprav vaši zahtevki vsebujejo žeton, to pomeni, da "
 "spletni strežnik glave ``Authorization`` ne posreduje naprej v PHP. Pri "
 "strežniku Apache se to zgodi, kadar PHP deluje prek vmesnikov PHP-FPM, "
 "FastCGI ali CGI."
 
-#: ../usermanual/api.rst:161
-msgid "The ``.htaccess`` file of the ``webroot`` directory takes care of it, but many servers do not read ``.htaccess`` files (``AllowOverride None``). Add this directive to the configuration of the virtual host in that case, in the ``<Directory>`` section of Galette, then reload Apache:"
+#: ../usermanual/api.rst:173
+msgid ""
+"The ``.htaccess`` file of the ``webroot`` directory takes care of it, but "
+"many servers do not read ``.htaccess`` files (``AllowOverride None``). Add "
+"this directive to the configuration of the virtual host in that case, in the "
+"``<Directory>`` section of Galette, then reload Apache:"
 msgstr ""
 "Za to poskrbi datoteka ``.htaccess`` v korenskem imeniku spletnega mesta "
 "(``webroot``), vendar mnogi strežniki datotek ``.htaccess`` ne berejo "
@@ -420,26 +573,35 @@ msgstr ""
 "konfiguracijo navideznega gostitelja (virtual host), in sicer v razdelek "
 "``<Directory>`` za Galette, nato pa ponovno naložite strežnik Apache:"
 
-#: ../usermanual/api.rst:169
-msgid "It requires Apache 2.4.13 or above. On a shared hosting where you cannot change this configuration, ask your host to pass the ``Authorization`` header on to PHP."
+#: ../usermanual/api.rst:181
+msgid ""
+"It requires Apache 2.4.13 or above. On a shared hosting where you cannot "
+"change this configuration, ask your host to pass the ``Authorization`` "
+"header on to PHP."
 msgstr ""
 "Za to je potrebna različica strežnika Apache 2.4.13 ali novejša. Če "
 "uporabljate deljeno gostovanje (shared hosting), kjer te konfiguracije ne "
 "morete spremeniti, prosite ponudnika gostovanja, naj omogoči posredovanje "
 "glave ``Authorization`` v PHP."
 
-#: ../usermanual/api.rst:171
-msgid "With Nginx, the header is passed on without any setting, unless a proxy in front of it removes it."
+#: ../usermanual/api.rst:183
+msgid ""
+"With Nginx, the header is passed on without any setting, unless a proxy in "
+"front of it removes it."
 msgstr ""
 "Pri strežniku Nginx se ta glava posreduje samodejno, razen če je pred njim "
 "nameščen posredniški strežnik (proxy), ki jo odstrani."
 
-#: ../usermanual/api.rst:174
+#: ../usermanual/api.rst:186
 msgid "Complete description"
 msgstr "Celoten opis"
 
-#: ../usermanual/api.rst:176
-msgid "The API is described in the `OpenAPI <https://www.openapis.org/>`_ format, at ``/api/v1/openapi.json`` on your instance; the API must be enabled, but no token is needed to read it. Many tools read this description: to browse the API, try requests, or generate code to use it."
+#: ../usermanual/api.rst:188
+msgid ""
+"The API is described in the `OpenAPI <https://www.openapis.org/>`_ format, "
+"at ``/api/v1/openapi.json`` on your instance; the API must be enabled, but "
+"no token is needed to read it. Many tools read this description: to browse "
+"the API, try requests, or generate code to use it."
 msgstr ""
 "API je opisan v formatu `OpenAPI <https://www.openapis.org/>`_ in je na vaši "
 "instanci dostopen na naslovu ``/api/v1/openapi.json``. API mora biti "
@@ -447,43 +609,61 @@ msgstr ""
 "lahko preberejo ta opis in vam omogočijo pregledovanje API-ja, preizkušanje "
 "zahtevkov ali generiranje kode za uporabo API-ja."
 
-#: ../usermanual/api.rst:181
+#: ../usermanual/api.rst:193
 msgid "Explore the API"
 msgstr "Raziskovanje API-ja"
 
-#: ../usermanual/api.rst:183
-msgid "Your instance also shows this description as a page, at ``/api/v1/explorer``: it lists the endpoints, with their parameters and the data they return. No token is needed to browse it."
+#: ../usermanual/api.rst:195
+msgid ""
+"Your instance also shows this description as a page, at ``/api/v1/"
+"explorer``: it lists the endpoints, with their parameters and the data they "
+"return. No token is needed to browse it."
 msgstr ""
 "Vaša instanca ponuja tudi vizualni prikaz tega opisa na strani ``/api/v1/"
 "explorer``. Tam so navedene vse končne točke (endpoints) s pripadajočimi "
 "parametri in podatki, ki jih vračajo. Za pregledovanje vsebine žeton ni "
 "potreben."
 
-#: ../usermanual/api.rst:185
-msgid "To try a request, open an endpoint and click :guilabel:`Test Request`, paste your token in the :guilabel:`Bearer Token` field, then click :guilabel:`Send`. Your browser sends the request to your instance, with the rights of the token owner; nothing is sent to another site."
+#: ../usermanual/api.rst:197
+msgid "The API explorer"
 msgstr ""
-"Če želite preizkusiti zahtevek, odprite želeno končno točko in kliknite "
-":guilabel:`Test Request`, v polje :guilabel:`Bearer Token` vnesite svoj "
-"žeton ter kliknite :guilabel:`Send`. Vaš brskalnik bo poslal zahtevek vaši "
-"instanci z uporabo pravic lastnika žetona; nobeni podatki se ne pošiljajo na "
-"druga spletna mesta."
 
-#: ../usermanual/api.rst:187
+#: ../usermanual/api.rst:202
+msgid ""
+"To try a request, open an endpoint and click :guilabel:`Test Request`, paste "
+"your token in the :guilabel:`Bearer Token` field, then "
+"click :guilabel:`Send`. Your browser sends the request to your instance, "
+"with the rights of the token owner; nothing is sent to another site."
+msgstr ""
+"Če želite preizkusiti zahtevek, odprite želeno končno točko in "
+"kliknite :guilabel:`Test Request`, v polje :guilabel:`Bearer Token` vnesite "
+"svoj žeton ter kliknite :guilabel:`Send`. Vaš brskalnik bo poslal zahtevek "
+"vaši instanci z uporabo pravic lastnika žetona; nobeni podatki se ne "
+"pošiljajo na druga spletna mesta."
+
+#: ../usermanual/api.rst:204
 msgid "The token is not stored by the page: paste it again after reloading it."
 msgstr ""
 "Stran žetona ne shrani, zato ga morate po ponovnem nalaganju strani znova "
 "vnesti."
 
-#: ../usermanual/api.rst:190
+#: ../usermanual/api.rst:207
 msgid "Use an API client"
 msgstr "Uporaba odjemalca za API"
 
-#: ../usermanual/api.rst:192
-msgid "API clients are desktop applications to prepare, send and keep requests. Most of them, like `Bruno <https://www.usebruno.com/>`_, `Insomnia <https://insomnia.rest/>`_ or `Postman <https://www.postman.com/>`_, import an OpenAPI description: give them the address ``https://galette.example.org/api/v1/openapi.json`` of your instance, then set your token as bearer token in the authentication of the imported collection."
+#: ../usermanual/api.rst:209
+msgid ""
+"API clients are desktop applications to prepare, send and keep requests. "
+"Most of them, like `Bruno <https://www.usebruno.com/>`_, `Insomnia <https://"
+"insomnia.rest/>`_ or `Postman <https://www.postman.com/>`_, import an "
+"OpenAPI description: give them the address ``https://galette.example.org/api/"
+"v1/openapi.json`` of your instance, then set your token as bearer token in "
+"the authentication of the imported collection."
 msgstr ""
 "Odjemalci API so namizne aplikacije za pripravo, pošiljanje in shranjevanje "
 "zahtevkov. Večina med njimi, na primer `Bruno <https://www.usebruno.com/>`_, "
-"`Insomnia <https://insomnia.rest/>`_ ali `Postman <https://www.postman.com/>"
-"`_, omogoča uvoz opisa OpenAPI: vnesite naslov ``https://galette.example.org/"
-"api/v1/openapi.json`` svoje instance, nato pa v nastavitvah avtentikacije "
-"uvožene zbirke zahtevkov določite svoj žeton kot »bearer« žeton."
+"`Insomnia <https://insomnia.rest/>`_ ali `Postman <https://www.postman.com/"
+">`_, omogoča uvoz opisa OpenAPI: vnesite naslov ``https://"
+"galette.example.org/api/v1/openapi.json`` svoje instance, nato pa v "
+"nastavitvah avtentikacije uvožene zbirke zahtevkov določite svoj žeton kot "
+"»bearer« žeton."
