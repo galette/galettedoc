@@ -96,6 +96,22 @@ Click on **Modification** to change your information, then on **Save** at the bo
 
 To change your password, type the new one in **Password:** and again in **Password confirmation:**. Leave both fields empty to keep your current password.
 
+Confirming your email address
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. versionadded:: 2.0.0
+
+When your association has configured the sending of emails, a new email address has to be confirmed before it is used. Once you have saved your information, Galette sends a code to the new address: enter it in **Code:**, and click on **Confirm**. The code can be used for 30 minutes. Until then, your former address is still used.
+
+.. image:: ../_styles/static/images/usermanual/my_account_email_code.png
+   :scale: 50%
+   :align: center
+   :alt: Confirmation of a new email address with a code
+
+Nothing received? Use **Send another code**, or **Cancel** to keep your former address. If you leave the page, your member card displays a link to enter the code.
+
+You can also confirm the address you already use: click on **Confirm this address** next to it on your member card. Once confirmed, the card shows the date it was verified.
+
 Other actions
 ^^^^^^^^^^^^^
 

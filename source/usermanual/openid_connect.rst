@@ -31,6 +31,11 @@ Add a site
 
 Those granted the **Manage API applications, and the tokens of all members** permission - administrators by default, see :ref:`roles <roles>` - manage sites from **Configuration > Applications**. Click on **Add an application**, and choose the kind of site: Nextcloud, WordPress, DokuWiki, Drupal, Flarum, or **Another application**.
 
+.. image:: ../_styles/static/images/usermanual/openid_applications.png
+   :scale: 50%
+   :align: center
+   :alt: List of applications
+
 Unless you chose another application, Galette only needs the **Address of the site**, as members type it. For another application, enter its **Redirect URIs**: its documentation, or its own settings page, gives them. They must be exactly the same.
 
 Then choose:
@@ -38,6 +43,11 @@ Then choose:
 * **Who can use it**: all active members, members whose dues are up to date, groups managers with staff members and administrators, or staff members and administrators only. Others are told why they are refused,
 * **What the application gets**: the data Galette sends about members. Only check what the site needs, see :ref:`the list <openid_connect_data>`,
 * **Application of the association**: members are not asked whether they agree to send their data to the site. Only check it for a site your association is in charge of.
+
+.. image:: ../_styles/static/images/usermanual/openid_application_form.png
+   :scale: 50%
+   :align: center
+   :alt: Adding a Nextcloud site
 
 Once the form is saved, Galette displays the values to enter in the settings of the site: an **Identifier**, a **Secret** and the **Address of the OpenID Connect provider**. The secret is displayed **only once**. If it is lost, **Replace the secret**, at the bottom of the page of the application, gives a new one.
 
@@ -181,6 +191,11 @@ What members see
 Members click on the button of the site, and reach the login page of Galette, which tells where they are going. They log in as usual, with their :ref:`second factor <man_2fa>` if they have one. If they are already logged in to Galette, they have nothing to type.
 
 The first time, Galette lists what the site will get and asks whether they agree. It does not ask again, unless the site wants to know more.
+
+.. image:: ../_styles/static/images/usermanual/openid_authorize.png
+   :scale: 50%
+   :align: center
+   :alt: A member is asked to authorize a site
 
 **Connected applications**, in the **My Account** menu, lists the sites they use. **Disconnect** ends the access of a site: it no longer gets anything from Galette, but it keeps what it already knows.
 

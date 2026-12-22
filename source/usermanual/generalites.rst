@@ -83,9 +83,19 @@ Enabling it
 
 Go to **My account**, then **Two-factor authentication**, and click on *Enable two-factor authentication*. Galette shows a QR code to scan with your application; if you cannot scan it, the key displayed right under it can be typed in by hand instead.
 
+.. image:: ../_styles/static/images/usermanual/two_factor_enrol.png
+   :scale: 50%
+   :align: center
+   :alt: QR code and key to scan or type in the authentication application
+
 Your application then starts displaying codes. Type the current one in to confirm, and it is on. That first code is asked for on purpose: it makes sure your application really is set up before Galette starts requiring it.
 
 Galette then displays **ten recovery codes**, and displays them only once.
+
+.. image:: ../_styles/static/images/usermanual/two_factor_codes.png
+   :scale: 50%
+   :align: center
+   :alt: The ten recovery codes, displayed only once
 
 .. warning::
 

@@ -36,6 +36,11 @@ An application reaches the API with a **personal access token**: a secret that s
 
 Members manage their tokens from **My Account > API tokens**. To create one, give it a **Name** that tells what it is used for, and an **Expiration date** if it should stop working at some point; leave the date empty for a token that never expires. Then click on **Create token**.
 
+.. image:: ../_styles/static/images/usermanual/api_tokens_list.png
+   :scale: 50%
+   :align: center
+   :alt: API tokens of a member
+
 **Allowed IP addresses** limits the token to the servers that use it: enter their addresses or ranges, one per line, such as ``192.0.2.10``, ``192.0.2.0/24`` or ``2001:db8::/32``. If the token leaks, it is then useless from anywhere else. A server often has both an IPv4 and an IPv6 address: enter both. Leave the field empty to allow any address.
 
 A token cannot be changed once created: if the address of your server changes, create another token.
@@ -43,6 +48,11 @@ A token cannot be changed once created: if the address of your server changes, c
 If Galette is behind a proxy, :ref:`its depth must be set <proxy_ip>` for this limit to work: the form shows the address Galette sees you with, which must be yours and not the one of the proxy.
 
 The token is displayed **only once**, right after its creation, with a button to copy it: Galette only keeps a fingerprint of it, and cannot show it again. If it is lost, revoke it and create another one.
+
+.. image:: ../_styles/static/images/usermanual/api_token_created.png
+   :scale: 50%
+   :align: center
+   :alt: An API token, displayed once after its creation
 
 The list shows, for each token, its scopes, its allowed addresses, its creation and expiration dates, and when it was last used. The bin icon of the **Actions** column revokes it, after a confirmation: applications using it are refused from their next request. To revoke several tokens at once, check them, then choose **Revoke** in the actions of the list.
 
@@ -75,6 +85,8 @@ This requires the API to be enabled. Those granted the **Manage API applications
 * **Active**: an application that is not active cannot get any access. Turning it off also revokes all those members gave it.
 
 Galette then displays the values to enter in the settings of the application: its **Identifier**, its **Secret** if it has one, and the authorization and token addresses. The secret is displayed **only once**: if it is lost, remove the application and add it again.
+
+The same page lists the sites where members sign in with their Galette account; see :ref:`how to add a site <openid_connect_add>`.
 
 When an application asks for an access, members log in as usual, see its name and what it will be able to read, then choose **Authorize** or **Refuse**. Accept only if you have just asked to sign in from this application.
 
@@ -181,6 +193,11 @@ Explore the API
 ===============
 
 Your instance also shows this description as a page, at ``/api/v1/explorer``: it lists the endpoints, with their parameters and the data they return. No token is needed to browse it.
+
+.. image:: ../_styles/static/images/usermanual/api_explorer.png
+   :scale: 50%
+   :align: center
+   :alt: The API explorer
 
 To try a request, open an endpoint and click :guilabel:`Test Request`, paste your token in the :guilabel:`Bearer Token` field, then click :guilabel:`Send`. Your browser sends the request to your instance, with the rights of the token owner; nothing is sent to another site.
 
