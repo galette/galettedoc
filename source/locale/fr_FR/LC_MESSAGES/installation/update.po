@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.3\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-21 18:01+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: 2026-10-20 08:54+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -321,6 +321,16 @@ msgstr ""
 
 #: ../installation/update.rst:73
 msgid ""
+"**Currency**: amounts now have a currency, which an updated instance does "
+"not know. Choose it from the preferences; until then, amounts are displayed "
+"without any. See :ref:`currency <pref_currency>`,"
+msgstr ""
+"**Devise** : les montants ont maintenant une devise, qu'une instance mise à "
+"jour ne connaît pas. Choisissez-la depuis les préférences ; d'ici là, les "
+"montants sont affichés sans devise. Voir :ref:`devise <pref_currency>`,"
+
+#: ../installation/update.rst:74
+msgid ""
 "**PDF**: PDF files are generated with another library. PDF models from "
 "previous versions are kept as they are on update: check your :ref:`PDF "
 "models <pdf_models>` render as expected."
@@ -330,7 +340,7 @@ msgstr ""
 "mise à jour : vérifiez que vos :ref:`modèles PDF <pdf_models>` s'affichent "
 "comme prévu."
 
-#: ../installation/update.rst:77
+#: ../installation/update.rst:78
 msgid ""
 "The SMTP password, the second factors and the signing secrets of webhooks "
 "are also encrypted during the update, with a key created in the ``config/"
@@ -343,7 +353,7 @@ msgstr ""
 "fichier en même temps que votre base de données**, voir :ref:`secrets "
 "stockés <stored_secrets>`."
 
-#: ../installation/update.rst:79
+#: ../installation/update.rst:80
 msgid ""
 "If the update report tells that the key could not be created, make the "
 "``config`` directory writable, then :ref:`encrypt the secrets from the "
@@ -353,11 +363,11 @@ msgstr ""
 "rendez le dossier ``config`` accessible en écriture, puis :ref:`chiffrez les "
 "secrets depuis la ligne de commande <cli_secrets>`."
 
-#: ../installation/update.rst:82
+#: ../installation/update.rst:83
 msgid "Updating database"
 msgstr "Mise à jour de la base de données"
 
-#: ../installation/update.rst:86
+#: ../installation/update.rst:87
 msgid ""
 "A new Galette release does not always need a database update: sometimes, "
 "updating the files is enough, even for a major release."
@@ -366,14 +376,14 @@ msgstr ""
 "la base de données : parfois, mettre à jour les fichiers suffit, même pour "
 "une version majeure."
 
-#: ../installation/update.rst:88
+#: ../installation/update.rst:89
 msgid ""
 "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
 "Galette vous dira qu'une mise à jour est nécessaire, pas la peine d'essayer "
 "de « forcer » une mise à jour."
 
-#: ../installation/update.rst:90
+#: ../installation/update.rst:91
 msgid ""
 "Update process is very similar to :doc:`Galette installation process "
 "<galette>`, with some steps that change. All is mostly transparent, "
@@ -383,11 +393,11 @@ msgstr ""
 "d'installation de Galette <galette>`, avec quelques étapes qui changent. "
 "Tout est assez transparent, des informations sont fournies à chaque étape."
 
-#: ../installation/update.rst:93
+#: ../installation/update.rst:94
 msgid "Database information"
 msgstr "Informations de la base de données"
 
-#: ../installation/update.rst:97
+#: ../installation/update.rst:98
 msgid ""
 "Database information are not asked anymore, and neither is the installation "
 "type."
@@ -395,7 +405,7 @@ msgstr ""
 "Les informations de base de données ne sont plus demandées nulle part, ni le "
 "type d'installation."
 
-#: ../installation/update.rst:99
+#: ../installation/update.rst:100
 msgid ""
 "The update reads the database type, host, port, name, user, password and "
 "table prefix from your configuration file, and goes straight to the access "
@@ -409,17 +419,17 @@ msgstr ""
 "pas être lu ou est incomplet - pour le remplir avec les mêmes informations "
 "qu'avant, le préfixe de table inclus."
 
-#: ../installation/update.rst:102
+#: ../installation/update.rst:103
 msgid "Previous version selection"
 msgstr "Sélection de la version précédente"
 
-#: ../installation/update.rst:106
+#: ../installation/update.rst:107
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 "Lorsque la version peut être lue de la base de données, cette étape est "
 "ignorée."
 
-#: ../installation/update.rst:108
+#: ../installation/update.rst:109
 msgid ""
 "Galette reads the version its database holds and updates from there. The "
 "step below is only displayed when that reading is not conclusive - which is "
@@ -433,7 +443,7 @@ msgstr ""
 "tenant la version n'existait pas encore. Sélectionnez la version depuis "
 "laquelle vous venez, celle que Galette a devinée est affichée en texte gras :"
 
-#: ../installation/update.rst:114
+#: ../installation/update.rst:115
 msgid ""
 "The step is also displayed when your database is already up to date, so you "
 "get a chance to stop before running the scripts again:"
@@ -442,24 +452,24 @@ msgstr ""
 "jour, vous obtenez donc une chance de s'arrêter avant de lancer les scripts "
 "à nouveau :"
 
-#: ../installation/update.rst:120
+#: ../installation/update.rst:121
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr ""
 "Une fois que les scripts de mise à jour auront été exécutés, un "
 "récapitulatif sera affiché."
 
-#: ../installation/update.rst:124
+#: ../installation/update.rst:125
 msgid ""
 "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
 "Le fichier ``data/ENABLE_INSTALL`` est supprimé une fois la mise à jour "
 "terminée."
 
-#: ../installation/update.rst:129
+#: ../installation/update.rst:130
 msgid "After the update"
 msgstr "Après la mise à jour"
 
-#: ../installation/update.rst:131
+#: ../installation/update.rst:132
 msgid ""
 "Each plugin has its own database version. Once Galette is updated, open "
 "the :ref:`plugins management interface <plugins_managment>`:"
@@ -467,7 +477,7 @@ msgstr ""
 "Chaque plugin a sa propre version de base de données. Une fois Galette mis à "
 "jour, ouvrez la page de :ref:`gestion des plugins <plugins_managment>` :"
 
-#: ../installation/update.rst:133
+#: ../installation/update.rst:134
 #, fuzzy
 #| msgid ""
 #| "a plugin marked as *Need update* runs its update scripts from the "
@@ -475,14 +485,14 @@ msgstr ""
 #| "does the same from the command line,"
 msgid ""
 "a plugin marked as *Need update* runs its update scripts from the database "
-"icon. The ``galette:plugins:install-db`` :ref:`command <cli_plugins>` does "
-"the same from the command line,"
+"icon. The ``plugins:install-db`` :ref:`command <cli_plugins>` does the same "
+"from the command line,"
 msgstr ""
 "un plugin marqué *Mise à jour requise* lance ses scripts de mise à jour "
 "depuis l'icône de base de données. La :ref:`commande <cli_plugins>` "
 "``plugins:install-db`` fait de même en ligne de commande,"
 
-#: ../installation/update.rst:134
+#: ../installation/update.rst:135
 msgid ""
 "a plugin marked as *Incompatible with current version* is made for another "
 "Galette release: download a more recent version of it."
@@ -490,7 +500,7 @@ msgstr ""
 "un plugin marqué *Incompatible avec la version courante* est prévu pour une "
 "autre version de Galette : téléchargez-en une version plus récente."
 
-#: ../installation/update.rst:136
+#: ../installation/update.rst:137
 msgid ""
 "If you enabled the maintenance mode, remove the ``GALETTE_MODE`` line from "
 "the ``config/behavior.inc.php`` file of the new installation directory: it "
@@ -500,22 +510,12 @@ msgstr ""
 "du fichier ``config/behavior.inc.php`` du nouveau répertoire "
 "d'installation : il a été copié avec la configuration."
 
-#: ../installation/update.rst:138
+#: ../installation/update.rst:139
 msgid ""
 "Once everything works, you can remove the previous installation directory."
 msgstr ""
 "Une fois que tout fonctionne, vous pouvez supprimer l'ancien répertoire "
 "d'installation."
-
-#~ msgid ""
-#~ "**Currency**: amounts now have a currency, which an updated instance does "
-#~ "not know. Choose it from the preferences; until then, amounts are "
-#~ "displayed without any. See :ref:`currency <pref_currency>`,"
-#~ msgstr ""
-#~ "**Devise** : les montants ont maintenant une devise, qu'une instance mise "
-#~ "à jour ne connaît pas. Choisissez-la depuis les préférences ; d'ici là, "
-#~ "les montants sont affichés sans devise. Voir :ref:`devise "
-#~ "<pref_currency>`,"
 
 #~ msgid ""
 #~ "A backup of all Galette files is also recommended it would be helpful if "
