@@ -364,4 +364,6 @@ linkcheck_ignore = [
     # Refuses robots
     r'https://(www\.)?npmjs\.com/?',
     r'https://docutils\.sourceforge\.io/',
+    # Our frozen Redmine, which refuses the machines running the checks
+    r'https://bugs\.galette\.eu/',
 ]
