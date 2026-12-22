@@ -32,21 +32,11 @@ msgstr ""
 "N'utilisez les instructions suivantes que si vous savez ce que vous "
 "faites... « La direction décline toute responsabilité en cas de [...] » :D"
 
-#: ../usermanual/avancee.rst:11
-msgid ""
-"The **Advanced configuration** and **Administration tools** pages of the "
-"**Configuration** menu are described in :ref:`advanced configuration "
-"<advanced_config>`."
-msgstr ""
-"Les pages **Configuration avancée** et **Outils d'administration** du menu "
-"**Configuration** sont décrites dans :ref:`configuration avancée "
-"<advanced_config>`."
-
-#: ../usermanual/avancee.rst:14
+#: ../usermanual/avancee.rst:12
 msgid "Adapt to your graphical chart"
 msgstr "Adaptation à votre charte graphique"
 
-#: ../usermanual/avancee.rst:16
+#: ../usermanual/avancee.rst:14
 msgid ""
 "If you are comfortable with CSS stylesheets, you can adapt Galette CSS to "
 "fit your own colors. To achieve that, it is strongly discouraged to edit "
@@ -61,7 +51,7 @@ msgstr ""
 "``galette_local.css`` dans votre dossier ``webroot/themes/default`` avec vos "
 "propres styles, il sera inclus automatiquement."
 
-#: ../usermanual/avancee.rst:18
+#: ../usermanual/avancee.rst:16
 msgid ""
 "Try to keep things as simple as possible. For example, if you want to change "
 "association name color (displayed under its logo, in the menu and on top of "
@@ -75,7 +65,7 @@ msgstr ""
 "`.ui.block.brand.header` qui définit plusieurs paramètres. Donc, dans votre "
 "feuille de style, vous aurez juste besoin de :"
 
-#: ../usermanual/avancee.rst:26
+#: ../usermanual/avancee.rst:24
 msgid ""
 "This will be enough to display your association name in red. Note that local "
 "CSS file and all issues it may cause will not be taken into account by the "
@@ -85,7 +75,7 @@ msgstr ""
 "que les CSS locales et les problèmes qu'elles pourraient causer ne seront "
 "pas prises en compte par l'équipe de Galette, aucun support ne sera fourni."
 
-#: ../usermanual/avancee.rst:28
+#: ../usermanual/avancee.rst:26
 msgid ""
 "You also can override the print stylesheet, just create a "
 "``galette_print_local.css`` file."
@@ -93,11 +83,11 @@ msgstr ""
 "Vous pouvez également fournir une feuille de style pour l'impression, créez "
 "juste un fichier ``galette_print_local.css``."
 
-#: ../usermanual/avancee.rst:31
+#: ../usermanual/avancee.rst:29
 msgid "Add and change strings"
 msgstr "Ajouter et modifier des chaînes"
 
-#: ../usermanual/avancee.rst:33
+#: ../usermanual/avancee.rst:31
 msgid ""
 "It is possible if needed to customize translated strings in Galette - "
 "without editing any Galette source file. Just create a ``galette_{mylang}"
@@ -113,7 +103,7 @@ msgstr ""
 "doit contenir un simple tableau PHP avec la chaîne originale (celle dans le "
 "code source de Galette) en index."
 
-#: ../usermanual/avancee.rst:35
+#: ../usermanual/avancee.rst:33
 msgid ""
 "As example,  we want to change the \"Password\" string on the login page in "
 "french, translated as `Mot de passe :`. The original string is `Password:` "
@@ -129,7 +119,7 @@ msgstr ""
 "par `Secret :` ; donc nous allons créer le fichier "
 "``galette_fr_FR.utf8_local_lang.php`` avec le contenu suivant :"
 
-#: ../usermanual/avancee.rst:43
+#: ../usermanual/avancee.rst:41
 msgid ""
 "Since Galette uses a cache system for translations, changes may not be "
 "visible immediately; you may have to restart PHP (or to clear cache). It is "
@@ -142,7 +132,7 @@ msgstr ""
 "d'origine telle quelle, ponctuation incluse ; et de prendre garde d'échapper "
 "les guillemets simples (avec un anti-slash) dans toutes les chaînes."
 
-#: ../usermanual/avancee.rst:45
+#: ../usermanual/avancee.rst:43
 msgid ""
 "You also can override langs for plugins using the same method, just place "
 "the file in plugins lang directory and name it ``{plugin}_{mylang}"
@@ -154,7 +144,7 @@ msgstr ""
 "``{plugin}_{mylang}_local_lang.php`` où `{plugin}` est le nom du routage que "
 "vous trouverez dans le fichier ``_define.php``."
 
-#: ../usermanual/avancee.rst:47
+#: ../usermanual/avancee.rst:45
 msgid ""
 "This will work only if you use Galette translation features, and not with "
 "native gettext."
@@ -162,11 +152,11 @@ msgstr ""
 "Cela ne fonctionnera que si vous utilisez les fonctionnalités de traduction "
 "de Galette, pas gettext natif."
 
-#: ../usermanual/avancee.rst:50
+#: ../usermanual/avancee.rst:48
 msgid "Change session lifetime"
 msgstr "Changer la durée de session"
 
-#: ../usermanual/avancee.rst:54
+#: ../usermanual/avancee.rst:52
 msgid ""
 "The session lifetime is a setting stored in database, "
 "``pref_session_timeout``, reachable from the :ref:`advanced configuration "
@@ -178,7 +168,7 @@ msgstr ""
 "page :ref:`configuration avancée <advanced_config>`. La constante "
 "``GALETTE_TIMEOUT`` fonctionne toujours et gagne sur le paramètre en base."
 
-#: ../usermanual/avancee.rst:56
+#: ../usermanual/avancee.rst:54
 msgid ""
 "Per default, Galette will create session with default lifetime duration (and "
 "it seems browsers act differently in this case). Set "
@@ -192,7 +182,7 @@ msgstr ""
 "avancée <advanced_config>` pour la modifier ; la valeur est un nombre de "
 "secondes, et ``0`` signifie jusqu'à la fermeture du navigateur."
 
-#: ../usermanual/avancee.rst:58
+#: ../usermanual/avancee.rst:56
 msgid ""
 "If the ``GALETTE_TIMEOUT`` constant is still declared in :ref:`behavior "
 "configuration <behavior>`, it takes precedence and the setting shows as "
@@ -203,11 +193,11 @@ msgstr ""
 "apparaît comme *verrouillé*. Retirez-le de ce fichier pour la gérer depuis "
 "la page."
 
-#: ../usermanual/avancee.rst:63
+#: ../usermanual/avancee.rst:61
 msgid "Change maximum upload size"
 msgstr "Modifier la taille maximale de téléversement"
 
-#: ../usermanual/avancee.rst:67
+#: ../usermanual/avancee.rst:65
 msgid ""
 "Each kind of upload has a maximum size of its own, stored in database. It "
 "used to be a single value, the same for every one of them, that could only "
@@ -217,7 +207,7 @@ msgstr ""
 "base de données. C'était une valeur unique, la même pour tout le monde, qui "
 "ne pouvait être changée qu'en éditant un fichier source Galette."
 
-#: ../usermanual/avancee.rst:69
+#: ../usermanual/avancee.rst:67
 msgid ""
 "Every file Galette accepts has a maximum size, and each kind of upload "
 "carries its own setting, reachable from the :ref:`advanced configuration "
@@ -228,7 +218,7 @@ msgstr ""
 "page :ref:`configuration avancée <advanced_config>`. Les valeurs sont un "
 "nombre de kilo-octets :"
 
-#: ../usermanual/avancee.rst:71
+#: ../usermanual/avancee.rst:69
 msgid ""
 "``pref_upload_size_images``: member pictures, association logo and card logo "
 "- and the pictures of the plugins that rely on the same mechanism. Defaults "
@@ -238,7 +228,7 @@ msgstr ""
 "l’association et le logo de la carte - ainsi que les photos des plugins qui "
 "reposent sur le même mécanisme. Par défaut à ``2048``,"
 
-#: ../usermanual/avancee.rst:72
+#: ../usermanual/avancee.rst:70
 msgid ""
 "``pref_upload_size_attachments``: files attached to an :ref:`e-mailing "
 "<emailing>`. Defaults to ``2048``,"
@@ -246,7 +236,7 @@ msgstr ""
 "``pref_upload_size_attachments`` : fichiers joints à un :ref:`e-mail "
 "<emailing>`. La valeur par défaut est ``2048``,"
 
-#: ../usermanual/avancee.rst:73
+#: ../usermanual/avancee.rst:71
 msgid ""
 "``pref_upload_size_documents``: the documents of the association. Defaults "
 "to ``2048``,"
@@ -254,7 +244,7 @@ msgstr ""
 "``pref_upload_size_documents`` : les documents de l’association. La valeur "
 "par défaut est ``2048``,"
 
-#: ../usermanual/avancee.rst:74
+#: ../usermanual/avancee.rst:72
 msgid ""
 "``pref_upload_size_imports``: the CSV files handed to the members import. "
 "Defaults to ``2048``,"
@@ -262,7 +252,7 @@ msgstr ""
 "``pref_upload_size_imports`` : les fichiers CSV d'import d'adhérents. La "
 "valeur par défaut est ``2048``,"
 
-#: ../usermanual/avancee.rst:75
+#: ../usermanual/avancee.rst:73
 msgid ""
 "``pref_upload_size_dynamic_files``: the files stored in a :ref:`dynamic "
 "field <dynamic_fields>` that declares no size of its own. A field that "
@@ -271,7 +261,7 @@ msgstr ""
 "``pref_upload_size_dynamic_files`` : les fichiers stockés dans "
 "un :ref:`champ dynamique <dynamic_fields>` . La valeur par défaut ``1024`` ."
 
-#: ../usermanual/avancee.rst:77
+#: ../usermanual/avancee.rst:75
 msgid ""
 "Limits are in kilobytes; and displayed in the unit that fits, so the "
 "``2048`` above reads as *2 Mo*."
@@ -279,7 +269,7 @@ msgstr ""
 "Les limites sont en kilooctets ; et affichées dans l'unité qui convient, de "
 "sorte que le ``2048`` ci-dessus se lise *2 Mo*."
 
-#: ../usermanual/avancee.rst:81
+#: ../usermanual/avancee.rst:79
 msgid ""
 "PHP has the last word. A file bigger than ``upload_max_filesize``, or a form "
 "bigger than ``post_max_size``, never reaches Galette whatever these settings "
@@ -294,7 +284,7 @@ msgstr ""
 "d’abord, sinon la seule chose que vous obtiendrez est une erreur que Galette "
 "ne voit jamais."
 
-#: ../usermanual/avancee.rst:83
+#: ../usermanual/avancee.rst:81
 msgid ""
 "Attachments deserve a thought of their own before you raise them: a heavy "
 "file is sent to **every** recipient of the mailing, it weighs on your own "
@@ -308,11 +298,64 @@ msgstr ""
 "leur, et cela rend le message plus susceptible d’être pris pour du spam. Un "
 "lien vers le fichier est souvent une meilleure idée que le fichier lui-même."
 
-#: ../usermanual/avancee.rst:89
+#: ../usermanual/avancee.rst:87
+msgid "Change allowed file extensions"
+msgstr "Modifier les extensions de fichiers autorisées"
+
+#: ../usermanual/avancee.rst:91
+msgid ""
+"Documents, files attached to an :ref:`e-mailing <emailing>` and files stored "
+"in a :ref:`dynamic field <dynamic_fields>` are only accepted when their "
+"extension is in the list set by ``pref_upload_extensions``, reachable from "
+"the :ref:`advanced configuration <advanced_config>` page."
+msgstr ""
+"Les documents, les fichiers joints à un :ref:`mailing <emailing>` et les "
+"fichiers stockés dans un :ref:`champ dynamique <dynamic_fields>` ne sont "
+"acceptés que si leur extension figure dans la liste définie par "
+"``pref_upload_extensions``, accessible depuis la page de :ref:`configuration "
+"avancée <advanced_config>`."
+
+#: ../usermanual/avancee.rst:93
+msgid ""
+"Extensions are separated by spaces, without their dot. The default list "
+"holds office documents, pictures, text and zip archives:"
+msgstr ""
+"Les extensions sont séparées par des espaces, sans leur point. La liste par "
+"défaut contient les documents bureautiques, les images, le texte et les "
+"archives zip :"
+
+#: ../usermanual/avancee.rst:99
+msgid ""
+"Add the extensions your association needs, or remove those it does not want "
+"to receive. An empty list lets any extension in."
+msgstr ""
+"Ajoutez les extensions dont votre association a besoin, ou retirez celles "
+"qu'elle ne souhaite pas recevoir. Une liste vide accepte toutes les "
+"extensions."
+
+#: ../usermanual/avancee.rst:101
+msgid ""
+"Member pictures, logos and CSV imports are not concerned: they keep the "
+"fixed list of formats they can work with."
+msgstr ""
+"Les photos des membres, les logos et les imports CSV ne sont pas concernés : "
+"ils gardent la liste fixe des formats qu'ils savent traiter."
+
+#: ../usermanual/avancee.rst:105
+msgid ""
+"Files a web server could run, such as ``.php`` ones, are always refused, "
+"whatever the list says. Adding such an extension to the list is refused as "
+"well."
+msgstr ""
+"Les fichiers qu'un serveur web pourrait exécuter, comme les fichiers "
+"``.php``, sont toujours refusés, quelle que soit la liste. Ajouter une telle "
+"extension à la liste est refusé également."
+
+#: ../usermanual/avancee.rst:111
 msgid "Log IP addresses behind a proxy"
 msgstr "Enregistrement des adresses IP derrière un proxy"
 
-#: ../usermanual/avancee.rst:91
+#: ../usermanual/avancee.rst:113
 msgid ""
 "If your Galette instance is behind a proxy, IP address stored in history "
 "will be the proxy one, and not the user one :("
@@ -321,7 +364,7 @@ msgstr ""
 "enregistrée dans l'historique sera celle du proxy, pas celle de "
 "l'utilisateur :("
 
-#: ../usermanual/avancee.rst:95
+#: ../usermanual/avancee.rst:117
 msgid ""
 "The proxy depth is a setting stored in database, "
 "``pref_x_forwarded_for_index``, reachable from the :ref:`advanced "
@@ -334,7 +377,7 @@ msgstr ""
 "``GALETTE_X_FORWARDED_FOR_INDEX`` fonctionne toujours et gagne sur le "
 "paramètre en base."
 
-#: ../usermanual/avancee.rst:97
+#: ../usermanual/avancee.rst:119
 msgid ""
 "To fix that, set ``pref_x_forwarded_for_index`` from the :ref:`advanced "
 "configuration <advanced_config>` page. Each proxy server appends its own "
@@ -349,7 +392,7 @@ msgstr ""
 "vous voulez derrière un seul proxy inversé, et ``0`` - par défaut - "
 "désactive la recherche entièrement."
 
-#: ../usermanual/avancee.rst:101
+#: ../usermanual/avancee.rst:123
 msgid ""
 "For security reasons, leave it to ``0`` if your instance is not behind a "
 "proxy! Anyone could otherwise send an ``X-Forwarded-For`` header of their "
@@ -359,7 +402,7 @@ msgstr ""
 "derrière un proxy ! N'importe qui pourrait autrement envoyer un en-tête ``X-"
 "Forwarded-For`` de leur cru pour se connecter à leur adresse."
 
-#: ../usermanual/avancee.rst:103
+#: ../usermanual/avancee.rst:125
 msgid ""
 "If the ``GALETTE_X_FORWARDED_FOR_INDEX`` constant is still declared "
 "in :ref:`behavior configuration <behavior>`, it takes precedence and the "
@@ -369,11 +412,11 @@ msgstr ""
 "la :ref:`configuration de comportement <behavior>`, elle a priorité et le "
 "paramètre apparaît comme *verrouillé*."
 
-#: ../usermanual/avancee.rst:108
+#: ../usermanual/avancee.rst:130
 msgid "Display Galette in another site"
 msgstr "Afficher Galette dans un autre site"
 
-#: ../usermanual/avancee.rst:112
+#: ../usermanual/avancee.rst:134
 msgid ""
 "By default, browsers refuse to display Galette inside a frame (an "
 "``<iframe>``) of another website. This protects your users from "
@@ -385,7 +428,7 @@ msgstr ""
 "*clickjacking*, où une page malveillante cache Galette sous ses propres "
 "boutons pour les faire cliquer à leur insu."
 
-#: ../usermanual/avancee.rst:114
+#: ../usermanual/avancee.rst:136
 msgid ""
 "To embed Galette pages in the website of your association - the public "
 "members list, or the subscription form - set ``pref_csp_frame_ancestors`` "
@@ -398,13 +441,13 @@ msgstr ""
 "<advanced_config>`. La valeur liste les sites autorisés à afficher Galette, "
 "séparés par des espaces :"
 
-#: ../usermanual/avancee.rst:116
+#: ../usermanual/avancee.rst:138
 msgid "``'self'``: Galette itself. This is the default, keep it in the list,"
 msgstr ""
 "``'self'`` : Galette lui-même. C'est la valeur par défaut, gardez-la dans la "
 "liste,"
 
-#: ../usermanual/avancee.rst:117
+#: ../usermanual/avancee.rst:139
 msgid ""
 "``https://www.example.org``: a website, with its scheme. A port can be "
 "added: ``https://www.example.org:8443``,"
@@ -412,15 +455,15 @@ msgstr ""
 "``https://www.example.org`` : un site, avec son protocole. Un port peut être "
 "ajouté : ``https://www.example.org:8443``,"
 
-#: ../usermanual/avancee.rst:118
+#: ../usermanual/avancee.rst:140
 msgid "``https://*.example.org``: every sub-domain of a website,"
 msgstr "``https://*.example.org`` : tous les sous-domaines d'un site,"
 
-#: ../usermanual/avancee.rst:119
+#: ../usermanual/avancee.rst:141
 msgid "``'none'``: no website at all, not even Galette. It must be used alone."
 msgstr "``'none'`` : aucun site, pas même Galette. Il doit être utilisé seul."
 
-#: ../usermanual/avancee.rst:121
+#: ../usermanual/avancee.rst:143
 msgid ""
 "For instance, ``'self' https://www.my-association.org`` lets the website of "
 "your association embed Galette. The quotes around ``'self'`` and ``'none'`` "
@@ -430,7 +473,7 @@ msgstr ""
 "votre association d'intégrer Galette. Les apostrophes autour de ``'self'`` "
 "et ``'none'`` sont obligatoires."
 
-#: ../usermanual/avancee.rst:125
+#: ../usermanual/avancee.rst:147
 msgid ""
 "Only list websites you trust: a website allowed here can display Galette "
 "pages to your logged in users."
@@ -438,7 +481,7 @@ msgstr ""
 "Ne listez que des sites de confiance : un site autorisé ici peut afficher "
 "des pages de Galette à vos utilisateurs connectés."
 
-#: ../usermanual/avancee.rst:127
+#: ../usermanual/avancee.rst:149
 msgid ""
 "If the ``GALETTE_CSP_FRAME_ANCESTORS`` constant is declared "
 "in :ref:`behavior configuration <behavior>`, it takes precedence and the "
@@ -448,11 +491,11 @@ msgstr ""
 "la :ref:`configuration de comportement <behavior>`, elle a priorité et le "
 "paramètre apparaît comme *verrouillé*."
 
-#: ../usermanual/avancee.rst:132
+#: ../usermanual/avancee.rst:154
 msgid "Script protection"
 msgstr "Protection des scripts"
 
-#: ../usermanual/avancee.rst:136
+#: ../usermanual/avancee.rst:158
 msgid ""
 "Galette tells browsers which scripts its pages are allowed to run, and which "
 "sites they may load contents from or send data to: this is its *Content "
@@ -467,7 +510,7 @@ msgstr ""
 "un attaquant ne fait pas partie de cette liste ; le navigateur refuse de "
 "l'exécuter, et il ne peut pas envoyer les données de vos adhérents ailleurs."
 
-#: ../usermanual/avancee.rst:138
+#: ../usermanual/avancee.rst:160
 msgid ""
 "The ``pref_csp_enforce`` setting, on the :ref:`advanced configuration "
 "<advanced_config>` page, sets how strict browsers are:"
@@ -475,12 +518,12 @@ msgstr ""
 "Le paramètre ``pref_csp_enforce``, sur la page de :ref:`configuration "
 "avancée <advanced_config>`, règle la sévérité des navigateurs :"
 
-#: ../usermanual/avancee.rst:140
+#: ../usermanual/avancee.rst:162
 msgid "on, the default: scripts and sites that are not allowed are blocked,"
 msgstr ""
 "activé, par défaut : les scripts et les sites non autorisés sont bloqués,"
 
-#: ../usermanual/avancee.rst:141
+#: ../usermanual/avancee.rst:163
 msgid ""
 "off: they are not blocked, browsers only report them. Protection against "
 "framing by other websites, described above, still applies."
@@ -489,7 +532,7 @@ msgstr ""
 "signaler. La protection contre l'affichage dans un cadre par d'autres sites, "
 "décrite plus haut, reste active."
 
-#: ../usermanual/avancee.rst:143
+#: ../usermanual/avancee.rst:165
 msgid ""
 "Whatever the mode, each problem met by a browser is written to Galette logs, "
 "as a warning starting with ``CSP violation`` - or ``CSP violation (report "
@@ -500,7 +543,7 @@ msgstr ""
 "commençant par ``CSP violation`` - ou ``CSP violation (report only)`` quand "
 "le paramètre est désactivé."
 
-#: ../usermanual/avancee.rst:145
+#: ../usermanual/avancee.rst:167
 msgid ""
 "If a page stops working, for instance after an upgrade to 2.0.0, look for "
 "these warnings in the logs:"
@@ -508,7 +551,7 @@ msgstr ""
 "Si une page ne fonctionne plus, par exemple après une mise à jour en 2.0.0, "
 "cherchez ces avertissements dans les journaux :"
 
-#: ../usermanual/avancee.rst:147
+#: ../usermanual/avancee.rst:169
 msgid ""
 "a site used by your ``tracking.js`` file must be :ref:`declared "
 "<external_stats>`,"
@@ -516,7 +559,7 @@ msgstr ""
 "un site utilisé par votre fichier ``tracking.js`` doit être :ref:`déclaré "
 "<external_stats>`,"
 
-#: ../usermanual/avancee.rst:148
+#: ../usermanual/avancee.rst:170
 msgid ""
 "a plugin may not be ready yet: update it, or tell its authors which page "
 "fails and the warning you got."
@@ -524,7 +567,7 @@ msgstr ""
 "un plugin n'est peut-être pas encore prêt : mettez-le à jour, ou indiquez à "
 "ses auteurs quelle page pose problème et l'avertissement obtenu."
 
-#: ../usermanual/avancee.rst:152
+#: ../usermanual/avancee.rst:174
 msgid ""
 "Turning the setting off removes a protection for all your users. Only do it "
 "to keep Galette working while you fix the cause, and turn it back on as soon "
@@ -534,7 +577,7 @@ msgstr ""
 "le faites que pour que Galette continue de fonctionner le temps de corriger "
 "la cause, et réactivez-le dès que possible."
 
-#: ../usermanual/avancee.rst:154
+#: ../usermanual/avancee.rst:176
 msgid ""
 "While the setting is off, the super administrator is reminded of it on the "
 "dashboard."
@@ -542,7 +585,7 @@ msgstr ""
 "Tant que le paramètre est désactivé, le super administrateur en est averti "
 "sur le tableau de bord."
 
-#: ../usermanual/avancee.rst:156
+#: ../usermanual/avancee.rst:178
 msgid ""
 "Administrators are reminded of it as well, even though only the super "
 "administrator can turn the setting back on."
@@ -550,7 +593,7 @@ msgstr ""
 "Les administrateurs en sont aussi avertis, même si seul le super "
 "administrateur peut réactiver le paramètre."
 
-#: ../usermanual/avancee.rst:158
+#: ../usermanual/avancee.rst:180
 msgid ""
 "If the ``GALETTE_CSP_ENFORCE`` constant is declared in :ref:`behavior "
 "configuration <behavior>`, it takes precedence and the setting shows as "
@@ -560,11 +603,11 @@ msgstr ""
 "la :ref:`configuration de comportement <behavior>`, elle a priorité et le "
 "paramètre apparaît comme *verrouillé*."
 
-#: ../usermanual/avancee.rst:163
+#: ../usermanual/avancee.rst:185
 msgid "External stats"
 msgstr "Statistiques externes"
 
-#: ../usermanual/avancee.rst:167
+#: ../usermanual/avancee.rst:189
 msgid ""
 "Many statistics platforms rely on an extra  Javascript block to work. You "
 "can create a ``tracking.js`` file under ``webroot/themes/default`` "
@@ -574,7 +617,7 @@ msgstr ""
 "fonctionne. Vous pouvez créer un fichier ``tracking.js`` dans le dossier "
 "``webroot/themes/default``, il sera inclus automatiquement."
 
-#: ../usermanual/avancee.rst:169
+#: ../usermanual/avancee.rst:191
 msgid ""
 "Galette uses Javascript to work. If the code you add in the ``tracking.js`` "
 "file is incorrect, this may break Galette!"
@@ -582,7 +625,7 @@ msgstr ""
 "Galette utilise Javascript pour fonctionner. Si le code ajouté dans votre "
 "fichier ``tracking.js`` est incorrect, cela peut casser Galette !"
 
-#: ../usermanual/avancee.rst:173
+#: ../usermanual/avancee.rst:195
 msgid ""
 "Galette restricts the sites its pages can load scripts from or send data to, "
 "so that a malicious script injected in a page can neither run nor send data "
@@ -604,7 +647,7 @@ msgstr ""
 "séparées par des espaces ; ``https://*.example.org`` désigne tous les sous-"
 "domaines d'un site."
 
-#: ../usermanual/avancee.rst:175
+#: ../usermanual/avancee.rst:197
 msgid ""
 "Only list services you trust: the code they serve runs in Galette pages, "
 "with the rights of the logged in user."
@@ -613,7 +656,7 @@ msgstr ""
 "s'exécute dans les pages de Galette, avec les droits de l'utilisateur "
 "connecté."
 
-#: ../usermanual/avancee.rst:177
+#: ../usermanual/avancee.rst:199
 msgid ""
 "If the ``GALETTE_CSP_EXTERNAL_SOURCES`` constant is declared "
 "in :ref:`behavior configuration <behavior>`, it takes precedence and the "
@@ -623,11 +666,11 @@ msgstr ""
 "la :ref:`configuration de comportement <behavior>`, elle a priorité et le "
 "paramètre apparaît comme *verrouillé*."
 
-#: ../usermanual/avancee.rst:182
+#: ../usermanual/avancee.rst:204
 msgid "CSV exports"
 msgstr "Exports CSV"
 
-#: ../usermanual/avancee.rst:186
+#: ../usermanual/avancee.rst:208
 msgid ""
 "You can setup parameted exports with a `YAML <https://yaml.org/>`_ file "
 "instead of an XML one."
@@ -635,7 +678,7 @@ msgstr ""
 "Vous pouvez configurer des exports paramétrés avec un fichier `YAML <https://"
 "yaml.org/>`_ au lieu d'un fichier XML."
 
-#: ../usermanual/avancee.rst:188
+#: ../usermanual/avancee.rst:210
 msgid ""
 "Galette provides a parameted CSV exports system. Only one parameted export "
 "is provided, but you can add your own to the ``config/exports.yaml`` file."
@@ -644,7 +687,7 @@ msgstr ""
 "paramétré est fourni, mais vous pouvez ajouter les vôtres dans le fichier "
 "``config/exports.yaml``."
 
-#: ../usermanual/avancee.rst:192
+#: ../usermanual/avancee.rst:214
 msgid ""
 "Legacy XML configuration file is still supported; if a duplicate identifier "
 "is found, YAML file takes precedence."
@@ -652,11 +695,11 @@ msgstr ""
 "L'ancien fichier de configuration XML est toujours supporté ; si un doublon "
 "est trouvé, le fichier YAML prend le pas."
 
-#: ../usermanual/avancee.rst:194
+#: ../usermanual/avancee.rst:216
 msgid "Let's examine existing \"cotisations\" parameted export:"
 msgstr "Examinons l'export paramétré \"cotisations\" :"
 
-#: ../usermanual/avancee.rst:218
+#: ../usermanual/avancee.rst:240
 msgid ""
 "each array entry is a unique identifier, lowercase without spaces or special "
 "character"
@@ -664,7 +707,7 @@ msgstr ""
 "chaque entrée de tableau est un identifiant unique, en minuscules sans "
 "espaces or caractère spécial"
 
-#: ../usermanual/avancee.rst:219
+#: ../usermanual/avancee.rst:241
 msgid ""
 "`name` and `description` are mandatory as used to display each parameted "
 "export in the user interface"
@@ -672,11 +715,11 @@ msgstr ""
 "`name` et `description` sont requis puisque utilisés pour afficher chaque "
 "export paramétré dans l'interface utilisateur"
 
-#: ../usermanual/avancee.rst:220
+#: ../usermanual/avancee.rst:242
 msgid "`filename` sets the filename for output file"
 msgstr "`filename` détermine le nom de fichier de sortie"
 
-#: ../usermanual/avancee.rst:221
+#: ../usermanual/avancee.rst:243
 msgid ""
 "`query` is the query to execute, it's mandatory. There is no other "
 "limitation than the SQL engine ones, except you cannot send them any "
@@ -686,16 +729,16 @@ msgstr ""
 "que celles du moteur de base de données, à la différence que vous ne pouvez "
 "envoyer aucun paramètre"
 
-#: ../usermanual/avancee.rst:222
+#: ../usermanual/avancee.rst:244
 msgid "`headers` manages columns titles:"
 msgstr "`headers` gère les titres des colonnes :"
 
-#: ../usermanual/avancee.rst:224
+#: ../usermanual/avancee.rst:246
 msgid "like in the above example, an array of columns titles of your own"
 msgstr ""
 "comme dans l'exemple ci-dessous, un tableau des titres que vous aurez défini"
 
-#: ../usermanual/avancee.rst:225
+#: ../usermanual/avancee.rst:247
 msgid ""
 "if not present, Galette fields names will be exported. You can use named "
 "columns in your SQL query (``SELECT nom_adh AS \"Column title\" FROM ...``)"
@@ -704,48 +747,111 @@ msgstr ""
 "Vous pouvez utiliser des colonnes nommées dans votre requête SQL (``SELECT "
 "nom_adh AS \"Column title\" FROM ...``)"
 
-#: ../usermanual/avancee.rst:226
+#: ../usermanual/avancee.rst:248
 msgid "set to false (``headers: false``) to disable column headers output"
 msgstr ""
 "mettre à faux (``headers: false``) pour désactiver la sortie des en-têtes de "
 "colonnes"
 
-#: ../usermanual/avancee.rst:228
+#: ../usermanual/avancee.rst:250
 msgid ""
 "`separator` is the CSV separator that will be used. Possible values are:"
 msgstr ""
 "`separator` est le séparateur CSV qui sera utilisé. Les valeurs possibles "
 "sont :"
 
-#: ../usermanual/avancee.rst:230
+#: ../usermanual/avancee.rst:252
 msgid "semicolon (``;``) - default"
 msgstr "point-virgule (``;``) - défaut"
 
-#: ../usermanual/avancee.rst:231
+#: ../usermanual/avancee.rst:253
 msgid "comma (``,``)"
 msgstr "virgule (``,``)"
 
-#: ../usermanual/avancee.rst:232
+#: ../usermanual/avancee.rst:254
 msgid "tabulation character (``\\t``)"
 msgstr "caractère de tabulation (``\\t``)"
 
-#: ../usermanual/avancee.rst:234
+#: ../usermanual/avancee.rst:256
 msgid "`quote` either double quote - default - or simple quote character"
 msgstr "`quote` soit un guillemet double - défaut - soit un guillemet simple"
 
-#: ../usermanual/avancee.rst:235
+#: ../usermanual/avancee.rst:257
 msgid "to disable an export, you can add ``inactive: true``"
 msgstr "pour désactiver un export, vous pouvez ajouter ``inactive: true``"
 
-#: ../usermanual/avancee.rst:240
+#: ../usermanual/avancee.rst:262
+msgid "Administration tools"
+msgstr "Outils d'administration"
+
+#: ../usermanual/avancee.rst:266
+msgid ""
+"All the admin tools operations are destructive, use them with caution, and "
+"**make sure you did a database backup** before!"
+msgstr ""
+"Toutes les opérations administrateurs sont destructives, utilisez les avec "
+"parcimonie et **assurez-vous de faire une sauvegarde de votre base de "
+"données** auparavant !"
+
+#: ../usermanual/avancee.rst:268
+msgid "There are a few tools provided for Galette admin that permits to:"
+msgstr ""
+"Quelques outils d'administration sont fournis par galette, qui permettent "
+"de :"
+
+#: ../usermanual/avancee.rst:270
+msgid ""
+"**reinitialize mailings contents** will reset all emails contents to default "
+"values,"
+msgstr ""
+"**réinitialiser les contenus des courriels** réinitialisera tous les "
+"contenus des courriels administratifs à leurs valeurs par défaut,"
+
+#: ../usermanual/avancee.rst:271
+msgid ""
+"**reinitialize fields configuration** will reset all members core fields to "
+"their default value. This does not imply dynamic fields,"
+msgstr ""
+"**réinitialiser la configuration des champs** va remette à zéro les champs "
+"du cœur à leurs valeurs par défaut ; Cela n'implique pas les champs "
+"dynamiques,"
+
+#: ../usermanual/avancee.rst:272
+msgid ""
+"**reinitialize PDF models** will reset all PDF models to default values,"
+msgstr ""
+"**réinitialiser les modèles PDF** réinitialisera les modèles PDF à leurs "
+"valeurs par défaut,"
+
+#: ../usermanual/avancee.rst:273
+msgid ""
+"**generate empty logins and passwords** those information are required to "
+"improve security, but sometimes missing (if you import a CSV for example). "
+"This feature will set random values as login and password fields that would "
+"be empty in database."
+msgstr ""
+"**générer des login et mot de passe vides** ces informations sont requises "
+"pour améliorer la sécurité, mais elles sont parfois manquantes (si vous "
+"importez un CSV par exemple)."
+
+#: ../usermanual/avancee.rst:274
+msgid ""
+"**Fix dynamic fields dates format** will convert all dynamic fields dates to "
+"the new format (see :ref:`dynamic fields <dynamic_fields>`)."
+msgstr ""
+"**Correction des formats de dates des champs dynamiques** convertira champs "
+"dynamiques date au nouveau format (voir :ref:`champs dynamiques "
+"<dynamic_fields>`)."
+
+#: ../usermanual/avancee.rst:279
 msgid "Draining the mail queue"
 msgstr "Vider la file d’attente des messages"
 
-#: ../usermanual/avancee.rst:246
+#: ../usermanual/avancee.rst:285
 msgid "Use **one** drainer at a time!"
 msgstr "Utilisez **un** draineur à la fois !"
 
-#: ../usermanual/avancee.rst:248
+#: ../usermanual/avancee.rst:287
 msgid ""
 "Nothing prevents two of them from picking the same pending recipients at the "
 "same moment, message would be sent twice - and that could cause other errors "
@@ -755,7 +861,7 @@ msgstr ""
 "attente au même moment, le message serait envoyé deux fois - et cela "
 "pourrait causer d'autres erreurs de toute façons."
 
-#: ../usermanual/avancee.rst:250
+#: ../usermanual/avancee.rst:289
 msgid ""
 "As soon as an hourly or daily :ref:`sending limit <mail_throttling>` is set, "
 "Galette stops sending mass mailings and reminders in a single page load. It "
@@ -767,7 +873,7 @@ msgstr ""
 "seul chargement de page. Il met en file d’attente une entrée par "
 "destinataire dans la base de données et vide cette file progressivement."
 
-#: ../usermanual/avancee.rst:252
+#: ../usermanual/avancee.rst:291
 msgid ""
 "The progress page does it from your browser, which is enough most of the "
 "time, but it requires that page to stay open. Two other drainers are "
@@ -777,27 +883,17 @@ msgstr ""
 "la plupart du temps, mais cela exige que cette page reste ouverte. Deux "
 "autres draineurs sont fournis, et aucun ne requiert un utilisateur connecté."
 
-#: ../usermanual/avancee.rst:254
+#: ../usermanual/avancee.rst:293
 msgid "A cron script, next to the reminders one:"
 msgstr "Un script cron, à côté de celui des rappels :"
 
-#: ../usermanual/avancee.rst:260
+#: ../usermanual/avancee.rst:299
 msgid "And a console command, :doc:`from the command line </command-line>`:"
 msgstr ""
 "Et une commande de console, :doc:`depuis la ligne de commande </command-"
 "line>` :"
 
-#: ../usermanual/avancee.rst:266
-msgid ""
-"The :ref:`cron command <cli_cron>` drains the queue as well, along with the "
-"other scheduled tasks of Galette, and without asking anything: a single cron "
-"task is then enough for the whole instance."
-msgstr ""
-"La :ref:`commande cron <cli_cron>` vide aussi la file, avec les autres "
-"tâches planifiées de Galette, et sans rien demander : une seule tâche cron "
-"suffit alors pour toute l'instance."
-
-#: ../usermanual/avancee.rst:268
+#: ../usermanual/avancee.rst:305
 msgid ""
 "The command asks for confirmation before sending anything, since the feature "
 "is still in alpha. Add ``--force`` to skip the question, which is what a "
@@ -807,7 +903,7 @@ msgstr ""
 "puisque la fonction est toujours en alpha. Ajouter ``--force`` pour passer "
 "la question, ce dont un appel cron devrait avoir besoin."
 
-#: ../usermanual/avancee.rst:270
+#: ../usermanual/avancee.rst:307
 msgid ""
 "Both send batch after batch, waiting the configured delay between two "
 "messages, until the queue is empty or the quota is reached. They stop rather "
@@ -820,7 +916,7 @@ msgstr ""
 "nouveau, donc ce qui reste sort à la prochaine exécution : les appeler "
 "régulièrement est le point clé."
 
-#: ../usermanual/avancee.rst:274
+#: ../usermanual/avancee.rst:311
 msgid ""
 "Like the reminders script, ``cron/mailing_queue.php`` needs the address of "
 "your instance, since it runs with no incoming request to guess it from. Set "
@@ -832,11 +928,342 @@ msgstr ""
 "le deviner. Définissez ``pref_galette_url`` dans la :ref:`configuration "
 "avancée <advanced_config>`, ou conservez la constante ``GALETTE_URI``."
 
-#: ../usermanual/avancee.rst:279
+#: ../usermanual/avancee.rst:316
+msgid "Advanced configuration"
+msgstr "Configuration avancée"
+
+#: ../usermanual/avancee.rst:320
+msgid ""
+"The settings form only shows a curated set of settings. The **Configuration "
+"> Advanced configuration** entry lists them **all**, one row per setting, "
+"including those that have no place on the form and those that used to be "
+"reachable only by editing a PHP file."
+msgstr ""
+"Le formulaire des préférences ne montre qu'un ensemble de réglages. Le menu "
+"**Configuration > Configuration avancée** les liste **toutes**,une ligne par "
+"paramètre, y-compris ceux qui ne sont pas présent sur le formulaire et ceux "
+"qui ne peuvent être édités que par la modification d'un fichier PHP."
+
+#: ../usermanual/avancee.rst:324
+msgid ""
+"This page can break your installation, be very careful. Values are checked, "
+"but a setting that is perfectly valid can still be wrong for your instance, "
+"and nothing asks you to confirm before storing it."
+msgstr ""
+"Cette page peut casser votre installation, soyez très prudent. Les valeurs "
+"sont vérifiées, mais un réglage parfaitement valide peut toujours être "
+"incorrect pour votre instance, et rien ne vous demande de confirmer avant de "
+"le stocker."
+
+#: ../usermanual/avancee.rst:326
+msgid "Galette advanced configuration"
+msgstr "Configuration avancée de Galette"
+
+#: ../usermanual/avancee.rst:331
+msgid ""
+"Only the super administrator can reach the page, and the password is asked "
+"again before it opens. The confirmation is remembered for fifteen minutes; "
+"after that, or after a new login, it is asked again."
+msgstr ""
+"Seul le super administrateur peut afficher la page, et son mot de passe est "
+"demandé à nouveau avant qu'elle ne s'affiche. La confirmation est conservée "
+"pendant quinze minutes ; après cela, ou après un nouveau login, il est "
+"demandé de nouveau."
+
+#: ../usermanual/avancee.rst:333
+msgid "Password asked before the advanced configuration page opens"
+msgstr ""
+"Mot de passe demandé avant l'ouverture de la page de configuration avancée"
+
+#: ../usermanual/avancee.rst:338
+msgid ""
+"Settings are saved **one at a time**: each row has its own **Save** button, "
+"and a **Reset to default** button appears as soon as the value differs from "
+"the one Galette ships with. Nothing is submitted for the whole page, so a "
+"mistake on one row cannot take the others with it."
+msgstr ""
+"Les paramètres sont sauvegardés **un à la fois** : chaque ligne a son propre "
+"bouton **Enregistrer**, et un bouton **Remise à zéro** apparaît dès que la "
+"valeur diffère de celle avec laquelle Galette est livrée. Rien n'est soumis "
+"pour toute la page, donc une erreur sur une ligne n'en affectera pas "
+"d'autres."
+
+#: ../usermanual/avancee.rst:340
+msgid ""
+"A value goes through the very same checks as the settings form, and is "
+"refused with the same messages: a number outside its bounds, a malformed "
+"email address, but also a change that would break a rule *between* settings, "
+"such as setting both a membership extension and a fixed beginning of "
+"membership."
+msgstr ""
+"Une valeur passe par les mêmes vérifications que le formulaire des "
+"préférences, et est refusée avec les mêmes messages : un nombre en dehors "
+"des limites, une adresse courriel malformée, mais aussi un changement qui "
+"briserait les paramètres de la règle *entre*, tels que le réglage d'une "
+"extension de membre et d'un début fixe d'adhésion."
+
+#: ../usermanual/avancee.rst:342
+msgid "A search field above the table filters the rows on the setting name."
+msgstr ""
+"Un champ de recherche au-dessus de la table filtre les lignes sur le nom de "
+"la préférence."
+
+#: ../usermanual/avancee.rst:344
+msgid "Each row carries a status, also recalled in the page legend:"
+msgstr ""
+"Chaque ligne comporte un statut, également rappelé dans la légende de la "
+"page :"
+
+#: ../usermanual/avancee.rst:346
+msgid "**default**: never changed, the value Galette ships with,"
+msgstr "**par défaut** : jamais changé, la valeur que Galette embarque,"
+
+#: ../usermanual/avancee.rst:347
+msgid ""
+"**modified**: changed from the default, here or from the settings form. It "
+"can be reset,"
+msgstr ""
+"**modifié** : modifié par rapport au défaut, ici ou à partir du formulaire "
+"de paramètres. Il peut être réinitialisé,"
+
+#: ../usermanual/avancee.rst:348
+msgid ""
+"**read-only**: Galette maintains this value itself, such as a generated "
+"identifier or a date it records. It is shown for information only,"
+msgstr ""
+"**lecture seule** : Galette maintient cette valeur elle-même, comme un "
+"identifiant généré ou une date qu'elle enregistre. Indiqué pour information "
+"seulement,"
+
+#: ../usermanual/avancee.rst:349
+msgid ""
+"**secret**: a password or a token. Its value is never displayed, only "
+"whether one is set, and it is changed from the settings form,"
+msgstr ""
+"**secret** : mot de passe ou jeton. Sa valeur n'est jamais affichée, juste "
+"le fait qu'elle soit définie, et est modifiée à partir du formulaire des "
+"préférences,"
+
+#: ../usermanual/avancee.rst:350
+msgid ""
+"**locked**: a constant declared in :ref:`behavior.inc.php <behavior>` takes "
+"precedence over the stored value. Remove it from that file to manage the "
+"setting from here,"
+msgstr ""
+"**verrouillé** : une constante déclarée dans :ref:`behavior.inc.php "
+"<behavior>` a préséance sur la valeur stockée. Retirez-le de ce fichier pour "
+"gérer le réglage d'ici,"
+
+#: ../usermanual/avancee.rst:351
+msgid ""
+"**unknown**: a row found in database that Galette does not describe. It may "
+"come from an older version or from a plugin. It is displayed, never edited."
+msgstr ""
+"**inconnu** : une ligne trouvée dans la base de données que Galette ne "
+"décrit pas. Il peut venir d'une version plus ancienne ou d'un plugin. Il est "
+"affiché, jamais édité."
+
+#: ../usermanual/avancee.rst:352
+msgid ""
+"a plugin name: the setting is declared by that plugin rather than by "
+"Galette. Once the plugin is deactivated, the setting becomes **unknown** "
+"again, and keeps its value until the plugin comes back."
+msgstr ""
+"un nom de plugin : la préférence est déclarée par ce plugin plutôt que par "
+"Galette. Une fois le plugin désactivé, la préférence repasse en **inconnu**, "
+"et garde sa valeur jusqu'au retour du plugin."
+
+#: ../usermanual/avancee.rst:354
+msgid ""
+"A setting can also carry an **alpha** label, on top of its status. It drives "
+"a feature that has not been through a release yet: it works, but it has seen "
+"little use. Try it on a test instance before your production one, and "
+"`report what you find <https://github.com/galette/galette/issues/new/"
+"choose>`_."
+msgstr ""
+"Un paramètre peut également porter une étiquette **alpha** en plus de son "
+"statut. Il pilote une fonctionnalité qui n’a pas encore fait l’objet d’une "
+"publication : elle fonctionne, mais elle est peu utilisée. Essayez-le sur "
+"une instance de test avant votre instance de production, et `signalez ce que "
+"vous trouvez <https://github.com/galette/galette/issues/new/choose>`_."
+
+#: ../usermanual/avancee.rst:356
+msgid "The statuses a setting can carry"
+msgstr "Les statuts qu'un paramètre peut porter"
+
+#: ../usermanual/avancee.rst:361
+msgid ""
+"A setting only shows an input when it can be edited from there. In the "
+"example below, ``pref_x_forwarded_for_index`` is locked by a constant and "
+"only displays what applies, while ``pref_session_timeout``, right after it, "
+"is editable:"
+msgstr ""
+"Une préférence n'affiche qu'une entrée lorsqu'il peut être modifié. Dans "
+"l'exemple ci-dessous, ``pref_x_forwarded_for_index`` est verrouillé par une "
+"constante et n'affiche que ce qui s'appliquerait, tandis que "
+"``pref_session_timeout`` juste après, est éditable :"
+
+#: ../usermanual/avancee.rst:363
+msgid "A locked setting, and an editable one"
+msgstr "Un réglage verrouillé, et un modifiable"
+
+#: ../usermanual/avancee.rst:368
+msgid ""
+"The **Constants** tab lists the constants ``behavior.inc.php`` understands, "
+"whether each one is currently declared, and what it is set to. It is there "
+"so you can see how the instance is configured without opening the file. A "
+"constant a setting now replaces only appears in that table while it is "
+"declared, along with a link to the setting it overrides."
+msgstr ""
+"L'onglet **Constantes** liste les constantes que ``behavior.inc.php`` "
+"comprend, si chacune est déclarée, et la valeur définie. Il est là pour que "
+"vous puissiez voir comment l'instance est configurée sans ouvrir le fichier. "
+"Une constante désormais remplacée par un réglage n'apparaît dans ce tableau "
+"que lorsqu'elle est déclarée, avec un lien vers le réglage qu'elle remplace."
+
+#: ../usermanual/avancee.rst:370
+msgid "Constants behavior.inc.php understands"
+msgstr "Constantes que behavior.inc.php comprend"
+
+#: ../usermanual/avancee.rst:378
+msgid "Experimental features"
+msgstr "Fonctionnalités expérimentales"
+
+#: ../usermanual/avancee.rst:380
+msgid ""
+"Some features are complete, but new enough to stay off until you decide to "
+"try them. The **Experimental features** tab lists them, with what each one "
+"requires: **Enable** turns one on for the whole instance, **Disable** turns "
+"it off again. The tab is only displayed when Galette offers such features; "
+"the only one for now is ``two-factor-required``, which offers "
+"the :ref:`compulsory two-factor authentication policies <pref_2fa>`."
+msgstr ""
+"Certaines fonctionnalités sont terminées, mais assez récentes pour rester "
+"désactivées jusqu'à ce que vous décidiez de les essayer. L'onglet "
+"**Fonctionnalités expérimentales** les liste, avec ce que chacune requiert : "
+"**Activer** en active une pour toute l'instance, **Désactiver** la désactive "
+"à nouveau. L'onglet n'est affiché que lorsque Galette propose de telles "
+"fonctionnalités ; la seule pour l'instant est ``two-factor-required``, qui "
+"propose les :ref:`politiques d'authentification à deux facteurs obligatoire "
+"<pref_2fa>`."
+
+#: ../usermanual/avancee.rst:382
+msgid ""
+"A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant "
+"(see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can "
+"only be changed there. The ``galette:feature:enable``, "
+"``galette:feature:disable`` and ``galette:feature:status`` commands do the "
+"same from the command line."
+msgstr ""
+"Une fonctionnalité déclarée dans la constante ``GALETTE_FEATURE_FLAGS`` "
+"(voir la :ref:`configuration du comportement <behavior>`) est affichée comme "
+"*verrouillée*, et ne peut être changée que là. Les commandes "
+"``galette:feature:enable``, ``galette:feature:disable`` et "
+"``galette:feature:status`` font de même en ligne de commande."
+
+#: ../usermanual/avancee.rst:387
+msgid "Cache"
+msgstr "Cache"
+
+#: ../usermanual/avancee.rst:391
+msgid ""
+"Galette keeps in its cache files it can build again whenever it needs them: "
+"compiled pages, the news feed, the list of available releases, and a few "
+"others. Clearing it is the first thing to try when a change does not show, "
+"after an update for example."
+msgstr ""
+"Galette conserve dans son cache des fichiers qu'il sait reconstruire dès "
+"qu'il en a besoin : pages compilées, fil d'actualités, liste des versions "
+"disponibles, et quelques autres. Le vider est la première chose à essayer "
+"quand une modification ne s'affiche pas, après une mise à jour par exemple."
+
+#: ../usermanual/avancee.rst:393
+msgid ""
+"The **Cache** tab of the advanced configuration page sums the cache up in "
+"cards, each with its own button:"
+msgstr ""
+"L'onglet **Cache** de la page de configuration avancée résume le cache en "
+"cartes, chacune avec son propre bouton :"
+
+#: ../usermanual/avancee.rst:395
+msgid ""
+"**Galette cache**: what the running version keeps. **Clear cache** removes "
+"it. No data is lost, the next pages are only slower to display,"
+msgstr ""
+"**Cache de Galette** : ce que conserve la version en service. **Vider le "
+"cache** le supprime. Aucune donnée n'est perdue, les pages suivantes sont "
+"seulement plus lentes à s'afficher,"
+
+#: ../usermanual/avancee.rst:396
+msgid ""
+"**Previous versions**: caches left behind by updates, no longer used. "
+"**Delete previous versions** removes them,"
+msgstr ""
+"**Versions précédentes** : caches laissés par les mises à jour, qui ne "
+"servent plus. **Supprimer les versions précédentes** les supprime,"
+
+#: ../usermanual/avancee.rst:397
+msgid ""
+"**OPcache used**: the memory PHP uses to keep its scripts compiled. **Reset "
+"OPcache** empties it."
+msgstr ""
+"**OPcache utilisé** : la mémoire que PHP utilise pour garder ses scripts "
+"compilés. **Réinitialiser OPcache** la vide."
+
+#: ../usermanual/avancee.rst:399
+msgid "The cache tab of the advanced configuration"
+msgstr "L'onglet cache de la configuration avancée"
+
+#: ../usermanual/avancee.rst:404
+msgid ""
+"Files are removed by the web server itself, so none of them is left behind "
+"with the wrong owner, as happens when they are removed by hand from another "
+"account."
+msgstr ""
+"Les fichiers sont supprimés par le serveur web lui-même : aucun ne reste "
+"avec le mauvais propriétaire, comme cela arrive quand on les supprime à la "
+"main depuis un autre compte."
+
+#: ../usermanual/avancee.rst:406
+msgid ""
+"The **Previous versions** card only shows when the cache sits in its default "
+"directory, ``galette/data/cache``. The **OPcache used** card only shows when "
+"OPcache is enabled, and when its functions are not restricted to other "
+"scripts by ``opcache.restrict_api``."
+msgstr ""
+"La carte **Versions précédentes** ne s'affiche que si le cache se trouve "
+"dans son dossier par défaut, ``galette/data/cache``. La carte **OPcache "
+"utilisé** ne s'affiche que si OPcache est activé, et si ses fonctions ne "
+"sont pas réservées à d'autres scripts par ``opcache.restrict_api``."
+
+#: ../usermanual/avancee.rst:410
+msgid ""
+"OPcache memory is shared by every application of the same PHP pool: "
+"resetting it applies to all of them, not only to Galette."
+msgstr ""
+"La mémoire d'OPcache est partagée par toutes les applications du même pool "
+"PHP : la réinitialiser les concerne toutes, pas seulement Galette."
+
+#: ../usermanual/avancee.rst:412
+msgid ""
+"Some caches are not cleared along with the others, since clearing them is "
+"not free: the towns located for the :ref:`maps <maps>`, the date telemetry "
+"data were last sent, and the requests recorded by the debug bar. They can "
+"only be cleared one by one, with the :ref:`galette:cache:clear command "
+"<cli_cache_clear>`, which also lists what each cache holds."
+msgstr ""
+"Certains caches ne sont pas vidés avec les autres, car les vider n'est pas "
+"anodin : les villes localisées pour les :ref:`cartes <maps>`, la date du "
+"dernier envoi de télémétrie, et les requêtes enregistrées par la barre de "
+"débogage. Ils ne peuvent être vidés qu'un par un, avec la :ref:`commande "
+"galette:cache:clear <cli_cache_clear>`, qui liste aussi ce que contient "
+"chaque cache."
+
+#: ../usermanual/avancee.rst:417
 msgid "Galette modes"
 msgstr "Modes de galette"
 
-#: ../usermanual/avancee.rst:281
+#: ../usermanual/avancee.rst:419
 msgid ""
 "Several modes are provided in Galette you can configure with "
 "``GALETTE_MODE`` constant (:ref:`see Galette behavior configuration "
@@ -846,7 +1273,7 @@ msgstr ""
 "cnstante ``GALETTE_MODE`` (:ref:`voir la configuration du comportement de "
 "Galette <behavior>`). Cette directive peut prendre les valeurs suivantes :"
 
-#: ../usermanual/avancee.rst:283
+#: ../usermanual/avancee.rst:421
 msgid ""
 "``PROD``: production mode (non production instance should be on another "
 "mode). This is the default mode for releases, but it may change in "
@@ -856,7 +1283,7 @@ msgstr ""
 "sur un autre mode). C'est le mode par défaut pour les versions, mais il peut "
 "changer sur la branche de développement."
 
-#: ../usermanual/avancee.rst:284
+#: ../usermanual/avancee.rst:422
 msgid ""
 "``DEMO``: demonstration mode, the same as ``PROD`` but with some features "
 "disabled like sending emails, modifying superadmin data, ..."
@@ -865,53 +1292,19 @@ msgstr ""
 "fonctionnalités désactivées comme l'envoi de courriels, la modification des "
 "informations du super administrateur, ..."
 
-#: ../usermanual/avancee.rst:285
+#: ../usermanual/avancee.rst:423
 msgid "``TEST``: reserved for unit tests."
 msgstr "``TEST`` : réservé aux tests unitaires."
 
-#: ../usermanual/avancee.rst:286
+#: ../usermanual/avancee.rst:424
 msgid "``MAINT``: maintenance mode. Only super admin will be able to login."
 msgstr "``MAINT`` : mode maintenance. Seul le super admin pourra se connecter."
 
-#: ../usermanual/avancee.rst:288
-msgid ""
-"Under maintenance, every page shows a maintenance message, with a ``503`` "
-"HTTP status, except the login page. That page warns that only the super "
-"administrator can log in, and does not offer to recover a lost password. Any "
-"other account is refused, even with the right password. Users who were "
-"already logged in only get the maintenance message."
-msgstr ""
-"En maintenance, toutes les pages affichent un message de maintenance, avec "
-"un statut HTTP ``503``, sauf la page de connexion. Celle-ci prévient que "
-"seul le super administrateur peut se connecter, et ne propose pas de "
-"récupérer un mot de passe perdu. Tout autre compte est refusé, même avec le "
-"bon mot de passe. Les utilisateurs déjà connectés n'obtiennent plus que le "
-"message de maintenance."
-
-#: ../usermanual/avancee.rst:290
-msgid ""
-"Once logged in, the super administrator uses Galette as usual; a banner at "
-"the top of the pages reminds them of the maintenance mode. The maintenance "
-"ends when the ``GALETTE_MODE`` line is removed."
-msgstr ""
-"Une fois connecté, le super administrateur utilise Galette normalement ; un "
-"bandeau en haut des pages lui rappelle le mode maintenance. La maintenance "
-"prend fin quand la ligne ``GALETTE_MODE`` est retirée."
-
-#: ../usermanual/avancee.rst:294
-msgid ""
-"The super administrator can log in under maintenance. Before, the login page "
-"itself was replaced by the maintenance message, and nobody could log in."
-msgstr ""
-"Le super administrateur peut se connecter en maintenance. Auparavant, la "
-"page de connexion elle-même était remplacée par le message de maintenance, "
-"et personne ne pouvait se connecter."
-
-#: ../usermanual/avancee.rst:299
+#: ../usermanual/avancee.rst:429
 msgid "Galette Debug"
 msgstr "Déboguer Galette"
 
-#: ../usermanual/avancee.rst:303
+#: ../usermanual/avancee.rst:433
 msgid ""
 "A dedicated constant name ``GALETTE_DEBUG`` can be used to enable debug "
 "mode. With this mode on:"
@@ -919,36 +1312,36 @@ msgstr ""
 "Une constante dédiée nommée ``GALETTE_DEBUG`` peut-être utilisée pour "
 "activer le mode déboguage. Avec ce mode actif :"
 
-#: ../usermanual/avancee.rst:305
+#: ../usermanual/avancee.rst:435
 msgid "some data will not be stored in session,"
 msgstr "certaines données ne seront pas stockées en session,"
 
-#: ../usermanual/avancee.rst:306
+#: ../usermanual/avancee.rst:436
 msgid "default log level is set to ``DEBUG``, and SQL queries are logged,"
 msgstr ""
 "le niveau de verbosité des logs est défini à ``DEBUG``, et les requêtes SQL "
 "sont journalisées,"
 
-#: ../usermanual/avancee.rst:307
+#: ../usermanual/avancee.rst:437
 msgid "nothing is cached (news, reference data, ...),"
 msgstr "rien n'est mis en cache (actualités, données de référence, ...),"
 
-#: ../usermanual/avancee.rst:308
+#: ../usermanual/avancee.rst:438
 msgid "error pages show the details of the error,"
 msgstr "les pages d'erreur affichent le détail de l'erreur,"
 
-#: ../usermanual/avancee.rst:309
+#: ../usermanual/avancee.rst:439
 msgid "templates refuse undefined variables, instead of displaying nothing,"
 msgstr ""
 "les gabarits refusent les variables non définies, au lieu de ne rien "
 "afficher,"
 
-#: ../usermanual/avancee.rst:310
+#: ../usermanual/avancee.rst:440
 msgid "database version check will not be done."
 msgstr ""
 "la vérification de la version de la base de données ne sera pas effectuée."
 
-#: ../usermanual/avancee.rst:312
+#: ../usermanual/avancee.rst:442
 msgid ""
 "When development dependencies are installed, the super administrator can "
 "also turn on a debug bar from their user menu (**Enable debug bar**), which "
@@ -959,11 +1352,11 @@ msgstr ""
 "utilisateur (**Activer la barre de débogage**), qui affiche les requêtes, "
 "les requêtes SQL, les logs et les temps de chaque page."
 
-#: ../usermanual/avancee.rst:318
+#: ../usermanual/avancee.rst:448
 msgid "Behavior configuration"
 msgstr "Configuration du comportement"
 
-#: ../usermanual/avancee.rst:320
+#: ../usermanual/avancee.rst:450
 msgid ""
 "Some of Galette behaviors are set by declaring constants in the ``galette/"
 "config/behavior.inc.php`` file. A commented example of every one of them "
@@ -974,11 +1367,11 @@ msgstr ""
 "chacune d'entre elles est fourni dans ``behavior.inc.php.dist``, juste à "
 "côté."
 
-#: ../usermanual/avancee.rst:322
+#: ../usermanual/avancee.rst:452
 msgid "For example:"
 msgstr "Par exemple :"
 
-#: ../usermanual/avancee.rst:331
+#: ../usermanual/avancee.rst:461
 msgid ""
 "Only the settings Galette needs **before it can reach database** are still "
 "declared here. The others became regular settings, editable from "
@@ -988,23 +1381,23 @@ msgstr ""
 "sont encore déclarées là. Les autres deviennent des préférences standard, "
 "éditables depuis la page :ref:`configuration avancée <advanced_config>`."
 
-#: ../usermanual/avancee.rst:333
+#: ../usermanual/avancee.rst:463
 msgid "The following settings can be set:"
 msgstr "Les paramètres suivants peuvent être définis :"
 
-#: ../usermanual/avancee.rst:335
+#: ../usermanual/avancee.rst:465
 msgid "``GALETTE_DEBUG``: enable debug mode, :ref:`see Galette debug <debug>`,"
 msgstr ""
 "``GALETTE_DEBUG`` : activer le mode debug, :ref:`voir Galette debug <debug>`,"
 
-#: ../usermanual/avancee.rst:336
+#: ../usermanual/avancee.rst:466
 msgid ""
 "``GALETTE_MODE``: instance mode, :ref:`see Galette modes <galettemodes>`,"
 msgstr ""
 "``GALETTE_MODE`` mode de l'instance, : :ref:`voir les modes de Galette "
 "<galettemodes>` ,"
 
-#: ../usermanual/avancee.rst:337
+#: ../usermanual/avancee.rst:467
 msgid ""
 "``GALETTE_LOG_LVL``: verbosity of the logs, as an `Analog <https://"
 "github.com/jbroadway/analog>`_ level. Defaults to ``WARNING``, or ``DEBUG`` "
@@ -1014,14 +1407,14 @@ msgstr ""
 "github.com/jbroadway/analog>`_. Défaut ``WARNING``, ou ``DEBUG`` en mode de "
 "débogage,"
 
-#: ../usermanual/avancee.rst:338
+#: ../usermanual/avancee.rst:468
 msgid ""
 "``GALETTE_SQL_DEBUG``: dump every SQL query to ``data/logs/galette_sql.log``,"
 msgstr ""
 "``GALETTE_SQL_DEBUG`` : écris chaque requête SQL dans ``data/logs/"
 "galette_sql.log``,"
 
-#: ../usermanual/avancee.rst:339
+#: ../usermanual/avancee.rst:469
 msgid ""
 "``GALETTE_FEATURE_FLAGS``: :ref:`experimental features "
 "<experimental_features>` to enable, as an array. Declaring it takes "
@@ -1033,7 +1426,7 @@ msgstr ""
 "le pas sur ce qui est défini depuis la configuration avancée ou en ligne de "
 "commande."
 
-#: ../usermanual/avancee.rst:340
+#: ../usermanual/avancee.rst:470
 msgid ""
 "``GALETTE_DEMO_ACCOUNTS``: in ``DEMO`` :ref:`mode <galettemodes>` only, "
 "accounts offered on the login page, each with its login, its password and an "
@@ -1044,11 +1437,11 @@ msgstr ""
 "identifiant, son mot de passe et un libellé facultatif ; chacun a un bouton "
 "qui se connecte avec lui."
 
-#: ../usermanual/avancee.rst:343
+#: ../usermanual/avancee.rst:473
 msgid "Settings that moved"
 msgstr "Paramètres qui ont été déplacés"
 
-#: ../usermanual/avancee.rst:347
+#: ../usermanual/avancee.rst:477
 msgid ""
 "Three settings that used to be declared here are now stored in database, and "
 "edited from the :ref:`advanced configuration <advanced_config>` page:"
@@ -1057,11 +1450,11 @@ msgstr ""
 "base de données, et modifiés à partir de la page :ref:`configuration avancée "
 "<advanced_config>` :"
 
-#: ../usermanual/avancee.rst:349
+#: ../usermanual/avancee.rst:479
 msgid "``GALETTE_URI`` became ``pref_galette_url``,"
 msgstr "``GALETTE_URI`` est devenu ``pref_galette_url``,"
 
-#: ../usermanual/avancee.rst:350
+#: ../usermanual/avancee.rst:480
 msgid ""
 "``GALETTE_X_FORWARDED_FOR_INDEX`` became "
 "``pref_x_forwarded_for_index``, :ref:`see logging IP addresses behind a "
@@ -1071,11 +1464,11 @@ msgstr ""
 "``pref_x_forwarded_for_index``, :ref:`voir log des adresses IP derrière un "
 "proxy <proxy_ip>`,"
 
-#: ../usermanual/avancee.rst:351
+#: ../usermanual/avancee.rst:481
 msgid "``GALETTE_TIMEOUT`` became ``pref_session_timeout``."
 msgstr "``GALETTE_TIMEOUT`` est devenu ``pref_session_timeout``."
 
-#: ../usermanual/avancee.rst:353
+#: ../usermanual/avancee.rst:483
 msgid ""
 "Declaring one of them still works, and **still takes precedence over the "
 "stored value**: nothing breaks on upgrade. Galette then writes a warning in "
@@ -1090,7 +1483,7 @@ msgstr ""
 "responsable. Retirez-la de ``behavior.inc.php`` pour gérer le réglage de la "
 "page."
 
-#: ../usermanual/avancee.rst:357
+#: ../usermanual/avancee.rst:487
 msgid ""
 "``pref_galette_url`` is the one setting the :ref:`reminders cron script "
 "<reminders>` cannot do without: it runs with no incoming request, so it has "
@@ -1102,407 +1495,55 @@ msgstr ""
 "n'a donc aucune façon de deviner l'adresse de votre instance. Définissez la "
 "- ou gardez la constante - si vous automatisez les rappels."
 
-#~ msgid "Change allowed file extensions"
-#~ msgstr "Modifier les extensions de fichiers autorisées"
+#~ msgid ""
+#~ "The **Advanced configuration** and **Administration tools** pages of the "
+#~ "**Configuration** menu are described in :ref:`advanced configuration "
+#~ "<advanced_config>`."
+#~ msgstr ""
+#~ "Les pages **Configuration avancée** et **Outils d'administration** du "
+#~ "menu **Configuration** sont décrites dans :ref:`configuration avancée "
+#~ "<advanced_config>`."
 
 #~ msgid ""
-#~ "Documents, files attached to an :ref:`e-mailing <emailing>` and files "
-#~ "stored in a :ref:`dynamic field <dynamic_fields>` are only accepted when "
-#~ "their extension is in the list set by ``pref_upload_extensions``, "
-#~ "reachable from the :ref:`advanced configuration <advanced_config>` page."
+#~ "The :ref:`cron command <cli_cron>` drains the queue as well, along with "
+#~ "the other scheduled tasks of Galette, and without asking anything: a "
+#~ "single cron task is then enough for the whole instance."
 #~ msgstr ""
-#~ "Les documents, les fichiers joints à un :ref:`mailing <emailing>` et les "
-#~ "fichiers stockés dans un :ref:`champ dynamique <dynamic_fields>` ne sont "
-#~ "acceptés que si leur extension figure dans la liste définie par "
-#~ "``pref_upload_extensions``, accessible depuis la page "
-#~ "de :ref:`configuration avancée <advanced_config>`."
+#~ "La :ref:`commande cron <cli_cron>` vide aussi la file, avec les autres "
+#~ "tâches planifiées de Galette, et sans rien demander : une seule tâche "
+#~ "cron suffit alors pour toute l'instance."
 
 #~ msgid ""
-#~ "Extensions are separated by spaces, without their dot. The default list "
-#~ "holds office documents, pictures, text and zip archives:"
+#~ "Under maintenance, every page shows a maintenance message, with a ``503`` "
+#~ "HTTP status, except the login page. That page warns that only the super "
+#~ "administrator can log in, and does not offer to recover a lost password. "
+#~ "Any other account is refused, even with the right password. Users who "
+#~ "were already logged in only get the maintenance message."
 #~ msgstr ""
-#~ "Les extensions sont séparées par des espaces, sans leur point. La liste "
-#~ "par défaut contient les documents bureautiques, les images, le texte et "
-#~ "les archives zip :"
+#~ "En maintenance, toutes les pages affichent un message de maintenance, "
+#~ "avec un statut HTTP ``503``, sauf la page de connexion. Celle-ci prévient "
+#~ "que seul le super administrateur peut se connecter, et ne propose pas de "
+#~ "récupérer un mot de passe perdu. Tout autre compte est refusé, même avec "
+#~ "le bon mot de passe. Les utilisateurs déjà connectés n'obtiennent plus "
+#~ "que le message de maintenance."
 
 #~ msgid ""
-#~ "Add the extensions your association needs, or remove those it does not "
-#~ "want to receive. An empty list lets any extension in."
+#~ "Once logged in, the super administrator uses Galette as usual; a banner "
+#~ "at the top of the pages reminds them of the maintenance mode. The "
+#~ "maintenance ends when the ``GALETTE_MODE`` line is removed."
 #~ msgstr ""
-#~ "Ajoutez les extensions dont votre association a besoin, ou retirez celles "
-#~ "qu'elle ne souhaite pas recevoir. Une liste vide accepte toutes les "
-#~ "extensions."
+#~ "Une fois connecté, le super administrateur utilise Galette normalement ; "
+#~ "un bandeau en haut des pages lui rappelle le mode maintenance. La "
+#~ "maintenance prend fin quand la ligne ``GALETTE_MODE`` est retirée."
 
 #~ msgid ""
-#~ "Member pictures, logos and CSV imports are not concerned: they keep the "
-#~ "fixed list of formats they can work with."
+#~ "The super administrator can log in under maintenance. Before, the login "
+#~ "page itself was replaced by the maintenance message, and nobody could log "
+#~ "in."
 #~ msgstr ""
-#~ "Les photos des membres, les logos et les imports CSV ne sont pas "
-#~ "concernés : ils gardent la liste fixe des formats qu'ils savent traiter."
-
-#~ msgid ""
-#~ "Files a web server could run, such as ``.php`` ones, are always refused, "
-#~ "whatever the list says. Adding such an extension to the list is refused "
-#~ "as well."
-#~ msgstr ""
-#~ "Les fichiers qu'un serveur web pourrait exécuter, comme les fichiers "
-#~ "``.php``, sont toujours refusés, quelle que soit la liste. Ajouter une "
-#~ "telle extension à la liste est refusé également."
-
-#~ msgid "Administration tools"
-#~ msgstr "Outils d'administration"
-
-#~ msgid ""
-#~ "All the admin tools operations are destructive, use them with caution, "
-#~ "and **make sure you did a database backup** before!"
-#~ msgstr ""
-#~ "Toutes les opérations administrateurs sont destructives, utilisez les "
-#~ "avec parcimonie et **assurez-vous de faire une sauvegarde de votre base "
-#~ "de données** auparavant !"
-
-#~ msgid "There are a few tools provided for Galette admin that permits to:"
-#~ msgstr ""
-#~ "Quelques outils d'administration sont fournis par galette, qui permettent "
-#~ "de :"
-
-#~ msgid ""
-#~ "**reinitialize mailings contents** will reset all emails contents to "
-#~ "default values,"
-#~ msgstr ""
-#~ "**réinitialiser les contenus des courriels** réinitialisera tous les "
-#~ "contenus des courriels administratifs à leurs valeurs par défaut,"
-
-#~ msgid ""
-#~ "**reinitialize fields configuration** will reset all members core fields "
-#~ "to their default value. This does not imply dynamic fields,"
-#~ msgstr ""
-#~ "**réinitialiser la configuration des champs** va remette à zéro les "
-#~ "champs du cœur à leurs valeurs par défaut ; Cela n'implique pas les "
-#~ "champs dynamiques,"
-
-#~ msgid ""
-#~ "**reinitialize PDF models** will reset all PDF models to default values,"
-#~ msgstr ""
-#~ "**réinitialiser les modèles PDF** réinitialisera les modèles PDF à leurs "
-#~ "valeurs par défaut,"
-
-#~ msgid ""
-#~ "**generate empty logins and passwords** those information are required to "
-#~ "improve security, but sometimes missing (if you import a CSV for "
-#~ "example). This feature will set random values as login and password "
-#~ "fields that would be empty in database."
-#~ msgstr ""
-#~ "**générer des login et mot de passe vides** ces informations sont "
-#~ "requises pour améliorer la sécurité, mais elles sont parfois manquantes "
-#~ "(si vous importez un CSV par exemple)."
-
-#~ msgid ""
-#~ "**Fix dynamic fields dates format** will convert all dynamic fields dates "
-#~ "to the new format (see :ref:`dynamic fields <dynamic_fields>`)."
-#~ msgstr ""
-#~ "**Correction des formats de dates des champs dynamiques** convertira "
-#~ "champs dynamiques date au nouveau format (voir :ref:`champs dynamiques "
-#~ "<dynamic_fields>`)."
-
-#~ msgid "Advanced configuration"
-#~ msgstr "Configuration avancée"
-
-#~ msgid ""
-#~ "The settings form only shows a curated set of settings. The "
-#~ "**Configuration > Advanced configuration** entry lists them **all**, one "
-#~ "row per setting, including those that have no place on the form and those "
-#~ "that used to be reachable only by editing a PHP file."
-#~ msgstr ""
-#~ "Le formulaire des préférences ne montre qu'un ensemble de réglages. Le "
-#~ "menu **Configuration > Configuration avancée** les liste **toutes**,une "
-#~ "ligne par paramètre, y-compris ceux qui ne sont pas présent sur le "
-#~ "formulaire et ceux qui ne peuvent être édités que par la modification "
-#~ "d'un fichier PHP."
-
-#~ msgid ""
-#~ "This page can break your installation, be very careful. Values are "
-#~ "checked, but a setting that is perfectly valid can still be wrong for "
-#~ "your instance, and nothing asks you to confirm before storing it."
-#~ msgstr ""
-#~ "Cette page peut casser votre installation, soyez très prudent. Les "
-#~ "valeurs sont vérifiées, mais un réglage parfaitement valide peut toujours "
-#~ "être incorrect pour votre instance, et rien ne vous demande de confirmer "
-#~ "avant de le stocker."
-
-#~ msgid "Galette advanced configuration"
-#~ msgstr "Configuration avancée de Galette"
-
-#~ msgid ""
-#~ "Only the super administrator can reach the page, and the password is "
-#~ "asked again before it opens. The confirmation is remembered for fifteen "
-#~ "minutes; after that, or after a new login, it is asked again."
-#~ msgstr ""
-#~ "Seul le super administrateur peut afficher la page, et son mot de passe "
-#~ "est demandé à nouveau avant qu'elle ne s'affiche. La confirmation est "
-#~ "conservée pendant quinze minutes ; après cela, ou après un nouveau login, "
-#~ "il est demandé de nouveau."
-
-#~ msgid "Password asked before the advanced configuration page opens"
-#~ msgstr ""
-#~ "Mot de passe demandé avant l'ouverture de la page de configuration avancée"
-
-#~ msgid ""
-#~ "Settings are saved **one at a time**: each row has its own **Save** "
-#~ "button, and a **Reset to default** button appears as soon as the value "
-#~ "differs from the one Galette ships with. Nothing is submitted for the "
-#~ "whole page, so a mistake on one row cannot take the others with it."
-#~ msgstr ""
-#~ "Les paramètres sont sauvegardés **un à la fois** : chaque ligne a son "
-#~ "propre bouton **Enregistrer**, et un bouton **Remise à zéro** apparaît "
-#~ "dès que la valeur diffère de celle avec laquelle Galette est livrée. Rien "
-#~ "n'est soumis pour toute la page, donc une erreur sur une ligne n'en "
-#~ "affectera pas d'autres."
-
-#~ msgid ""
-#~ "A value goes through the very same checks as the settings form, and is "
-#~ "refused with the same messages: a number outside its bounds, a malformed "
-#~ "email address, but also a change that would break a rule *between* "
-#~ "settings, such as setting both a membership extension and a fixed "
-#~ "beginning of membership."
-#~ msgstr ""
-#~ "Une valeur passe par les mêmes vérifications que le formulaire des "
-#~ "préférences, et est refusée avec les mêmes messages : un nombre en dehors "
-#~ "des limites, une adresse courriel malformée, mais aussi un changement qui "
-#~ "briserait les paramètres de la règle *entre*, tels que le réglage d'une "
-#~ "extension de membre et d'un début fixe d'adhésion."
-
-#~ msgid "A search field above the table filters the rows on the setting name."
-#~ msgstr ""
-#~ "Un champ de recherche au-dessus de la table filtre les lignes sur le nom "
-#~ "de la préférence."
-
-#~ msgid "Each row carries a status, also recalled in the page legend:"
-#~ msgstr ""
-#~ "Chaque ligne comporte un statut, également rappelé dans la légende de la "
-#~ "page :"
-
-#~ msgid "**default**: never changed, the value Galette ships with,"
-#~ msgstr "**par défaut** : jamais changé, la valeur que Galette embarque,"
-
-#~ msgid ""
-#~ "**modified**: changed from the default, here or from the settings form. "
-#~ "It can be reset,"
-#~ msgstr ""
-#~ "**modifié** : modifié par rapport au défaut, ici ou à partir du "
-#~ "formulaire de paramètres. Il peut être réinitialisé,"
-
-#~ msgid ""
-#~ "**read-only**: Galette maintains this value itself, such as a generated "
-#~ "identifier or a date it records. It is shown for information only,"
-#~ msgstr ""
-#~ "**lecture seule** : Galette maintient cette valeur elle-même, comme un "
-#~ "identifiant généré ou une date qu'elle enregistre. Indiqué pour "
-#~ "information seulement,"
-
-#~ msgid ""
-#~ "**secret**: a password or a token. Its value is never displayed, only "
-#~ "whether one is set, and it is changed from the settings form,"
-#~ msgstr ""
-#~ "**secret** : mot de passe ou jeton. Sa valeur n'est jamais affichée, "
-#~ "juste le fait qu'elle soit définie, et est modifiée à partir du "
-#~ "formulaire des préférences,"
-
-#~ msgid ""
-#~ "**locked**: a constant declared in :ref:`behavior.inc.php <behavior>` "
-#~ "takes precedence over the stored value. Remove it from that file to "
-#~ "manage the setting from here,"
-#~ msgstr ""
-#~ "**verrouillé** : une constante déclarée dans :ref:`behavior.inc.php "
-#~ "<behavior>` a préséance sur la valeur stockée. Retirez-le de ce fichier "
-#~ "pour gérer le réglage d'ici,"
-
-#~ msgid ""
-#~ "**unknown**: a row found in database that Galette does not describe. It "
-#~ "may come from an older version or from a plugin. It is displayed, never "
-#~ "edited."
-#~ msgstr ""
-#~ "**inconnu** : une ligne trouvée dans la base de données que Galette ne "
-#~ "décrit pas. Il peut venir d'une version plus ancienne ou d'un plugin. Il "
-#~ "est affiché, jamais édité."
-
-#~ msgid ""
-#~ "a plugin name: the setting is declared by that plugin rather than by "
-#~ "Galette. Once the plugin is deactivated, the setting becomes **unknown** "
-#~ "again, and keeps its value until the plugin comes back."
-#~ msgstr ""
-#~ "un nom de plugin : la préférence est déclarée par ce plugin plutôt que "
-#~ "par Galette. Une fois le plugin désactivé, la préférence repasse en "
-#~ "**inconnu**, et garde sa valeur jusqu'au retour du plugin."
-
-#~ msgid ""
-#~ "A setting can also carry an **alpha** label, on top of its status. It "
-#~ "drives a feature that has not been through a release yet: it works, but "
-#~ "it has seen little use. Try it on a test instance before your production "
-#~ "one, and `report what you find <https://github.com/galette/galette/issues/"
-#~ "new/choose>`_."
-#~ msgstr ""
-#~ "Un paramètre peut également porter une étiquette **alpha** en plus de son "
-#~ "statut. Il pilote une fonctionnalité qui n’a pas encore fait l’objet "
-#~ "d’une publication : elle fonctionne, mais elle est peu utilisée. Essayez-"
-#~ "le sur une instance de test avant votre instance de production, et "
-#~ "`signalez ce que vous trouvez <https://github.com/galette/galette/issues/"
-#~ "new/choose>`_."
-
-#~ msgid "The statuses a setting can carry"
-#~ msgstr "Les statuts qu'un paramètre peut porter"
-
-#~ msgid ""
-#~ "A setting only shows an input when it can be edited from there. In the "
-#~ "example below, ``pref_x_forwarded_for_index`` is locked by a constant and "
-#~ "only displays what applies, while ``pref_session_timeout``, right after "
-#~ "it, is editable:"
-#~ msgstr ""
-#~ "Une préférence n'affiche qu'une entrée lorsqu'il peut être modifié. Dans "
-#~ "l'exemple ci-dessous, ``pref_x_forwarded_for_index`` est verrouillé par "
-#~ "une constante et n'affiche que ce qui s'appliquerait, tandis que "
-#~ "``pref_session_timeout`` juste après, est éditable :"
-
-#~ msgid "A locked setting, and an editable one"
-#~ msgstr "Un réglage verrouillé, et un modifiable"
-
-#~ msgid ""
-#~ "The **Constants** tab lists the constants ``behavior.inc.php`` "
-#~ "understands, whether each one is currently declared, and what it is set "
-#~ "to. It is there so you can see how the instance is configured without "
-#~ "opening the file. A constant a setting now replaces only appears in that "
-#~ "table while it is declared, along with a link to the setting it overrides."
-#~ msgstr ""
-#~ "L'onglet **Constantes** liste les constantes que ``behavior.inc.php`` "
-#~ "comprend, si chacune est déclarée, et la valeur définie. Il est là pour "
-#~ "que vous puissiez voir comment l'instance est configurée sans ouvrir le "
-#~ "fichier. Une constante désormais remplacée par un réglage n'apparaît dans "
-#~ "ce tableau que lorsqu'elle est déclarée, avec un lien vers le réglage "
-#~ "qu'elle remplace."
-
-#~ msgid "Constants behavior.inc.php understands"
-#~ msgstr "Constantes que behavior.inc.php comprend"
-
-#~ msgid "Experimental features"
-#~ msgstr "Fonctionnalités expérimentales"
-
-#~ msgid ""
-#~ "Some features are complete, but new enough to stay off until you decide "
-#~ "to try them. The **Experimental features** tab lists them, with what each "
-#~ "one requires: **Enable** turns one on for the whole instance, **Disable** "
-#~ "turns it off again. The tab is only displayed when Galette offers such "
-#~ "features; the only one for now is ``two-factor-required``, which offers "
-#~ "the :ref:`compulsory two-factor authentication policies <pref_2fa>`."
-#~ msgstr ""
-#~ "Certaines fonctionnalités sont terminées, mais assez récentes pour rester "
-#~ "désactivées jusqu'à ce que vous décidiez de les essayer. L'onglet "
-#~ "**Fonctionnalités expérimentales** les liste, avec ce que chacune "
-#~ "requiert : **Activer** en active une pour toute l'instance, "
-#~ "**Désactiver** la désactive à nouveau. L'onglet n'est affiché que lorsque "
-#~ "Galette propose de telles fonctionnalités ; la seule pour l'instant est "
-#~ "``two-factor-required``, qui propose les :ref:`politiques "
-#~ "d'authentification à deux facteurs obligatoire <pref_2fa>`."
-
-#~ msgid ""
-#~ "A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant "
-#~ "(see :ref:`behavior configuration <behavior>`) is shown as *locked*, and "
-#~ "can only be changed there. The ``galette:feature:enable``, "
-#~ "``galette:feature:disable`` and ``galette:feature:status`` commands do "
-#~ "the same from the command line."
-#~ msgstr ""
-#~ "Une fonctionnalité déclarée dans la constante ``GALETTE_FEATURE_FLAGS`` "
-#~ "(voir la :ref:`configuration du comportement <behavior>`) est affichée "
-#~ "comme *verrouillée*, et ne peut être changée que là. Les commandes "
-#~ "``galette:feature:enable``, ``galette:feature:disable`` et "
-#~ "``galette:feature:status`` font de même en ligne de commande."
-
-#~ msgid "Cache"
-#~ msgstr "Cache"
-
-#~ msgid ""
-#~ "Galette keeps in its cache files it can build again whenever it needs "
-#~ "them: compiled pages, the news feed, the list of available releases, and "
-#~ "a few others. Clearing it is the first thing to try when a change does "
-#~ "not show, after an update for example."
-#~ msgstr ""
-#~ "Galette conserve dans son cache des fichiers qu'il sait reconstruire dès "
-#~ "qu'il en a besoin : pages compilées, fil d'actualités, liste des versions "
-#~ "disponibles, et quelques autres. Le vider est la première chose à essayer "
-#~ "quand une modification ne s'affiche pas, après une mise à jour par "
-#~ "exemple."
-
-#~ msgid ""
-#~ "The **Cache** tab of the advanced configuration page sums the cache up in "
-#~ "cards, each with its own button:"
-#~ msgstr ""
-#~ "L'onglet **Cache** de la page de configuration avancée résume le cache en "
-#~ "cartes, chacune avec son propre bouton :"
-
-#~ msgid ""
-#~ "**Galette cache**: what the running version keeps. **Clear cache** "
-#~ "removes it. No data is lost, the next pages are only slower to display,"
-#~ msgstr ""
-#~ "**Cache de Galette** : ce que conserve la version en service. **Vider le "
-#~ "cache** le supprime. Aucune donnée n'est perdue, les pages suivantes sont "
-#~ "seulement plus lentes à s'afficher,"
-
-#~ msgid ""
-#~ "**Previous versions**: caches left behind by updates, no longer used. "
-#~ "**Delete previous versions** removes them,"
-#~ msgstr ""
-#~ "**Versions précédentes** : caches laissés par les mises à jour, qui ne "
-#~ "servent plus. **Supprimer les versions précédentes** les supprime,"
-
-#~ msgid ""
-#~ "**OPcache used**: the memory PHP uses to keep its scripts compiled. "
-#~ "**Reset OPcache** empties it."
-#~ msgstr ""
-#~ "**OPcache utilisé** : la mémoire que PHP utilise pour garder ses scripts "
-#~ "compilés. **Réinitialiser OPcache** la vide."
-
-#~ msgid "The cache tab of the advanced configuration"
-#~ msgstr "L'onglet cache de la configuration avancée"
-
-#~ msgid ""
-#~ "Files are removed by the web server itself, so none of them is left "
-#~ "behind with the wrong owner, as happens when they are removed by hand "
-#~ "from another account."
-#~ msgstr ""
-#~ "Les fichiers sont supprimés par le serveur web lui-même : aucun ne reste "
-#~ "avec le mauvais propriétaire, comme cela arrive quand on les supprime à "
-#~ "la main depuis un autre compte."
-
-#~ msgid ""
-#~ "The **Previous versions** card only shows when the cache sits in its "
-#~ "default directory, ``galette/data/cache``. The **OPcache used** card only "
-#~ "shows when OPcache is enabled, and when its functions are not restricted "
-#~ "to other scripts by ``opcache.restrict_api``."
-#~ msgstr ""
-#~ "La carte **Versions précédentes** ne s'affiche que si le cache se trouve "
-#~ "dans son dossier par défaut, ``galette/data/cache``. La carte **OPcache "
-#~ "utilisé** ne s'affiche que si OPcache est activé, et si ses fonctions ne "
-#~ "sont pas réservées à d'autres scripts par ``opcache.restrict_api``."
-
-#~ msgid ""
-#~ "OPcache memory is shared by every application of the same PHP pool: "
-#~ "resetting it applies to all of them, not only to Galette."
-#~ msgstr ""
-#~ "La mémoire d'OPcache est partagée par toutes les applications du même "
-#~ "pool PHP : la réinitialiser les concerne toutes, pas seulement Galette."
-
-#~ msgid ""
-#~ "Some caches are not cleared along with the others, since clearing them is "
-#~ "not free: the towns located for the :ref:`maps <maps>`, the date "
-#~ "telemetry data were last sent, and the requests recorded by the debug "
-#~ "bar. They can only be cleared one by one, with "
-#~ "the :ref:`galette:cache:clear command <cli_cache_clear>`, which also "
-#~ "lists what each cache holds."
-#~ msgstr ""
-#~ "Certains caches ne sont pas vidés avec les autres, car les vider n'est "
-#~ "pas anodin : les villes localisées pour les :ref:`cartes <maps>`, la date "
-#~ "du dernier envoi de télémétrie, et les requêtes enregistrées par la barre "
-#~ "de débogage. Ils ne peuvent être vidés qu'un par un, avec "
-#~ "la :ref:`commande galette:cache:clear <cli_cache_clear>`, qui liste aussi "
-#~ "ce que contient chaque cache."
+#~ "Le super administrateur peut se connecter en maintenance. Auparavant, la "
+#~ "page de connexion elle-même était remplacée par le message de "
+#~ "maintenance, et personne ne pouvait se connecter."
 
 #~ msgid ""
 #~ "Try to keep things as simple as possible. For example, if you want to "
