@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: 2026-12-21 10:11+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -31,11 +31,18 @@ msgstr ""
 "Följ bara anvisningarna nedan om du vet vad du gör ... ”Ledningen ansvarar "
 "inte för eventuella [...]” :D"
 
-#: ../usermanual/avancee.rst:12
+#: ../usermanual/avancee.rst:11
+msgid ""
+"The **Advanced configuration** and **Administration tools** pages of the "
+"**Configuration** menu are described in :ref:`advanced configuration "
+"<advanced_config>`."
+msgstr ""
+
+#: ../usermanual/avancee.rst:14
 msgid "Adapt to your graphical chart"
 msgstr "Anpassa färgschemat"
 
-#: ../usermanual/avancee.rst:14
+#: ../usermanual/avancee.rst:16
 msgid ""
 "If you are comfortable with CSS stylesheets, you can adapt Galette CSS to "
 "fit your own colors. To achieve that, it is strongly discouraged to edit "
@@ -49,7 +56,7 @@ msgstr ""
 "``webroot/themes/default`` och lägg dina stilar där. Filen inkluderas "
 "automatiskt."
 
-#: ../usermanual/avancee.rst:16
+#: ../usermanual/avancee.rst:18
 msgid ""
 "Try to keep things as simple as possible. For example, if you want to change "
 "association name color (displayed under its logo, in the menu and on top of "
@@ -62,7 +69,7 @@ msgstr ""
 "offentliga sidor, finns CSS-regeln `.ui.block.brand.header` i Galette och "
 "den definierar flera parametrar. I din stilmall behöver du då bara följande:"
 
-#: ../usermanual/avancee.rst:24
+#: ../usermanual/avancee.rst:26
 msgid ""
 "This will be enough to display your association name in red. Note that local "
 "CSS file and all issues it may cause will not be taken into account by the "
@@ -72,7 +79,7 @@ msgstr ""
 "teamet inte hanterar den lokala CSS-filen eller problem som den orsakar. "
 "Ingen support ges för den."
 
-#: ../usermanual/avancee.rst:26
+#: ../usermanual/avancee.rst:28
 msgid ""
 "You also can override the print stylesheet, just create a "
 "``galette_print_local.css`` file."
@@ -80,11 +87,11 @@ msgstr ""
 "Du kan också åsidosätta stilmallen för utskrift genom att skapa en fil med "
 "namnet ``galette_print_local.css``."
 
-#: ../usermanual/avancee.rst:29
+#: ../usermanual/avancee.rst:31
 msgid "Add and change strings"
 msgstr "Lägg till och ändra strängar"
 
-#: ../usermanual/avancee.rst:31
+#: ../usermanual/avancee.rst:33
 msgid ""
 "It is possible if needed to customize translated strings in Galette - "
 "without editing any Galette source file. Just create a ``galette_{mylang}"
@@ -99,7 +106,7 @@ msgstr ""
 "eller `en_US`. Filen måste innehålla en enkel PHP-array med originalsträngen "
 "från Galettes källkod som index."
 
-#: ../usermanual/avancee.rst:33
+#: ../usermanual/avancee.rst:35
 msgid ""
 "As example,  we want to change the \"Password\" string on the login page in "
 "french, translated as `Mot de passe :`. The original string is `Password:` "
@@ -114,7 +121,7 @@ msgstr ""
 "index.html.twig``. Vi skapar då ``galette_fr_FR.utf8_local_lang.php`` med "
 "följande innehåll:"
 
-#: ../usermanual/avancee.rst:41
+#: ../usermanual/avancee.rst:43
 msgid ""
 "Since Galette uses a cache system for translations, changes may not be "
 "visible immediately; you may have to restart PHP (or to clear cache). It is "
@@ -126,7 +133,7 @@ msgstr ""
 "originalsträngen exakt, inklusive skiljetecken, och använd omvänt snedstreck "
 "för att skydda enkla citattecken i alla strängar."
 
-#: ../usermanual/avancee.rst:43
+#: ../usermanual/avancee.rst:45
 msgid ""
 "You also can override langs for plugins using the same method, just place "
 "the file in plugins lang directory and name it ``{plugin}_{mylang}"
@@ -138,7 +145,7 @@ msgstr ""
 "_local_lang.php``, där `{plugin}` är det routningsnamn som anges i filen "
 "``_define.php``."
 
-#: ../usermanual/avancee.rst:45
+#: ../usermanual/avancee.rst:47
 msgid ""
 "This will work only if you use Galette translation features, and not with "
 "native gettext."
@@ -146,11 +153,11 @@ msgstr ""
 "Det här fungerar bara om du använder Galettes översättningsfunktioner och "
 "inte inbyggd gettext."
 
-#: ../usermanual/avancee.rst:48
+#: ../usermanual/avancee.rst:50
 msgid "Change session lifetime"
 msgstr "Ändra sessionens livslängd"
 
-#: ../usermanual/avancee.rst:52
+#: ../usermanual/avancee.rst:54
 msgid ""
 "The session lifetime is a setting stored in database, "
 "``pref_session_timeout``, reachable from the :ref:`advanced configuration "
@@ -162,7 +169,7 @@ msgstr ""
 "konfiguration <advanced_config>`. Konstanten ``GALETTE_TIMEOUT`` fungerar "
 "fortfarande och har företräde."
 
-#: ../usermanual/avancee.rst:54
+#: ../usermanual/avancee.rst:56
 msgid ""
 "Per default, Galette will create session with default lifetime duration (and "
 "it seems browsers act differently in this case). Set "
@@ -176,7 +183,7 @@ msgstr ""
 "<advanced_config>`. Värdet anges i sekunder och ``0`` betyder tills "
 "webbläsaren stängs."
 
-#: ../usermanual/avancee.rst:56
+#: ../usermanual/avancee.rst:58
 msgid ""
 "If the ``GALETTE_TIMEOUT`` constant is still declared in :ref:`behavior "
 "configuration <behavior>`, it takes precedence and the setting shows as "
@@ -187,11 +194,11 @@ msgstr ""
 "inställningen visas som *låst*. Ta bort den ur filen för att hantera "
 "livslängden från sidan."
 
-#: ../usermanual/avancee.rst:61
+#: ../usermanual/avancee.rst:63
 msgid "Change maximum upload size"
 msgstr "Ändra största uppladdningsstorlek"
 
-#: ../usermanual/avancee.rst:65
+#: ../usermanual/avancee.rst:67
 msgid ""
 "Each kind of upload has a maximum size of its own, stored in database. It "
 "used to be a single value, the same for every one of them, that could only "
@@ -201,7 +208,7 @@ msgstr ""
 "Tidigare fanns ett enda värde för alla typer, och det kunde bara ändras "
 "genom att redigera en av Galettes källfiler."
 
-#: ../usermanual/avancee.rst:67
+#: ../usermanual/avancee.rst:69
 msgid ""
 "Every file Galette accepts has a maximum size, and each kind of upload "
 "carries its own setting, reachable from the :ref:`advanced configuration "
@@ -211,7 +218,7 @@ msgstr ""
 "uppladdning har en egen inställning på sidan för :ref:`avancerad "
 "konfiguration <advanced_config>`. Värdena anges i kilobyte."
 
-#: ../usermanual/avancee.rst:69
+#: ../usermanual/avancee.rst:71
 msgid ""
 "``pref_upload_size_images``: member pictures, association logo and card logo "
 "- and the pictures of the plugins that rely on the same mechanism. Defaults "
@@ -221,7 +228,7 @@ msgstr ""
 "logotyp samt bilder i insticksmoduler som använder samma mekanism. "
 "Standardvärdet är ``2048``,"
 
-#: ../usermanual/avancee.rst:70
+#: ../usermanual/avancee.rst:72
 msgid ""
 "``pref_upload_size_attachments``: files attached to an :ref:`e-mailing "
 "<emailing>`. Defaults to ``2048``,"
@@ -229,7 +236,7 @@ msgstr ""
 "``pref_upload_size_attachments``: filer bifogade till ett :ref:`utskick "
 "<emailing>`. Standardvärdet är ``2048``,"
 
-#: ../usermanual/avancee.rst:71
+#: ../usermanual/avancee.rst:73
 msgid ""
 "``pref_upload_size_documents``: the documents of the association. Defaults "
 "to ``2048``,"
@@ -237,7 +244,7 @@ msgstr ""
 "``pref_upload_size_documents``: föreningens dokument. Standardvärdet är "
 "``2048``,"
 
-#: ../usermanual/avancee.rst:72
+#: ../usermanual/avancee.rst:74
 msgid ""
 "``pref_upload_size_imports``: the CSV files handed to the members import. "
 "Defaults to ``2048``,"
@@ -245,7 +252,7 @@ msgstr ""
 "``pref_upload_size_imports``: CSV-filer som används vid medlemsimport. "
 "Standardvärdet är ``2048``,"
 
-#: ../usermanual/avancee.rst:73
+#: ../usermanual/avancee.rst:75
 msgid ""
 "``pref_upload_size_dynamic_files``: the files stored in a :ref:`dynamic "
 "field <dynamic_fields>` that declares no size of its own. A field that "
@@ -255,7 +262,7 @@ msgstr ""
 "fält <dynamic_fields>` utan egen storleksgräns. Om fältet har en egen gräns "
 "används den. Standardvärdet är ``1024``."
 
-#: ../usermanual/avancee.rst:75
+#: ../usermanual/avancee.rst:77
 msgid ""
 "Limits are in kilobytes; and displayed in the unit that fits, so the "
 "``2048`` above reads as *2 Mo*."
@@ -263,7 +270,7 @@ msgstr ""
 "Gränserna anges i kilobyte och visas i lämplig enhet. Värdet ``2048`` ovan "
 "visas därför som *2 Mo*."
 
-#: ../usermanual/avancee.rst:79
+#: ../usermanual/avancee.rst:81
 msgid ""
 "PHP has the last word. A file bigger than ``upload_max_filesize``, or a form "
 "bigger than ``post_max_size``, never reaches Galette whatever these settings "
@@ -277,7 +284,7 @@ msgstr ""
 "ett par megabyte. Höj dem först i ``php.ini``, annars får du bara ett fel "
 "som Galette aldrig ser."
 
-#: ../usermanual/avancee.rst:81
+#: ../usermanual/avancee.rst:83
 msgid ""
 "Attachments deserve a thought of their own before you raise them: a heavy "
 "file is sent to **every** recipient of the mailing, it weighs on your own "
@@ -290,61 +297,11 @@ msgstr ""
 "mycket som mottagarnas och ökar risken att meddelandet klassas som "
 "skräppost. En länk till filen är ofta ett bättre val."
 
-#: ../usermanual/avancee.rst:87
-msgid "Change allowed file extensions"
-msgstr "Ändra tillåtna filändelser"
-
-#: ../usermanual/avancee.rst:91
-msgid ""
-"Documents, files attached to an :ref:`e-mailing <emailing>` and files stored "
-"in a :ref:`dynamic field <dynamic_fields>` are only accepted when their "
-"extension is in the list set by ``pref_upload_extensions``, reachable from "
-"the :ref:`advanced configuration <advanced_config>` page."
-msgstr ""
-"Dokument, filer bifogade till ett :ref:`utskick <emailing>` och filer i "
-"ett :ref:`dynamiskt fält <dynamic_fields>` godtas bara om filändelsen finns "
-"i listan som anges av ``pref_upload_extensions`` på sidan "
-"för :ref:`avancerad konfiguration <advanced_config>`."
-
-#: ../usermanual/avancee.rst:93
-msgid ""
-"Extensions are separated by spaces, without their dot. The default list "
-"holds office documents, pictures, text and zip archives:"
-msgstr ""
-"Filändelserna skiljs åt med blanksteg och anges utan punkt. Standardlistan "
-"innehåller kontorsdokument, bilder, text och zip-arkiv:"
-
-#: ../usermanual/avancee.rst:99
-msgid ""
-"Add the extensions your association needs, or remove those it does not want "
-"to receive. An empty list lets any extension in."
-msgstr ""
-"Lägg till de filändelser föreningen behöver eller ta bort dem ni inte vill "
-"ta emot. En tom lista tillåter alla filändelser."
-
-#: ../usermanual/avancee.rst:101
-msgid ""
-"Member pictures, logos and CSV imports are not concerned: they keep the "
-"fixed list of formats they can work with."
-msgstr ""
-"Medlemsbilder, logotyper och CSV-importer berörs inte. De behåller sina "
-"fasta listor över format som stöds."
-
-#: ../usermanual/avancee.rst:105
-msgid ""
-"Files a web server could run, such as ``.php`` ones, are always refused, "
-"whatever the list says. Adding such an extension to the list is refused as "
-"well."
-msgstr ""
-"Filer som en webbserver kan köra, till exempel filer med ändelsen ``.php``, "
-"avvisas alltid, oavsett vad listan säger. Det går inte heller att lägga till "
-"sådana filändelser i listan."
-
-#: ../usermanual/avancee.rst:111
+#: ../usermanual/avancee.rst:89
 msgid "Log IP addresses behind a proxy"
 msgstr "Logga IP-adresser bakom en proxy"
 
-#: ../usermanual/avancee.rst:113
+#: ../usermanual/avancee.rst:91
 msgid ""
 "If your Galette instance is behind a proxy, IP address stored in history "
 "will be the proxy one, and not the user one :("
@@ -352,7 +309,7 @@ msgstr ""
 "Om din Galette-instans finns bakom en proxy blir IP-adressen som lagras i "
 "historiken proxyns adress i stället för användarens :("
 
-#: ../usermanual/avancee.rst:117
+#: ../usermanual/avancee.rst:95
 msgid ""
 "The proxy depth is a setting stored in database, "
 "``pref_x_forwarded_for_index``, reachable from the :ref:`advanced "
@@ -364,7 +321,7 @@ msgstr ""
 "konfiguration <advanced_config>`. Konstanten "
 "``GALETTE_X_FORWARDED_FOR_INDEX`` fungerar fortfarande och har företräde."
 
-#: ../usermanual/avancee.rst:119
+#: ../usermanual/avancee.rst:97
 msgid ""
 "To fix that, set ``pref_x_forwarded_for_index`` from the :ref:`advanced "
 "configuration <advanced_config>` page. Each proxy server appends its own "
@@ -379,7 +336,7 @@ msgstr ""
 "proxy ska värdet alltså vara ``1``. Värdet ``0``, som är standard, stänger "
 "av uppslagningen helt."
 
-#: ../usermanual/avancee.rst:123
+#: ../usermanual/avancee.rst:101
 msgid ""
 "For security reasons, leave it to ``0`` if your instance is not behind a "
 "proxy! Anyone could otherwise send an ``X-Forwarded-For`` header of their "
@@ -389,7 +346,7 @@ msgstr ""
 "proxy! Annars kan vem som helst skicka ett eget ``X-Forwarded-For``-huvud "
 "och få det loggat i stället för sin adress."
 
-#: ../usermanual/avancee.rst:125
+#: ../usermanual/avancee.rst:103
 msgid ""
 "If the ``GALETTE_X_FORWARDED_FOR_INDEX`` constant is still declared "
 "in :ref:`behavior configuration <behavior>`, it takes precedence and the "
@@ -399,11 +356,11 @@ msgstr ""
 "i :ref:`beteendekonfigurationen <behavior>` har den företräde och "
 "inställningen visas som *låst*."
 
-#: ../usermanual/avancee.rst:130
+#: ../usermanual/avancee.rst:108
 msgid "Display Galette in another site"
 msgstr "Visa Galette på en annan webbplats"
 
-#: ../usermanual/avancee.rst:134
+#: ../usermanual/avancee.rst:112
 msgid ""
 "By default, browsers refuse to display Galette inside a frame (an "
 "``<iframe>``) of another website. This protects your users from "
@@ -415,7 +372,7 @@ msgstr ""
 "fientlig sida döljer Galette under sina egna knappar så att användarna "
 "klickar utan att veta om det."
 
-#: ../usermanual/avancee.rst:136
+#: ../usermanual/avancee.rst:114
 msgid ""
 "To embed Galette pages in the website of your association - the public "
 "members list, or the subscription form - set ``pref_csp_frame_ancestors`` "
@@ -428,13 +385,13 @@ msgstr ""
 "<advanced_config>`. Värdet är en lista över webbplatser som får visa "
 "Galette, åtskilda med blanksteg."
 
-#: ../usermanual/avancee.rst:138
+#: ../usermanual/avancee.rst:116
 msgid "``'self'``: Galette itself. This is the default, keep it in the list,"
 msgstr ""
 "``'self'``: Galette självt. Detta är standardvärdet och ska vara kvar i "
 "listan,"
 
-#: ../usermanual/avancee.rst:139
+#: ../usermanual/avancee.rst:117
 msgid ""
 "``https://www.example.org``: a website, with its scheme. A port can be "
 "added: ``https://www.example.org:8443``,"
@@ -442,15 +399,15 @@ msgstr ""
 "``https://www.example.org``: en webbplats med sitt schema. En port kan "
 "läggas till: ``https://www.example.org:8443``,"
 
-#: ../usermanual/avancee.rst:140
+#: ../usermanual/avancee.rst:118
 msgid "``https://*.example.org``: every sub-domain of a website,"
 msgstr "``https://*.example.org``: alla underdomäner till en webbplats,"
 
-#: ../usermanual/avancee.rst:141
+#: ../usermanual/avancee.rst:119
 msgid "``'none'``: no website at all, not even Galette. It must be used alone."
 msgstr "``'none'``: ingen webbplats, inte ens Galette. Måste användas ensamt."
 
-#: ../usermanual/avancee.rst:143
+#: ../usermanual/avancee.rst:121
 msgid ""
 "For instance, ``'self' https://www.my-association.org`` lets the website of "
 "your association embed Galette. The quotes around ``'self'`` and ``'none'`` "
@@ -460,7 +417,7 @@ msgstr ""
 "webbplats bädda in Galette. Citattecknen runt ``'self'`` och ``'none'`` "
 "krävs."
 
-#: ../usermanual/avancee.rst:147
+#: ../usermanual/avancee.rst:125
 msgid ""
 "Only list websites you trust: a website allowed here can display Galette "
 "pages to your logged in users."
@@ -468,7 +425,7 @@ msgstr ""
 "Ta bara med webbplatser du litar på. En webbplats som tillåts här kan visa "
 "Galettes sidor för inloggade användare."
 
-#: ../usermanual/avancee.rst:149
+#: ../usermanual/avancee.rst:127
 msgid ""
 "If the ``GALETTE_CSP_FRAME_ANCESTORS`` constant is declared "
 "in :ref:`behavior configuration <behavior>`, it takes precedence and the "
@@ -478,11 +435,11 @@ msgstr ""
 "i :ref:`beteendekonfigurationen <behavior>` har den företräde och "
 "inställningen visas som *låst*."
 
-#: ../usermanual/avancee.rst:154
+#: ../usermanual/avancee.rst:132
 msgid "Script protection"
 msgstr "Skriptbaserat skydd"
 
-#: ../usermanual/avancee.rst:158
+#: ../usermanual/avancee.rst:136
 msgid ""
 "Galette tells browsers which scripts its pages are allowed to run, and which "
 "sites they may load contents from or send data to: this is its *Content "
@@ -496,7 +453,7 @@ msgstr ""
 "en sida finns inte med i listan. Webbläsaren vägrar köra det och det kan "
 "inte skicka medlemmarnas data vidare."
 
-#: ../usermanual/avancee.rst:160
+#: ../usermanual/avancee.rst:138
 msgid ""
 "The ``pref_csp_enforce`` setting, on the :ref:`advanced configuration "
 "<advanced_config>` page, sets how strict browsers are:"
@@ -504,12 +461,12 @@ msgstr ""
 "Inställningen ``pref_csp_enforce`` på sidan för :ref:`avancerad "
 "konfiguration <advanced_config>` avgör hur strikta webbläsarna ska vara."
 
-#: ../usermanual/avancee.rst:162
+#: ../usermanual/avancee.rst:140
 msgid "on, the default: scripts and sites that are not allowed are blocked,"
 msgstr ""
 "På, standardvärdet, blockerar skript och webbplatser som inte är tillåtna,"
 
-#: ../usermanual/avancee.rst:163
+#: ../usermanual/avancee.rst:141
 msgid ""
 "off: they are not blocked, browsers only report them. Protection against "
 "framing by other websites, described above, still applies."
@@ -517,7 +474,7 @@ msgstr ""
 "Av blockerar dem inte, utan webbläsaren rapporterar dem bara. Skyddet mot "
 "inramning av andra webbplatser som beskrivs ovan gäller fortfarande."
 
-#: ../usermanual/avancee.rst:165
+#: ../usermanual/avancee.rst:143
 msgid ""
 "Whatever the mode, each problem met by a browser is written to Galette logs, "
 "as a warning starting with ``CSP violation`` - or ``CSP violation (report "
@@ -527,7 +484,7 @@ msgstr ""
 "Galettes loggar. Den börjar med ``CSP violation``, eller ``CSP violation "
 "(report only)`` när inställningen är avstängd."
 
-#: ../usermanual/avancee.rst:167
+#: ../usermanual/avancee.rst:145
 msgid ""
 "If a page stops working, for instance after an upgrade to 2.0.0, look for "
 "these warnings in the logs:"
@@ -535,7 +492,7 @@ msgstr ""
 "Om en sida slutar fungera, till exempel efter en uppgradering till 2.0.0, "
 "leta efter följande varningar i loggarna:"
 
-#: ../usermanual/avancee.rst:169
+#: ../usermanual/avancee.rst:147
 msgid ""
 "a site used by your ``tracking.js`` file must be :ref:`declared "
 "<external_stats>`,"
@@ -543,7 +500,7 @@ msgstr ""
 "en webbplats som används av filen ``tracking.js`` måste vara :ref:`angiven "
 "<external_stats>`,"
 
-#: ../usermanual/avancee.rst:170
+#: ../usermanual/avancee.rst:148
 msgid ""
 "a plugin may not be ready yet: update it, or tell its authors which page "
 "fails and the warning you got."
@@ -551,7 +508,7 @@ msgstr ""
 "en insticksmodul kanske inte är redo ännu. Uppdatera den eller berätta för "
 "utvecklarna vilken sida som inte fungerar och vilken varning du fick."
 
-#: ../usermanual/avancee.rst:174
+#: ../usermanual/avancee.rst:152
 msgid ""
 "Turning the setting off removes a protection for all your users. Only do it "
 "to keep Galette working while you fix the cause, and turn it back on as soon "
@@ -561,7 +518,7 @@ msgstr ""
 "för att hålla Galette igång medan du åtgärdar orsaken och slå på den igen så "
 "snart som möjligt."
 
-#: ../usermanual/avancee.rst:176
+#: ../usermanual/avancee.rst:154
 msgid ""
 "While the setting is off, the super administrator is reminded of it on the "
 "dashboard."
@@ -569,7 +526,7 @@ msgstr ""
 "Så länge inställningen är avstängd påminns superadministratören om det på "
 "kontrollpanelen."
 
-#: ../usermanual/avancee.rst:178
+#: ../usermanual/avancee.rst:156
 msgid ""
 "Administrators are reminded of it as well, even though only the super "
 "administrator can turn the setting back on."
@@ -577,7 +534,7 @@ msgstr ""
 "Även administratörer får en påminnelse, trots att bara superadministratören "
 "kan slå på inställningen igen."
 
-#: ../usermanual/avancee.rst:180
+#: ../usermanual/avancee.rst:158
 msgid ""
 "If the ``GALETTE_CSP_ENFORCE`` constant is declared in :ref:`behavior "
 "configuration <behavior>`, it takes precedence and the setting shows as "
@@ -586,11 +543,11 @@ msgstr ""
 "Om konstanten ``GALETTE_CSP_ENFORCE`` anges i :ref:`beteendekonfigurationen "
 "<behavior>` har den företräde och inställningen visas som *låst*."
 
-#: ../usermanual/avancee.rst:185
+#: ../usermanual/avancee.rst:163
 msgid "External stats"
 msgstr "Extern statistik"
 
-#: ../usermanual/avancee.rst:189
+#: ../usermanual/avancee.rst:167
 msgid ""
 "Many statistics platforms rely on an extra  Javascript block to work. You "
 "can create a ``tracking.js`` file under ``webroot/themes/default`` "
@@ -600,7 +557,7 @@ msgstr ""
 "filen ``tracking.js`` i katalogen ``webroot/themes/default`` så inkluderas "
 "den automatiskt."
 
-#: ../usermanual/avancee.rst:191
+#: ../usermanual/avancee.rst:169
 msgid ""
 "Galette uses Javascript to work. If the code you add in the ``tracking.js`` "
 "file is incorrect, this may break Galette!"
@@ -608,7 +565,7 @@ msgstr ""
 "Galette använder JavaScript för att fungera. Om koden du lägger i filen "
 "``tracking.js`` är felaktig kan Galette sluta fungera!"
 
-#: ../usermanual/avancee.rst:195
+#: ../usermanual/avancee.rst:173
 msgid ""
 "Galette restricts the sites its pages can load scripts from or send data to, "
 "so that a malicious script injected in a page can neither run nor send data "
@@ -628,7 +585,7 @@ msgstr ""
 "association.org``. Flera adresser kan anges med blanksteg emellan. ``https://"
 "*.example.org`` står för alla underdomäner till en webbplats."
 
-#: ../usermanual/avancee.rst:197
+#: ../usermanual/avancee.rst:175
 msgid ""
 "Only list services you trust: the code they serve runs in Galette pages, "
 "with the rights of the logged in user."
@@ -636,7 +593,7 @@ msgstr ""
 "Ange bara tjänster du litar på. Koden de tillhandahåller körs på Galettes "
 "sidor med den inloggade användarens behörigheter."
 
-#: ../usermanual/avancee.rst:199
+#: ../usermanual/avancee.rst:177
 msgid ""
 "If the ``GALETTE_CSP_EXTERNAL_SOURCES`` constant is declared "
 "in :ref:`behavior configuration <behavior>`, it takes precedence and the "
@@ -646,11 +603,11 @@ msgstr ""
 "i :ref:`beteendekonfigurationen <behavior>` har den företräde och "
 "inställningen visas som *låst*."
 
-#: ../usermanual/avancee.rst:204
+#: ../usermanual/avancee.rst:182
 msgid "CSV exports"
 msgstr "CSV-exporter"
 
-#: ../usermanual/avancee.rst:208
+#: ../usermanual/avancee.rst:186
 msgid ""
 "You can setup parameted exports with a `YAML <https://yaml.org/>`_ file "
 "instead of an XML one."
@@ -658,7 +615,7 @@ msgstr ""
 "Du kan konfigurera parameterstyrda exporter med en `YAML <https://yaml.org/"
 ">`_-fil i stället för en XML-fil."
 
-#: ../usermanual/avancee.rst:210
+#: ../usermanual/avancee.rst:188
 msgid ""
 "Galette provides a parameted CSV exports system. Only one parameted export "
 "is provided, but you can add your own to the ``config/exports.yaml`` file."
@@ -666,7 +623,7 @@ msgstr ""
 "Galette har ett system för parameterstyrda CSV-exporter. En sådan export "
 "medföljer, men du kan lägga till egna i filen ``config/exports.yaml``."
 
-#: ../usermanual/avancee.rst:214
+#: ../usermanual/avancee.rst:192
 msgid ""
 "Legacy XML configuration file is still supported; if a duplicate identifier "
 "is found, YAML file takes precedence."
@@ -674,11 +631,11 @@ msgstr ""
 "Den äldre XML-konfigurationen stöds fortfarande. Om en identifierare "
 "förekommer flera gånger har YAML-filen företräde."
 
-#: ../usermanual/avancee.rst:216
+#: ../usermanual/avancee.rst:194
 msgid "Let's examine existing \"cotisations\" parameted export:"
 msgstr "Vi tittar på den befintliga parameterstyrda exporten ”cotisations”:"
 
-#: ../usermanual/avancee.rst:240
+#: ../usermanual/avancee.rst:218
 msgid ""
 "each array entry is a unique identifier, lowercase without spaces or special "
 "character"
@@ -686,7 +643,7 @@ msgstr ""
 "varje post i matrisen är en unik identifierare med gemener och utan "
 "blanksteg eller specialtecken"
 
-#: ../usermanual/avancee.rst:241
+#: ../usermanual/avancee.rst:219
 msgid ""
 "`name` and `description` are mandatory as used to display each parameted "
 "export in the user interface"
@@ -694,11 +651,11 @@ msgstr ""
 "`name` och `description` krävs för att visa varje parameterstyrd export i "
 "gränssnittet"
 
-#: ../usermanual/avancee.rst:242
+#: ../usermanual/avancee.rst:220
 msgid "`filename` sets the filename for output file"
 msgstr "`filename` anger utdatafilens namn"
 
-#: ../usermanual/avancee.rst:243
+#: ../usermanual/avancee.rst:221
 msgid ""
 "`query` is the query to execute, it's mandatory. There is no other "
 "limitation than the SQL engine ones, except you cannot send them any "
@@ -708,15 +665,15 @@ msgstr ""
 "begränsningar finns bara en begränsning till, nämligen att inga parametrar "
 "kan skickas till den."
 
-#: ../usermanual/avancee.rst:244
+#: ../usermanual/avancee.rst:222
 msgid "`headers` manages columns titles:"
 msgstr "`headers` styr kolumnrubrikerna:"
 
-#: ../usermanual/avancee.rst:246
+#: ../usermanual/avancee.rst:224
 msgid "like in the above example, an array of columns titles of your own"
 msgstr "som i exemplet ovan, en matris med egna kolumnrubriker"
 
-#: ../usermanual/avancee.rst:247
+#: ../usermanual/avancee.rst:225
 msgid ""
 "if not present, Galette fields names will be exported. You can use named "
 "columns in your SQL query (``SELECT nom_adh AS \"Column title\" FROM ...``)"
@@ -724,105 +681,48 @@ msgstr ""
 "om värdet saknas exporteras Galettes fältnamn. Du kan namnge kolumner i SQL-"
 "frågan (``SELECT nom_adh AS \"Column title\" FROM ...``)"
 
-#: ../usermanual/avancee.rst:248
+#: ../usermanual/avancee.rst:226
 msgid "set to false (``headers: false``) to disable column headers output"
 msgstr "ange false (``headers: false``) för att utelämna kolumnrubriker"
 
-#: ../usermanual/avancee.rst:250
+#: ../usermanual/avancee.rst:228
 msgid ""
 "`separator` is the CSV separator that will be used. Possible values are:"
 msgstr ""
 "`separator` anger vilken avgränsare som används i CSV-filen. Möjliga värden "
 "är"
 
-#: ../usermanual/avancee.rst:252
+#: ../usermanual/avancee.rst:230
 msgid "semicolon (``;``) - default"
 msgstr "semikolon (``;``), standardvärdet"
 
-#: ../usermanual/avancee.rst:253
+#: ../usermanual/avancee.rst:231
 msgid "comma (``,``)"
 msgstr "kommatecken (``,``)"
 
-#: ../usermanual/avancee.rst:254
+#: ../usermanual/avancee.rst:232
 msgid "tabulation character (``\\t``)"
 msgstr "tabbtecken (``\\t``)"
 
-#: ../usermanual/avancee.rst:256
+#: ../usermanual/avancee.rst:234
 msgid "`quote` either double quote - default - or simple quote character"
 msgstr ""
 "`quote` anger antingen dubbla citattecken, som är standard, eller enkla "
 "citattecken"
 
-#: ../usermanual/avancee.rst:257
+#: ../usermanual/avancee.rst:235
 msgid "to disable an export, you can add ``inactive: true``"
 msgstr "för att inaktivera en export kan du lägga till ``inactive: true``"
 
-#: ../usermanual/avancee.rst:262
-msgid "Administration tools"
-msgstr "Administrationsverktyg"
-
-#: ../usermanual/avancee.rst:266
-msgid ""
-"All the admin tools operations are destructive, use them with caution, and "
-"**make sure you did a database backup** before!"
-msgstr ""
-"Alla åtgärder i administrationsverktygen är destruktiva. Använd dem "
-"försiktigt och **se till att säkerhetskopiera databasen** först!"
-
-#: ../usermanual/avancee.rst:268
-msgid "There are a few tools provided for Galette admin that permits to:"
-msgstr "Galette har några verktyg för administratörer som kan användas för att"
-
-#: ../usermanual/avancee.rst:270
-msgid ""
-"**reinitialize mailings contents** will reset all emails contents to default "
-"values,"
-msgstr ""
-"**återställa innehållet i utskick** till standardvärdena för alla e-"
-"postmeddelanden,"
-
-#: ../usermanual/avancee.rst:271
-msgid ""
-"**reinitialize fields configuration** will reset all members core fields to "
-"their default value. This does not imply dynamic fields,"
-msgstr ""
-"**återställa fältkonfigurationen** för alla medlemmars grundfält till "
-"standardvärdena. Dynamiska fält berörs inte,"
-
-#: ../usermanual/avancee.rst:272
-msgid ""
-"**reinitialize PDF models** will reset all PDF models to default values,"
-msgstr "**återställa PDF-mallar** till standardvärdena för alla PDF-mallar,"
-
-#: ../usermanual/avancee.rst:273
-msgid ""
-"**generate empty logins and passwords** those information are required to "
-"improve security, but sometimes missing (if you import a CSV for example). "
-"This feature will set random values as login and password fields that would "
-"be empty in database."
-msgstr ""
-"**generera inloggningsnamn och lösenord för tomma fält**. Uppgifterna behövs "
-"för säkerheten men kan saknas, till exempel efter en CSV-import. Funktionen "
-"fyller tomma inloggningsnamns- och lösenordsfält i databasen med "
-"slumpmässiga värden."
-
-#: ../usermanual/avancee.rst:274
-msgid ""
-"**Fix dynamic fields dates format** will convert all dynamic fields dates to "
-"the new format (see :ref:`dynamic fields <dynamic_fields>`)."
-msgstr ""
-"**Rätta datumformatet för dynamiska fält** genom att konvertera alla datum i "
-"dessa fält till det nya formatet (se :ref:`dynamiska fält <dynamic_fields>`)."
-
-#: ../usermanual/avancee.rst:279
+#: ../usermanual/avancee.rst:240
 msgid "Draining the mail queue"
 msgstr "Töm e-postkön"
 
-#: ../usermanual/avancee.rst:285
+#: ../usermanual/avancee.rst:246
 msgid "Use **one** drainer at a time!"
 msgstr "Använd **en** köhanterare åt gången!"
 
-#: ../usermanual/avancee.rst:287
+#: ../usermanual/avancee.rst:248
 msgid ""
 "Nothing prevents two of them from picking the same pending recipients at the "
 "same moment, message would be sent twice - and that could cause other errors "
@@ -832,7 +732,7 @@ msgstr ""
 "samtidigt. Då skickas meddelandet två gånger, vilket även kan orsaka andra "
 "fel."
 
-#: ../usermanual/avancee.rst:289
+#: ../usermanual/avancee.rst:250
 msgid ""
 "As soon as an hourly or daily :ref:`sending limit <mail_throttling>` is set, "
 "Galette stops sending mass mailings and reminders in a single page load. It "
@@ -843,7 +743,7 @@ msgstr ""
 "anges slutar Galette skicka massutskick och påminnelser under en enda "
 "sidinläsning. En post per mottagare läggs i databasen och kön töms stegvis."
 
-#: ../usermanual/avancee.rst:291
+#: ../usermanual/avancee.rst:252
 msgid ""
 "The progress page does it from your browser, which is enough most of the "
 "time, but it requires that page to stay open. Two other drainers are "
@@ -853,15 +753,22 @@ msgstr ""
 "vara öppen. Det finns två andra köhanterare och ingen av dem kräver att "
 "någon är inloggad."
 
-#: ../usermanual/avancee.rst:293
+#: ../usermanual/avancee.rst:254
 msgid "A cron script, next to the reminders one:"
 msgstr "Ett cron-skript, bredvid skriptet för påminnelser:"
 
-#: ../usermanual/avancee.rst:299
+#: ../usermanual/avancee.rst:260
 msgid "And a console command, :doc:`from the command line </command-line>`:"
 msgstr "Och ett konsolkommando, :doc:`från kommandoraden </command-line>`:"
 
-#: ../usermanual/avancee.rst:305
+#: ../usermanual/avancee.rst:266
+msgid ""
+"The :ref:`cron command <cli_cron>` drains the queue as well, along with the "
+"other scheduled tasks of Galette, and without asking anything: a single cron "
+"task is then enough for the whole instance."
+msgstr ""
+
+#: ../usermanual/avancee.rst:268
 msgid ""
 "The command asks for confirmation before sending anything, since the feature "
 "is still in alpha. Add ``--force`` to skip the question, which is what a "
@@ -871,7 +778,7 @@ msgstr ""
 "fortfarande är i alfastadiet. Lägg till ``--force`` för att hoppa över "
 "frågan, vilket behövs när kommandot körs från cron."
 
-#: ../usermanual/avancee.rst:307
+#: ../usermanual/avancee.rst:270
 msgid ""
 "Both send batch after batch, waiting the configured delay between two "
 "messages, until the queue is empty or the quota is reached. They stop rather "
@@ -883,7 +790,7 @@ msgstr ""
 "nås och skickar resten nästa gång de körs. Därför behöver de köras "
 "regelbundet."
 
-#: ../usermanual/avancee.rst:311
+#: ../usermanual/avancee.rst:274
 msgid ""
 "Like the reminders script, ``cron/mailing_queue.php`` needs the address of "
 "your instance, since it runs with no incoming request to guess it from. Set "
@@ -895,331 +802,11 @@ msgstr ""
 "den från. Ange ``pref_galette_url`` på sidan för :ref:`avancerad "
 "konfiguration <advanced_config>` eller behåll konstanten ``GALETTE_URI``."
 
-#: ../usermanual/avancee.rst:316
-msgid "Advanced configuration"
-msgstr "Avancerad konfiguration"
-
-#: ../usermanual/avancee.rst:320
-msgid ""
-"The settings form only shows a curated set of settings. The **Configuration "
-"> Advanced configuration** entry lists them **all**, one row per setting, "
-"including those that have no place on the form and those that used to be "
-"reachable only by editing a PHP file."
-msgstr ""
-"Inställningsformuläret visar bara ett urval av inställningarna. "
-"**Konfiguration > Avancerad konfiguration** listar dem **alla**, en rad per "
-"inställning, även dem som saknar plats i formuläret och dem som tidigare "
-"bara kunde nås genom att redigera en PHP-fil."
-
-#: ../usermanual/avancee.rst:324
-msgid ""
-"This page can break your installation, be very careful. Values are checked, "
-"but a setting that is perfectly valid can still be wrong for your instance, "
-"and nothing asks you to confirm before storing it."
-msgstr ""
-"Den här sidan kan få installationen att sluta fungera, så var försiktig. "
-"Värdena kontrolleras, men en inställning som är helt giltig kan ändå vara "
-"fel för din instans, och inget ber om bekräftelse innan den sparas."
-
-#: ../usermanual/avancee.rst:326
-msgid "Galette advanced configuration"
-msgstr "Avancerad konfiguration i Galette"
-
-#: ../usermanual/avancee.rst:331
-msgid ""
-"Only the super administrator can reach the page, and the password is asked "
-"again before it opens. The confirmation is remembered for fifteen minutes; "
-"after that, or after a new login, it is asked again."
-msgstr ""
-"Bara superadministratören har tillgång till sidan och måste ange lösenordet "
-"igen innan den öppnas. Bekräftelsen gäller i femton minuter. Därefter, eller "
-"efter en ny inloggning, måste lösenordet anges igen."
-
-#: ../usermanual/avancee.rst:333
-msgid "Password asked before the advanced configuration page opens"
-msgstr "Lösenordet efterfrågas innan sidan för avancerad konfiguration öppnas"
-
-#: ../usermanual/avancee.rst:338
-msgid ""
-"Settings are saved **one at a time**: each row has its own **Save** button, "
-"and a **Reset to default** button appears as soon as the value differs from "
-"the one Galette ships with. Nothing is submitted for the whole page, so a "
-"mistake on one row cannot take the others with it."
-msgstr ""
-"Inställningarna sparas **en i taget**. Varje rad har en egen knapp "
-"**Spara**, och knappen **Återställ till standardvärdet** visas så snart "
-"värdet skiljer sig från Galettes standardvärde. Hela sidan skickas aldrig in "
-"på en gång, så ett fel på en rad påverkar inte de andra."
-
-#: ../usermanual/avancee.rst:340
-msgid ""
-"A value goes through the very same checks as the settings form, and is "
-"refused with the same messages: a number outside its bounds, a malformed "
-"email address, but also a change that would break a rule *between* settings, "
-"such as setting both a membership extension and a fixed beginning of "
-"membership."
-msgstr ""
-"Ett värde genomgår samma kontroller som i inställningsformuläret och avvisas "
-"med samma meddelanden. Det gäller till exempel tal utanför tillåtna gränser "
-"och felaktiga e-postadresser, men också ändringar som bryter mot en regel "
-"*mellan* inställningar, till exempel att samtidigt ange en förlängning av "
-"medlemskapet och en fast starttid för det."
-
-#: ../usermanual/avancee.rst:342
-msgid "A search field above the table filters the rows on the setting name."
-msgstr ""
-"Ett sökfält ovanför tabellen filtrerar raderna efter inställningens namn."
-
-#: ../usermanual/avancee.rst:344
-msgid "Each row carries a status, also recalled in the page legend:"
-msgstr "Varje rad har en status som också förklaras i sidans teckenförklaring"
-
-#: ../usermanual/avancee.rst:346
-msgid "**default**: never changed, the value Galette ships with,"
-msgstr ""
-"**standard**: värdet har aldrig ändrats och är det som följer med Galette,"
-
-#: ../usermanual/avancee.rst:347
-msgid ""
-"**modified**: changed from the default, here or from the settings form. It "
-"can be reset,"
-msgstr ""
-"**ändrad**: värdet har ändrats från standardvärdet här eller i "
-"inställningsformuläret. Det kan återställas,"
-
-#: ../usermanual/avancee.rst:348
-msgid ""
-"**read-only**: Galette maintains this value itself, such as a generated "
-"identifier or a date it records. It is shown for information only,"
-msgstr ""
-"**skrivskyddad**: Galette underhåller själv värdet, till exempel en "
-"genererad identifierare eller ett registrerat datum. Det visas bara som "
-"information,"
-
-#: ../usermanual/avancee.rst:349
-msgid ""
-"**secret**: a password or a token. Its value is never displayed, only "
-"whether one is set, and it is changed from the settings form,"
-msgstr ""
-"**hemlig**: ett lösenord eller en token. Värdet visas aldrig, bara om ett "
-"värde har angetts. Det ändras i inställningsformuläret,"
-
-#: ../usermanual/avancee.rst:350
-msgid ""
-"**locked**: a constant declared in :ref:`behavior.inc.php <behavior>` takes "
-"precedence over the stored value. Remove it from that file to manage the "
-"setting from here,"
-msgstr ""
-"**låst**: en konstant som anges i :ref:`behavior.inc.php <behavior>` har "
-"företräde framför det lagrade värdet. Ta bort den ur filen för att hantera "
-"inställningen här,"
-
-#: ../usermanual/avancee.rst:351
-msgid ""
-"**unknown**: a row found in database that Galette does not describe. It may "
-"come from an older version or from a plugin. It is displayed, never edited."
-msgstr ""
-"**okänd**: en rad i databasen som Galette saknar beskrivning för. Den kan "
-"komma från en äldre version eller en insticksmodul. Den visas men kan aldrig "
-"redigeras."
-
-#: ../usermanual/avancee.rst:352
-msgid ""
-"a plugin name: the setting is declared by that plugin rather than by "
-"Galette. Once the plugin is deactivated, the setting becomes **unknown** "
-"again, and keeps its value until the plugin comes back."
-msgstr ""
-"ett namn på en insticksmodul: inställningen deklareras av insticksmodulen i "
-"stället för av Galette. När modulen inaktiveras blir inställningen åter "
-"**okänd** och behåller sitt värde tills modulen aktiveras igen."
-
-#: ../usermanual/avancee.rst:354
-msgid ""
-"A setting can also carry an **alpha** label, on top of its status. It drives "
-"a feature that has not been through a release yet: it works, but it has seen "
-"little use. Try it on a test instance before your production one, and "
-"`report what you find <https://github.com/galette/galette/issues/new/"
-"choose>`_."
-msgstr ""
-"En inställning kan också ha märkningen **alfa** utöver sin status. Den styr "
-"en funktion som ännu inte har ingått i en utgåva. Funktionen fungerar men "
-"har använts lite. Prova den på en testinstans före produktionsinstansen och "
-"`rapportera dina iakttagelser <https://github.com/galette/galette/issues/new/"
-"choose>`_."
-
-#: ../usermanual/avancee.rst:356
-msgid "The statuses a setting can carry"
-msgstr "Statusvärden för en inställning"
-
-#: ../usermanual/avancee.rst:361
-msgid ""
-"A setting only shows an input when it can be edited from there. In the "
-"example below, ``pref_x_forwarded_for_index`` is locked by a constant and "
-"only displays what applies, while ``pref_session_timeout``, right after it, "
-"is editable:"
-msgstr ""
-"Ett inmatningsfält visas bara när inställningen kan redigeras här. I "
-"exemplet nedan är ``pref_x_forwarded_for_index`` låst av en konstant och "
-"visar bara det gällande värdet. Nästa inställning, ``pref_session_timeout``, "
-"kan redigeras:"
-
-#: ../usermanual/avancee.rst:363
-msgid "A locked setting, and an editable one"
-msgstr "En låst inställning och en redigerbar"
-
-#: ../usermanual/avancee.rst:368
-msgid ""
-"The **Constants** tab lists the constants ``behavior.inc.php`` understands, "
-"whether each one is currently declared, and what it is set to. It is there "
-"so you can see how the instance is configured without opening the file. A "
-"constant a setting now replaces only appears in that table while it is "
-"declared, along with a link to the setting it overrides."
-msgstr ""
-"Fliken **Konstanter** listar de konstanter som ``behavior.inc.php`` känner "
-"till, om de är deklarerade och vilka värden de har. Där kan du se hur "
-"instansen är konfigurerad utan att öppna filen. En konstant som numera "
-"ersätts av en inställning visas bara i tabellen så länge den är deklarerad, "
-"tillsammans med en länk till inställningen som den åsidosätter."
-
-#: ../usermanual/avancee.rst:370
-msgid "Constants behavior.inc.php understands"
-msgstr "Konstanter som behavior.inc.php känner till"
-
-#: ../usermanual/avancee.rst:378
-msgid "Experimental features"
-msgstr "Experimentella funktioner"
-
-#: ../usermanual/avancee.rst:380
-msgid ""
-"Some features are complete, but new enough to stay off until you decide to "
-"try them. The **Experimental features** tab lists them, with what each one "
-"requires: **Enable** turns one on for the whole instance, **Disable** turns "
-"it off again. The tab is only displayed when Galette offers such features; "
-"the only one for now is ``two-factor-required``, which offers "
-"the :ref:`compulsory two-factor authentication policies <pref_2fa>`."
-msgstr ""
-"Vissa funktioner är färdiga men så nya att de förblir avstängda tills du "
-"väljer att prova dem. Fliken **Experimentella funktioner** listar dem och "
-"vad var och en kräver. **Aktivera** slår på en funktion för hela instansen "
-"och **Inaktivera** stänger av den igen. Fliken visas bara när Galette har "
-"sådana funktioner. För närvarande finns bara ``two-factor-required``, som "
-"erbjuder :ref:`policyer för obligatorisk tvåfaktorsautentisering <pref_2fa>`."
-
-#: ../usermanual/avancee.rst:382
-msgid ""
-"A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant "
-"(see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can "
-"only be changed there. The ``galette:feature:enable``, "
-"``galette:feature:disable`` and ``galette:feature:status`` commands do the "
-"same from the command line."
-msgstr ""
-"En funktion som anges i konstanten ``GALETTE_FEATURE_FLAGS`` "
-"(se :ref:`beteendekonfigurationen <behavior>`) visas som *låst* och kan bara "
-"ändras där. Kommandona ``galette:feature:enable``, "
-"``galette:feature:disable`` och ``galette:feature:status`` gör samma sak "
-"från kommandoraden."
-
-#: ../usermanual/avancee.rst:387
-msgid "Cache"
-msgstr "Cache"
-
-#: ../usermanual/avancee.rst:391
-msgid ""
-"Galette keeps in its cache files it can build again whenever it needs them: "
-"compiled pages, the news feed, the list of available releases, and a few "
-"others. Clearing it is the first thing to try when a change does not show, "
-"after an update for example."
-msgstr ""
-"Galette lagrar filer i sin cache som kan skapas på nytt vid behov, till "
-"exempel kompilerade sidor, nyhetsflödet och listan över tillgängliga "
-"versioner. Börja med att tömma cachen när en ändring inte syns, till exempel "
-"efter en uppdatering."
-
-#: ../usermanual/avancee.rst:393
-msgid ""
-"The **Cache** tab of the advanced configuration page sums the cache up in "
-"cards, each with its own button:"
-msgstr ""
-"Fliken **Cache** på sidan för avancerad konfiguration visar en översikt i "
-"kort, vart och ett med en egen knapp"
-
-#: ../usermanual/avancee.rst:395
-msgid ""
-"**Galette cache**: what the running version keeps. **Clear cache** removes "
-"it. No data is lost, the next pages are only slower to display,"
-msgstr ""
-"**Galettes cache**: det som den aktuella versionen lagrar. **Töm cache** tar "
-"bort det. Inga data går förlorade, men nästa sidor visas långsammare,"
-
-#: ../usermanual/avancee.rst:396
-msgid ""
-"**Previous versions**: caches left behind by updates, no longer used. "
-"**Delete previous versions** removes them,"
-msgstr ""
-"**Tidigare versioner**: cache som blivit kvar efter uppdateringar och inte "
-"längre används. **Ta bort tidigare versioner** raderar den,"
-
-#: ../usermanual/avancee.rst:397
-msgid ""
-"**OPcache used**: the memory PHP uses to keep its scripts compiled. **Reset "
-"OPcache** empties it."
-msgstr ""
-"**Använt OPcache**: minnet som PHP använder för att lagra kompilerade "
-"skript. **Återställ OPcache** tömmer det."
-
-#: ../usermanual/avancee.rst:399
-msgid "The cache tab of the advanced configuration"
-msgstr "Fliken för cache i den avancerade konfigurationen"
-
-#: ../usermanual/avancee.rst:404
-msgid ""
-"Files are removed by the web server itself, so none of them is left behind "
-"with the wrong owner, as happens when they are removed by hand from another "
-"account."
-msgstr ""
-"Filerna tas bort av webbservern själv, så inga filer blir kvar med fel "
-"ägare, vilket kan hända när de tas bort manuellt från ett annat konto."
-
-#: ../usermanual/avancee.rst:406
-msgid ""
-"The **Previous versions** card only shows when the cache sits in its default "
-"directory, ``galette/data/cache``. The **OPcache used** card only shows when "
-"OPcache is enabled, and when its functions are not restricted to other "
-"scripts by ``opcache.restrict_api``."
-msgstr ""
-"Kortet **Tidigare versioner** visas bara när cachen finns i "
-"standardkatalogen ``galette/data/cache``. Kortet **Använt OPcache** visas "
-"bara när OPcache är aktiverat och funktionerna inte begränsas till andra "
-"skript av ``opcache.restrict_api``."
-
-#: ../usermanual/avancee.rst:410
-msgid ""
-"OPcache memory is shared by every application of the same PHP pool: "
-"resetting it applies to all of them, not only to Galette."
-msgstr ""
-"OPcache-minnet delas av alla program i samma PHP-pool. En återställning "
-"påverkar alla dessa program, inklusive Galette."
-
-#: ../usermanual/avancee.rst:412
-msgid ""
-"Some caches are not cleared along with the others, since clearing them is "
-"not free: the towns located for the :ref:`maps <maps>`, the date telemetry "
-"data were last sent, and the requests recorded by the debug bar. They can "
-"only be cleared one by one, with the :ref:`galette:cache:clear command "
-"<cli_cache_clear>`, which also lists what each cache holds."
-msgstr ""
-"Vissa cacher töms inte tillsammans med de andra eftersom det kostar resurser "
-"att tömma dem. Det gäller orterna som sökts fram för :ref:`kartorna <maps>`, "
-"datumet då telemetridata senast skickades och begärandena som "
-"felsökningsfältet registrerat. De kan bara tömmas en i taget "
-"med :ref:`kommandot galette:cache:clear <cli_cache_clear>`, som också listar "
-"innehållet i varje cache."
-
-#: ../usermanual/avancee.rst:417
+#: ../usermanual/avancee.rst:279
 msgid "Galette modes"
 msgstr "Galettes driftlägen"
 
-#: ../usermanual/avancee.rst:419
+#: ../usermanual/avancee.rst:281
 msgid ""
 "Several modes are provided in Galette you can configure with "
 "``GALETTE_MODE`` constant (:ref:`see Galette behavior configuration "
@@ -1229,7 +816,7 @@ msgstr ""
 "``GALETTE_MODE`` (:ref:`se Galettes beteendekonfiguration <behavior>`). "
 "Direktivet kan ha följande värden:"
 
-#: ../usermanual/avancee.rst:421
+#: ../usermanual/avancee.rst:283
 msgid ""
 "``PROD``: production mode (non production instance should be on another "
 "mode). This is the default mode for releases, but it may change in "
@@ -1239,7 +826,7 @@ msgstr ""
 "ett annat läge). Det är standardläget för utgåvor, men kan ändras i "
 "utvecklingsgrenen."
 
-#: ../usermanual/avancee.rst:422
+#: ../usermanual/avancee.rst:284
 msgid ""
 "``DEMO``: demonstration mode, the same as ``PROD`` but with some features "
 "disabled like sending emails, modifying superadmin data, ..."
@@ -1247,19 +834,41 @@ msgstr ""
 "``DEMO``: demoläge, som ``PROD`` men med vissa funktioner avstängda, till "
 "exempel att skicka e-post eller ändra superadministratörens data."
 
-#: ../usermanual/avancee.rst:423
+#: ../usermanual/avancee.rst:285
 msgid "``TEST``: reserved for unit tests."
 msgstr "``TEST``: reserverat för enhetstester."
 
-#: ../usermanual/avancee.rst:424
+#: ../usermanual/avancee.rst:286
 msgid "``MAINT``: maintenance mode. Only super admin will be able to login."
 msgstr "``MAINT``: underhållsläge. Bara superadministratören kan logga in."
 
-#: ../usermanual/avancee.rst:429
+#: ../usermanual/avancee.rst:288
+msgid ""
+"Under maintenance, every page shows a maintenance message, with a ``503`` "
+"HTTP status, except the login page. That page warns that only the super "
+"administrator can log in, and does not offer to recover a lost password. Any "
+"other account is refused, even with the right password. Users who were "
+"already logged in only get the maintenance message."
+msgstr ""
+
+#: ../usermanual/avancee.rst:290
+msgid ""
+"Once logged in, the super administrator uses Galette as usual; a banner at "
+"the top of the pages reminds them of the maintenance mode. The maintenance "
+"ends when the ``GALETTE_MODE`` line is removed."
+msgstr ""
+
+#: ../usermanual/avancee.rst:294
+msgid ""
+"The super administrator can log in under maintenance. Before, the login page "
+"itself was replaced by the maintenance message, and nobody could log in."
+msgstr ""
+
+#: ../usermanual/avancee.rst:299
 msgid "Galette Debug"
 msgstr "Felsökning i Galette"
 
-#: ../usermanual/avancee.rst:433
+#: ../usermanual/avancee.rst:303
 msgid ""
 "A dedicated constant name ``GALETTE_DEBUG`` can be used to enable debug "
 "mode. With this mode on:"
@@ -1267,32 +876,32 @@ msgstr ""
 "Den särskilda konstanten ``GALETTE_DEBUG`` kan användas för att aktivera "
 "felsökningsläget. När det är aktiverat gäller följande:"
 
-#: ../usermanual/avancee.rst:435
+#: ../usermanual/avancee.rst:305
 msgid "some data will not be stored in session,"
 msgstr "vissa data lagras inte i sessionen,"
 
-#: ../usermanual/avancee.rst:436
+#: ../usermanual/avancee.rst:306
 msgid "default log level is set to ``DEBUG``, and SQL queries are logged,"
 msgstr "loggningsnivån sätts till ``DEBUG`` och SQL-frågor loggas,"
 
-#: ../usermanual/avancee.rst:437
+#: ../usermanual/avancee.rst:307
 msgid "nothing is cached (news, reference data, ...),"
 msgstr "inget cachas (nyheter, referensdata, ...),"
 
-#: ../usermanual/avancee.rst:438
+#: ../usermanual/avancee.rst:308
 msgid "error pages show the details of the error,"
 msgstr "felsidorna visar felets detaljer,"
 
-#: ../usermanual/avancee.rst:439
+#: ../usermanual/avancee.rst:309
 msgid "templates refuse undefined variables, instead of displaying nothing,"
 msgstr ""
 "mallarna avvisar odefinierade variabler i stället för att visa ingenting,"
 
-#: ../usermanual/avancee.rst:440
+#: ../usermanual/avancee.rst:310
 msgid "database version check will not be done."
 msgstr "databasversionen kontrolleras inte."
 
-#: ../usermanual/avancee.rst:442
+#: ../usermanual/avancee.rst:312
 msgid ""
 "When development dependencies are installed, the super administrator can "
 "also turn on a debug bar from their user menu (**Enable debug bar**), which "
@@ -1303,11 +912,11 @@ msgstr ""
 "felsökningsfält**). Det visar begäranden, frågor, loggar och tidsåtgång för "
 "varje sida."
 
-#: ../usermanual/avancee.rst:448
+#: ../usermanual/avancee.rst:318
 msgid "Behavior configuration"
 msgstr "Beteendekonfiguration"
 
-#: ../usermanual/avancee.rst:450
+#: ../usermanual/avancee.rst:320
 msgid ""
 "Some of Galette behaviors are set by declaring constants in the ``galette/"
 "config/behavior.inc.php`` file. A commented example of every one of them "
@@ -1317,11 +926,11 @@ msgstr ""
 "``galette/config/behavior.inc.php``. Ett kommenterat exempel med alla "
 "konstanter medföljer som ``behavior.inc.php.dist`` bredvid filen."
 
-#: ../usermanual/avancee.rst:452
+#: ../usermanual/avancee.rst:322
 msgid "For example:"
 msgstr "Till exempel:"
 
-#: ../usermanual/avancee.rst:461
+#: ../usermanual/avancee.rst:331
 msgid ""
 "Only the settings Galette needs **before it can reach database** are still "
 "declared here. The others became regular settings, editable from "
@@ -1331,24 +940,24 @@ msgstr ""
 "nås**. De andra har blivit vanliga inställningar som kan redigeras på sidan "
 "för :ref:`avancerad konfiguration <advanced_config>`."
 
-#: ../usermanual/avancee.rst:463
+#: ../usermanual/avancee.rst:333
 msgid "The following settings can be set:"
 msgstr "Följande inställningar kan anges:"
 
-#: ../usermanual/avancee.rst:465
+#: ../usermanual/avancee.rst:335
 msgid "``GALETTE_DEBUG``: enable debug mode, :ref:`see Galette debug <debug>`,"
 msgstr ""
 "``GALETTE_DEBUG``: aktivera felsökningsläget, :ref:`se felsökning i Galette "
 "<debug>`,"
 
-#: ../usermanual/avancee.rst:466
+#: ../usermanual/avancee.rst:336
 msgid ""
 "``GALETTE_MODE``: instance mode, :ref:`see Galette modes <galettemodes>`,"
 msgstr ""
 "``GALETTE_MODE``: instansens driftläge, :ref:`se Galettes driftlägen "
 "<galettemodes>`,"
 
-#: ../usermanual/avancee.rst:467
+#: ../usermanual/avancee.rst:337
 msgid ""
 "``GALETTE_LOG_LVL``: verbosity of the logs, as an `Analog <https://"
 "github.com/jbroadway/analog>`_ level. Defaults to ``WARNING``, or ``DEBUG`` "
@@ -1358,14 +967,14 @@ msgstr ""
 "jbroadway/analog>`_ -nivå. Standardvärdet är ``WARNING``, eller ``DEBUG`` i "
 "felsökningsläge,"
 
-#: ../usermanual/avancee.rst:468
+#: ../usermanual/avancee.rst:338
 msgid ""
 "``GALETTE_SQL_DEBUG``: dump every SQL query to ``data/logs/galette_sql.log``,"
 msgstr ""
 "``GALETTE_SQL_DEBUG``: skriv varje SQL-fråga till ``data/logs/"
 "galette_sql.log``,"
 
-#: ../usermanual/avancee.rst:469
+#: ../usermanual/avancee.rst:339
 msgid ""
 "``GALETTE_FEATURE_FLAGS``: :ref:`experimental features "
 "<experimental_features>` to enable, as an array. Declaring it takes "
@@ -1377,7 +986,7 @@ msgstr ""
 "konstanten deklareras har den företräde framför värden från den avancerade "
 "konfigurationen eller kommandoraden."
 
-#: ../usermanual/avancee.rst:470
+#: ../usermanual/avancee.rst:340
 msgid ""
 "``GALETTE_DEMO_ACCOUNTS``: in ``DEMO`` :ref:`mode <galettemodes>` only, "
 "accounts offered on the login page, each with its login, its password and an "
@@ -1388,11 +997,11 @@ msgstr ""
 "inloggningsnamn, lösenord och en valfri etikett. Varje konto får en knapp "
 "som loggar in med det."
 
-#: ../usermanual/avancee.rst:473
+#: ../usermanual/avancee.rst:343
 msgid "Settings that moved"
 msgstr "Inställningar som har flyttats"
 
-#: ../usermanual/avancee.rst:477
+#: ../usermanual/avancee.rst:347
 msgid ""
 "Three settings that used to be declared here are now stored in database, and "
 "edited from the :ref:`advanced configuration <advanced_config>` page:"
@@ -1400,11 +1009,11 @@ msgstr ""
 "Tre inställningar som tidigare angavs här lagras nu i databasen och "
 "redigeras på sidan för :ref:`avancerad konfiguration <advanced_config>`:"
 
-#: ../usermanual/avancee.rst:479
+#: ../usermanual/avancee.rst:349
 msgid "``GALETTE_URI`` became ``pref_galette_url``,"
 msgstr "``GALETTE_URI`` blev ``pref_galette_url``,"
 
-#: ../usermanual/avancee.rst:480
+#: ../usermanual/avancee.rst:350
 msgid ""
 "``GALETTE_X_FORWARDED_FOR_INDEX`` became "
 "``pref_x_forwarded_for_index``, :ref:`see logging IP addresses behind a "
@@ -1414,11 +1023,11 @@ msgstr ""
 "``pref_x_forwarded_for_index``, :ref:`se loggning av IP-adresser bakom en "
 "proxy <proxy_ip>`,"
 
-#: ../usermanual/avancee.rst:481
+#: ../usermanual/avancee.rst:351
 msgid "``GALETTE_TIMEOUT`` became ``pref_session_timeout``."
 msgstr "``GALETTE_TIMEOUT`` blev ``pref_session_timeout``."
 
-#: ../usermanual/avancee.rst:483
+#: ../usermanual/avancee.rst:353
 msgid ""
 "Declaring one of them still works, and **still takes precedence over the "
 "stored value**: nothing breaks on upgrade. Galette then writes a warning in "
@@ -1432,7 +1041,7 @@ msgstr ""
 "inställningen som *låst* med namnet på konstanten. Ta bort den ur "
 "``behavior.inc.php`` för att hantera inställningen från sidan."
 
-#: ../usermanual/avancee.rst:487
+#: ../usermanual/avancee.rst:357
 msgid ""
 "``pref_galette_url`` is the one setting the :ref:`reminders cron script "
 "<reminders>` cannot do without: it runs with no incoming request, so it has "
@@ -1443,3 +1052,387 @@ msgstr ""
 "påminnelser <reminders>` inte klarar sig utan. Det körs utan inkommande "
 "begäran och kan därför inte avgöra instansens adress. Ange den eller behåll "
 "konstanten om du automatiserar påminnelser."
+
+#~ msgid "Change allowed file extensions"
+#~ msgstr "Ändra tillåtna filändelser"
+
+#~ msgid ""
+#~ "Documents, files attached to an :ref:`e-mailing <emailing>` and files "
+#~ "stored in a :ref:`dynamic field <dynamic_fields>` are only accepted when "
+#~ "their extension is in the list set by ``pref_upload_extensions``, "
+#~ "reachable from the :ref:`advanced configuration <advanced_config>` page."
+#~ msgstr ""
+#~ "Dokument, filer bifogade till ett :ref:`utskick <emailing>` och filer i "
+#~ "ett :ref:`dynamiskt fält <dynamic_fields>` godtas bara om filändelsen "
+#~ "finns i listan som anges av ``pref_upload_extensions`` på sidan "
+#~ "för :ref:`avancerad konfiguration <advanced_config>`."
+
+#~ msgid ""
+#~ "Extensions are separated by spaces, without their dot. The default list "
+#~ "holds office documents, pictures, text and zip archives:"
+#~ msgstr ""
+#~ "Filändelserna skiljs åt med blanksteg och anges utan punkt. "
+#~ "Standardlistan innehåller kontorsdokument, bilder, text och zip-arkiv:"
+
+#~ msgid ""
+#~ "Add the extensions your association needs, or remove those it does not "
+#~ "want to receive. An empty list lets any extension in."
+#~ msgstr ""
+#~ "Lägg till de filändelser föreningen behöver eller ta bort dem ni inte "
+#~ "vill ta emot. En tom lista tillåter alla filändelser."
+
+#~ msgid ""
+#~ "Member pictures, logos and CSV imports are not concerned: they keep the "
+#~ "fixed list of formats they can work with."
+#~ msgstr ""
+#~ "Medlemsbilder, logotyper och CSV-importer berörs inte. De behåller sina "
+#~ "fasta listor över format som stöds."
+
+#~ msgid ""
+#~ "Files a web server could run, such as ``.php`` ones, are always refused, "
+#~ "whatever the list says. Adding such an extension to the list is refused "
+#~ "as well."
+#~ msgstr ""
+#~ "Filer som en webbserver kan köra, till exempel filer med ändelsen "
+#~ "``.php``, avvisas alltid, oavsett vad listan säger. Det går inte heller "
+#~ "att lägga till sådana filändelser i listan."
+
+#~ msgid "Administration tools"
+#~ msgstr "Administrationsverktyg"
+
+#~ msgid ""
+#~ "All the admin tools operations are destructive, use them with caution, "
+#~ "and **make sure you did a database backup** before!"
+#~ msgstr ""
+#~ "Alla åtgärder i administrationsverktygen är destruktiva. Använd dem "
+#~ "försiktigt och **se till att säkerhetskopiera databasen** först!"
+
+#~ msgid "There are a few tools provided for Galette admin that permits to:"
+#~ msgstr ""
+#~ "Galette har några verktyg för administratörer som kan användas för att"
+
+#~ msgid ""
+#~ "**reinitialize mailings contents** will reset all emails contents to "
+#~ "default values,"
+#~ msgstr ""
+#~ "**återställa innehållet i utskick** till standardvärdena för alla e-"
+#~ "postmeddelanden,"
+
+#~ msgid ""
+#~ "**reinitialize fields configuration** will reset all members core fields "
+#~ "to their default value. This does not imply dynamic fields,"
+#~ msgstr ""
+#~ "**återställa fältkonfigurationen** för alla medlemmars grundfält till "
+#~ "standardvärdena. Dynamiska fält berörs inte,"
+
+#~ msgid ""
+#~ "**reinitialize PDF models** will reset all PDF models to default values,"
+#~ msgstr "**återställa PDF-mallar** till standardvärdena för alla PDF-mallar,"
+
+#~ msgid ""
+#~ "**generate empty logins and passwords** those information are required to "
+#~ "improve security, but sometimes missing (if you import a CSV for "
+#~ "example). This feature will set random values as login and password "
+#~ "fields that would be empty in database."
+#~ msgstr ""
+#~ "**generera inloggningsnamn och lösenord för tomma fält**. Uppgifterna "
+#~ "behövs för säkerheten men kan saknas, till exempel efter en CSV-import. "
+#~ "Funktionen fyller tomma inloggningsnamns- och lösenordsfält i databasen "
+#~ "med slumpmässiga värden."
+
+#~ msgid ""
+#~ "**Fix dynamic fields dates format** will convert all dynamic fields dates "
+#~ "to the new format (see :ref:`dynamic fields <dynamic_fields>`)."
+#~ msgstr ""
+#~ "**Rätta datumformatet för dynamiska fält** genom att konvertera alla "
+#~ "datum i dessa fält till det nya formatet (se :ref:`dynamiska fält "
+#~ "<dynamic_fields>`)."
+
+#~ msgid "Advanced configuration"
+#~ msgstr "Avancerad konfiguration"
+
+#~ msgid ""
+#~ "The settings form only shows a curated set of settings. The "
+#~ "**Configuration > Advanced configuration** entry lists them **all**, one "
+#~ "row per setting, including those that have no place on the form and those "
+#~ "that used to be reachable only by editing a PHP file."
+#~ msgstr ""
+#~ "Inställningsformuläret visar bara ett urval av inställningarna. "
+#~ "**Konfiguration > Avancerad konfiguration** listar dem **alla**, en rad "
+#~ "per inställning, även dem som saknar plats i formuläret och dem som "
+#~ "tidigare bara kunde nås genom att redigera en PHP-fil."
+
+#~ msgid ""
+#~ "This page can break your installation, be very careful. Values are "
+#~ "checked, but a setting that is perfectly valid can still be wrong for "
+#~ "your instance, and nothing asks you to confirm before storing it."
+#~ msgstr ""
+#~ "Den här sidan kan få installationen att sluta fungera, så var försiktig. "
+#~ "Värdena kontrolleras, men en inställning som är helt giltig kan ändå vara "
+#~ "fel för din instans, och inget ber om bekräftelse innan den sparas."
+
+#~ msgid "Galette advanced configuration"
+#~ msgstr "Avancerad konfiguration i Galette"
+
+#~ msgid ""
+#~ "Only the super administrator can reach the page, and the password is "
+#~ "asked again before it opens. The confirmation is remembered for fifteen "
+#~ "minutes; after that, or after a new login, it is asked again."
+#~ msgstr ""
+#~ "Bara superadministratören har tillgång till sidan och måste ange "
+#~ "lösenordet igen innan den öppnas. Bekräftelsen gäller i femton minuter. "
+#~ "Därefter, eller efter en ny inloggning, måste lösenordet anges igen."
+
+#~ msgid "Password asked before the advanced configuration page opens"
+#~ msgstr ""
+#~ "Lösenordet efterfrågas innan sidan för avancerad konfiguration öppnas"
+
+#~ msgid ""
+#~ "Settings are saved **one at a time**: each row has its own **Save** "
+#~ "button, and a **Reset to default** button appears as soon as the value "
+#~ "differs from the one Galette ships with. Nothing is submitted for the "
+#~ "whole page, so a mistake on one row cannot take the others with it."
+#~ msgstr ""
+#~ "Inställningarna sparas **en i taget**. Varje rad har en egen knapp "
+#~ "**Spara**, och knappen **Återställ till standardvärdet** visas så snart "
+#~ "värdet skiljer sig från Galettes standardvärde. Hela sidan skickas aldrig "
+#~ "in på en gång, så ett fel på en rad påverkar inte de andra."
+
+#~ msgid ""
+#~ "A value goes through the very same checks as the settings form, and is "
+#~ "refused with the same messages: a number outside its bounds, a malformed "
+#~ "email address, but also a change that would break a rule *between* "
+#~ "settings, such as setting both a membership extension and a fixed "
+#~ "beginning of membership."
+#~ msgstr ""
+#~ "Ett värde genomgår samma kontroller som i inställningsformuläret och "
+#~ "avvisas med samma meddelanden. Det gäller till exempel tal utanför "
+#~ "tillåtna gränser och felaktiga e-postadresser, men också ändringar som "
+#~ "bryter mot en regel *mellan* inställningar, till exempel att samtidigt "
+#~ "ange en förlängning av medlemskapet och en fast starttid för det."
+
+#~ msgid "A search field above the table filters the rows on the setting name."
+#~ msgstr ""
+#~ "Ett sökfält ovanför tabellen filtrerar raderna efter inställningens namn."
+
+#~ msgid "Each row carries a status, also recalled in the page legend:"
+#~ msgstr ""
+#~ "Varje rad har en status som också förklaras i sidans teckenförklaring"
+
+#~ msgid "**default**: never changed, the value Galette ships with,"
+#~ msgstr ""
+#~ "**standard**: värdet har aldrig ändrats och är det som följer med Galette,"
+
+#~ msgid ""
+#~ "**modified**: changed from the default, here or from the settings form. "
+#~ "It can be reset,"
+#~ msgstr ""
+#~ "**ändrad**: värdet har ändrats från standardvärdet här eller i "
+#~ "inställningsformuläret. Det kan återställas,"
+
+#~ msgid ""
+#~ "**read-only**: Galette maintains this value itself, such as a generated "
+#~ "identifier or a date it records. It is shown for information only,"
+#~ msgstr ""
+#~ "**skrivskyddad**: Galette underhåller själv värdet, till exempel en "
+#~ "genererad identifierare eller ett registrerat datum. Det visas bara som "
+#~ "information,"
+
+#~ msgid ""
+#~ "**secret**: a password or a token. Its value is never displayed, only "
+#~ "whether one is set, and it is changed from the settings form,"
+#~ msgstr ""
+#~ "**hemlig**: ett lösenord eller en token. Värdet visas aldrig, bara om ett "
+#~ "värde har angetts. Det ändras i inställningsformuläret,"
+
+#~ msgid ""
+#~ "**locked**: a constant declared in :ref:`behavior.inc.php <behavior>` "
+#~ "takes precedence over the stored value. Remove it from that file to "
+#~ "manage the setting from here,"
+#~ msgstr ""
+#~ "**låst**: en konstant som anges i :ref:`behavior.inc.php <behavior>` har "
+#~ "företräde framför det lagrade värdet. Ta bort den ur filen för att "
+#~ "hantera inställningen här,"
+
+#~ msgid ""
+#~ "**unknown**: a row found in database that Galette does not describe. It "
+#~ "may come from an older version or from a plugin. It is displayed, never "
+#~ "edited."
+#~ msgstr ""
+#~ "**okänd**: en rad i databasen som Galette saknar beskrivning för. Den kan "
+#~ "komma från en äldre version eller en insticksmodul. Den visas men kan "
+#~ "aldrig redigeras."
+
+#~ msgid ""
+#~ "a plugin name: the setting is declared by that plugin rather than by "
+#~ "Galette. Once the plugin is deactivated, the setting becomes **unknown** "
+#~ "again, and keeps its value until the plugin comes back."
+#~ msgstr ""
+#~ "ett namn på en insticksmodul: inställningen deklareras av insticksmodulen "
+#~ "i stället för av Galette. När modulen inaktiveras blir inställningen åter "
+#~ "**okänd** och behåller sitt värde tills modulen aktiveras igen."
+
+#~ msgid ""
+#~ "A setting can also carry an **alpha** label, on top of its status. It "
+#~ "drives a feature that has not been through a release yet: it works, but "
+#~ "it has seen little use. Try it on a test instance before your production "
+#~ "one, and `report what you find <https://github.com/galette/galette/issues/"
+#~ "new/choose>`_."
+#~ msgstr ""
+#~ "En inställning kan också ha märkningen **alfa** utöver sin status. Den "
+#~ "styr en funktion som ännu inte har ingått i en utgåva. Funktionen "
+#~ "fungerar men har använts lite. Prova den på en testinstans före "
+#~ "produktionsinstansen och `rapportera dina iakttagelser <https://"
+#~ "github.com/galette/galette/issues/new/choose>`_."
+
+#~ msgid "The statuses a setting can carry"
+#~ msgstr "Statusvärden för en inställning"
+
+#~ msgid ""
+#~ "A setting only shows an input when it can be edited from there. In the "
+#~ "example below, ``pref_x_forwarded_for_index`` is locked by a constant and "
+#~ "only displays what applies, while ``pref_session_timeout``, right after "
+#~ "it, is editable:"
+#~ msgstr ""
+#~ "Ett inmatningsfält visas bara när inställningen kan redigeras här. I "
+#~ "exemplet nedan är ``pref_x_forwarded_for_index`` låst av en konstant och "
+#~ "visar bara det gällande värdet. Nästa inställning, "
+#~ "``pref_session_timeout``, kan redigeras:"
+
+#~ msgid "A locked setting, and an editable one"
+#~ msgstr "En låst inställning och en redigerbar"
+
+#~ msgid ""
+#~ "The **Constants** tab lists the constants ``behavior.inc.php`` "
+#~ "understands, whether each one is currently declared, and what it is set "
+#~ "to. It is there so you can see how the instance is configured without "
+#~ "opening the file. A constant a setting now replaces only appears in that "
+#~ "table while it is declared, along with a link to the setting it overrides."
+#~ msgstr ""
+#~ "Fliken **Konstanter** listar de konstanter som ``behavior.inc.php`` "
+#~ "känner till, om de är deklarerade och vilka värden de har. Där kan du se "
+#~ "hur instansen är konfigurerad utan att öppna filen. En konstant som "
+#~ "numera ersätts av en inställning visas bara i tabellen så länge den är "
+#~ "deklarerad, tillsammans med en länk till inställningen som den "
+#~ "åsidosätter."
+
+#~ msgid "Constants behavior.inc.php understands"
+#~ msgstr "Konstanter som behavior.inc.php känner till"
+
+#~ msgid "Experimental features"
+#~ msgstr "Experimentella funktioner"
+
+#~ msgid ""
+#~ "Some features are complete, but new enough to stay off until you decide "
+#~ "to try them. The **Experimental features** tab lists them, with what each "
+#~ "one requires: **Enable** turns one on for the whole instance, **Disable** "
+#~ "turns it off again. The tab is only displayed when Galette offers such "
+#~ "features; the only one for now is ``two-factor-required``, which offers "
+#~ "the :ref:`compulsory two-factor authentication policies <pref_2fa>`."
+#~ msgstr ""
+#~ "Vissa funktioner är färdiga men så nya att de förblir avstängda tills du "
+#~ "väljer att prova dem. Fliken **Experimentella funktioner** listar dem och "
+#~ "vad var och en kräver. **Aktivera** slår på en funktion för hela "
+#~ "instansen och **Inaktivera** stänger av den igen. Fliken visas bara när "
+#~ "Galette har sådana funktioner. För närvarande finns bara ``two-factor-"
+#~ "required``, som erbjuder :ref:`policyer för obligatorisk "
+#~ "tvåfaktorsautentisering <pref_2fa>`."
+
+#~ msgid ""
+#~ "A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant "
+#~ "(see :ref:`behavior configuration <behavior>`) is shown as *locked*, and "
+#~ "can only be changed there. The ``galette:feature:enable``, "
+#~ "``galette:feature:disable`` and ``galette:feature:status`` commands do "
+#~ "the same from the command line."
+#~ msgstr ""
+#~ "En funktion som anges i konstanten ``GALETTE_FEATURE_FLAGS`` "
+#~ "(se :ref:`beteendekonfigurationen <behavior>`) visas som *låst* och kan "
+#~ "bara ändras där. Kommandona ``galette:feature:enable``, "
+#~ "``galette:feature:disable`` och ``galette:feature:status`` gör samma sak "
+#~ "från kommandoraden."
+
+#~ msgid "Cache"
+#~ msgstr "Cache"
+
+#~ msgid ""
+#~ "Galette keeps in its cache files it can build again whenever it needs "
+#~ "them: compiled pages, the news feed, the list of available releases, and "
+#~ "a few others. Clearing it is the first thing to try when a change does "
+#~ "not show, after an update for example."
+#~ msgstr ""
+#~ "Galette lagrar filer i sin cache som kan skapas på nytt vid behov, till "
+#~ "exempel kompilerade sidor, nyhetsflödet och listan över tillgängliga "
+#~ "versioner. Börja med att tömma cachen när en ändring inte syns, till "
+#~ "exempel efter en uppdatering."
+
+#~ msgid ""
+#~ "The **Cache** tab of the advanced configuration page sums the cache up in "
+#~ "cards, each with its own button:"
+#~ msgstr ""
+#~ "Fliken **Cache** på sidan för avancerad konfiguration visar en översikt i "
+#~ "kort, vart och ett med en egen knapp"
+
+#~ msgid ""
+#~ "**Galette cache**: what the running version keeps. **Clear cache** "
+#~ "removes it. No data is lost, the next pages are only slower to display,"
+#~ msgstr ""
+#~ "**Galettes cache**: det som den aktuella versionen lagrar. **Töm cache** "
+#~ "tar bort det. Inga data går förlorade, men nästa sidor visas långsammare,"
+
+#~ msgid ""
+#~ "**Previous versions**: caches left behind by updates, no longer used. "
+#~ "**Delete previous versions** removes them,"
+#~ msgstr ""
+#~ "**Tidigare versioner**: cache som blivit kvar efter uppdateringar och "
+#~ "inte längre används. **Ta bort tidigare versioner** raderar den,"
+
+#~ msgid ""
+#~ "**OPcache used**: the memory PHP uses to keep its scripts compiled. "
+#~ "**Reset OPcache** empties it."
+#~ msgstr ""
+#~ "**Använt OPcache**: minnet som PHP använder för att lagra kompilerade "
+#~ "skript. **Återställ OPcache** tömmer det."
+
+#~ msgid "The cache tab of the advanced configuration"
+#~ msgstr "Fliken för cache i den avancerade konfigurationen"
+
+#~ msgid ""
+#~ "Files are removed by the web server itself, so none of them is left "
+#~ "behind with the wrong owner, as happens when they are removed by hand "
+#~ "from another account."
+#~ msgstr ""
+#~ "Filerna tas bort av webbservern själv, så inga filer blir kvar med fel "
+#~ "ägare, vilket kan hända när de tas bort manuellt från ett annat konto."
+
+#~ msgid ""
+#~ "The **Previous versions** card only shows when the cache sits in its "
+#~ "default directory, ``galette/data/cache``. The **OPcache used** card only "
+#~ "shows when OPcache is enabled, and when its functions are not restricted "
+#~ "to other scripts by ``opcache.restrict_api``."
+#~ msgstr ""
+#~ "Kortet **Tidigare versioner** visas bara när cachen finns i "
+#~ "standardkatalogen ``galette/data/cache``. Kortet **Använt OPcache** visas "
+#~ "bara när OPcache är aktiverat och funktionerna inte begränsas till andra "
+#~ "skript av ``opcache.restrict_api``."
+
+#~ msgid ""
+#~ "OPcache memory is shared by every application of the same PHP pool: "
+#~ "resetting it applies to all of them, not only to Galette."
+#~ msgstr ""
+#~ "OPcache-minnet delas av alla program i samma PHP-pool. En återställning "
+#~ "påverkar alla dessa program, inklusive Galette."
+
+#~ msgid ""
+#~ "Some caches are not cleared along with the others, since clearing them is "
+#~ "not free: the towns located for the :ref:`maps <maps>`, the date "
+#~ "telemetry data were last sent, and the requests recorded by the debug "
+#~ "bar. They can only be cleared one by one, with "
+#~ "the :ref:`galette:cache:clear command <cli_cache_clear>`, which also "
+#~ "lists what each cache holds."
+#~ msgstr ""
+#~ "Vissa cacher töms inte tillsammans med de andra eftersom det kostar "
+#~ "resurser att tömma dem. Det gäller orterna som sökts fram "
+#~ "för :ref:`kartorna <maps>`, datumet då telemetridata senast skickades och "
+#~ "begärandena som felsökningsfältet registrerat. De kan bara tömmas en i "
+#~ "taget med :ref:`kommandot galette:cache:clear <cli_cache_clear>`, som "
+#~ "också listar innehållet i varje cache."
