@@ -22,16 +22,35 @@ The list displays all groups, the subgroups being placed under their parent grou
    :align: center
    :alt: Groups list
 
-* **New group** creates a group: type its name and click on **Create**,
-* **All groups PDF** exports all groups and their members in a single PDF file,
-* the icons of the **Actions** column export the group as PDF, edit it, or delete it.
+For each group, the list gives its number of members and its managers; groups without any manager are pointed out. Members of subgroups are not counted in their parent group.
 
-To change the organisation of your groups, drag a group with the arrows icon and drop it under another one: it becomes its subgroup. Moving a group at the top of the list detaches it from its parent. Click on **Save** under the list to keep your changes.
+* click on the name of a group to see and change it,
+* the search field finds a group by its name, or by the name of one of its managers,
+* the arrow before a group folds or unfolds its subgroups, **Fold all** and **Unfold all** do it for the whole list; your browser remembers it,
+* **All groups PDF** exports all groups and their members in a single PDF file,
+* **New group** creates a group: type its name, choose its parent group if needed, and click on **Create**.
+
+The menu at the end of each line exports the group as PDF, edits it, moves it, adds a subgroup to it, or deletes it. What it offers depends on your :ref:`roles <roles>`.
+
+Moving a group
+--------------
+
+To change the organisation of your groups, choose **Move to...** in the menu of a group, pick its new parent, and click on **Move**. The group moves along with its subgroups. **None (top level)** detaches it from its parent.
+
+.. image:: ../_styles/static/images/usermanual/groups_move.png
+   :scale: 50%
+   :align: center
+   :alt: Moving a group
+
+The move is stored right away; the message displayed above the list offers to **Undo** it.
+
+.. versionchanged:: 1.4.0
+   Groups are moved from their menu, instead of being dragged in the list. The number of members, the managers, the search and the folding of subgroups have been added.
 
 Editing a group
 ===============
 
-Click on the edit icon of a group to see and change it.
+Click on the name of a group in the list to see and change it.
 
 .. image:: ../_styles/static/images/usermanual/groups_edit.png
    :scale: 50%
@@ -39,12 +58,20 @@ Click on the edit icon of a group to see and change it.
    :alt: Editing a group
 
 * **Information**: the name of the group, and its **Parent group** if it is a subgroup,
-* **Members - Managers**: one line per person attached to the group, with two switches: **Member of group** and **Group manager**. A person can be both.
+* **Members - Managers**: one line per person attached to the group, with their role.
+
+There are three roles:
+
+* **Member**: is part of the group,
+* **Manager**: looks after the group, without being counted among its members,
+* **Both**: looks after the group, and is part of it.
+
+A manager has no right on the subgroups.
 
 To change who belongs to the group:
 
-* to add someone, search for them in **Add a member**, then click on **Add**: they are added as a member of the group; switch on **Group manager** to make them a manager too,
-* to change the role of someone already listed, use the switches of their line,
+* to add one or several persons, search for them in **Add persons to the group** and check them; you can search again, checked persons are kept. Then choose their role, and click on **Add**,
+* to change the role of someone already listed, choose another role on their line,
 * to remove someone from the group, click on the cross at the end of their line. Click on **Cancel** to keep them after all.
 
 Changed lines are labelled (*added*, *changed*, *will be removed*), and a message reminds you that nothing is stored yet: click on **Save** to keep your changes.
@@ -54,7 +81,10 @@ Changing the members and managers from this page depends on :ref:`roles <roles>`
 .. versionchanged:: 1.3.1
    Members and managers are listed in a single table, instead of being selected in a separate window. Groups of a member card work the same way.
 
-Groups can also be changed from a member card: the **Groups** part of the member form lists the groups the member belongs to and the groups they manage, with the same switches. Pick a group in **Add to group** and click on **Add** to attach the member to another group.
+.. versionchanged:: 1.4.0
+   Several persons can be added at once, and a single choice sets their role.
+
+Groups can also be changed from a member card: the **Groups** part of the member form lists the groups the member belongs to and the groups they manage, with two switches: **Member of group** and **Group manager**. Pick a group in **Add to group** and click on **Add** to attach the member to another group.
 
 .. image:: ../_styles/static/images/usermanual/member_groups.png
    :scale: 50%
@@ -76,7 +106,7 @@ See :ref:`mass changes <mass_changes>` for the other information that can be cha
 Deleting a group
 ================
 
-Click on the delete icon of the group, and confirm. A group that still has members or subgroups cannot be deleted as is: check **Cascade delete** in the confirmation window to delete the group along with its subgroups. Members are never deleted; they are only removed from the group.
+Choose **Delete** in the menu of the group, and confirm. A group that still has members or subgroups cannot be deleted as is: check **Cascade delete** in the confirmation window to delete the group along with its subgroups. Members are never deleted; they are only removed from the group.
 
 Groups and searches
 ===================
