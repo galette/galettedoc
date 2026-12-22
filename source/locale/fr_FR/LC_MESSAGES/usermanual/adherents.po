@@ -742,10 +742,77 @@ msgid "html/text flag."
 msgstr "drapeau html/texte."
 
 #: ../usermanual/adherents.rst:257
+msgid "Public mailings"
+msgstr "Envois publics"
+
+#: ../usermanual/adherents.rst:261
+msgid ""
+"A mailing is private by default: only its recipients receive it. You can "
+"also make it public, for example to let future members read the newsletters "
+"sent before they joined. Public mailings are listed on a :ref:`public page "
+"<public_mailings_page>`."
+msgstr ""
+"Un envoi est privé par défaut : seuls ses destinataires le reçoivent. Vous "
+"pouvez aussi le rendre public, par exemple pour que les futurs adhérents "
+"puissent lire les lettres d'information envoyées avant leur arrivée. Les "
+"envois publics figurent sur une :ref:`page publique <public_mailings_page>`."
+
+#: ../usermanual/adherents.rst:263
+msgid ""
+"To make a mailing public, turn on **Public mailing** below the message when "
+"you write it. It is displayed on the public page once it has been sent."
+msgstr ""
+"Pour rendre un envoi public, activez **Envoi public** sous le message au "
+"moment de la rédaction. Il s'affiche sur la page publique une fois envoyé."
+
+#: ../usermanual/adherents.rst:265
+msgid ""
+"You can change your mind after the mailing has been sent, or publish an "
+"older one. In the mailings list, open the actions menu of the mailing, then "
+"choose **Make public** or **Make private**. The **Public** column shows "
+"which mailings are public."
+msgstr ""
+"Vous pouvez changer d'avis après l'envoi, ou publier un envoi plus ancien. "
+"Dans la liste des envois, ouvrez le menu d'actions de l'envoi, puis "
+"choisissez **Rendre public** ou **Rendre privé**. La colonne **Public** "
+"indique quels envois sont publics."
+
+#: ../usermanual/adherents.rst:269
+msgid ""
+"Attachments follow the message: when a mailing is public, anyone who can see "
+"the public page can download them. Check that neither the message nor the "
+"attachments contain personal information before you make a mailing public."
+msgstr ""
+"Les pièces jointes suivent le message : quand un envoi est public, toute "
+"personne qui a accès à la page publique peut les télécharger. Avant de "
+"rendre un envoi public, vérifiez que ni le message ni les pièces jointes ne "
+"contiennent d'informations personnelles."
+
+#: ../usermanual/adherents.rst:271
+msgid ""
+"Both the switch and the actions require the *Browse and delete sent "
+"mailings* :doc:`permission <roles>`. Without it, you can still send "
+"mailings, but they are private."
+msgstr ""
+"L'interrupteur et les actions nécessitent tous deux la :doc:`permission "
+"<roles>` *Consulter et supprimer les envois effectués*. Sans elle, vous "
+"pouvez toujours faire des envois, mais ils sont privés."
+
+#: ../usermanual/adherents.rst:273
+msgid ""
+"A saved draft keeps your choice when you continue it later. When you use a "
+"sent mailing as a template, the new one is private, even if the original is "
+"public."
+msgstr ""
+"Un brouillon enregistré garde votre choix quand vous le reprenez plus tard. "
+"Quand vous utilisez un envoi effectué comme modèle, le nouveau est privé, "
+"même si l'original est public."
+
+#: ../usermanual/adherents.rst:278
 msgid "CSV imports"
 msgstr "Imports CSV"
 
-#: ../usermanual/adherents.rst:259
+#: ../usermanual/adherents.rst:280
 msgid ""
 "It is possible to import member data from a predefined model. A default "
 "model is provided, but you can configure it to suit your needs, using the "
@@ -755,7 +822,7 @@ msgstr ""
 "modèle par défaut est fourni, mais vous pouvez l'adapter à vos besoins, en "
 "utilisant l'entrée de menu `Imports`."
 
-#: ../usermanual/adherents.rst:261
+#: ../usermanual/adherents.rst:282
 msgid ""
 "Contributions can be imported from the same page; see :ref:`contributions "
 "CSV import <contributions_csv_import>`."
@@ -763,11 +830,11 @@ msgstr ""
 "Les contributions s'importent depuis la même page ; voir :ref:`l'import CSV "
 "des contributions <contributions_csv_import>`."
 
-#: ../usermanual/adherents.rst:264
+#: ../usermanual/adherents.rst:285
 msgid "Model"
 msgstr "Modèle"
 
-#: ../usermanual/adherents.rst:266
+#: ../usermanual/adherents.rst:287
 msgid ""
 "Import model defines fields and their order in a CSV file. When importing, "
 "current model will be used to check your CSV file integrity."
@@ -776,7 +843,7 @@ msgstr ""
 "CSV. Lors de l'import, le modèle courant sera utilisé pour vérifier "
 "l'intégrité de votre fichier CSV."
 
-#: ../usermanual/adherents.rst:268
+#: ../usermanual/adherents.rst:289
 msgid ""
 "To configure the model, click on the `Configure import model` button from "
 "the UI."
@@ -784,11 +851,11 @@ msgstr ""
 "Pour configurer le modèle, cliquez sur le bouton `Configurer le modèle "
 "d’import` depuis l'interface."
 
-#: ../usermanual/adherents.rst:270
+#: ../usermanual/adherents.rst:291
 msgid "Default import model"
 msgstr "Modèle d'import par défaut"
 
-#: ../usermanual/adherents.rst:275
+#: ../usermanual/adherents.rst:296
 msgid ""
 "If proposed model is not ok for you, open the `Change model` tab and choose "
 "your fields:"
@@ -796,18 +863,18 @@ msgstr ""
 "Si le modèle proposé ne vous convient pas, ouvrez l'onglet `Changer le "
 "modèle` et choisissez vos champs :"
 
-#: ../usermanual/adherents.rst:277
+#: ../usermanual/adherents.rst:298
 msgid "Import model configuration"
 msgstr "Configuration du modèle d'import"
 
-#: ../usermanual/adherents.rst:282
+#: ../usermanual/adherents.rst:303
 msgid ""
 "Once you have selected your fields, click on the `Store new model` button."
 msgstr ""
 "Une fois vos champs sélectionnés, cliquez sur le bouton `Enregistrer un "
 "nouveau modèle`."
 
-#: ../usermanual/adherents.rst:284
+#: ../usermanual/adherents.rst:305
 msgid ""
 "Dynamic fields of the members can be imported as well, except file fields. "
 "A :ref:`repeatable field <dynamic_fields_repeat>` gets one column per value; "
@@ -817,7 +884,7 @@ msgstr ""
 "champs fichier. Un :ref:`champ répétable <dynamic_fields_repeat>` reçoit une "
 "colonne par valeur ; un champ sans limite reçoit 10 colonnes."
 
-#: ../usermanual/adherents.rst:286
+#: ../usermanual/adherents.rst:307
 msgid ""
 "When in the current model tab, you can download an empty model from the "
 "`Generate empty CSV file` button. Of course, you can change model if you "
@@ -828,26 +895,26 @@ msgstr ""
 "modèle si vous le souhaitez, ou le supprimer pour retourner au modèle par "
 "défaut."
 
-#: ../usermanual/adherents.rst:291
+#: ../usermanual/adherents.rst:312
 msgid "Groups"
 msgstr "Groupes"
 
-#: ../usermanual/adherents.rst:295
+#: ../usermanual/adherents.rst:316
 msgid ""
 "Once at least one group exists, two more fields can be added to the model:"
 msgstr ""
 "Dès qu'au moins un groupe existe, deux champs supplémentaires peuvent être "
 "ajoutés au modèle :"
 
-#: ../usermanual/adherents.rst:297
+#: ../usermanual/adherents.rst:318
 msgid "**Groups**: the groups the member belongs to,"
 msgstr "**Groupes** : les groupes auxquels appartient le membre,"
 
-#: ../usermanual/adherents.rst:298
+#: ../usermanual/adherents.rst:319
 msgid "**Managed groups**: the groups the member manages."
 msgstr "**Groupes gérés** : les groupes que le membre gère."
 
-#: ../usermanual/adherents.rst:300
+#: ../usermanual/adherents.rst:321
 msgid ""
 "Several groups are separated with a pipe (``|``) in the same cell, for "
 "example ``Section 33|Section 47``. A group can be named:"
@@ -855,11 +922,11 @@ msgstr ""
 "Plusieurs groupes sont séparés par une barre verticale (``|``) dans une même "
 "cellule, par exemple ``Section 33|Section 47``. Un groupe peut être désigné :"
 
-#: ../usermanual/adherents.rst:302
+#: ../usermanual/adherents.rst:323
 msgid "**by its name**, when no other group has the same name,"
 msgstr "**par son nom**, quand aucun autre groupe ne porte le même nom,"
 
-#: ../usermanual/adherents.rst:303
+#: ../usermanual/adherents.rst:324
 msgid ""
 "**by its full name** otherwise, with its parents, each followed by a slash "
 "surrounded by spaces, for example ``Federation / Section 33``."
@@ -868,7 +935,7 @@ msgstr ""
 "chacun suivi d'une barre oblique entourée d'espaces, par exemple "
 "``Fédération / Section 33``."
 
-#: ../usermanual/adherents.rst:305
+#: ../usermanual/adherents.rst:326
 msgid ""
 "An unknown group, or a name several groups share, stops the import; the "
 "error message gives the line and, for a shared name, the full names to "
@@ -879,7 +946,7 @@ msgstr ""
 "complets parmi lesquels choisir. Une cellule vide ne rattache le membre à "
 "aucun groupe."
 
-#: ../usermanual/adherents.rst:309
+#: ../usermanual/adherents.rst:330
 msgid ""
 "The header of a CSV export is translated, while the import only relies on "
 "columns order in the model: an exported file has to be adapted before it can "
@@ -889,11 +956,11 @@ msgstr ""
 "l'ordre des colonnes du modèle : un fichier exporté doit être adapté avant "
 "de pouvoir être réimporté."
 
-#: ../usermanual/adherents.rst:312
+#: ../usermanual/adherents.rst:333
 msgid "Import"
 msgstr "Import"
 
-#: ../usermanual/adherents.rst:314
+#: ../usermanual/adherents.rst:335
 msgid ""
 "Once you have retrieved and filled the empty file, you have to send it using "
 "the form `Upload new file`. At this step, Galette will check your file "
@@ -906,7 +973,7 @@ msgstr ""
 "et que sa taille n'excède pas :ref:`la taille maximale d'envoi autorisée "
 "pour les imports <upload_sizes>` (2 Mo par défaut)."
 
-#: ../usermanual/adherents.rst:318
+#: ../usermanual/adherents.rst:339
 msgid ""
 "If you want to import a huge file, you can put it from your FTP client in "
 "the ``galette/data/imports`` directory, or split it into several smaller "
@@ -916,7 +983,7 @@ msgstr ""
 "votre client FTP dans le dossier ``galette/data/imports``, ou le scinder en "
 "fichiers plus petits que vous pourrez importer un par un."
 
-#: ../usermanual/adherents.rst:320
+#: ../usermanual/adherents.rst:341
 msgid ""
 "Sent files are listed in the `Existing files` section. You can show, remove "
 "or import it:"
@@ -924,11 +991,11 @@ msgstr ""
 "Les fichiers envoyés sont listés dans la section `Fichiers existants`. Vous "
 "pouvez les consulter, les supprimer ou les importer :"
 
-#: ../usermanual/adherents.rst:322
+#: ../usermanual/adherents.rst:343
 msgid "Select and import file"
 msgstr "Sélectionner et importer un fichier"
 
-#: ../usermanual/adherents.rst:327
+#: ../usermanual/adherents.rst:348
 msgid ""
 "The `dry run` checkbox (checked per default) is designed to test your file "
 "data are valid (mandatory fields filled, data formatting is correct, ...) "
@@ -939,7 +1006,7 @@ msgstr ""
 "correct des données, ...) sans enregistrer quoi que ce soit dans votre base "
 "de données."
 
-#: ../usermanual/adherents.rst:331
+#: ../usermanual/adherents.rst:352
 msgid ""
 "When one line is incorrect, nothing from the file is stored in the database. "
 "Using the dry run first is still advised, to fix all errors before importing."
@@ -948,7 +1015,7 @@ msgstr ""
 "données. Il reste conseillé d'utiliser d'abord le galop d'essai, pour "
 "corriger toutes les erreurs avant l'import."
 
-#: ../usermanual/adherents.rst:333
+#: ../usermanual/adherents.rst:354
 msgid ""
 "Galette displays error messages if something went wrong, in dry-run mode or "
 "not. A successful dry run says nothing has been stored."
@@ -956,7 +1023,7 @@ msgstr ""
 "Galette affiche des messages d'erreurs si quelque chose tourne mal, en galop "
 "d'essai ou pas. Un galop d'essai réussi indique que rien n'a été enregistré."
 
-#: ../usermanual/adherents.rst:337
+#: ../usermanual/adherents.rst:358
 msgid ""
 "Rows with the same name as an existing member, or as a previous row of the "
 "file, are listed as well, compared as on the :ref:`member form "
@@ -968,7 +1035,7 @@ msgstr ""
 "le :ref:`formulaire adhérent <member_homonyms>`. **Lignes portant le même "
 "nom qu'un adhérent** indique quoi en faire :"
 
-#: ../usermanual/adherents.rst:339
+#: ../usermanual/adherents.rst:360
 msgid ""
 "**Stop and list them**, the default: nothing is imported; each row is listed "
 "with the members or rows having the same name,"
@@ -976,21 +1043,21 @@ msgstr ""
 "**Arrêter et les lister**, par défaut : rien n'est importé ; chaque ligne "
 "est listée avec les adhérents ou les lignes de même nom,"
 
-#: ../usermanual/adherents.rst:340
+#: ../usermanual/adherents.rst:361
 msgid ""
 "**Skip them**: other rows are imported; skipped rows are listed, and counted,"
 msgstr ""
 "**Les ignorer** : les autres lignes sont importées ; les lignes ignorées "
 "sont listées, et comptées,"
 
-#: ../usermanual/adherents.rst:341
+#: ../usermanual/adherents.rst:362
 msgid ""
 "**Import them anyway**: rows are imported as any other one, and still listed."
 msgstr ""
 "**Les importer quand même** : les lignes sont importées comme les autres, et "
 "tout de même listées."
 
-#: ../usermanual/adherents.rst:343
+#: ../usermanual/adherents.rst:364
 msgid ""
 "A dry run behaves as the import would. Galette remembers your choice for the "
 "next imports. This choice is not offered when the check is turned off in "
@@ -1000,7 +1067,7 @@ msgstr ""
 "pour les imports suivants. Ce choix n'est pas proposé quand la vérification "
 "est désactivée dans les :ref:`préférences <pref_parameters>`."
 
-#: ../usermanual/adherents.rst:347
+#: ../usermanual/adherents.rst:368
 msgid ""
 "You may see mandatory missing fields even if import is ok. This may happen "
 "when all the fields you set as required in Galette configuration are not "
@@ -1010,11 +1077,11 @@ msgstr ""
 "peut arriver si tous les champs marqués comme requis dans Galette ne sont "
 "pas listés dans votre modèle d'import."
 
-#: ../usermanual/adherents.rst:352
+#: ../usermanual/adherents.rst:373
 msgid "Links between members"
 msgstr "Lien entre fiches adhérent"
 
-#: ../usermanual/adherents.rst:356
+#: ../usermanual/adherents.rst:377
 msgid ""
 "You can link several members to a \"parent\" one. This may be used to store "
 "families for example, or members of a same company. You can access children "
@@ -1025,7 +1092,7 @@ msgstr ""
 "société. Vous pouvez accéder aux fiches « enfants » depuis le parent, et du "
 "parent depuis les enfants."
 
-#: ../usermanual/adherents.rst:358
+#: ../usermanual/adherents.rst:379
 msgid ""
 "You can add as many children as you want for a member, but a child cannot "
 "become a parent."
@@ -1033,7 +1100,7 @@ msgstr ""
 "Vous pouvez ajouter autant d'enfants que vous le souhaitez pour un adhérent, "
 "mais un enfant ne peut devnir parent lui même."
 
-#: ../usermanual/adherents.rst:360
+#: ../usermanual/adherents.rst:381
 msgid ""
 "Attaching a member to a parent, or detaching it, requires the *Manage "
 "members administrative information* permission, see :ref:`roles <roles>`."
@@ -1042,7 +1109,7 @@ msgstr ""
 "*Gérer les informations administratives des adhérents*, voir les :ref:`rôles "
 "<roles>`."
 
-#: ../usermanual/adherents.rst:362
+#: ../usermanual/adherents.rst:383
 msgid ""
 "The other interesting point of this system is you can retrieve some "
 "information from the parent when sending mailings or labels. In the children "
@@ -1056,7 +1123,7 @@ msgstr ""
 "optionnelles, quoi qu'en dise la configuration. Si l'une de ces informations "
 "est manquante, elle sera récupérée depuis son parent."
 
-#: ../usermanual/adherents.rst:364
+#: ../usermanual/adherents.rst:385
 msgid ""
 "Members without email addresses cannot use the \"retrieve password\" "
 "feature. This does not affect the uniqueness email constraint in the "
@@ -1065,11 +1132,11 @@ msgstr ""
 "Les adhérents sans adresse courriel ne peuvent utiliser la fonctionnalité "
 "« Mot de passe perdu ». Cela n'affecte pas l'unicité des courriels en base."
 
-#: ../usermanual/adherents.rst:369
+#: ../usermanual/adherents.rst:390
 msgid "Resetting a second factor"
 msgstr "Réinitialisation d’un deuxième facteur"
 
-#: ../usermanual/adherents.rst:373
+#: ../usermanual/adherents.rst:394
 msgid ""
 "A member who lost the device computing their codes, and has "
 "no :ref:`recovery code <man_2fa>` left either, cannot log in anymore. From "
@@ -1089,7 +1156,7 @@ msgstr ""
 "supprimés, et le membre se connecte uniquement avec son mot de passe jusqu’à "
 "ce qu’il s’inscrive à nouveau."
 
-#: ../usermanual/adherents.rst:375
+#: ../usermanual/adherents.rst:396
 msgid ""
 "A reset only ever goes downwards. Your own second factor is not reset from "
 "here -- use your own page, which asks for a code first, so that a session "
@@ -1104,7 +1171,7 @@ msgstr ""
 "celui d'un membre du bureau, et seul le super administrateur celui d'un "
 "administrateur."
 
-#: ../usermanual/adherents.rst:379
+#: ../usermanual/adherents.rst:400
 msgid ""
 "Do check who is asking. Resetting a second factor removes a protection, and "
 "a phone call claiming to be a member is exactly how somebody would go about "
@@ -1117,11 +1184,11 @@ msgstr ""
 "réinitialisation est enregistrée dans l’historique, avec qui l’a faite et "
 "pour qui."
 
-#: ../usermanual/adherents.rst:382
+#: ../usermanual/adherents.rst:403
 msgid "Impersonating"
 msgstr "Prise d'identité"
 
-#: ../usermanual/adherents.rst:386
+#: ../usermanual/adherents.rst:407
 msgid ""
 "Some issues may be related to a particular account, because of its ACLs, "
 "groups, ... In this case, it is unfortunately frequent to see some "
@@ -1133,7 +1200,7 @@ msgstr ""
 "envoyées par le biais de courriels non sécurisés ; ce qui doit absolument "
 "être évité."
 
-#: ../usermanual/adherents.rst:388
+#: ../usermanual/adherents.rst:409
 msgid ""
 "As super administrator user, you will see an extra icon in the members list, "
 "allowing you to log in as selected user without his credentials. Once you've "

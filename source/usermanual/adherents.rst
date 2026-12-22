@@ -251,6 +251,27 @@ When you use an existing history entry, here are the information that will be us
 * message,
 * html/text flag.
 
+.. _public_mailings:
+
+Public mailings
+^^^^^^^^^^^^^^^
+
+.. versionadded:: 1.4.0
+
+A mailing is private by default: only its recipients receive it. You can also make it public, for example to let future members read the newsletters sent before they joined. Public mailings are listed on a :ref:`public page <public_mailings_page>`.
+
+To make a mailing public, turn on **Public mailing** below the message when you write it. It is displayed on the public page once it has been sent.
+
+You can change your mind after the mailing has been sent, or publish an older one. In the mailings list, open the actions menu of the mailing, then choose **Make public** or **Make private**. The **Public** column shows which mailings are public.
+
+.. warning::
+
+   Attachments follow the message: when a mailing is public, anyone who can see the public page can download them. Check that neither the message nor the attachments contain personal information before you make a mailing public.
+
+Both the switch and the actions require the *Browse and delete sent mailings* :doc:`permission <roles>`. Without it, you can still send mailings, but they are private.
+
+A saved draft keeps your choice when you continue it later. When you use a sent mailing as a template, the new one is private, even if the original is public.
+
 .. _csv_imports:
 
 CSV imports

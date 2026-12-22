@@ -22,6 +22,7 @@ The public pages are listed in the **Public pages** menu, or at the top of the l
 * **Staff** and **Staff gallery**: the members of the board only,
 * **Maps**: where members live, when :ref:`maps <maps>` are enabled,
 * **Documents**: the :ref:`documents <documents>` your association chose to share.
+* **Mailings**: the mailings your association made public.
 
 .. image:: ../_styles/static/images/usermanual/public_members_gallery.png
    :scale: 50%
@@ -47,6 +48,26 @@ The staff lists show the members whose status makes them :ref:`staff members <ma
 Only some information is displayed: the name, the nickname, the picture, and the text of the **Other information** field of the member card.
 
 On the list of members, the name also links to the member's website when they gave one, and staff members are displayed with their status. Logged in users see the email address of the members as well.
+
+.. _public_mailings_page:
+
+Public mailings
+^^^^^^^^^^^^^^^
+
+.. versionadded:: 1.4.0
+
+The **Mailings** page lists the mailings that were :ref:`made public <public_mailings>`, with their date and subject. Click on a subject to read the message and download its attachments.
+
+.. image:: ../_styles/static/images/usermanual/public_mailing.png
+   :scale: 50%
+   :align: center
+   :alt: A public mailing
+
+The sender and the recipients are never displayed. However, names or addresses written in the message itself are visible.
+
+Drafts, and mailings whose sending is not complete, are not displayed. The **Mailings** entry appears in the menu once at least one public mailing has been sent.
+
+Like the other public pages, this one has its own visibility in the settings. It is set to **Inherit** by default.
 
 Who can see them?
 ^^^^^^^^^^^^^^^^^
