@@ -125,6 +125,24 @@ An updated instance has no currency until one is chosen, and amounts are display
 
 Galette does not convert amounts. Once amounts are stored - in contributions, transactions, scheduled payments or contributions types - a warning is displayed when another currency is selected, and the change has to be confirmed with the **Confirm the currency change** checkbox. The change is recorded in the :ref:`history <history>`. The same goes for ``pref_currency`` in the :ref:`advanced configuration <advanced_config>`.
 
+.. _pref_appearance:
+
+Appearance
+==========
+
+.. versionadded:: 2.0.0
+
+.. image:: ../_styles/static/images/usermanual/prefs_appearance.png
+   :scale: 50%
+   :align: center
+   :alt: Galette settings, appearance tab
+
+The theme of the instance is chosen in this tab: **Biscuit**, the one of new installations, or **Classic**, the look of previous versions, which updated instances keep. It applies to the whole instance: administration, members area and public pages.
+
+**Preview** displays another theme for you only, without changing it for the other users. A banner then offers to **Keep this theme** or to **Cancel**.
+
+The background image and the custom colors, described with the parameters above, are set in this tab as well.
+
 .. _pref_rights:
 
 Rights

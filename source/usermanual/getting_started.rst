@@ -15,6 +15,11 @@ Galette has just been installed for your association, and you wonder where to st
 
    On a new installation, a setup assistant opens the first time an administrator logs in. It covers the main settings in a few minutes: your association, emails, memberships, membership fees and public pages.
 
+.. image:: ../_styles/static/images/usermanual/first_launch.png
+   :scale: 50%
+   :align: center
+   :alt: First step of the setup assistant
+
 Every step of the assistant can be skipped, and you can leave it for **Later**. You can run it again at any time from **Configuration**, then **Set up Galette**.
 
 1. Secure the super administrator account

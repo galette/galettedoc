@@ -51,6 +51,11 @@ When such members exist, nothing is stored: the form is displayed again with wha
 * members you are not allowed to see, out of the groups you manage for example, are only counted, without their name,
 * check **This is another person, store anyway** and store again to add the member.
 
+.. image:: ../_styles/static/images/usermanual/member_homonyms.png
+   :scale: 50%
+   :align: center
+   :alt: Warning about a member with the same name
+
 A member registering from the public pages, or adding one of their children, is never warned: the member is stored, and nothing tells them someone already has this name. Members with the same name are then written in the history, and listed in the email sent to the administrators.
 
 This check can be turned off from the :ref:`preferences <pref_parameters>`.
@@ -83,6 +88,11 @@ Members list allows you to:
 * mass add contributions.
 
 Each possible action per member is grouped at the end of the line, actions designed to be applied on a selection are in the **For the selection:** menu above the list. Plugins may add entries in both cases.
+
+.. image:: ../_styles/static/images/usermanual/members_list.png
+   :scale: 50%
+   :align: center
+   :alt: Members list
 
 Filter and select members
 ^^^^^^^^^^^^^^^^^^^^^^^^^

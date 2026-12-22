@@ -105,6 +105,11 @@ Dates are entered as in Galette forms, or as ``YYYY-MM-DD``.
 
 Send the file and select it in the `Existing files` section, then use the `Import contributions` button. As for members, the `dry run` checkbox is checked per default: the file is entirely checked, the number of contributions that would be created is displayed, and nothing is stored.
 
+.. image:: ../_styles/static/images/usermanual/contributions_import.png
+   :scale: 50%
+   :align: center
+   :alt: Import contributions from a CSV file
+
 A file is imported as a whole, or not at all. Every error is listed with its line number; nothing is stored until all of them are fixed.
 
 Contributions that already exist are errors as well, so the same file cannot be imported twice:
