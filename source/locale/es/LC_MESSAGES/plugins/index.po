@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-22 18:54+0100\n"
+"POT-Creation-Date: 2026-12-23 00:23+0100\n"
 "PO-Revision-Date: 2026-12-20 08:37+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -144,13 +144,19 @@ msgstr ""
 "`LegalNotices <https://galette-plugins.github.io/plugin-legalnotices/>`_ "
 "(gestiona páginas de noticias legislativas),"
 
+#: ../plugins/index.rst:37
+msgid ""
+"To write your own plugin, see the `plugins development documentation "
+"<https://apidoc.galette.eu/en/develop/plugins.html>`_."
+msgstr ""
+
 # 699c14f189ea4781b54ab828faa579e7
-#: ../plugins/index.rst:46
+#: ../plugins/index.rst:48
 msgid "Plugins management interface"
 msgstr "Interfaz de gestión de complementos"
 
 # f0d2b7511fad4536af2cd3f8b589e9f7
-#: ../plugins/index.rst:48
+#: ../plugins/index.rst:50
 msgid ""
 "A plugins management interface is provided, you will find it from the "
 "dashboard or in the configuration menu. After you have downloaded plugin(s) "
@@ -160,12 +166,12 @@ msgstr ""
 "panel de control o en el menú de configuración. Tras haber descargado el/los "
 "complemento(s) en la carpeta ``plugins`` de Galette, se mostrará una lista:"
 
-#: ../plugins/index.rst:50
+#: ../plugins/index.rst:52
 msgid "Plugins management"
 msgstr "Gestión de complementos"
 
 # 3701d8b0588649ff914801cc8acd029a
-#: ../plugins/index.rst:55
+#: ../plugins/index.rst:57
 #, fuzzy
 #| msgid ""
 #| "If web server has read access to your plugins directory, then you can "
@@ -177,7 +183,7 @@ msgstr ""
 "Si el servidor web tiene acceso a tu carpeta de complementos, entonces "
 "podrás activar o desactivar cualquier complemento desde el icono relacionado."
 
-#: ../plugins/index.rst:57
+#: ../plugins/index.rst:59
 msgid ""
 "If plugin requires a database to work, you can play installation and update "
 "scripts from the interface."
@@ -185,7 +191,7 @@ msgstr ""
 "Si el complemento necesita una base de datos para funcionar, puedes ejecutar "
 "el código de instalación y actualización desde la interfaz."
 
-#: ../plugins/index.rst:59
+#: ../plugins/index.rst:61
 #, fuzzy
 #| msgid ""
 #| "Database ACLs will then be checked. Unlike Galette, no information will "
@@ -199,42 +205,42 @@ msgstr ""
 "pedirán información alguna, ya que todo está disponible desde tu instancia "
 "actual."
 
-#: ../plugins/index.rst:63
+#: ../plugins/index.rst:65
 msgid "Installing or updating a plugin database only asks for a confirmation."
 msgstr ""
 
-#: ../plugins/index.rst:65
+#: ../plugins/index.rst:67
 msgid ""
 "Click on **Install** or **Update**, in the **Actions** column of the plugin. "
 "Galette tells whether the database will be installed, or updated and from "
 "which version, and only asks you to confirm:"
 msgstr ""
 
-#: ../plugins/index.rst:67
+#: ../plugins/index.rst:69
 msgid "Confirming the installation of a plugin database"
 msgstr ""
 
-#: ../plugins/index.rst:72
+#: ../plugins/index.rst:74
 msgid ""
 "Database permissions are checked, and only displayed when they are not "
 "sufficient: fix them, then click on **Retry**. A plugin whose database is up "
 "to date cannot be installed again over its data."
 msgstr ""
 
-#: ../plugins/index.rst:74
+#: ../plugins/index.rst:76
 msgid ""
 "When several plugins have a database to update, after a Galette update for "
 "example, a message above the list offers to update all of them at once with "
 "**Update all**."
 msgstr ""
 
-#: ../plugins/index.rst:76
+#: ../plugins/index.rst:78
 msgid ""
 "Enabling a disabled plugin whose database is missing or outdated opens its "
 "installation or update right away."
 msgstr ""
 
-#: ../plugins/index.rst:80
+#: ../plugins/index.rst:82
 msgid ""
 "Each plugin now has its own database version, and is updated on its own. The "
 "page lists the active plugins first, then the inactive ones, with the reason "
@@ -244,14 +250,14 @@ msgstr ""
 "por separado. La página lista primero los plugins activos, luego los "
 "inactivos, con la razón por la que están inactivos."
 
-#: ../plugins/index.rst:82
+#: ../plugins/index.rst:84
 msgid ""
 "An icon next to the name of an inactive plugin tells why it is not active:"
 msgstr ""
 "Un icono junto al nombre de un plugin inactivo explica por qué no está "
 "activo:"
 
-#: ../plugins/index.rst:84
+#: ../plugins/index.rst:86
 #, fuzzy
 #| msgid ""
 #| "**Not installed**: the plugin needs database tables that have not been "
@@ -265,7 +271,7 @@ msgstr ""
 "han creado. Haz clic en el icono de base de datos de la columna **Acciones** "
 "para instalarlas,"
 
-#: ../plugins/index.rst:85
+#: ../plugins/index.rst:87
 #, fuzzy
 #| msgid ""
 #| "**Need update**: the plugin files are more recent than its database. "
@@ -278,7 +284,7 @@ msgstr ""
 "base de datos. Haz clic en el icono de base de datos para ejecutar la "
 "actualización,"
 
-#: ../plugins/index.rst:86
+#: ../plugins/index.rst:88
 msgid ""
 "**Explicitly disabled**: the plugin has been disabled from this page, or "
 "from the :doc:`command line </command-line>`. Click on the activation icon "
@@ -288,19 +294,19 @@ msgstr ""
 "página o desde la :doc:`línea de comandos </command-line>`. Haz clic en el "
 "icono de activación para habilitarlo nuevamente,"
 
-#: ../plugins/index.rst:87
+#: ../plugins/index.rst:89
 msgid ""
 "**Incompatible with current version**: the plugin is made for another "
 "version of Galette; look for a more recent version of the plugin,"
 msgstr ""
 
-#: ../plugins/index.rst:88
+#: ../plugins/index.rst:90
 msgid ""
 "**A required file is missing**: the plugin files are incomplete; download "
 "the plugin again,"
 msgstr ""
 
-#: ../plugins/index.rst:89
+#: ../plugins/index.rst:91
 msgid ""
 "**Database version missing**: Galette cannot tell which version of the "
 "plugin database is installed,"
@@ -308,32 +314,32 @@ msgstr ""
 "**Falta la versión de la base de datos**: Galette no puede determinar qué "
 "versión de la base de datos del plugin está instalada,"
 
-#: ../plugins/index.rst:90
+#: ../plugins/index.rst:92
 msgid ""
 "**Invalid plugin definition**: the ``_define.php`` file of the plugin is not "
 "valid; look for a more recent version of the plugin,"
 msgstr ""
 
-#: ../plugins/index.rst:91
+#: ../plugins/index.rst:93
 msgid ""
 "**Part of Galette now, can be removed**: the feature is now provided by "
 "Galette itself, as :ref:`maps <maps>` are; remove the plugin directory."
 msgstr ""
 
-#: ../plugins/index.rst:93
+#: ../plugins/index.rst:95
 msgid ""
 "A plugin whose database is more recent than the plugin itself, after going "
 "back to a previous version of the plugin, is reported as incompatible: "
 "install the version of the plugin that matches its database again."
 msgstr ""
 
-#: ../plugins/index.rst:95
+#: ../plugins/index.rst:97
 msgid ""
 "Settings of active plugins are found in the **Configuration** menu, under "
 "**Plugin settings**; see the :ref:`main menu <main_menu>`."
 msgstr ""
 
-#: ../plugins/index.rst:97
+#: ../plugins/index.rst:99
 msgid ""
 "The name of an active plugin opens a window with information about it: "
 "version, author, routes and access rights."
@@ -341,7 +347,7 @@ msgstr ""
 "El nombre de un plugin activo abre una ventana con información sobre él: "
 "versión, autor, rutas y derechos de acceso."
 
-#: ../plugins/index.rst:101
+#: ../plugins/index.rst:103
 msgid ""
 "Back up your database before installing or updating a plugin database, as "
 "you would before updating Galette itself."
