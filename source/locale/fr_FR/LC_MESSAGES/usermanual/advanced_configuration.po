@@ -240,6 +240,11 @@ msgstr ""
 "<pref_2fa>`."
 
 #: ../usermanual/advanced_configuration.rst:71
+msgid "The experimental features tab of the advanced configuration"
+msgstr ""
+"L'onglet des fonctionnalités expérimentales de la configuration avancée"
+
+#: ../usermanual/advanced_configuration.rst:76
 msgid ""
 "A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant "
 "(see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can "
@@ -252,11 +257,11 @@ msgstr ""
 "``feature:enable``, ``feature:disable`` et ``feature:status`` font de même "
 "en ligne de commande."
 
-#: ../usermanual/advanced_configuration.rst:76
+#: ../usermanual/advanced_configuration.rst:81
 msgid "Cache"
 msgstr "Cache"
 
-#: ../usermanual/advanced_configuration.rst:80
+#: ../usermanual/advanced_configuration.rst:85
 msgid ""
 "Galette keeps in its cache files it can build again whenever it needs them: "
 "compiled pages, the news feed, the list of available releases, and a few "
@@ -268,7 +273,7 @@ msgstr ""
 "disponibles, et quelques autres. Le vider est la première chose à essayer "
 "quand une modification ne s'affiche pas, après une mise à jour par exemple."
 
-#: ../usermanual/advanced_configuration.rst:82
+#: ../usermanual/advanced_configuration.rst:87
 msgid ""
 "The **Cache** tab of the advanced configuration page sums the cache up in "
 "cards, each with its own button:"
@@ -276,7 +281,7 @@ msgstr ""
 "L'onglet **Cache** de la page de configuration avancée résume le cache en "
 "cartes, chacune avec son propre bouton :"
 
-#: ../usermanual/advanced_configuration.rst:84
+#: ../usermanual/advanced_configuration.rst:89
 msgid ""
 "**Galette cache**: what the running version keeps. **Clear cache** removes "
 "it. No data is lost, the next pages are only slower to display,"
@@ -285,7 +290,7 @@ msgstr ""
 "cache** le supprime. Aucune donnée n'est perdue, les pages suivantes sont "
 "seulement plus lentes à s'afficher,"
 
-#: ../usermanual/advanced_configuration.rst:85
+#: ../usermanual/advanced_configuration.rst:90
 msgid ""
 "**Previous versions**: caches left behind by updates, no longer used. "
 "**Delete previous versions** removes them,"
@@ -293,7 +298,7 @@ msgstr ""
 "**Versions précédentes** : caches laissés par les mises à jour, qui ne "
 "servent plus. **Supprimer les versions précédentes** les supprime,"
 
-#: ../usermanual/advanced_configuration.rst:86
+#: ../usermanual/advanced_configuration.rst:91
 msgid ""
 "**OPcache used**: the memory PHP uses to keep its scripts compiled. **Reset "
 "OPcache** empties it."
@@ -301,11 +306,11 @@ msgstr ""
 "**OPcache utilisé** : la mémoire que PHP utilise pour garder ses scripts "
 "compilés. **Réinitialiser OPcache** la vide."
 
-#: ../usermanual/advanced_configuration.rst:88
+#: ../usermanual/advanced_configuration.rst:93
 msgid "The cache tab of the advanced configuration"
 msgstr "L'onglet cache de la configuration avancée"
 
-#: ../usermanual/advanced_configuration.rst:93
+#: ../usermanual/advanced_configuration.rst:98
 msgid ""
 "Files are removed by the web server itself, so none of them is left behind "
 "with the wrong owner, as happens when they are removed by hand from another "
@@ -315,7 +320,7 @@ msgstr ""
 "avec le mauvais propriétaire, comme cela arrive quand on les supprime à la "
 "main depuis un autre compte."
 
-#: ../usermanual/advanced_configuration.rst:95
+#: ../usermanual/advanced_configuration.rst:100
 msgid ""
 "The **Previous versions** card only shows when the cache sits in its default "
 "directory, ``galette/data/cache``. The **OPcache used** card only shows when "
@@ -327,7 +332,7 @@ msgstr ""
 "utilisé** ne s'affiche que si OPcache est activé, et si ses fonctions ne "
 "sont pas réservées à d'autres scripts par ``opcache.restrict_api``."
 
-#: ../usermanual/advanced_configuration.rst:99
+#: ../usermanual/advanced_configuration.rst:104
 msgid ""
 "OPcache memory is shared by every application of the same PHP pool: "
 "resetting it applies to all of them, not only to Galette."
@@ -335,7 +340,7 @@ msgstr ""
 "La mémoire d'OPcache est partagée par toutes les applications du même pool "
 "PHP : la réinitialiser les concerne toutes, pas seulement Galette."
 
-#: ../usermanual/advanced_configuration.rst:101
+#: ../usermanual/advanced_configuration.rst:106
 msgid ""
 "Some caches are not cleared along with the others, since clearing them is "
 "not free: the towns located for the :ref:`maps <maps>`, the date telemetry "
@@ -349,11 +354,11 @@ msgstr ""
 "débogage. Ils ne peuvent être vidés qu'un par un, avec la :ref:`commande "
 "cache:clear <cli_cache_clear>`, qui liste aussi ce que contient chaque cache."
 
-#: ../usermanual/advanced_configuration.rst:106
+#: ../usermanual/advanced_configuration.rst:111
 msgid "Emergency"
 msgstr "Urgence"
 
-#: ../usermanual/advanced_configuration.rst:110
+#: ../usermanual/advanced_configuration.rst:115
 msgid ""
 "When an account or an access is compromised - a stolen password or a leaked "
 "API token, for example - the **Emergency** tab cuts what is open, without "
@@ -365,11 +370,11 @@ msgstr ""
 "sans attendre que les sessions ou les jetons expirent. Changez d'abord les "
 "mots de passe compromis : sinon, qui les détient se reconnecte."
 
-#: ../usermanual/advanced_configuration.rst:112
+#: ../usermanual/advanced_configuration.rst:117
 msgid "The emergency tab of the advanced configuration"
 msgstr "L'onglet urgence de la configuration avancée"
 
-#: ../usermanual/advanced_configuration.rst:117
+#: ../usermanual/advanced_configuration.rst:122
 msgid ""
 "Two actions are offered. Neither can be undone, and your password is asked "
 "again for each of them:"
@@ -377,7 +382,7 @@ msgstr ""
 "Deux actions sont proposées. Aucune ne peut être annulée, et votre mot de "
 "passe est redemandé pour chacune :"
 
-#: ../usermanual/advanced_configuration.rst:119
+#: ../usermanual/advanced_configuration.rst:124
 msgid ""
 "**Sign everybody out**: every session is closed at its next request; "
 "everybody but you has to sign in again,"
@@ -385,7 +390,7 @@ msgstr ""
 "**Déconnecter tout le monde** : chaque session est fermée à sa prochaine "
 "requête ; tout le monde sauf vous doit se reconnecter,"
 
-#: ../usermanual/advanced_configuration.rst:120
+#: ../usermanual/advanced_configuration.rst:125
 msgid ""
 "**Revoke all API accesses**: every :ref:`personal token <api_tokens>` and "
 "every access given to :ref:`applications <api_applications>` is revoked; the "
@@ -398,7 +403,7 @@ msgstr ""
 "applications restent déclarées, mais les adhérents doivent de nouveau leur "
 "donner accès."
 
-#: ../usermanual/advanced_configuration.rst:122
+#: ../usermanual/advanced_configuration.rst:127
 msgid ""
 "Both actions are recorded in the :ref:`history <history>`. The "
 "``sessions:close`` and ``api:token:revoke --all`` commands do the same from "
@@ -408,7 +413,7 @@ msgstr ""
 "commandes ``sessions:close`` et ``api:token:revoke --all`` font la même "
 "chose depuis la :doc:`ligne de commande </command-line>`."
 
-#: ../usermanual/advanced_configuration.rst:124
+#: ../usermanual/advanced_configuration.rst:129
 msgid ""
 "The tab also tells whether :ref:`webhooks <webhooks>` and the :ref:`REST API "
 "<api>` are enabled, and links to the **Security parameters** of the "
@@ -418,11 +423,11 @@ msgstr ""
 "<api>` sont activés, et renvoie vers les **Paramètres de sécurité** des "
 "préférences, où on les désactive et les réactive."
 
-#: ../usermanual/advanced_configuration.rst:129
+#: ../usermanual/advanced_configuration.rst:134
 msgid "Change allowed file extensions"
 msgstr "Modifier les extensions de fichiers autorisées"
 
-#: ../usermanual/advanced_configuration.rst:133
+#: ../usermanual/advanced_configuration.rst:138
 msgid ""
 "Documents, files attached to an :ref:`e-mailing <emailing>` and files stored "
 "in a :ref:`dynamic field <dynamic_fields>` are only accepted when their "
@@ -435,7 +440,7 @@ msgstr ""
 "``pref_upload_extensions``, accessible depuis la page de :ref:`configuration "
 "avancée <advanced_config>`."
 
-#: ../usermanual/advanced_configuration.rst:135
+#: ../usermanual/advanced_configuration.rst:140
 msgid ""
 "Extensions are separated by spaces, without their dot. The default list "
 "holds office documents, pictures, text and zip archives:"
@@ -444,7 +449,7 @@ msgstr ""
 "défaut contient les documents bureautiques, les images, le texte et les "
 "archives zip :"
 
-#: ../usermanual/advanced_configuration.rst:141
+#: ../usermanual/advanced_configuration.rst:146
 msgid ""
 "Add the extensions your association needs, or remove those it does not want "
 "to receive. An empty list lets any extension in."
@@ -453,7 +458,7 @@ msgstr ""
 "qu'elle ne souhaite pas recevoir. Une liste vide accepte toutes les "
 "extensions."
 
-#: ../usermanual/advanced_configuration.rst:143
+#: ../usermanual/advanced_configuration.rst:148
 msgid ""
 "Member pictures, logos and CSV imports are not concerned: they keep the "
 "fixed list of formats they can work with."
@@ -461,7 +466,7 @@ msgstr ""
 "Les photos des membres, les logos et les imports CSV ne sont pas concernés : "
 "ils gardent la liste fixe des formats qu'ils savent traiter."
 
-#: ../usermanual/advanced_configuration.rst:147
+#: ../usermanual/advanced_configuration.rst:152
 msgid ""
 "Files a web server could run, such as ``.php`` ones, are always refused, "
 "whatever the list says. Adding such an extension to the list is refused as "
@@ -471,11 +476,11 @@ msgstr ""
 "``.php``, sont toujours refusés, quelle que soit la liste. Ajouter une telle "
 "extension à la liste est refusé également."
 
-#: ../usermanual/advanced_configuration.rst:152
+#: ../usermanual/advanced_configuration.rst:157
 msgid "Administration tools"
 msgstr "Outils d'administration"
 
-#: ../usermanual/advanced_configuration.rst:156
+#: ../usermanual/advanced_configuration.rst:161
 msgid ""
 "All the admin tools operations are destructive, use them with caution, and "
 "**make sure you did a database backup** before!"
@@ -484,13 +489,13 @@ msgstr ""
 "parcimonie et **assurez-vous de faire une sauvegarde de votre base de "
 "données** auparavant !"
 
-#: ../usermanual/advanced_configuration.rst:158
+#: ../usermanual/advanced_configuration.rst:163
 msgid "There are a few tools provided for Galette admin that permits to:"
 msgstr ""
 "Quelques outils d'administration sont fournis par galette, qui permettent "
 "de :"
 
-#: ../usermanual/advanced_configuration.rst:160
+#: ../usermanual/advanced_configuration.rst:165
 msgid ""
 "**reinitialize mailings contents** will reset all emails contents to default "
 "values,"
@@ -498,7 +503,7 @@ msgstr ""
 "**réinitialiser les contenus des courriels** réinitialisera tous les "
 "contenus des courriels administratifs à leurs valeurs par défaut,"
 
-#: ../usermanual/advanced_configuration.rst:161
+#: ../usermanual/advanced_configuration.rst:166
 msgid ""
 "**reinitialize fields configuration** will reset all members core fields to "
 "their default value. This does not imply dynamic fields,"
@@ -507,14 +512,14 @@ msgstr ""
 "du cœur à leurs valeurs par défaut ; Cela n'implique pas les champs "
 "dynamiques,"
 
-#: ../usermanual/advanced_configuration.rst:162
+#: ../usermanual/advanced_configuration.rst:167
 msgid ""
 "**reinitialize PDF models** will reset all PDF models to default values,"
 msgstr ""
 "**réinitialiser les modèles PDF** réinitialisera les modèles PDF à leurs "
 "valeurs par défaut,"
 
-#: ../usermanual/advanced_configuration.rst:163
+#: ../usermanual/advanced_configuration.rst:168
 msgid ""
 "**generate empty logins and passwords** those information are required to "
 "improve security, but sometimes missing (if you import a CSV for example). "
@@ -525,7 +530,7 @@ msgstr ""
 "pour améliorer la sécurité, mais elles sont parfois manquantes (si vous "
 "importez un CSV par exemple)."
 
-#: ../usermanual/advanced_configuration.rst:164
+#: ../usermanual/advanced_configuration.rst:169
 msgid ""
 "**Fix dynamic fields dates format** will convert all dynamic fields dates to "
 "the new format (see :ref:`dynamic fields <dynamic_fields>`)."
