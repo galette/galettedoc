@@ -10,10 +10,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-19 22:35+0100\n"
+"POT-Creation-Date: 2026-12-22 18:54+0100\n"
 "PO-Revision-Date: 2026-12-20 08:38+0000\n"
-"Last-Translator: Johan Cwiklinski <trasher@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Johan Cwiklinski "
+"<trasher@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/galette/doc-"
 "user-members/uk/>\n"
 "Language: uk\n"
@@ -715,13 +715,63 @@ msgstr "повідомлення,"
 msgid "html/text flag."
 msgstr "прапорець html/тексту."
 
-# 2105c78ff8c7443caa6ae2bb54b47fa5
+# 9b02e3d6398d48b6910d2411355ba29e
 #: ../usermanual/adherents.rst:257
+#, fuzzy
+#| msgid "send mailings,"
+msgid "Public mailings"
+msgstr "надсилати розсилання,"
+
+#: ../usermanual/adherents.rst:261
+msgid ""
+"A mailing is private by default: only its recipients receive it. You can "
+"also make it public, for example to let future members read the newsletters "
+"sent before they joined. Public mailings are listed on a :ref:`public page "
+"<public_mailings_page>`."
+msgstr ""
+
+#: ../usermanual/adherents.rst:263
+msgid ""
+"To make a mailing public, turn on **Public mailing** below the message when "
+"you write it. It is displayed on the public page once it has been sent."
+msgstr ""
+
+#: ../usermanual/adherents.rst:265
+msgid ""
+"You can change your mind after the mailing has been sent, or publish an "
+"older one. In the mailings list, open the actions menu of the mailing, then "
+"choose **Make public** or **Make private**. The **Public** column shows "
+"which mailings are public."
+msgstr ""
+
+#: ../usermanual/adherents.rst:269
+msgid ""
+"Attachments follow the message: when a mailing is public, anyone who can see "
+"the public page can download them. Check that neither the message nor the "
+"attachments contain personal information before you make a mailing public."
+msgstr ""
+
+#: ../usermanual/adherents.rst:271
+msgid ""
+"Both the switch and the actions require the *Browse and delete sent "
+"mailings* :doc:`permission <roles>`. Without it, you can still send "
+"mailings, but they are private."
+msgstr ""
+
+#: ../usermanual/adherents.rst:273
+msgid ""
+"A saved draft keeps your choice when you continue it later. When you use a "
+"sent mailing as a template, the new one is private, even if the original is "
+"public."
+msgstr ""
+
+# 2105c78ff8c7443caa6ae2bb54b47fa5
+#: ../usermanual/adherents.rst:278
 msgid "CSV imports"
 msgstr "Імпорти CSV"
 
 # ee5f498e833a4983ad822776069a5515
-#: ../usermanual/adherents.rst:259
+#: ../usermanual/adherents.rst:280
 msgid ""
 "It is possible to import member data from a predefined model. A default "
 "model is provided, but you can configure it to suit your needs, using the "
@@ -731,19 +781,19 @@ msgstr ""
 "надається, але ви можете налаштувати її відповідно до своїх потреб, "
 "використовуючи пункт меню `Імпорт`."
 
-#: ../usermanual/adherents.rst:261
+#: ../usermanual/adherents.rst:282
 msgid ""
 "Contributions can be imported from the same page; see :ref:`contributions "
 "CSV import <contributions_csv_import>`."
 msgstr ""
 
 # bde381412e244dd893a4b5a8ccc0fdfd
-#: ../usermanual/adherents.rst:264
+#: ../usermanual/adherents.rst:285
 msgid "Model"
 msgstr "Модель"
 
 # 239940f880234df49f9749065f8c9445
-#: ../usermanual/adherents.rst:266
+#: ../usermanual/adherents.rst:287
 msgid ""
 "Import model defines fields and their order in a CSV file. When importing, "
 "current model will be used to check your CSV file integrity."
@@ -753,7 +803,7 @@ msgstr ""
 "файлу."
 
 # 323648ae7da84ec3a4f0ecc7e4093c61
-#: ../usermanual/adherents.rst:268
+#: ../usermanual/adherents.rst:289
 #, fuzzy
 #| msgid "To configure the model, click on the `Configure` button from the UI."
 msgid ""
@@ -763,12 +813,12 @@ msgstr ""
 "Щоб налаштувати модель, натисніть кнопку `Налаштувати` в інтерфейсі "
 "користувача."
 
-#: ../usermanual/adherents.rst:270
+#: ../usermanual/adherents.rst:291
 msgid "Default import model"
 msgstr "Звична модель імпорту"
 
 # 844f10481e32499a9d381c169249b5db
-#: ../usermanual/adherents.rst:275
+#: ../usermanual/adherents.rst:296
 #, fuzzy
 #| msgid ""
 #| "If proposed model is not ok for you, click on `Edit model` and choose "
@@ -780,17 +830,17 @@ msgstr ""
 "Якщо запропонована модель вам не підходить, натисніть `Змінити модель` та "
 "оберіть поля:"
 
-#: ../usermanual/adherents.rst:277
+#: ../usermanual/adherents.rst:298
 msgid "Import model configuration"
 msgstr "Налаштування моделі імпорту"
 
 # 745b042c0c54450f8b04397dfb178004
-#: ../usermanual/adherents.rst:282
+#: ../usermanual/adherents.rst:303
 msgid ""
 "Once you have selected your fields, click on the `Store new model` button."
 msgstr "Вибравши поля, натисніть кнопку `Зберегти нову модель`."
 
-#: ../usermanual/adherents.rst:284
+#: ../usermanual/adherents.rst:305
 msgid ""
 "Dynamic fields of the members can be imported as well, except file fields. "
 "A :ref:`repeatable field <dynamic_fields_repeat>` gets one column per value; "
@@ -798,7 +848,7 @@ msgid ""
 msgstr ""
 
 # c72df9941cb444e79105459053e0ad14
-#: ../usermanual/adherents.rst:286
+#: ../usermanual/adherents.rst:307
 #, fuzzy
 #| msgid ""
 #| "When in the current model tab, you can download an empty model from the "
@@ -813,47 +863,47 @@ msgstr ""
 "за допомогою кнопки `Утворити порожній файл CSV`. Звичайно, ви можете "
 "змінити модель, якщо хочете, або видалити її, щоб повернути типову модель."
 
-#: ../usermanual/adherents.rst:291
+#: ../usermanual/adherents.rst:312
 msgid "Groups"
 msgstr ""
 
-#: ../usermanual/adherents.rst:295
+#: ../usermanual/adherents.rst:316
 msgid ""
 "Once at least one group exists, two more fields can be added to the model:"
 msgstr ""
 
-#: ../usermanual/adherents.rst:297
+#: ../usermanual/adherents.rst:318
 msgid "**Groups**: the groups the member belongs to,"
 msgstr ""
 
-#: ../usermanual/adherents.rst:298
+#: ../usermanual/adherents.rst:319
 msgid "**Managed groups**: the groups the member manages."
 msgstr ""
 
-#: ../usermanual/adherents.rst:300
+#: ../usermanual/adherents.rst:321
 msgid ""
 "Several groups are separated with a pipe (``|``) in the same cell, for "
 "example ``Section 33|Section 47``. A group can be named:"
 msgstr ""
 
-#: ../usermanual/adherents.rst:302
+#: ../usermanual/adherents.rst:323
 msgid "**by its name**, when no other group has the same name,"
 msgstr ""
 
-#: ../usermanual/adherents.rst:303
+#: ../usermanual/adherents.rst:324
 msgid ""
 "**by its full name** otherwise, with its parents, each followed by a slash "
 "surrounded by spaces, for example ``Federation / Section 33``."
 msgstr ""
 
-#: ../usermanual/adherents.rst:305
+#: ../usermanual/adherents.rst:326
 msgid ""
 "An unknown group, or a name several groups share, stops the import; the "
 "error message gives the line and, for a shared name, the full names to "
 "choose from. An empty cell attaches the member to no group."
 msgstr ""
 
-#: ../usermanual/adherents.rst:309
+#: ../usermanual/adherents.rst:330
 msgid ""
 "The header of a CSV export is translated, while the import only relies on "
 "columns order in the model: an exported file has to be adapted before it can "
@@ -861,12 +911,12 @@ msgid ""
 msgstr ""
 
 # d4b3193315fd4768821fae95b7883e7b
-#: ../usermanual/adherents.rst:312
+#: ../usermanual/adherents.rst:333
 msgid "Import"
 msgstr "Імпорт"
 
 # 7f2c81a7a84242b29ff995171f20d185
-#: ../usermanual/adherents.rst:314
+#: ../usermanual/adherents.rst:335
 #, fuzzy
 #| msgid ""
 #| "Once you have retrieved and fill the empty file, you have to send it "
@@ -885,7 +935,7 @@ msgstr ""
 "не перевищує щонайбільший розмір файлу (типово 2 Мб у PHP)."
 
 # 56153cccf8ca44d5aeecf2506d060ef2
-#: ../usermanual/adherents.rst:318
+#: ../usermanual/adherents.rst:339
 msgid ""
 "If you want to import a huge file, you can put it from your FTP client in "
 "the ``galette/data/imports`` directory, or split it into several smaller "
@@ -896,7 +946,7 @@ msgstr ""
 "кілька невеликих файлів, які можна імпортувати по одному."
 
 # dcabc844bade4b2481bfc37f9a91d55e
-#: ../usermanual/adherents.rst:320
+#: ../usermanual/adherents.rst:341
 msgid ""
 "Sent files are listed in the `Existing files` section. You can show, remove "
 "or import it:"
@@ -904,12 +954,12 @@ msgstr ""
 "Надіслані файли перелічені в розділі `Наявні файли`. Ви можете відобразити, "
 "видалити або імпортувати їх:"
 
-#: ../usermanual/adherents.rst:322
+#: ../usermanual/adherents.rst:343
 msgid "Select and import file"
 msgstr "Вибрати файл імпорту"
 
 # e88f3904d8654eabaf2aea335a22e2dc
-#: ../usermanual/adherents.rst:327
+#: ../usermanual/adherents.rst:348
 msgid ""
 "The `dry run` checkbox (checked per default) is designed to test your file "
 "data are valid (mandatory fields filled, data formatting is correct, ...) "
@@ -919,14 +969,14 @@ msgstr ""
 "правдивості даних вашого файлу (заповнені обов'язкові поля, форматування "
 "даних правильне тощо) без збереження чого-небудь в базі даних."
 
-#: ../usermanual/adherents.rst:331
+#: ../usermanual/adherents.rst:352
 msgid ""
 "When one line is incorrect, nothing from the file is stored in the database. "
 "Using the dry run first is still advised, to fix all errors before importing."
 msgstr ""
 
 # 0f34549a281f49629338ea78f9575288
-#: ../usermanual/adherents.rst:333
+#: ../usermanual/adherents.rst:354
 #, fuzzy
 #| msgid ""
 #| "You will have error messages than something went wrong (in dry-run mode "
@@ -938,7 +988,7 @@ msgstr ""
 "Ви отримаєте повідомлення про помилки, якщо щось пішло не так (в режимі "
 "спробного прогону чи не в ньому):"
 
-#: ../usermanual/adherents.rst:337
+#: ../usermanual/adherents.rst:358
 msgid ""
 "Rows with the same name as an existing member, or as a previous row of the "
 "file, are listed as well, compared as on the :ref:`member form "
@@ -946,23 +996,23 @@ msgid ""
 "with them:"
 msgstr ""
 
-#: ../usermanual/adherents.rst:339
+#: ../usermanual/adherents.rst:360
 msgid ""
 "**Stop and list them**, the default: nothing is imported; each row is listed "
 "with the members or rows having the same name,"
 msgstr ""
 
-#: ../usermanual/adherents.rst:340
+#: ../usermanual/adherents.rst:361
 msgid ""
 "**Skip them**: other rows are imported; skipped rows are listed, and counted,"
 msgstr ""
 
-#: ../usermanual/adherents.rst:341
+#: ../usermanual/adherents.rst:362
 msgid ""
 "**Import them anyway**: rows are imported as any other one, and still listed."
 msgstr ""
 
-#: ../usermanual/adherents.rst:343
+#: ../usermanual/adherents.rst:364
 msgid ""
 "A dry run behaves as the import would. Galette remembers your choice for the "
 "next imports. This choice is not offered when the check is turned off in "
@@ -970,7 +1020,7 @@ msgid ""
 msgstr ""
 
 # 107346bc7fad4bbe92de8b41c7223bf5
-#: ../usermanual/adherents.rst:347
+#: ../usermanual/adherents.rst:368
 msgid ""
 "You may see mandatory missing fields even if import is ok. This may happen "
 "when all the fields you set as required in Galette configuration are not "
@@ -981,12 +1031,12 @@ msgstr ""
 "в конфігурації Galette, не перераховано у вашій моделі імпорту."
 
 # aac09ca89fbb40d49d8bac722afd755f
-#: ../usermanual/adherents.rst:352
+#: ../usermanual/adherents.rst:373
 msgid "Links between members"
 msgstr "Посилання між членами"
 
 # d112e53ef88145ce91bc5216faa050d0
-#: ../usermanual/adherents.rst:356
+#: ../usermanual/adherents.rst:377
 msgid ""
 "You can link several members to a \"parent\" one. This may be used to store "
 "families for example, or members of a same company. You can access children "
@@ -998,7 +1048,7 @@ msgstr ""
 "до батьківських - від дочірнього."
 
 # 4fe4c4d7a78844469832350645ca8b8b
-#: ../usermanual/adherents.rst:358
+#: ../usermanual/adherents.rst:379
 msgid ""
 "You can add as many children as you want for a member, but a child cannot "
 "become a parent."
@@ -1006,14 +1056,14 @@ msgstr ""
 "Ви можете додати скільки завгодно дочірніх для члена, але дочірній не може "
 "стати батьком."
 
-#: ../usermanual/adherents.rst:360
+#: ../usermanual/adherents.rst:381
 msgid ""
 "Attaching a member to a parent, or detaching it, requires the *Manage "
 "members administrative information* permission, see :ref:`roles <roles>`."
 msgstr ""
 
 # eafd9a8411d748bf94aaa776fff6450c
-#: ../usermanual/adherents.rst:362
+#: ../usermanual/adherents.rst:383
 msgid ""
 "The other interesting point of this system is you can retrieve some "
 "information from the parent when sending mailings or labels. In the children "
@@ -1028,7 +1078,7 @@ msgstr ""
 "небудь відомості відсутні, вони будуть отримані від батька."
 
 # 1562502f406a40bc88bc9c819c671100
-#: ../usermanual/adherents.rst:364
+#: ../usermanual/adherents.rst:385
 msgid ""
 "Members without email addresses cannot use the \"retrieve password\" "
 "feature. This does not affect the uniqueness email constraint in the "
@@ -1037,11 +1087,11 @@ msgstr ""
 "Члени без адреси е-пошти не можуть скористатися функцією \"відновити "
 "пароль\". Це не впливає на обмеження єдності е-пошти в базі даних."
 
-#: ../usermanual/adherents.rst:369
+#: ../usermanual/adherents.rst:390
 msgid "Resetting a second factor"
 msgstr ""
 
-#: ../usermanual/adherents.rst:373
+#: ../usermanual/adherents.rst:394
 msgid ""
 "A member who lost the device computing their codes, and has "
 "no :ref:`recovery code <man_2fa>` left either, cannot log in anymore. From "
@@ -1052,7 +1102,7 @@ msgid ""
 "member logs in with their password alone until they enrol again."
 msgstr ""
 
-#: ../usermanual/adherents.rst:375
+#: ../usermanual/adherents.rst:396
 msgid ""
 "A reset only ever goes downwards. Your own second factor is not reset from "
 "here -- use your own page, which asks for a code first, so that a session "
@@ -1061,7 +1111,7 @@ msgid ""
 "administrator's."
 msgstr ""
 
-#: ../usermanual/adherents.rst:379
+#: ../usermanual/adherents.rst:400
 msgid ""
 "Do check who is asking. Resetting a second factor removes a protection, and "
 "a phone call claiming to be a member is exactly how somebody would go about "
@@ -1070,12 +1120,12 @@ msgid ""
 msgstr ""
 
 # 223e5cf58e9a4d5ba43063bb9c04959a
-#: ../usermanual/adherents.rst:382
+#: ../usermanual/adherents.rst:403
 msgid "Impersonating"
 msgstr "Видавання себе за іншого"
 
 # bb0f420d1f604de1b8cd064e390f2a6d
-#: ../usermanual/adherents.rst:386
+#: ../usermanual/adherents.rst:407
 msgid ""
 "Some issues may be related to a particular account, because of its ACLs, "
 "groups, ... In this case, it is unfortunately frequent to see some "
@@ -1086,7 +1136,7 @@ msgstr ""
 "облікові дані, надіслані по незахищеній е-пошті, чого слід уникати."
 
 # a8ed88e12f534928933fcd5ab047b5a1
-#: ../usermanual/adherents.rst:388
+#: ../usermanual/adherents.rst:409
 msgid ""
 "As super administrator user, you will see an extra icon in the members list, "
 "allowing you to log in as selected user without his credentials. Once you've "
