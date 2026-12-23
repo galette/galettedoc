@@ -10,8 +10,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-23 03:45+0100\n"
 "PO-Revision-Date: 2026-12-24 04:12+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-contributions/sl/>\n"
 "Language: sl\n"
@@ -116,7 +116,7 @@ msgstr "Seznam prispevkov in njegovi filtri"
 
 #: ../usermanual/contributions.rst:34
 msgid "Amounts"
-msgstr "Znesek"
+msgstr "Zneseki"
 
 #: ../usermanual/contributions.rst:38
 msgid ""
@@ -124,6 +124,9 @@ msgid ""
 "<pref_currency>`, written the way the language of each user expects: "
 "``€1,234.50`` in English, ``1 234,50 €`` in French."
 msgstr ""
+"Zneski so prikazani v :ref:`valuti združenja <pref_currency>`, zapisani v "
+"skladu s pravili jezika posameznega uporabnika: ``€1,234.50`` v angleščini, "
+"``1 234,50 €`` v francoščini."
 
 #: ../usermanual/contributions.rst:40
 msgid ""
@@ -134,6 +137,12 @@ msgid ""
 "Japanese yen, for example. Amounts already stored with more decimals are "
 "kept as they are."
 msgstr ""
+"Pri vnosih prispevkov, transakcij, načrtovanih plačil in vrst prispevkov se "
+"znesek vpiše poleg simbola valute. Za ločevanje decimalnih mest se lahko "
+"uporabi pika ali vejica. Znesek ne sme imeti več decimalnih mest, kot jih "
+"določa valuta, in tudi ne več kot dve; pri japonskem jenu na primer ni "
+"nobenega decimalnega mesta. Zneski, ki so že shranjeni z več decimalnimi "
+"mesti, ostanejo nespremenjeni."
 
 #: ../usermanual/contributions.rst:45
 msgid "Mass changes"
@@ -362,10 +371,8 @@ msgstr ""
 "število prispevkov, ki bi bili ustvarjeni, vendar se nič ne shrani."
 
 #: ../usermanual/contributions.rst:108
-#, fuzzy
-#| msgid "Contributions list and its filters"
 msgid "Import contributions from a CSV file"
-msgstr "Seznam prispevkov in njegovi filtri"
+msgstr "Uvoz prispevkov iz datoteke CSV"
 
 #: ../usermanual/contributions.rst:113
 msgid ""
@@ -565,6 +572,9 @@ msgid ""
 "the other scheduled tasks of Galette: a single cron task is then enough for "
 "the whole instance."
 msgstr ""
+"Ukaz :ref:`cron <cli_cron>` pošilja tudi opomnike, skupaj z drugimi "
+"načrtovanimi opravili v sistemu Galette; za celotno namestitev tako "
+"zadostuje eno samo opravilo cron."
 
 #: ../usermanual/contributions.rst:180
 msgid ""
@@ -574,6 +584,11 @@ msgid ""
 "right after midnight. The ``reminder.php`` script and the reminders page "
 "send at once."
 msgstr ""
+"Ker se ukaz ``cron`` izvaja vsakih nekaj minut, ne pošilja opomnikov pred "
+"uro, določeno v :ref:`nastavitvah e-pošte <pref_email>` (privzeto ob 08.00); "
+"zapadli opomniki so poslani ob prvem zagonu po tej uri, ne pa takoj po "
+"polnoči. Skript ``reminder.php`` in stran z opomniki pa opomnike pošljeta "
+"takoj."
 
 #: ../usermanual/contributions.rst:183
 msgid "Invoices and receipts"
@@ -584,6 +599,8 @@ msgid ""
 "In the contributions list, open the actions menu (**⋮**) of a contribution, "
 "then choose **Export as PDF** to generate its invoice or its receipt."
 msgstr ""
+"Na seznamu prispevkov odprite meni dejanj (**⋮**) za določen prispevek in "
+"nato izberite **Izvozi v PDF**, da ustvarite račun ali potrdilo o prejemu."
 
 #: ../usermanual/contributions.rst:187
 msgid "You can customize the PDF using :ref:`PDF models <pdf_models>`."
@@ -594,33 +611,22 @@ msgid "Scheduled payments"
 msgstr "Načrtovana plačila"
 
 #: ../usermanual/contributions.rst:196
-#, fuzzy
-#| msgid ""
-#| "It is possible to dispatch a contribution among one or several scheduled "
-#| "payments. All you have to do is to select \"Scheduled payment\" as "
-#| "payment type in your contribution; Galette will propose you to create an "
-#| "attached scheduled payment."
 msgid ""
 "It is possible to dispatch a contribution among one or several scheduled "
 "payments. All you have to do is to select **Payment schedule** as payment "
 "type in your contribution; Galette will propose you to create an attached "
 "scheduled payment."
 msgstr ""
-"Prispevek je mogoče poslati med enim ali več načrtovanimi plačili. Vse, kar "
-"morate storiti, je, da v svojem prispevku kot vrsto plačila izberete "
-"»Načrtovano plačilo«; Galette vam bo predlagala, da ustvarite priloženo "
-"načrtovano plačilo."
+"Prispevek je mogoče razporediti na enega ali več načrtovanih plačil. Vse, "
+"kar morate storiti, je, da pri prispevku kot vrsto plačila izberete **Načrt "
+"plačil**; Galette vam bo predlagala ustvarjanje pripadajočega načrtovanega "
+"plačila."
 
 #: ../usermanual/contributions.rst:198
 msgid "Add scheduled payment to a contribution"
 msgstr "Dodaj načrtovano plačilo prispevku"
 
 #: ../usermanual/contributions.rst:203
-#, fuzzy
-#| msgid ""
-#| "By default, the entire remaining amount will be set into scheduled "
-#| "payment, but you can enter whatever you want. You can also select any "
-#| "payment type (except scheduled payment)."
 msgid ""
 "By default, the entire remaining amount will be set into scheduled payment, "
 "but you can enter whatever you want. You can also select any payment type "
@@ -628,7 +634,7 @@ msgid ""
 msgstr ""
 "Privzeto bo celoten preostali znesek nastavljen na načrtovano plačilo, "
 "vendar lahko vnesete karkoli želite. Izberete lahko tudi katero koli vrsto "
-"plačila (razen načrtovanega plačila)."
+"plačila (razen **načrtovanega plačila**)."
 
 #: ../usermanual/contributions.rst:205
 msgid ""
