@@ -8,10 +8,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-22 18:54+0100\n"
+"POT-Creation-Date: 2026-12-23 03:27+0100\n"
 "PO-Revision-Date: 2026-12-22 23:35+0000\n"
-"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Jože Felicijan "
+"<felicijan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-advanced/sl/>\n"
 "Language: sl\n"
@@ -41,8 +41,8 @@ msgid ""
 "<advanced_config>`."
 msgstr ""
 "Strani **Napredna konfiguracija** in **Administracijska orodja** v meniju "
-"**Konfiguracija** so opisane v :ref:`napredni konfiguraciji <advanced_config>"
-"`."
+"**Konfiguracija** so opisane v :ref:`napredni konfiguraciji "
+"<advanced_config>`."
 
 #: ../usermanual/avancee.rst:14
 msgid "Adapt to your graphical chart"
@@ -1016,18 +1016,6 @@ msgstr ""
 
 #: ../usermanual/avancee.rst:339
 msgid ""
-"``GALETTE_FEATURE_FLAGS``: :ref:`experimental features "
-"<experimental_features>` to enable, as an array. Declaring it takes "
-"precedence over what is set from the advanced configuration or the command "
-"line."
-msgstr ""
-"``GALETTE_FEATURE_FLAGS``: :ref:`eksperimentalne funkcije "
-"<experimental_features>`, ki jih želite omogočiti; podane so kot polje. Ta "
-"nastavitev ima prednost pred tisto, ki je določena v napredni konfiguraciji "
-"ali prek ukazne vrstice."
-
-#: ../usermanual/avancee.rst:340
-msgid ""
 "``GALETTE_DEMO_ACCOUNTS``: in ``DEMO`` :ref:`mode <galettemodes>` only, "
 "accounts offered on the login page, each with its login, its password and an "
 "optional label; each one gets a button logging in with it."
@@ -1037,11 +1025,11 @@ msgstr ""
 "svoje uporabniško ime, geslo in opcijsko oznako, ob njem pa je gumb za "
 "prijavo s tem računom."
 
-#: ../usermanual/avancee.rst:343
+#: ../usermanual/avancee.rst:342
 msgid "Settings that moved"
 msgstr "Nastavitve, ki so se premaknile"
 
-#: ../usermanual/avancee.rst:347
+#: ../usermanual/avancee.rst:346
 msgid ""
 "Three settings that used to be declared here are now stored in database, and "
 "edited from the :ref:`advanced configuration <advanced_config>` page:"
@@ -1050,11 +1038,11 @@ msgstr ""
 "podatkov in se urejajo na strani :ref:`napredna konfiguracija "
 "<advanced_config>`:"
 
-#: ../usermanual/avancee.rst:349
+#: ../usermanual/avancee.rst:348
 msgid "``GALETTE_URI`` became ``pref_galette_url``,"
 msgstr "``GALETTE_URI`` je postal ``pref_galette_url``,"
 
-#: ../usermanual/avancee.rst:350
+#: ../usermanual/avancee.rst:349
 msgid ""
 "``GALETTE_X_FORWARDED_FOR_INDEX`` became "
 "``pref_x_forwarded_for_index``, :ref:`see logging IP addresses behind a "
@@ -1064,11 +1052,11 @@ msgstr ""
 "``pref_x_forwarded_for_index``, :ref:`glej beleženje naslovov IP za proxyjem "
 "<proxy_ip>`,"
 
-#: ../usermanual/avancee.rst:351
+#: ../usermanual/avancee.rst:350
 msgid "``GALETTE_TIMEOUT`` became ``pref_session_timeout``."
 msgstr "``GALETTE_TIMEOUT`` je postal ``pref_session_timeout``."
 
-#: ../usermanual/avancee.rst:353
+#: ../usermanual/avancee.rst:352
 msgid ""
 "Declaring one of them still works, and **still takes precedence over the "
 "stored value**: nothing breaks on upgrade. Galette then writes a warning in "
@@ -1082,7 +1070,7 @@ msgstr ""
 "nastavitev kot *zaklenjeno* in poimenuje odgovorno konstanto. Odstranite ga "
 "iz ``behavior.inc.php``, če želite upravljati nastavitev s strani."
 
-#: ../usermanual/avancee.rst:357
+#: ../usermanual/avancee.rst:356
 msgid ""
 "``pref_galette_url`` is the one setting the :ref:`reminders cron script "
 "<reminders>` cannot do without: it runs with no incoming request, so it has "
@@ -1093,6 +1081,17 @@ msgstr ""
 "<reminders>` brez katerega ne more: deluje brez dohodne zahteve, tako da ne "
 "more uganiti naslova vašega primerka. Če avtomatizirate opomnike, ga "
 "nastavite - ali ohranite konstantno."
+
+#~ msgid ""
+#~ "``GALETTE_FEATURE_FLAGS``: :ref:`experimental features "
+#~ "<experimental_features>` to enable, as an array. Declaring it takes "
+#~ "precedence over what is set from the advanced configuration or the "
+#~ "command line."
+#~ msgstr ""
+#~ "``GALETTE_FEATURE_FLAGS``: :ref:`eksperimentalne funkcije "
+#~ "<experimental_features>`, ki jih želite omogočiti; podane so kot polje. "
+#~ "Ta nastavitev ima prednost pred tisto, ki je določena v napredni "
+#~ "konfiguraciji ali prek ukazne vrstice."
 
 #~ msgid "Change allowed file extensions"
 #~ msgstr "Spremeni dovoljene končnice datotek"

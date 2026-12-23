@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-22 18:54+0100\n"
+"POT-Creation-Date: 2026-12-23 03:27+0100\n"
 "PO-Revision-Date: 2026-12-21 10:11+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -976,18 +976,6 @@ msgstr ""
 
 #: ../usermanual/avancee.rst:339
 msgid ""
-"``GALETTE_FEATURE_FLAGS``: :ref:`experimental features "
-"<experimental_features>` to enable, as an array. Declaring it takes "
-"precedence over what is set from the advanced configuration or the command "
-"line."
-msgstr ""
-"``GALETTE_FEATURE_FLAGS``: :ref:`experimentella funktioner "
-"<experimental_features>` som ska aktiveras, angivna som en array. Om "
-"konstanten deklareras har den företräde framför värden från den avancerade "
-"konfigurationen eller kommandoraden."
-
-#: ../usermanual/avancee.rst:340
-msgid ""
 "``GALETTE_DEMO_ACCOUNTS``: in ``DEMO`` :ref:`mode <galettemodes>` only, "
 "accounts offered on the login page, each with its login, its password and an "
 "optional label; each one gets a button logging in with it."
@@ -997,11 +985,11 @@ msgstr ""
 "inloggningsnamn, lösenord och en valfri etikett. Varje konto får en knapp "
 "som loggar in med det."
 
-#: ../usermanual/avancee.rst:343
+#: ../usermanual/avancee.rst:342
 msgid "Settings that moved"
 msgstr "Inställningar som har flyttats"
 
-#: ../usermanual/avancee.rst:347
+#: ../usermanual/avancee.rst:346
 msgid ""
 "Three settings that used to be declared here are now stored in database, and "
 "edited from the :ref:`advanced configuration <advanced_config>` page:"
@@ -1009,11 +997,11 @@ msgstr ""
 "Tre inställningar som tidigare angavs här lagras nu i databasen och "
 "redigeras på sidan för :ref:`avancerad konfiguration <advanced_config>`:"
 
-#: ../usermanual/avancee.rst:349
+#: ../usermanual/avancee.rst:348
 msgid "``GALETTE_URI`` became ``pref_galette_url``,"
 msgstr "``GALETTE_URI`` blev ``pref_galette_url``,"
 
-#: ../usermanual/avancee.rst:350
+#: ../usermanual/avancee.rst:349
 msgid ""
 "``GALETTE_X_FORWARDED_FOR_INDEX`` became "
 "``pref_x_forwarded_for_index``, :ref:`see logging IP addresses behind a "
@@ -1023,11 +1011,11 @@ msgstr ""
 "``pref_x_forwarded_for_index``, :ref:`se loggning av IP-adresser bakom en "
 "proxy <proxy_ip>`,"
 
-#: ../usermanual/avancee.rst:351
+#: ../usermanual/avancee.rst:350
 msgid "``GALETTE_TIMEOUT`` became ``pref_session_timeout``."
 msgstr "``GALETTE_TIMEOUT`` blev ``pref_session_timeout``."
 
-#: ../usermanual/avancee.rst:353
+#: ../usermanual/avancee.rst:352
 msgid ""
 "Declaring one of them still works, and **still takes precedence over the "
 "stored value**: nothing breaks on upgrade. Galette then writes a warning in "
@@ -1041,7 +1029,7 @@ msgstr ""
 "inställningen som *låst* med namnet på konstanten. Ta bort den ur "
 "``behavior.inc.php`` för att hantera inställningen från sidan."
 
-#: ../usermanual/avancee.rst:357
+#: ../usermanual/avancee.rst:356
 msgid ""
 "``pref_galette_url`` is the one setting the :ref:`reminders cron script "
 "<reminders>` cannot do without: it runs with no incoming request, so it has "
@@ -1052,6 +1040,17 @@ msgstr ""
 "påminnelser <reminders>` inte klarar sig utan. Det körs utan inkommande "
 "begäran och kan därför inte avgöra instansens adress. Ange den eller behåll "
 "konstanten om du automatiserar påminnelser."
+
+#~ msgid ""
+#~ "``GALETTE_FEATURE_FLAGS``: :ref:`experimental features "
+#~ "<experimental_features>` to enable, as an array. Declaring it takes "
+#~ "precedence over what is set from the advanced configuration or the "
+#~ "command line."
+#~ msgstr ""
+#~ "``GALETTE_FEATURE_FLAGS``: :ref:`experimentella funktioner "
+#~ "<experimental_features>` som ska aktiveras, angivna som en array. Om "
+#~ "konstanten deklareras har den företräde framför värden från den "
+#~ "avancerade konfigurationen eller kommandoraden."
 
 #~ msgid "Change allowed file extensions"
 #~ msgstr "Ändra tillåtna filändelser"
