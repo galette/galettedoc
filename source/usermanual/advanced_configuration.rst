@@ -61,20 +61,6 @@ The **Constants** tab lists the constants ``behavior.inc.php`` understands, whet
    :align: center
    :alt: Constants behavior.inc.php understands
 
-.. _experimental_features:
-
-Experimental features
-=====================
-
-Some features are complete, but new enough to stay off until you decide to try them. The **Experimental features** tab lists them, with what each one requires: **Enable** turns one on for the whole instance, **Disable** turns it off again. The tab is only displayed when Galette offers such features; the only one for now is ``two-factor-required``, which offers the :ref:`compulsory two-factor authentication policies <pref_2fa>`.
-
-.. image:: ../_styles/static/images/usermanual/advanced_config_features.png
-   :scale: 50%
-   :align: center
-   :alt: The experimental features tab of the advanced configuration
-
-A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant (see :ref:`behavior configuration <behavior>`) is shown as *locked*, and can only be changed there. The ``feature:enable``, ``feature:disable`` and ``feature:status`` commands do the same from the command line.
-
 .. _advanced_config_cache:
 
 Cache

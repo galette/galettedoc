@@ -336,7 +336,6 @@ The following settings can be set:
 * ``GALETTE_MODE``: instance mode, :ref:`see Galette modes <galettemodes>`,
 * ``GALETTE_LOG_LVL``: verbosity of the logs, as an `Analog <https://github.com/jbroadway/analog>`_ level. Defaults to ``WARNING``, or ``DEBUG`` in debug mode,
 * ``GALETTE_SQL_DEBUG``: dump every SQL query to ``data/logs/galette_sql.log``,
-* ``GALETTE_FEATURE_FLAGS``: :ref:`experimental features <experimental_features>` to enable, as an array. Declaring it takes precedence over what is set from the advanced configuration or the command line.
 * ``GALETTE_DEMO_ACCOUNTS``: in ``DEMO`` :ref:`mode <galettemodes>` only, accounts offered on the login page, each with its login, its password and an optional label; each one gets a button logging in with it.
 
 Settings that moved

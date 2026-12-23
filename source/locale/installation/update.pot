@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 2.0\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-22 18:54+0100\n"
+"POT-Creation-Date: 2026-12-23 03:27+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -157,97 +157,101 @@ msgid "**Two-factor authentication**: the *disabled* policy has been removed. In
 msgstr ""
 
 #: ../installation/update.rst:72
-msgid "**Uploaded files**: documents, mailing attachments and files of dynamic fields are restricted to a list of :ref:`allowed extensions <upload_extensions>`. Check it covers the files your association uses,"
+msgid "**Compulsory two-factor authentication**: it is always offered. The **Experimental features** tab of the advanced configuration, which allowed it, has been removed, along with the ``GALETTE_FEATURE_FLAGS`` constant. A compulsory policy that was selected without enabling this feature did not apply: it goes back to *optional*, and the update report tells so,"
 msgstr ""
 
 #: ../installation/update.rst:73
-msgid "**Currency**: amounts now have a currency, which an updated instance does not know. Choose it from the preferences; until then, amounts are displayed without any. See :ref:`currency <pref_currency>`,"
+msgid "**Uploaded files**: documents, mailing attachments and files of dynamic fields are restricted to a list of :ref:`allowed extensions <upload_extensions>`. Check it covers the files your association uses,"
 msgstr ""
 
 #: ../installation/update.rst:74
+msgid "**Currency**: amounts now have a currency, which an updated instance does not know. Choose it from the preferences; until then, amounts are displayed without any. See :ref:`currency <pref_currency>`,"
+msgstr ""
+
+#: ../installation/update.rst:75
 msgid "**PDF**: PDF files are generated with another library. PDF models from previous versions are kept as they are on update: check your :ref:`PDF models <pdf_models>` render as expected."
 msgstr ""
 
-#: ../installation/update.rst:78
+#: ../installation/update.rst:79
 msgid "The SMTP password, the second factors and the signing secrets of webhooks are also encrypted during the update, with a key created in the ``config/encryption.key`` file. From then on, **back up that file along with your database**, see :ref:`stored secrets <stored_secrets>`."
 msgstr ""
 
-#: ../installation/update.rst:80
+#: ../installation/update.rst:81
 msgid "If the update report tells that the key could not be created, make the ``config`` directory writable, then :ref:`encrypt the secrets from the command line <cli_secrets>`."
 msgstr ""
 
-#: ../installation/update.rst:83
+#: ../installation/update.rst:84
 msgid "Updating database"
 msgstr ""
 
-#: ../installation/update.rst:87
+#: ../installation/update.rst:88
 msgid "A new Galette release does not always need a database update: sometimes, updating the files is enough, even for a major release."
 msgstr ""
 
-#: ../installation/update.rst:89
+#: ../installation/update.rst:90
 msgid "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
 
-#: ../installation/update.rst:91
+#: ../installation/update.rst:92
 msgid "Update process is very similar to :doc:`Galette installation process <galette>`, with some steps that change. All is mostly transparent, information are provided on each step."
 msgstr ""
 
-#: ../installation/update.rst:94
+#: ../installation/update.rst:95
 msgid "Database information"
 msgstr ""
 
-#: ../installation/update.rst:98
+#: ../installation/update.rst:99
 msgid "Database information are not asked anymore, and neither is the installation type."
 msgstr ""
 
-#: ../installation/update.rst:100
+#: ../installation/update.rst:101
 msgid "The update reads the database type, host, port, name, user, password and table prefix from your configuration file, and goes straight to the access and permissions check. The form only comes back if that file cannot be read or is incomplete - fill it in with the very same information as before, the table prefix included."
 msgstr ""
 
-#: ../installation/update.rst:103
+#: ../installation/update.rst:104
 msgid "Previous version selection"
 msgstr ""
 
-#: ../installation/update.rst:107
+#: ../installation/update.rst:108
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 
-#: ../installation/update.rst:109
+#: ../installation/update.rst:110
 msgid "Galette reads the version its database holds and updates from there. The step below is only displayed when that reading is not conclusive - which is the case for a pre 0.7 database, since the table holding the version did not exist yet. Select the version you are coming from, the one Galette guessed is displayed as bold text:"
 msgstr ""
 
-#: ../installation/update.rst:115
+#: ../installation/update.rst:116
 msgid "The step is also displayed when your database is already up to date, so you get a chance to stop before running the scripts again:"
 msgstr ""
 
-#: ../installation/update.rst:121
+#: ../installation/update.rst:122
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr ""
 
-#: ../installation/update.rst:125
+#: ../installation/update.rst:126
 msgid "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
 
-#: ../installation/update.rst:130
+#: ../installation/update.rst:131
 msgid "After the update"
 msgstr ""
 
-#: ../installation/update.rst:132
+#: ../installation/update.rst:133
 msgid "Each plugin has its own database version. Once Galette is updated, open the :ref:`plugins management interface <plugins_managment>`:"
 msgstr ""
 
-#: ../installation/update.rst:134
+#: ../installation/update.rst:135
 msgid "a plugin marked as *Need update* runs its update scripts from the database icon. The ``plugins:install-db`` :ref:`command <cli_plugins>` does the same from the command line,"
 msgstr ""
 
-#: ../installation/update.rst:135
+#: ../installation/update.rst:136
 msgid "a plugin marked as *Incompatible with current version* is made for another Galette release: download a more recent version of it."
 msgstr ""
 
-#: ../installation/update.rst:137
+#: ../installation/update.rst:138
 msgid "If you enabled the maintenance mode, remove the ``GALETTE_MODE`` line from the ``config/behavior.inc.php`` file of the new installation directory: it has been copied along with the configuration."
 msgstr ""
 
-#: ../installation/update.rst:139
+#: ../installation/update.rst:140
 msgid "Once everything works, you can remove the previous installation directory."
 msgstr ""
