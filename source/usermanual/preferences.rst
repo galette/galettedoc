@@ -411,9 +411,9 @@ Two-factor authentication is always available: everybody may enable it from thei
 
    The **disabled** policy has been removed. Instances where it was selected switch to **optional** on update; second factors enabled before are asked for again.
 
-Making the second factor **compulsory** — **Required for administrators and staff**, or **Required for everyone** — is an :ref:`experimental feature <experimental_features>`, off by default: under a compulsory policy, a server clock that drifts or an enrolment that goes wrong can lock a whole association out of its own instance. Once the ``two-factor-required`` feature is enabled, both policies are offered in the **Two-factor authentication** list. The second factor can then be :ref:`suspended <cli_twofactor_suspend>` or :ref:`reset <cli_twofactor_reset>` from the command line.
+The **Two-factor authentication** list also offers to make the second factor **compulsory**: **Required for administrators and staff**, or **Required for everyone**. Members who must hold one are sent to enable it at their next login. Under a compulsory policy, a server clock that drifts or an enrolment that goes wrong can lock a whole association out of its own instance; the second factor can then be :ref:`suspended <cli_twofactor_suspend>` or :ref:`reset <cli_twofactor_reset>` from the command line.
 
-Since nobody is forced to enrol, every member who has no second factor is invited to set one up when they log in, with **Yes**, **No** and **Later** buttons. Declining is remembered in a cookie of the browser, so the invitation comes back on a new browser, after six months (**Later**) or after a year (**No**).
+Every member who has no second factor, and does not have to hold one, is invited to set one up when they log in, with **Yes**, **No** and **Later** buttons. Declining is remembered in a cookie of the browser, so the invitation comes back on a new browser, after six months (**Later**) or after a year (**No**).
 
 When nobody can give a code the server accepts -- its clock drifted, for instance -- the second factor can be :ref:`suspended for a few hours <cli_twofactor_suspend>` from the command line, for the whole instance. Second factors are kept, and asked for again once the suspension ends.
 

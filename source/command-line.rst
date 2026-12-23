@@ -41,10 +41,6 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       api:token:revoke     Revoke an API token
      cache
       cache:clear          Clear Galette cache, or some of its parts only
-     feature
-      feature:disable      Turn off experimental features
-      feature:enable       Turn on an experimental feature
-      feature:status       List all feature flags and their status
      mailing
       mailing:process      Process the pending mass mailing queue, respecting configured limits
      oauth
@@ -129,11 +125,10 @@ Tells at a glance what is enabled on the instance, and whether something needs a
       Sign in on other sites      enabled
       Two-factor authentication   asked for
       Secrets                     encrypted with the current key
-      Experimental features       none
       Plugins                     3 active out of 4: plugin-activities, plugin-events, plugin-objectslend
      --------------------------- -----------------------------------------------------------------------
 
-Each line is detailed by its own command: ``api:status``, ``secrets:status``, ``feature:status``, ``plugins:list``... Run it as the user of the web server, like ``secrets:status``: the command fails when :ref:`stored secrets <cli_secrets>` need attention, so it can be used for monitoring.
+Each line is detailed by its own command: ``api:status``, ``secrets:status``, ``plugins:list``... Run it as the user of the web server, like ``secrets:status``: the command fails when :ref:`stored secrets <cli_secrets>` need attention, so it can be used for monitoring.
 
 Install
 =======
@@ -401,22 +396,6 @@ The command fails when there is no valid key, or when a secret is in clear or un
 ::
 
     $ sudo -u apache php bin/console secrets:encrypt
-
-.. _cli_features:
-
-Experimental features
-=====================
-
-.. versionadded:: 2.0.0
-
-:ref:`Experimental features <experimental_features>` can be turned on and off from the command line as well as from the advanced configuration page. ``feature:status`` lists them with their status, ``feature:enable`` turns one on, along with the features it requires, and ``feature:disable`` turns one off, along with the features that require it; ``--all`` turns them all off:
-
-::
-
-    $ php bin/console feature:enable two-factor-required
-    $ php bin/console feature:disable --all
-
-A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant cannot be changed from there.
 
 .. _cli_locales:
 
