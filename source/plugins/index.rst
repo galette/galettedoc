@@ -54,7 +54,7 @@ A plugins management interface is provided, you will find it from the dashboard 
    :align: center
    :alt: Plugins management
 
-If web server has write access to the ``data/plugins`` directory, then you can enable or disable any plugin from the related icon.
+If web server has write access to the ``data/plugins`` directory, then you can enable or disable any plugin from its actions menu (**⋮**).
 
 If plugin requires a database to work, you can play installation and update scripts from the interface.
 
@@ -64,7 +64,7 @@ Unlike Galette, no information will be asked to you, since all is already availa
 
    Installing or updating a plugin database only asks for a confirmation.
 
-Click on **Install** or **Update**, in the **Actions** column of the plugin. Galette tells whether the database will be installed, or updated and from which version, and only asks you to confirm:
+Click on **Install** or **Update**, on the row of the plugin. Galette tells whether the database will be installed, or updated and from which version, and only asks you to confirm:
 
 .. image:: ../_styles/static/images/usermanual/plugin_initdb.png
    :scale: 50%
@@ -85,7 +85,7 @@ An icon next to the name of an inactive plugin tells why it is not active:
 
 * **Not installed**: the plugin needs database tables that have not been created yet. Click on **Install** to create them,
 * **Need update**: the plugin files are more recent than its database. Click on **Update** to run the update,
-* **Explicitly disabled**: the plugin has been disabled from this page, or from the :doc:`command line </command-line>`. Click on the activation icon to enable it again,
+* **Explicitly disabled**: the plugin has been disabled from this page, or from the :doc:`command line </command-line>`. Choose **Enable** in its actions menu (**⋮**) to enable it again,
 * **Incompatible with current version**: the plugin is made for another version of Galette; look for a more recent version of the plugin,
 * **A required file is missing**: the plugin files are incomplete; download the plugin again,
 * **Database version missing**: Galette cannot tell which version of the plugin database is installed,

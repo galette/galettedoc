@@ -162,7 +162,7 @@ Galette handles several languages, but some texts are typed by yourself, in one 
 
 A new label is considered as written in the current language of Galette: its translation for this language is filled in, the others are empty. When a translation is empty, the original text is displayed.
 
-Go to **Configuration**, then **Labels translation**, select the label, and type its translation in each language. The **Translate** icon of the statuses, contribution types, payment types and dynamic fields lists, and the **Translate** links of the preferences, open the same form for one label only.
+Go to **Configuration**, then **Labels translation**, select the label, and type its translation in each language. The **Translate** entry in the actions menu (**⋮**) of the statuses, contribution types, payment types and dynamic fields lists, and the **Translate** links of the preferences, open the same form for one label only.
 
 .. image:: ../_styles/static/images/usermanual/labels_translation_own.png
    :scale: 50%

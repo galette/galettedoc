@@ -97,7 +97,7 @@ Several members at once
 To add several members to a group, or to remove them from it, in one go:
 
 #. go to **Members**, then **List of members**, and select the members with the checkboxes,
-#. choose **Mass change** in the actions displayed under the list,
+#. choose **Mass change** in the **For the selection:** menu, above the list,
 #. in the **Groups:** part, pick a group in **Add to group** or in **Remove from group**,
 #. check the summary, and confirm.
 

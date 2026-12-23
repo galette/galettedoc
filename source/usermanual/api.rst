@@ -54,7 +54,7 @@ The token is displayed **only once**, right after its creation, with a button to
    :align: center
    :alt: An API token, displayed once after its creation
 
-The list shows, for each token, its scopes, its allowed addresses, its creation and expiration dates, and when it was last used. The bin icon of the **Actions** column revokes it, after a confirmation: applications using it are refused from their next request. To revoke several tokens at once, check them, then choose **Revoke** in the actions of the list.
+The list shows, for each token, its scopes, its allowed addresses, its creation and expiration dates, and when it was last used. **Revoke**, in the actions menu (**⋮**) of a token, revokes it, after a confirmation: applications using it are refused from their next request. To revoke several tokens at once, check them, then choose **Revoke** in the actions of the list.
 
 Those granted the **Manage API applications, and the tokens of all members** permission - administrators by default, see :ref:`roles <roles>` - see the tokens of everyone from **Configuration > API tokens**, and can revoke them, one by one or several at once.
 
@@ -77,7 +77,7 @@ Copying a token suits a script or a website you manage yourself. An application 
 
 Applications only exist when the ``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`.
 
-This requires the API to be enabled. Those granted the **Manage API applications, and the tokens of all members** permission then choose which applications can ask for an access, from **Configuration > Applications**. The **Galette Mobile** application is there from the start. To add another one, click on **Add an application**, and fill in:
+This requires the API to be enabled. Those granted the **Manage API applications, and the tokens of all members** permission then choose which applications can ask for an access, from **Configuration > Applications**. The **Galette Mobile** application is there from the start. To add another one, click on **Add an application**, choose **Another application**, and fill in:
 
 * **Name**: members see it when the application asks for an access,
 * **Redirect URIs**: where members are sent back to, one per line, exactly as the author of the application gives them. They start with ``https://``, with ``http://127.0.0.1`` for an application running on a computer, or with a scheme of its own such as ``org.example.app:/`` for a mobile one,

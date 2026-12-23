@@ -38,6 +38,13 @@ This tab defines some parameters related to your association:
 * **Prevent search engines indexation**: asks search engines not to list the pages of your Galette,
 * **Telemetry date**: date on which `telemetry information <https://telemetry.galette.eu>`_ was sent,
 * **Registration date**: date of `registration of your Galette instance <https://telemetry.galette.eu/reference>`_
+* **Galette base URL**: Galette instance URL, if the one proposed is incorrect,
+
+.. warning::
+
+   This URL should be changed only if there are issues, this may cause instability.
+
+   A contextual help is provided, check it for more information.
 
 The name, the address, the phone number, the email address and the website of the association can be used as variables in :ref:`emails contents <emails_contents>` and in :ref:`PDF models <pdf_models>`.
 
@@ -93,24 +100,7 @@ Galette related parameters:
 * **Include groups managers with staff?**: list the group managers on the public staff pages,
 
 * **Self registration enabled**: enable or disable self registration feature,
-* **Appearance** : these settings allow you to adapt the default appearance of Galette to your needs.
-
-  * **Hide default background image** : hide the image used as a background on private pages, on modal windows headers, and on public page headers.
-  * **Apply custom colors**: enable or disable usage of following color parameters:
-
-    * **Primary color**: applied to primary buttons, checkboxes, labels, headers, borders, and menus.
-    * **Text on primary color**: applied to text displayed over the *Primary color*.
-    * **Secondary color**: applied to active items in menus, paginations, and accordions views.
-    * **Text on secondary color**: applied to text displayed over the *Secondary color*.
-
 * **RSS feed URL**: link to the RSS feed to display on dashboard,
-* **Galette base URL**: Galette instance URL, if the one proposed is incorrect,
-
-.. warning::
-
-   This URL should be changed only if there are issues, this may cause instability.
-
-   A contextual help is provided, check it for more information.
 
 .. _pref_currency:
 
@@ -141,7 +131,15 @@ The theme of the instance is chosen in this tab: **Biscuit**, the one of new ins
 
 **Preview** displays another theme for you only, without changing it for the other users. A banner then offers to **Keep this theme** or to **Cancel**.
 
-The background image and the custom colors, described with the parameters above, are set in this tab as well.
+The background image and the colors are set in this tab as well:
+
+* **Hide default background image** : hide the image used as a background on private pages, on modal windows headers, and on public page headers.
+* **Apply custom colors**: enable or disable usage of following color parameters:
+
+  * **Primary color**: applied to primary buttons, checkboxes, labels, headers, borders, and menus.
+  * **Text on primary color**: applied to text displayed over the *Primary color*.
+  * **Secondary color**: applied to active items in menus, paginations, and accordions views.
+  * **Text on secondary color**: applied to text displayed over the *Secondary color*.
 
 .. _pref_rights:
 

@@ -13,7 +13,7 @@ Galette has just been installed for your association, and you wonder where to st
 
 .. versionadded:: 2.0.0
 
-   On a new installation, a setup assistant opens the first time an administrator logs in. It covers the main settings in a few minutes: your association, emails, memberships, membership fees and public pages.
+   On a new installation, a setup assistant opens the first time an administrator logs in. It covers the main settings in a few minutes: your association, emails, memberships, membership fees, public pages and appearance.
 
 .. image:: ../_styles/static/images/usermanual/first_launch.png
    :scale: 50%
@@ -97,7 +97,7 @@ Donations are recorded the same way, from **Add a donation**. See :doc:`contribu
 7. Write to your members
 ========================
 
-Go to **Members**, then **List of members**, select the members you want to write to with the checkboxes, and choose **Mail** in the actions displayed under the list. See :ref:`e-mailing <emailing>`.
+Go to **Members**, then **List of members**, select the members you want to write to with the checkboxes, and choose **Mail** in the **For the selection:** menu, above the list. See :ref:`e-mailing <emailing>`.
 
 8. Let your members log in
 ==========================

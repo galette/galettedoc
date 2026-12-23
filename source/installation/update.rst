@@ -132,7 +132,7 @@ After the update
 
 Each plugin has its own database version. Once Galette is updated, open the :ref:`plugins management interface <plugins_managment>`:
 
-* a plugin marked as *Need update* runs its update scripts from the database icon. The ``plugins:install-db`` :ref:`command <cli_plugins>` does the same from the command line,
+* a plugin marked as *Need update* runs its update scripts with its **Update** button. The ``plugins:install-db`` :ref:`command <cli_plugins>` does the same from the command line,
 * a plugin marked as *Incompatible with current version* is made for another Galette release: download a more recent version of it.
 
 If you enabled the maintenance mode, remove the ``GALETTE_MODE`` line from the ``config/behavior.inc.php`` file of the new installation directory: it has been copied along with the configuration.

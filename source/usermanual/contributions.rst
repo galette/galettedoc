@@ -182,7 +182,7 @@ The :ref:`cron command <cli_cron>` sends the reminders as well, along with the o
 Invoices and receipts
 ^^^^^^^^^^^^^^^^^^^^^
 
-In the contributions list, there is a PDF icon which is designed to generate invoice or receipt for one contribution.
+In the contributions list, open the actions menu (**⋮**) of a contribution, then choose **Export as PDF** to generate its invoice or its receipt.
 
 You can customize the PDF using :ref:`PDF models <pdf_models>`.
 
@@ -193,14 +193,14 @@ Scheduled payments
 
 .. versionadded:: 1.1.0
 
-It is possible to dispatch a contribution among one or several scheduled payments. All you have to do is to select "Scheduled payment" as payment type in your contribution; Galette will propose you to create an attached scheduled payment.
+It is possible to dispatch a contribution among one or several scheduled payments. All you have to do is to select **Payment schedule** as payment type in your contribution; Galette will propose you to create an attached scheduled payment.
 
 .. image:: ../_styles/static/images/usermanual/contributions_add_scheduled_payment.png
    :scale: 50%
    :align: center
    :alt: Add scheduled payment to a contribution
 
-By default, the entire remaining amount will be set into scheduled payment, but you can enter whatever you want. You can also select any payment type (except scheduled payment).
+By default, the entire remaining amount will be set into scheduled payment, but you can enter whatever you want. You can also select any payment type (except **Payment schedule**).
 
 When you edit a contribution that already has attached scheduled payments, you can see a summary, and you can also see list of entries.
 

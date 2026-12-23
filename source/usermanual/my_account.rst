@@ -115,7 +115,7 @@ You can also confirm the address you already use: click on **Confirm this addres
 Other actions
 ^^^^^^^^^^^^^
 
-The small arrow next to the **Modification** button opens more actions:
+The **⋮** button next to **Modification** opens more actions:
 
 .. image:: ../_styles/static/images/usermanual/my_account_card_actions.png
    :scale: 50%
@@ -138,7 +138,7 @@ My contributions
    :align: center
    :alt: List of the contributions of a member
 
-The PDF icon of the **Actions** column downloads an invoice or a receipt for the contribution, depending on its type.
+**Export as PDF**, in the actions menu (**⋮**) of a contribution, downloads an invoice or a receipt, depending on its type.
 
 The filters at the top of the list help to find a contribution: by date, by payment type or by contribution type. Click on **Filter** to apply them, and on **Clear filter** to come back to the whole list.
 
