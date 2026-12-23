@@ -81,7 +81,7 @@ You need an application to compute those codes. Any of them will do, they all fo
 Enabling it
 ^^^^^^^^^^^
 
-Go to **My account**, then **Two-factor authentication**, and click on *Enable two-factor authentication*. Galette shows a QR code to scan with your application; if you cannot scan it, the key displayed right under it can be typed in by hand instead.
+Go to **My account**, then **Two-factor authentication**, and click on *Enable two-factor authentication*. Galette shows a QR code to scan with your application; if you cannot scan it, the key displayed next to it can be typed in by hand instead.
 
 .. image:: ../_styles/static/images/usermanual/two_factor_enrol.png
    :scale: 50%

@@ -6,7 +6,7 @@ Members management
 
 One of the first contacts with Galette interface after the installation, login and dashboard will be members list, main part of the system. Of course, this list will be empty for now :)
 
-Let's start by creating a new member. As everywhere in Galette, mandatory fields are displayed with a red border; all other are optional. Different parts of the page (`Identity`, `Contact information`, `Galette related data` and maybe `Dynamic fields`) can be retracted clicking on their respective title.
+Let's start by creating a new member. As everywhere in Galette, mandatory fields are marked with a red asterisk; all other are optional. Different parts of the page (`Identity`, `Contact information`, `Galette related data` and maybe `Dynamic fields`) can be retracted clicking on their respective title.
 
 .. image:: ../_styles/static/images/usermanual/add_member.png
    :scale: 50%
@@ -191,7 +191,7 @@ Once the HTML editor is enabled, the checkbox to handle HTML tags is automatical
 
 .. warning:: Even if Galette is able to send HTML emails, this is discouraged. Messages length will be way larger (for almost nothing), and some (like me!) read their emails as text only. That is why Galette will **always** provide a text version of HTML emails.
 
-It is also possible to add attachments, just click on the `Browse` button in that attachments section. If your browser is compatible, you can add several files at once (using `Shift` and `Ctrl` keys).
+It is also possible to add attachments, just click on the `Add attachment` button in that attachments section. If your browser is compatible, you can add several files at once (using `Shift` and `Ctrl` keys).
 All attachments are stored on disk, under a directory named with the mailing identifier (automatically defined from database).
 
 Each attachment has a maximum size of its own, which you can :ref:`change from the advanced configuration <upload_sizes>` page.
@@ -416,4 +416,4 @@ Impersonating
 
 Some issues may be related to a particular account, because of its ACLs, groups, ... In this case, it is unfortunately frequent to see some credentials sent by insecure emails; which should really be avoided.
 
-As super administrator user, you will see an extra icon in the members list, allowing you to log in as selected user without his credentials. Once you've impersonated the user, you can reproduce the issue and fix it or get all required information to report the issue upstream.
+As super administrator user, you will see an extra **Impersonate** entry in the actions menu (**⋮**) of the members list, allowing you to log in as selected user without his credentials. Once you've impersonated the user, you can reproduce the issue and fix it or get all required information to report the issue upstream.

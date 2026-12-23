@@ -101,6 +101,10 @@ When **Self registration enabled?** is checked in the **Parameters** tab of the 
 
 The form asks for the same information as the member form, and for a username and a password. A small question whose answer is a number, the *captcha*, has to be answered to prevent robots from registering.
 
+.. versionadded:: 2.0.0
+
+   When the sending of emails is configured, the email address is confirmed first. Visitors enter it, answer the captcha, and receive a code to type in on the next page; it can be used for 30 minutes. The form is then displayed, with this address, which can no longer be changed there.
+
 Once the form is sent:
 
 * the new member receives an email with their login information, if sending emails is configured,

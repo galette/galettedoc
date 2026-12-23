@@ -9,9 +9,9 @@ Several lists are used all over Galette: the statuses of the members, the kinds 
 All those lists work the same way:
 
 * the last line of the list, or the **Add** button, adds a new entry,
-* the edit icon of the **Actions** column changes an entry,
-* for statuses, contribution types and payment types, the translation icon opens **Translate labels**, to give the entry a name in every language your members use,
-* the delete icon removes an entry. An entry that is still in use, for example a status still given to some members, cannot be deleted.
+* **Edit**, in the actions menu (**⋮**) of an entry, changes it,
+* for statuses, contribution types and payment types, **Translate**, in the same menu, gives the entry a name in every language your members use,
+* **Delete**, in the same menu, removes an entry. An entry that is still in use, for example a status still given to some members, cannot be deleted.
 
 .. _user_statuses:
 
