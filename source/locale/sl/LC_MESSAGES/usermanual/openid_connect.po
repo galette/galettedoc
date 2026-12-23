@@ -10,8 +10,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-22 21:20+0100\n"
 "PO-Revision-Date: 2026-12-24 04:12+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-openid_connect/sl/>\n"
 "Language: sl\n"
@@ -480,44 +480,42 @@ msgstr ""
 
 #: ../usermanual/openid_connect.rst:122
 msgid "**Token endpoint**: ``https://galette.example.org/oauth/token``,"
-msgstr "končna točka za žetone: ``https://galette.example.org/oauth/token``,"
+msgstr ""
+"**končna točka za žetone**: ``https://galette.example.org/oauth/token``,"
 
 #: ../usermanual/openid_connect.rst:123
 msgid "**UserInfo endpoint**: ``https://galette.example.org/oauth/userinfo``."
 msgstr ""
-"končna točka API-ja za podatke o uporabniku: ``https://galette.example.org/"
-"oauth/userinfo``,"
+"**končna točka API-ja za podatke o uporabniku**: ``https://"
+"galette.example.org/oauth/userinfo``,"
 
 #: ../usermanual/openid_connect.rst:125
 msgid ""
 "In **OpenID buttons display in user login form**, choose **Above**: the "
 "button is hidden otherwise."
 msgstr ""
+"Pri možnosti **Prikaz gumbov OpenID v obrazcu za prijavo uporabnika** "
+"izberite **Nad**: v nasprotnem primeru je gumb skrit."
 
 #: ../usermanual/openid_connect.rst:126
 msgid ""
 "Check **Override registration settings**, unless visitors can already create "
 "their own account."
 msgstr ""
+"Označite **Prepiši nastavitve registracije**, razen če lahko obiskovalci že "
+"sami ustvarijo svoj račun."
 
 #: ../usermanual/openid_connect.rst:127
-#, fuzzy
-#| msgid "Click on **Save Changes**."
 msgid "Click on **Save configuration**."
-msgstr "Kliknite **Save Changes**."
+msgstr "Kliknite na **Shrani konfiguracijo**."
 
 #: ../usermanual/openid_connect.rst:129
-#, fuzzy
-#| msgid ""
-#| "An account is created in WordPress the first time a member signs in. If "
-#| "an account with the same email address already exists, the member is "
-#| "refused."
 msgid ""
 "An account is created in Drupal the first time a member signs in. If an "
 "account with the same email address already exists, the member is refused."
 msgstr ""
-"Račun v WordPressu se ustvari ob prvi prijavi člana. Če račun z istim e-"
-"poštnim naslovom že obstaja, prijava člana ni mogoča."
+"Račun v sistemu Drupal se ustvari ob prvi prijavi člana. Če račun z istim e-"
+"poštnim naslovom že obstaja, je članu prijava zavrnjena."
 
 #: ../usermanual/openid_connect.rst:133
 msgid ""
@@ -525,6 +523,9 @@ msgid ""
 "**Advanced** section: Drupal does not check that the member has confirmed "
 "their email address in Galette."
 msgstr ""
+"V razdelku **Napredno** pustite možnost **Samodejno poveži obstoječe "
+"uporabnike** neoznačeno: Drupal namreč ne preverja, ali je član v sistemu "
+"Galette potrdil svoj e-poštni naslov."
 
 #: ../usermanual/openid_connect.rst:135
 msgid ""
@@ -532,63 +533,57 @@ msgid ""
 "uncheck **Login** in **Prompt**. Logging out from Drupal does not log "
 "members out from Galette."
 msgstr ""
+"Drupal vsakič, ko se član prijavi, od Galette zahteva geslo, razen če v "
+"razdelku **Prompt** počistite polje **Login**. Odjava iz Drupala članov ne "
+"odjavi iz sistema Galette."
 
 #: ../usermanual/openid_connect.rst:138
 msgid "Flarum"
-msgstr ""
+msgstr "Flarum"
 
 #: ../usermanual/openid_connect.rst:140
 msgid ""
 "In Flarum, install the **OIDC** extension, ``floxum/flarum-ext-oidc``: "
 "version 2 for Flarum 2, version 1.21 for Flarum 1.8."
 msgstr ""
+"V Flarumu namestite razširitev **OIDC**, ``floxum/flarum-ext-oidc``: "
+"različico 2 za Flarum 2, različico 1.21 za Flarum 1.8."
 
 #: ../usermanual/openid_connect.rst:141
 msgid "On the page of the extension, click on **Configure OIDC Providers**."
-msgstr ""
+msgstr "Na strani razširitve kliknite **Konfiguriraj ponudnike OIDC**."
 
 #: ../usermanual/openid_connect.rst:142
-#, fuzzy
-#| msgid ""
-#| "Enter ``Galette`` as **Identifier**: it is the name members see on the "
-#| "login page."
 msgid ""
 "Enter ``galette`` as **Unique ID**, exactly: the address members are sent "
 "back to depends on it."
 msgstr ""
-"Kot **identifikator** (Identifier) vnesite ``Galette``; to je ime, ki ga "
-"bodo člani videli na strani za prijavo."
+"Kot **enolični ID** (Unique ID) vnesite ``galette`` – natanko tako; od tega "
+"je namreč odvisno, na kateri naslov bodo člani preusmerjeni nazaj."
 
 #: ../usermanual/openid_connect.rst:143
-#, fuzzy
-#| msgid ""
-#| "Enter ``https://galette.example.org/.well-known/openid-configuration`` as "
-#| "**Discovery endpoint**."
 msgid ""
 "Enter ``https://galette.example.org`` as **Discovery URL**, and ``Galette`` "
 "as **Button Title**."
 msgstr ""
-"Kot **končno točko za odkrivanje** (Discovery endpoint) vnesite ``https://"
-"galette.example.org/.well-known/openid-configuration``."
+"Kot **URL za odkrivanje** vnesite ``https://galette.example.org``, kot "
+"**naslov gumba** pa ``Galette``."
 
 #: ../usermanual/openid_connect.rst:144
-#, fuzzy
-#| msgid ""
-#| "Copy the identifier given by Galette in **Client ID**, and the secret in "
-#| "**Client secret**."
 msgid ""
 "Copy the identifier given by Galette in **Client ID**, and the secret in "
 "**Client Secret**."
 msgstr ""
-"Identifikator, ki ga je podal Galette, vnesite v polje **ID odjemalca** "
-"(Client ID), skrivni ključ pa v polje **Skrivni ključ odjemalca** (Client "
-"secret)."
+"Kopirajte identifikator, ki ga je podal Galette, v polje **Client ID**, "
+"skrivni ključ pa v polje **Client Secret**."
 
 #: ../usermanual/openid_connect.rst:145
 msgid ""
 "Click on **Add New Provider to List**, then on **Save All Changes to "
 "Database**: nothing is saved before."
 msgstr ""
+"Kliknite na **Dodaj novega ponudnika na seznam**, nato pa na **Shrani vse "
+"spremembe v zbirko podatkov**: pred tem se nič ne shrani."
 
 #: ../usermanual/openid_connect.rst:147
 msgid ""
@@ -597,10 +592,14 @@ msgid ""
 "address in Galette, Flarum sends them an email to do so: the forum must be "
 "able to send emails."
 msgstr ""
+"Ob prvi prijavi člani potrdijo uporabniško ime in e-poštni naslov, ki ju "
+"predlaga Flarum. Če tega naslova še niso potrdili v sistemu Galette, jim "
+"Flarum v ta namen pošlje e-poštno sporočilo – forum mora torej imeti možnost "
+"pošiljanja e-pošte."
 
 #: ../usermanual/openid_connect.rst:149
 msgid "Logging out from Flarum does not log members out from Galette."
-msgstr ""
+msgstr "Odjava iz Flaruma članov ne odjavi iz Galette."
 
 #: ../usermanual/openid_connect.rst:152
 msgid "Other applications"
@@ -782,7 +781,7 @@ msgstr ""
 
 #: ../usermanual/openid_connect.rst:195
 msgid "A member is asked to authorize a site"
-msgstr ""
+msgstr "Člana se prosi, da odobri spletno mesto"
 
 #: ../usermanual/openid_connect.rst:200
 msgid ""
@@ -959,6 +958,11 @@ msgid ""
 "Only unchecking **Email address** in Galette is not enough: the site would "
 "be refused for all members,"
 msgstr ""
+"**Člani brez e-poštnega naslova so zavrnjeni**: spletno mesto zahteva ta "
+"naslov, na njihovi kartici pa ni veljavnega. Dodajte ga. Če spletno mesto "
+"lahko deluje brez njega, odstranite ``e-pošto`` iz obsegov v nastavitvah "
+"spletnega mesta. Samo odkljukanje **E-poštnega naslova** v Galette ni "
+"dovolj: spletno mesto bo zavrnjeno vsem članom,"
 
 #: ../usermanual/openid_connect.rst:251
 msgid ""
