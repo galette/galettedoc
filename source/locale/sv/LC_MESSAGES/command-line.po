@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-22 18:54+0100\n"
+"POT-Creation-Date: 2026-12-23 03:27+0100\n"
 "PO-Revision-Date: 2026-12-21 08:53+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -33,13 +33,13 @@ msgstr ""
 "Det nås via skriptet ``bin/console`` från :ref:`installationskatalogen "
 "<installationdir>`:"
 
-#: ../command-line.rst:76
+#: ../command-line.rst:72
 msgid ""
 "Commands of :ref:`plugins <plugins>` are listed along, in a group named "
 "after the plugin, such as ``objectslend:reminders``."
 msgstr ""
 
-#: ../command-line.rst:78
+#: ../command-line.rst:74
 msgid ""
 "The script finds Galette from its own location, not from the current "
 "directory: it can be run from anywhere, from a scheduled task for example, "
@@ -53,14 +53,14 @@ msgstr ""
 "och flera närliggande kataloger innehåller Galette anger du vilken som ska "
 "användas i miljövariabeln ``GALETTE_DIR``."
 
-#: ../command-line.rst:80
+#: ../command-line.rst:76
 msgid ""
 "Commands meant for developers are grouped under ``dev:``, such as ``dev:seed-"
 "fixtures``. They are not described here, and are hidden from the list, "
 "except in a Git checkout of Galette; they can be run anyway."
 msgstr ""
 
-#: ../command-line.rst:84
+#: ../command-line.rst:80
 msgid ""
 "Commands are no longer prefixed with ``galette:``: ``galette:plugins:list`` "
 "is now ``plugins:list``, for example. The former names still work, with a "
@@ -68,51 +68,51 @@ msgid ""
 "renamed as well:"
 msgstr ""
 
-#: ../command-line.rst:86
+#: ../command-line.rst:82
 msgid "``galette:mailing:process-queue`` is now ``mailing:process``,"
 msgstr ""
 
-#: ../command-line.rst:87
+#: ../command-line.rst:83
 msgid "``galette:compile-locales`` is now ``dev:compile-locales``,"
 msgstr ""
 
-#: ../command-line.rst:88
+#: ../command-line.rst:84
 msgid "``galette:check-routes`` is now ``dev:routes``,"
 msgstr ""
 
-#: ../command-line.rst:89
+#: ../command-line.rst:85
 msgid "``galette:headers:check`` is now ``dev:headers``,"
 msgstr ""
 
-#: ../command-line.rst:90
+#: ../command-line.rst:86
 msgid "``galette:seed-fixtures`` is now ``dev:seed-fixtures``,"
 msgstr ""
 
-#: ../command-line.rst:91
+#: ../command-line.rst:87
 msgid "``galette:twig-cache`` is now ``dev:twig-cache``,"
 msgstr ""
 
-#: ../command-line.rst:92
+#: ../command-line.rst:88
 msgid "``galette:twig-pot-references`` is now ``dev:pot-references``."
 msgstr ""
 
-#: ../command-line.rst:94
+#: ../command-line.rst:90
 msgid ""
 "You can obtain help for a specific command by using the ``help`` command:"
 msgstr "Du kan få hjälp för ett visst kommando med kommandot ``help``:"
 
-#: ../command-line.rst:101
+#: ../command-line.rst:97
 msgid "Requirements check"
 msgstr "Kontrollera kraven"
 
-#: ../command-line.rst:103
+#: ../command-line.rst:99
 msgid ""
 "This only check for Galette prerequisites, and has no specific arguments."
 msgstr ""
 "Detta kontrollerar bara Galettes förutsättningar och har inga särskilda "
 "argument."
 
-#: ../command-line.rst:107
+#: ../command-line.rst:103
 msgid ""
 "On some systems, PHP configuration may differ between cli and web; therefore "
 "it's recommended to check for requirements from the web script "
@@ -122,34 +122,33 @@ msgstr ""
 "webben. Därför rekommenderas att kraven kontrolleras med webbskriptet "
 "``compat_test.php``."
 
-#: ../command-line.rst:112
+#: ../command-line.rst:108
 msgid "Status"
 msgstr ""
 
-#: ../command-line.rst:116
+#: ../command-line.rst:112
 msgid ""
 "Tells at a glance what is enabled on the instance, and whether something "
 "needs attention:"
 msgstr ""
 
-#: ../command-line.rst:136
+#: ../command-line.rst:131
 msgid ""
 "Each line is detailed by its own command: ``api:status``, "
-"``secrets:status``, ``feature:status``, ``plugins:list``... Run it as the "
-"user of the web server, like ``secrets:status``: the command fails "
-"when :ref:`stored secrets <cli_secrets>` need attention, so it can be used "
-"for monitoring."
+"``secrets:status``, ``plugins:list``... Run it as the user of the web "
+"server, like ``secrets:status``: the command fails when :ref:`stored secrets "
+"<cli_secrets>` need attention, so it can be used for monitoring."
 msgstr ""
 
-#: ../command-line.rst:139
+#: ../command-line.rst:134
 msgid "Install"
 msgstr "Installera"
 
-#: ../command-line.rst:141
+#: ../command-line.rst:136
 msgid "This command obviously installs Galette :)"
 msgstr "Det här kommandot installerar förstås Galette :)"
 
-#: ../command-line.rst:171
+#: ../command-line.rst:166
 msgid ""
 "By default, the script will check for an existing configuration file, you "
 "can ignore that using the ``--ignore-config`` option."
@@ -157,7 +156,7 @@ msgstr ""
 "Som standard letar skriptet efter en befintlig konfigurationsfil. Du kan "
 "hoppa över kontrollen med alternativet ``--ignore-config``."
 
-#: ../command-line.rst:173
+#: ../command-line.rst:168
 msgid ""
 "The configuration file is only written with the ``--write-config`` option. "
 "Use it for a new installation, unless you write ``config/config.inc.php`` "
@@ -167,7 +166,7 @@ msgstr ""
 "det vid en ny installation om du inte skriver ``config/config.inc.php`` "
 "själv. Det kan inte kombineras med ``--ignore-config``."
 
-#: ../command-line.rst:175
+#: ../command-line.rst:170
 msgid ""
 "Required options that have not been provided on script call will be asked "
 "interactively."
@@ -175,11 +174,11 @@ msgstr ""
 "Obligatoriska alternativ som inte angetts när skriptet anropas efterfrågas "
 "interaktivt."
 
-#: ../command-line.rst:223
+#: ../command-line.rst:218
 msgid "Super administrator password"
 msgstr "Superadministratörens lösenord"
 
-#: ../command-line.rst:227
+#: ../command-line.rst:222
 msgid ""
 "The super administrator password is normally changed from **My account**, "
 "then **My information**, or from the :ref:`advanced configuration "
@@ -193,7 +192,7 @@ msgstr ""
 "lösenordet har tappats bort. Superadministratören är ingen medlem och kan "
 "därför inte heller använda formuläret *Glömt lösenordet*."
 
-#: ../command-line.rst:229
+#: ../command-line.rst:224
 msgid ""
 "This command is the way back in. It runs on the machine hosting Galette, and "
 "that access stands as the authentication."
@@ -201,7 +200,7 @@ msgstr ""
 "Det här kommandot ger åtkomst igen. Det körs på datorn som är värd för "
 "Galette och åtkomsten till datorn fungerar som autentisering."
 
-#: ../command-line.rst:249
+#: ../command-line.rst:244
 msgid ""
 "There is no option to pass the password with: it is only ever read from a "
 "hidden prompt, so that it does not end up in your shell history nor in the "
@@ -212,7 +211,7 @@ msgstr ""
 "dold inmatning så att det inte hamnar i skalets historik eller i "
 "processlistan. Du får ange det två gånger och svaren måste vara lika."
 
-#: ../command-line.rst:268
+#: ../command-line.rst:263
 msgid ""
 "The login is displayed so you know which account you just changed, but the "
 "command does not touch it. Change it from **My account**, then **My "
@@ -222,7 +221,7 @@ msgstr ""
 "kommandot ändrar inte namnet. Ändra det som vanligt under **Mitt konto**, "
 "sedan **Mina uppgifter**."
 
-#: ../command-line.rst:270
+#: ../command-line.rst:265
 msgid ""
 "The new password must satisfy the :ref:`password rules <password_rules>` of "
 "your instance, exactly as it would from the web interface."
@@ -230,11 +229,11 @@ msgstr ""
 "Det nya lösenordet måste uppfylla instansens :ref:`lösenordsregler "
 "<password_rules>`, precis som i webbgränssnittet."
 
-#: ../command-line.rst:275
+#: ../command-line.rst:270
 msgid "Two-factor authentication reset"
 msgstr "Återställ tvåfaktorsautentisering"
 
-#: ../command-line.rst:279
+#: ../command-line.rst:274
 msgid ""
 "The super administrator has no recovery codes, and nobody above it to reset "
 "its :ref:`second factor <pref_2fa>` from the interface. This command is the "
@@ -247,7 +246,7 @@ msgstr ""
 "körs det på datorn som är värd för Galette och åtkomsten till datorn "
 "fungerar som autentisering."
 
-#: ../command-line.rst:296
+#: ../command-line.rst:291
 msgid ""
 "Without option, the command removes the second factor of the super "
 "administrator, which then logs in with its password alone:"
@@ -255,7 +254,7 @@ msgstr ""
 "Utan alternativ tar kommandot bort superadministratörens andra faktor, så "
 "att inloggning sedan sker enbart med lösenordet:"
 
-#: ../command-line.rst:312
+#: ../command-line.rst:307
 msgid ""
 "``--login`` targets a member instead, by its login (not its email address); "
 "its recovery codes are dropped as well. Administrators and staff members can "
@@ -268,7 +267,7 @@ msgstr ""
 "<member_2fa_reset>`. Kommandot finns för tillfällen då ingen kan logga in "
 "för att göra det."
 
-#: ../command-line.rst:313
+#: ../command-line.rst:308
 msgid ""
 "``--clock`` keeps the second factor, and only forgets the last code accepted "
 "for the account. This is what is needed after :ref:`the server clock went "
@@ -278,7 +277,7 @@ msgstr ""
 "koden för kontot. Det behövs när :ref:`serverklockan har gått bakåt "
 "<faq_2fa>`."
 
-#: ../command-line.rst:315
+#: ../command-line.rst:310
 msgid ""
 "Whatever the case, a lock on the account after too many wrong codes is "
 "lifted too, and the reset is recorded in the history."
@@ -286,7 +285,7 @@ msgstr ""
 "I båda fallen hävs också en kontolåsning efter för många felaktiga koder och "
 "återställningen registreras i historiken."
 
-#: ../command-line.rst:317
+#: ../command-line.rst:312
 msgid ""
 "The command asks for confirmation; pass ``--force`` to run it without a "
 "terminal."
@@ -294,7 +293,7 @@ msgstr ""
 "Kommandot ber om bekräftelse. Ange ``--force`` för att köra det utan "
 "terminal."
 
-#: ../command-line.rst:321
+#: ../command-line.rst:316
 msgid ""
 "``--policy-off`` has been removed, along with the policy it "
 "selected; :ref:`suspending the second factor <cli_twofactor_suspend>` "
@@ -304,11 +303,11 @@ msgstr ""
 "valde. :ref:`Tillfällig avstängning av den andra faktorn "
 "<cli_twofactor_suspend>` ersätter det."
 
-#: ../command-line.rst:326
+#: ../command-line.rst:321
 msgid "Two-factor authentication suspension"
 msgstr "Tillfällig avstängning av tvåfaktorsautentisering"
 
-#: ../command-line.rst:330
+#: ../command-line.rst:325
 msgid ""
 "When nobody can give a code the server accepts -- its clock drifted, an "
 "update went wrong -- resetting every account one after the other is the "
@@ -322,7 +321,7 @@ msgstr ""
 "Det här kommandot slutar i stället fråga efter koder för hela instansen "
 "under en tid och behåller alla andra faktorer."
 
-#: ../command-line.rst:357
+#: ../command-line.rst:352
 msgid ""
 "While it runs, everybody logs in with their password alone, the super "
 "administrator included, and nobody is sent to enable a second factor, "
@@ -334,7 +333,7 @@ msgstr ""
 "oavsett :ref:`policy <pref_2fa>`. Administratörer och personal påminns av en "
 "banderoll med **Tvåfaktor tillfälligt avstängd**."
 
-#: ../command-line.rst:359
+#: ../command-line.rst:354
 msgid ""
 "The suspension ends on its own: codes are asked for again without anybody "
 "having to do anything, so it cannot be forgotten. ``--resume`` ends it "
@@ -346,11 +345,11 @@ msgstr ""
 "den tidigare när orsaken har åtgärdats. Instansens policy ändras aldrig och "
 "både avstängningen och dess slut registreras i historiken."
 
-#: ../command-line.rst:364
+#: ../command-line.rst:359
 msgid "Stored secrets"
 msgstr "Lagrade hemligheter"
 
-#: ../command-line.rst:368
+#: ../command-line.rst:363
 msgid ""
 ":ref:`Secrets such as the SMTP password <stored_secrets>` are stored "
 "encrypted. ``secrets:status`` tells whether everything is in order, without "
@@ -361,11 +360,11 @@ msgstr ""
 "``secrets:status`` visar om allt är i ordning utan att visa någon hemlighet. "
 "Kör det som webbserverns användare, den enda som kan läsa krypteringsnyckeln:"
 
-#: ../command-line.rst:393
+#: ../command-line.rst:388
 msgid "**In clear** counts the secrets that are not encrypted yet,"
 msgstr "**I klartext** räknar hemligheter som ännu inte krypterats,"
 
-#: ../command-line.rst:394
+#: ../command-line.rst:389
 msgid ""
 "**Unreadable** counts those encrypted with another key: restore it, or "
 "see :ref:`what to do when the key is lost <lost_encryption_key>`,"
@@ -373,7 +372,7 @@ msgstr ""
 "**Oläsliga** räknar dem som krypterats med en annan nyckel. Återställ den "
 "eller se :ref:`vad du gör när nyckeln har försvunnit <lost_encryption_key>`,"
 
-#: ../command-line.rst:395
+#: ../command-line.rst:390
 msgid ""
 "**Provided by environment** lists the :ref:`passwords provided by the server "
 "<provided_secrets>`."
@@ -381,7 +380,7 @@ msgstr ""
 "**Tillhandahållna via miljön** listar :ref:`lösenord som tillhandahålls av "
 "servern <provided_secrets>`."
 
-#: ../command-line.rst:397
+#: ../command-line.rst:392
 msgid ""
 "The command fails when there is no valid key, or when a secret is in clear "
 "or unreadable, so it can be used for monitoring."
@@ -389,7 +388,7 @@ msgstr ""
 "Kommandot misslyckas om det saknas en giltig nyckel eller om en hemlighet "
 "finns i klartext eller är oläslig och kan därför användas för övervakning."
 
-#: ../command-line.rst:399
+#: ../command-line.rst:394
 msgid ""
 "``secrets:encrypt`` encrypts the secrets still in clear. The update to "
 "Galette 2.0 already does it: you only need this command if the key could not "
@@ -399,39 +398,11 @@ msgstr ""
 "Uppdateringen till Galette 2.0 gör redan detta. Kommandot behövs bara om "
 "nyckeln inte kunde skapas då."
 
-#: ../command-line.rst:408
-msgid "Experimental features"
-msgstr "Experimentella funktioner"
-
-#: ../command-line.rst:412
-msgid ""
-":ref:`Experimental features <experimental_features>` can be turned on and "
-"off from the command line as well as from the advanced configuration page. "
-"``feature:status`` lists them with their status, ``feature:enable`` turns "
-"one on, along with the features it requires, and ``feature:disable`` turns "
-"one off, along with the features that require it; ``--all`` turns them all "
-"off:"
-msgstr ""
-":ref:`Experimentella funktioner <experimental_features>` kan aktiveras och "
-"inaktiveras både från kommandoraden och från sidan för avancerad "
-"konfiguration. ``feature:status`` listar dem med status. ``feature:enable`` "
-"aktiverar en funktion och de funktioner den kräver, medan "
-"``feature:disable`` inaktiverar en funktion och de som kräver den. ``--all`` "
-"stänger av alla:"
-
-#: ../command-line.rst:419
-msgid ""
-"A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant cannot be "
-"changed from there."
-msgstr ""
-"En funktion som deklarerats i konstanten ``GALETTE_FEATURE_FLAGS`` kan inte "
-"ändras härifrån."
-
-#: ../command-line.rst:424
+#: ../command-line.rst:403
 msgid "Translations"
 msgstr "Översättningar"
 
-#: ../command-line.rst:426
+#: ../command-line.rst:405
 msgid ""
 "Translations are compiled into files Galette reads. Release archives ship "
 "them compiled; from a Git checkout, or after changing a translation file, "
@@ -441,7 +412,7 @@ msgstr ""
 "är de redan kompilerade. Från en Git-utcheckning, eller efter att en "
 "översättningsfil ändrats, kompilerar du dem med:"
 
-#: ../command-line.rst:432
+#: ../command-line.rst:411
 msgid ""
 "Only outdated files are compiled again, unless ``--force`` is passed. A "
 "plugin directory can be given to compile the translations of that plugin "
@@ -451,11 +422,11 @@ msgstr ""
 "katalog för en insticksmodul kan anges för att bara kompilera dess "
 "översättningar."
 
-#: ../command-line.rst:437
+#: ../command-line.rst:416
 msgid "Scheduled tasks"
 msgstr ""
 
-#: ../command-line.rst:441
+#: ../command-line.rst:420
 msgid ""
 "Some work is done in the background: sending :ref:`reminders <reminders>`, "
 "draining the :ref:`mailing queue <mailing_queue_cron>`, "
@@ -464,7 +435,7 @@ msgid ""
 "them; a single cron task is enough for the whole instance:"
 msgstr ""
 
-#: ../command-line.rst:447
+#: ../command-line.rst:426
 msgid ""
 "Use the user of your web server, ``apache`` or ``www-data`` depending on "
 "your system. Each task decides by itself what is due, so running the command "
@@ -472,7 +443,7 @@ msgid ""
 "attempted again only when their time has come."
 msgstr ""
 
-#: ../command-line.rst:449
+#: ../command-line.rst:428
 msgid ""
 "The command stays silent unless something failed, so cron only writes to you "
 "when there is a reason to. A failing task does not prevent the others from "
@@ -480,7 +451,7 @@ msgid ""
 "each task did."
 msgstr ""
 
-#: ../command-line.rst:451
+#: ../command-line.rst:430
 msgid ""
 "Members are not emailed in the middle of the night: membership reminders "
 "wait for the hour set in the :ref:`email preferences <pref_email>`, 08:00 by "
@@ -490,19 +461,19 @@ msgid ""
 "whatever the time:"
 msgstr ""
 
-#: ../command-line.rst:457
+#: ../command-line.rst:436
 msgid ""
 "Two runs never overlap: when a run lasts longer than the interval, the next "
 "one stops at once and reports it."
 msgstr ""
 
-#: ../command-line.rst:459
+#: ../command-line.rst:438
 msgid ""
 "``--list`` shows the tasks, those of plugins included, and ``--only`` runs "
 "one of them:"
 msgstr ""
 
-#: ../command-line.rst:475
+#: ../command-line.rst:454
 msgid ""
 "Reminders and the mailing queue need the address of your instance, since "
 "there is no incoming request to guess it from: set ``pref_galette_url`` from "
@@ -510,17 +481,17 @@ msgid ""
 "``GALETTE_URI`` constant."
 msgstr ""
 
-#: ../command-line.rst:477
+#: ../command-line.rst:456
 msgid ""
 "The scripts of the ``cron`` directory, and the commands below, still work; "
 "there is no need to schedule them along with the ``cron`` command."
 msgstr ""
 
-#: ../command-line.rst:482
+#: ../command-line.rst:461
 msgid "Mailing queue"
 msgstr "E-postkö"
 
-#: ../command-line.rst:486
+#: ../command-line.rst:465
 msgid ""
 "When :ref:`sending limits <mail_throttling>` are configured, mass mailings "
 "and reminders are queued rather than sent in one go. This command drains "
@@ -530,7 +501,7 @@ msgstr ""
 "massutskick och påminnelser i stället för att skickas på en gång. Kommandot "
 "tömmer kön på väntande meddelanden:"
 
-#: ../command-line.rst:501
+#: ../command-line.rst:480
 msgid ""
 "Nothing is sent until that question is answered. Pass ``--force`` to skip "
 "it, which is what an unattended run needs: without it, a non-interactive "
@@ -540,7 +511,7 @@ msgstr ""
 "över den vid obevakad körning. Utan alternativet kan ett icke-interaktivt "
 "anrop inte bekräfta och avbryts med ett fel i stället för att skicka."
 
-#: ../command-line.rst:507
+#: ../command-line.rst:486
 msgid ""
 "For more complete documentation, see :ref:`draining the mail queue "
 "<mailing_queue_cron>`, and the :ref:`progress page <mailing_queue>` it "
@@ -549,11 +520,11 @@ msgstr ""
 "Mer information finns under :ref:`tömma e-postkön <mailing_queue_cron>` och "
 "på :ref:`förloppssidan <mailing_queue>` som visar hur kön töms."
 
-#: ../command-line.rst:512
+#: ../command-line.rst:491
 msgid "Cache"
 msgstr "Cache"
 
-#: ../command-line.rst:516
+#: ../command-line.rst:495
 msgid ""
 "The cache can be cleared from the :ref:`advanced configuration "
 "<advanced_config_cache>` page. This command does the same from the machine "
@@ -563,7 +534,7 @@ msgstr ""
 "<advanced_config_cache>`. Kommandot gör samma sak på datorn som är värd för "
 "Galette och kan även tömma en cache i taget."
 
-#: ../command-line.rst:518
+#: ../command-line.rst:497
 msgid ""
 "Files are removed as the user running the command. Run it as the user of the "
 "web server, ``apache`` or ``www-data`` depending on your system, or the web "
@@ -573,7 +544,7 @@ msgstr ""
 "användare, ``apache`` eller ``www-data`` beroende på systemet, annars kanske "
 "webbservern inte kan ta bort eller skriva om dem:"
 
-#: ../command-line.rst:529
+#: ../command-line.rst:508
 msgid ""
 "Without argument, the command clears what the advanced configuration page "
 "clears. ``--list`` shows every cache, what it holds, and whether it is "
@@ -583,7 +554,7 @@ msgstr ""
 "tömmer. ``--list`` visar varje cache, vad den innehåller och om den töms som "
 "standard:"
 
-#: ../command-line.rst:551
+#: ../command-line.rst:530
 msgid ""
 "Name one or several caches to clear only them, including those that are not "
 "cleared by default:"
@@ -591,7 +562,7 @@ msgstr ""
 "Ange namnet på en eller flera cacher för att bara tömma dem, även sådana som "
 "inte töms som standard:"
 
-#: ../command-line.rst:559
+#: ../command-line.rst:538
 msgid ""
 "OPcache cannot be reset from here: the command line has an OPcache of its "
 "own, the one of the web server is only reset from the advanced configuration "
@@ -600,11 +571,11 @@ msgstr ""
 "OPcache kan inte återställas här. Kommandoraden har en egen OPcache och "
 "webbserverns återställs bara från sidan för avancerad konfiguration."
 
-#: ../command-line.rst:564
+#: ../command-line.rst:543
 msgid "Webhooks"
 msgstr "Webhooks"
 
-#: ../command-line.rst:568
+#: ../command-line.rst:547
 msgid ""
 "Sends the :ref:`webhooks <webhooks>` notifications that are due, new ones "
 "and those waiting for a new attempt:"
@@ -612,7 +583,7 @@ msgstr ""
 "Skickar de :ref:`webhook-aviseringar <webhooks>` som ska skickas, både nya "
 "och sådana som väntar på ett nytt försök:"
 
-#: ../command-line.rst:576
+#: ../command-line.rst:555
 msgid ""
 "At most 50 notifications are sent per run; ``--limit`` changes that number. "
 "For more complete documentation, see :ref:`sending webhooks in the "
@@ -621,7 +592,7 @@ msgstr ""
 "Högst 50 aviseringar skickas per körning. ``--limit`` ändrar antalet. Mer "
 "information finns under :ref:`skicka webhooks i bakgrunden <webhooks_cron>`."
 
-#: ../command-line.rst:578
+#: ../command-line.rst:557
 msgid ""
 "``webhooks:enable`` and ``webhooks:disable`` turn webhooks on and off for "
 "the whole instance, as the :ref:`setting <webhooks_enable>` does. Nothing is "
@@ -629,18 +600,18 @@ msgid ""
 "enabled again, run ``webhooks:process`` to send them."
 msgstr ""
 
-#: ../command-line.rst:583
+#: ../command-line.rst:562
 msgid "REST API"
 msgstr ""
 
-#: ../command-line.rst:587
+#: ../command-line.rst:566
 msgid ""
 "``api:enable`` and ``api:disable`` turn the :ref:`REST API <api>` on and "
 "off, as the setting does; tokens and applications are kept. ``api:status`` "
 "tells whether it is on."
 msgstr ""
 
-#: ../command-line.rst:593
+#: ../command-line.rst:572
 msgid ""
 ":ref:`Tokens of the REST API <api_tokens>` can be managed from the command "
 "line as well. ``api:token:create`` creates one for the member whose login is "
@@ -649,37 +620,37 @@ msgid ""
 "days\"``:"
 msgstr ""
 
-#: ../command-line.rst:599
+#: ../command-line.rst:578
 msgid ""
 "``--allow-ip`` limits the token to an IP address or range; repeat it to "
 "allow several ones:"
 msgstr ""
 
-#: ../command-line.rst:605
+#: ../command-line.rst:584
 msgid ""
 "``api:token:list`` lists the tokens, those of one member only with ``--"
 "login``, and ``api:token:revoke`` revokes the token whose identifier is "
 "given, as shown by the list."
 msgstr ""
 
-#: ../command-line.rst:610
+#: ../command-line.rst:589
 msgid "Applications members sign in on"
 msgstr ""
 
-#: ../command-line.rst:614
+#: ../command-line.rst:593
 msgid ""
 "``openid:enable`` lets members :ref:`sign in on other sites "
 "<openid_connect>`, and ``openid:disable`` stops it without deleting "
 "anything. The security parameters of the preferences do the same."
 msgstr ""
 
-#: ../command-line.rst:616
+#: ../command-line.rst:595
 msgid ""
 "These commands, and the ``oauth:*`` ones below, only exist when the "
 "``openssl`` PHP extension is loaded, see :ref:`prerequisites <prerequis>`."
 msgstr ""
 
-#: ../command-line.rst:618
+#: ../command-line.rst:597
 msgid ""
 "``oauth:import-plugin`` imports the :ref:`applications of the OAuth2 plugin "
 "<openid_connect_plugin>`. With ``--dry-run``, it only tells what would be "
@@ -687,7 +658,7 @@ msgid ""
 "``config.yml`` file is, if it is not in the plugin directory:"
 msgstr ""
 
-#: ../command-line.rst:624
+#: ../command-line.rst:603
 msgid ""
 "``oauth:key:rotate`` replaces the key Galette signs its answers "
 "to :ref:`other sites <openid_connect>` with. There is no need to run it, "
@@ -695,16 +666,16 @@ msgid ""
 "configuration files. Sites get the new key by themselves."
 msgstr ""
 
-#: ../command-line.rst:629
+#: ../command-line.rst:608
 msgid "Plugins commands"
 msgstr "Kommandon för insticksmoduler"
 
-#: ../command-line.rst:631
+#: ../command-line.rst:610
 msgid "You can list existing plugins using the ``plugins:list`` command:"
 msgstr ""
 "Du kan lista befintliga insticksmoduler med kommandot ``plugins:list``:"
 
-#: ../command-line.rst:646
+#: ../command-line.rst:625
 msgid ""
 "``--enabled`` and ``--disabled`` only list enabled or disabled plugins; ``--"
 "complete`` displays everything about each plugin, such as its description, "
@@ -715,19 +686,19 @@ msgstr ""
 "insticksmodul, till exempel beskrivning, upphovsperson, om den har en "
 "databas och varför den är inaktiverad."
 
-#: ../command-line.rst:648
+#: ../command-line.rst:627
 msgid "Available commands are:"
 msgstr "Tillgängliga kommandon är:"
 
-#: ../command-line.rst:650
+#: ../command-line.rst:629
 msgid "``plugins:disable``: disable a plugin"
 msgstr "``plugins:disable``: inaktivera en insticksmodul"
 
-#: ../command-line.rst:651
+#: ../command-line.rst:630
 msgid "``plugins:enable``: enable a plugin"
 msgstr "``plugins:enable``: aktivera en insticksmodul"
 
-#: ../command-line.rst:652
+#: ../command-line.rst:631
 msgid ""
 "``plugins:install-db``: install a plugin database, or update it when the "
 "plugin needs it"
@@ -735,7 +706,7 @@ msgstr ""
 "``plugins:install-db``: installera en insticksmoduls databas eller uppdatera "
 "den vid behov"
 
-#: ../command-line.rst:656
+#: ../command-line.rst:635
 msgid ""
 "Plugin database installation will remove any existing plugin tables! A "
 "plugin that needs an update keeps its data: only its update scripts are run."
@@ -744,7 +715,7 @@ msgstr ""
 "för den bort! En insticksmodul som behöver uppdateras behåller sina data. Då "
 "körs bara dess uppdateringsskript."
 
-#: ../command-line.rst:658
+#: ../command-line.rst:637
 msgid ""
 "For every plugin related command, you can precise which plugin(s) you want "
 "to act on, use the ``--all`` flag or either rely on interactive mode:"
@@ -752,6 +723,31 @@ msgstr ""
 "För varje kommando som rör insticksmoduler kan du ange vilka insticksmoduler "
 "du vill hantera, använda flaggan ``--all`` eller använda det interaktiva "
 "läget:"
+
+#~ msgid "Experimental features"
+#~ msgstr "Experimentella funktioner"
+
+#~ msgid ""
+#~ ":ref:`Experimental features <experimental_features>` can be turned on and "
+#~ "off from the command line as well as from the advanced configuration "
+#~ "page. ``feature:status`` lists them with their status, ``feature:enable`` "
+#~ "turns one on, along with the features it requires, and "
+#~ "``feature:disable`` turns one off, along with the features that require "
+#~ "it; ``--all`` turns them all off:"
+#~ msgstr ""
+#~ ":ref:`Experimentella funktioner <experimental_features>` kan aktiveras "
+#~ "och inaktiveras både från kommandoraden och från sidan för avancerad "
+#~ "konfiguration. ``feature:status`` listar dem med status. "
+#~ "``feature:enable`` aktiverar en funktion och de funktioner den kräver, "
+#~ "medan ``feature:disable`` inaktiverar en funktion och de som kräver den. "
+#~ "``--all`` stänger av alla:"
+
+#~ msgid ""
+#~ "A feature declared in the ``GALETTE_FEATURE_FLAGS`` constant cannot be "
+#~ "changed from there."
+#~ msgstr ""
+#~ "En funktion som deklarerats i konstanten ``GALETTE_FEATURE_FLAGS`` kan "
+#~ "inte ändras härifrån."
 
 #~ msgid ""
 #~ "Some of those commands are meant for developers only (``galette:check-"
