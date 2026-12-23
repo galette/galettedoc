@@ -106,7 +106,7 @@ Next screen will try to connect to the database using provided elements, then it
    :scale: 50%
    :align: center
 
-If there is a connection error, go back to previous step, fix your setup and try again. If you see rights issues, get them fixed on your server and use the "Refresh" button.
+If there is a connection error, go back to previous step, fix your setup and try again. If you see rights issues, get them fixed on your server, then reload the page in your browser.
 
 Create tables
 -------------
@@ -162,7 +162,7 @@ The last step will write the configuration file if needed, remove the ``ENABLE_I
 * add Galette default preferences
 * add default contributions and status types,
 * fields configuration and permissions,
-* texts for administrative emails,
+* roles and their permissions,
 * members default titles,
 * default PDF models
 * ...
