@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.0\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-23 04:19+0100\n"
+"POT-Creation-Date: 2026-12-24 18:57+0100\n"
 "PO-Revision-Date: 2026-04-05 02:09+0000\n"
 "Last-Translator: Edson Wolf <edsonwolf@vivaldi.net>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/galette/doc-"
@@ -75,7 +75,30 @@ msgid ""
 "by has not."
 msgstr ""
 
-#: ../installation/galette.rst:33
+#: ../installation/galette.rst:35
+msgid "The installer asks for a code before its first step."
+msgstr ""
+
+#: ../installation/galette.rst:37
+msgid ""
+"When the page is reloaded, Galette writes a random code in the file. Read it "
+"on the server, and enter it on the page:"
+msgstr ""
+
+#: ../installation/galette.rst:43
+msgid ""
+"If the file remains empty, or if you cannot read it, replace it with a file "
+"of the same name that holds a code of your own, at least 8 characters long "
+"and hard to guess."
+msgstr ""
+
+#: ../installation/galette.rst:45
+msgid ""
+"As long as the file is there, administrators see a message on every page of "
+"Galette."
+msgstr ""
+
+#: ../installation/galette.rst:47
 msgid ""
 "Galette removes the file by itself once the installation - or "
 "the :doc:`update <update>` - has completed, so the installer closes again "
@@ -86,72 +109,72 @@ msgid ""
 "complete all the same."
 msgstr ""
 
-#: ../installation/galette.rst:37
+#: ../installation/galette.rst:51
 msgid ""
 "It is the **absence** of the file that closes the installer, and that is on "
 "purpose: losing it can only close the installer, it can never open it."
 msgstr ""
 
-#: ../installation/galette.rst:40
+#: ../installation/galette.rst:54
 #, fuzzy
 #| msgid "Installation type"
 msgid "Installation or update?"
 msgstr "Tipo de instalação"
 
-#: ../installation/galette.rst:44
+#: ../installation/galette.rst:58
 msgid ""
 "Galette does not ask anymore, and the corresponding step has been removed."
 msgstr ""
 
-#: ../installation/galette.rst:46
+#: ../installation/galette.rst:60
 msgid ""
 "The mode is deduced from the |phpfile| ``config/config.inc.php`` file: no "
 "configuration file means a new installation, an existing one means "
 "an :doc:`update <update>`."
 msgstr ""
 
-#: ../installation/galette.rst:50
+#: ../installation/galette.rst:64
 msgid ""
 "To install a brand new instance over an existing one - erasing its data - "
 "remove the configuration file first. As long as it is there, Galette will "
 "only offer to update."
 msgstr ""
 
-#: ../installation/galette.rst:53
+#: ../installation/galette.rst:67
 msgid "Requirements check"
 msgstr ""
 
-#: ../installation/galette.rst:57
+#: ../installation/galette.rst:71
 msgid ""
 "You can also open the ``/compat_test.php`` URL of your instance (ex: https://"
 "your.domain.name/compat_test.php) in your browser, or use the ``bin/console "
 "checks`` command."
 msgstr ""
 
-#: ../installation/galette.rst:59
+#: ../installation/galette.rst:73
 msgid ""
 "Please check the following if you want Galette to install without problems:"
 msgstr ""
 "Por favor, verifique o seguinte se quiser que o Galette seja instalado sem "
 "problemas :"
 
-#: ../installation/galette.rst:61
+#: ../installation/galette.rst:75
 msgid "your PHP version is high enough,"
 msgstr "a sua versão do PHP é suficientemente recente,"
 
-#: ../installation/galette.rst:62
+#: ../installation/galette.rst:76
 msgid "PHP timezone is set,"
 msgstr "o fuso horário do PHP está definido,"
 
-#: ../installation/galette.rst:63
+#: ../installation/galette.rst:77
 msgid "all required PHP extensions are installed and loaded,"
 msgstr "todas as extensões PHP necessárias estão instaladas e ativas,"
 
-#: ../installation/galette.rst:64
+#: ../installation/galette.rst:78
 msgid "some directories require write access."
 msgstr "alguns diretórios necessitam de permissões de escrita."
 
-#: ../installation/galette.rst:66
+#: ../installation/galette.rst:80
 msgid ""
 "If one of the mandatory extensions is missing or if the timezone is not set, "
 "please ask you system administrator. Galette does not require any \"exotic\" "
@@ -161,7 +184,7 @@ msgstr ""
 "definido, por favor contacte o administrador do sistema. O Galette não "
 "requer nenhuma extensão \"exótica\"."
 
-#: ../installation/galette.rst:68
+#: ../installation/galette.rst:82
 msgid ""
 "The very first installation step will check those points, and will warn you "
 "if something gets wrong."
@@ -169,7 +192,7 @@ msgstr ""
 "O primeiro passo da instalação irá verificar esses pontos e avisá-lo se algo "
 "estiver errado."
 
-#: ../installation/galette.rst:74
+#: ../installation/galette.rst:88
 msgid ""
 "If all :ref:`the installation steps <preparation>` have been properly "
 "followed, directories ACLs should be correct, please refer to :ref:`files "
@@ -180,11 +203,11 @@ msgstr ""
 "corretas. Por favor, consulte a secção :ref:`permissões de ficheiros ACLs "
 "<droitsfichiers>` e atualize a página no seu navegador."
 
-#: ../installation/galette.rst:77
+#: ../installation/galette.rst:91
 msgid "Database"
 msgstr "Base de dados"
 
-#: ../installation/galette.rst:79
+#: ../installation/galette.rst:93
 msgid ""
 "First of all, make sure the database exists, and prepare all required "
 "information:"
@@ -192,31 +215,31 @@ msgstr ""
 "Primeiramente, certifique-se de que o banco de dados existe e prepare todas "
 "as informações necessárias:"
 
-#: ../installation/galette.rst:81
+#: ../installation/galette.rst:95
 msgid "host name"
 msgstr "nome do anfitrião"
 
-#: ../installation/galette.rst:82
+#: ../installation/galette.rst:96
 msgid "database user name"
 msgstr "nome de utilizador da base de dados"
 
-#: ../installation/galette.rst:83
+#: ../installation/galette.rst:97
 msgid "database user password"
 msgstr "palavra-passe do utilizador da base de dados"
 
-#: ../installation/galette.rst:84
+#: ../installation/galette.rst:98
 msgid "database name"
 msgstr "nome da base de dados"
 
-#: ../installation/galette.rst:85
+#: ../installation/galette.rst:99
 msgid "database type (MariaDB/MySQL or PostgreSQL)"
 msgstr "tipo de base de dados (MariaDB/MySQL ou PostgreSQL)"
 
-#: ../installation/galette.rst:88
+#: ../installation/galette.rst:102
 msgid "Database parameters"
 msgstr "Parâmetros da base de dados"
 
-#: ../installation/galette.rst:90
+#: ../installation/galette.rst:104
 msgid ""
 "On that screen, select your database type, and enter hostname, database "
 "name, user name and password. Tables prefix is useful if you do not have a "
@@ -228,7 +251,7 @@ msgstr ""
 "útil se você não tiver um banco de dados dedicado no Galette; a sugestão "
 "padrão deve funcionar bem, mas você pode escolher o que preferir :)"
 
-#: ../installation/galette.rst:98
+#: ../installation/galette.rst:112
 msgid ""
 "This step is displayed for a new installation only. When updating, "
 "everything - password included - is read from the existing configuration "
@@ -236,13 +259,13 @@ msgid ""
 "read, or if it is incomplete."
 msgstr ""
 
-#: ../installation/galette.rst:101
+#: ../installation/galette.rst:115
 #, fuzzy
 #| msgid "Database"
 msgid "Database checks"
 msgstr "Base de dados"
 
-#: ../installation/galette.rst:103
+#: ../installation/galette.rst:117
 msgid ""
 "Next screen will try to connect to the database using provided elements, "
 "then it will check database rights are correct (user can add/remove/alter "
@@ -253,7 +276,7 @@ msgstr ""
 "estão corretas (o usuário pode adicionar/remover/alterar tabelas e pode "
 "adicionar/remover/editar linhas, etc.)."
 
-#: ../installation/galette.rst:109
+#: ../installation/galette.rst:123
 #, fuzzy
 #| msgid ""
 #| "If there is a connection error, go back to previous step, fix your setup "
@@ -268,11 +291,11 @@ msgstr ""
 "configuração e tente novamente. Se você encontrar problemas de permissões, "
 "resolva-os em seu servidor e use o botão \"Atualizar\"."
 
-#: ../installation/galette.rst:112
+#: ../installation/galette.rst:126
 msgid "Create tables"
 msgstr "Criar tabelas"
 
-#: ../installation/galette.rst:114
+#: ../installation/galette.rst:128
 msgid ""
 "Those instructions are only for installation. When updating, a database "
 "already exists."
@@ -280,7 +303,7 @@ msgstr ""
 "Essas instruções são apenas para instalação. Ao atualizar, um banco de dados "
 "já existe."
 
-#: ../installation/galette.rst:116
+#: ../installation/galette.rst:130
 msgid ""
 "If a connection can be established to the database, and all is correct; "
 "installer will now create the tables, and insert default values. You can "
@@ -291,19 +314,19 @@ msgstr ""
 "visualizar as tabelas criadas a partir de qualquer ferramenta gráfica ou na "
 "linha de comando:"
 
-#: ../installation/galette.rst:118
+#: ../installation/galette.rst:132
 msgid "MariaDB:"
 msgstr "MariaDB:"
 
-#: ../installation/galette.rst:125
+#: ../installation/galette.rst:139
 msgid "PostgreSQL:"
 msgstr "PostgreSQL:"
 
-#: ../installation/galette.rst:137
+#: ../installation/galette.rst:151
 msgid "Admin parameters"
 msgstr "Parâmetros de administração"
 
-#: ../installation/galette.rst:139
+#: ../installation/galette.rst:153
 msgid ""
 "This screen is displayed from installation only. When updating, super admin "
 "user is already existing."
@@ -311,7 +334,7 @@ msgstr ""
 "Esta tela é exibida somente durante a instalação. Ao atualizar, o usuário "
 "superadministrador já existe."
 
-#: ../installation/galette.rst:141
+#: ../installation/galette.rst:155
 msgid ""
 "Next screen will ask you for information to create the Galette super admin "
 "user. Using Galette, you can set some members as administrators, but the one "
@@ -323,11 +346,11 @@ msgstr ""
 "como administradores, mas o usuário criado durante a instalação não é um "
 "membro, não pode ser removido e possui alguns privilégios extras."
 
-#: ../installation/galette.rst:148
+#: ../installation/galette.rst:162
 msgid "Telemetry"
 msgstr "Telemetria"
 
-#: ../installation/galette.rst:150
+#: ../installation/galette.rst:164
 msgid ""
 "To know more about Galette installed instances, we try to collect anonymous "
 "telemetry data. You can also register as a Galette user :)"
@@ -336,11 +359,11 @@ msgstr ""
 "dados de telemetria anônimos. Você também pode se cadastrar como usuário do "
 "Galette :)"
 
-#: ../installation/galette.rst:158
+#: ../installation/galette.rst:172
 msgid "Initialize"
 msgstr "Inicializar"
 
-#: ../installation/galette.rst:160
+#: ../installation/galette.rst:174
 #, fuzzy
 #| msgid ""
 #| "The last step will write the configuration file if needed, and initialize "
@@ -353,35 +376,35 @@ msgstr ""
 "A última etapa irá escrever o arquivo de configuração, se necessário, e "
 "inicializar alguns valores em seu novo banco de dados, como por exemplo:"
 
-#: ../installation/galette.rst:162
+#: ../installation/galette.rst:176
 msgid "add Galette default preferences"
 msgstr "Adicionar preferências padrão da Galette"
 
-#: ../installation/galette.rst:163
+#: ../installation/galette.rst:177
 msgid "add default contributions and status types,"
 msgstr "Adicionar contribuições padrão e tipos de status,"
 
-#: ../installation/galette.rst:164
+#: ../installation/galette.rst:178
 msgid "fields configuration and permissions,"
 msgstr "Configuração de campos e permissões,"
 
-#: ../installation/galette.rst:165
+#: ../installation/galette.rst:179
 msgid "roles and their permissions,"
 msgstr ""
 
-#: ../installation/galette.rst:166
+#: ../installation/galette.rst:180
 msgid "members default titles,"
 msgstr "Títulos padrão dos membros,"
 
-#: ../installation/galette.rst:167
+#: ../installation/galette.rst:181
 msgid "default PDF models"
 msgstr "Modelos PDF padrão"
 
-#: ../installation/galette.rst:168
+#: ../installation/galette.rst:182
 msgid "..."
 msgstr "..."
 
-#: ../installation/galette.rst:170
+#: ../installation/galette.rst:184
 msgid ""
 "When updating, only the missing preferences and the new default data if any "
 "will be handled."
@@ -389,15 +412,15 @@ msgstr ""
 "Ao atualizar, somente as preferências ausentes e os novos dados padrão, se "
 "houver, serão tratados."
 
-#: ../installation/galette.rst:177
+#: ../installation/galette.rst:191
 msgid "Installation end"
 msgstr "Instalação concluída"
 
-#: ../installation/galette.rst:179
+#: ../installation/galette.rst:193
 msgid "Installation is now finished, congratulations!"
 msgstr "A instalação está concluída, parabéns!"
 
-#: ../installation/galette.rst:185
+#: ../installation/galette.rst:199
 msgid ""
 "You can now login to Galette, using super admin information you used at "
 "installation time. You can now go to the :doc:`Galette user manual <../"
@@ -407,7 +430,7 @@ msgstr ""
 "superadministrador que você utilizou durante a instalação. Você também pode "
 "acessar o :doc:`Manual do usuário do Galette <../usermanual/index>`."
 
-#: ../installation/galette.rst:191
+#: ../installation/galette.rst:205
 msgid "Happy Galette!"
 msgstr "Desfrute de Galette!"
 
