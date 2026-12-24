@@ -7,10 +7,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-23 03:45+0100\n"
+"POT-Creation-Date: 2026-12-24 18:57+0100\n"
 "PO-Revision-Date: 2026-12-24 04:12+0000\n"
-"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Jože Felicijan "
+"<felicijan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "install-update/sl/>\n"
 "Language: sl\n"
@@ -255,18 +255,24 @@ msgstr ""
 "izbrati."
 
 #: ../installation/update.rst:59
+msgid ""
+"Since Galette 1.3.6, you have to enter the code written in that file first, "
+"see :ref:`enabling the installer <enableinstaller>`."
+msgstr ""
+
+#: ../installation/update.rst:61
 msgid "If it asks you nothing you're just done already ;)"
 msgstr "Če te nič ne vpraša, si že končal ;)"
 
-#: ../installation/update.rst:65
+#: ../installation/update.rst:67
 msgid "Updating to Galette 2.0"
 msgstr "Posodobitev na Galette 2.0"
 
-#: ../installation/update.rst:67
+#: ../installation/update.rst:69
 msgid "Some changes are made on update to Galette 2.0:"
 msgstr "Pri posodobitvi na Galette 2.0 so uvedene nekatere spremembe:"
 
-#: ../installation/update.rst:69
+#: ../installation/update.rst:71
 msgid ""
 "**Roles**: the rights that were set from the preferences - members creation, "
 "and what groups managers can do on members, groups, mailings, exports, "
@@ -278,7 +284,7 @@ msgstr ""
 "sporočili, izvozi, prispevki in transakcijami – postanejo :ref:`sistemske "
 "vloge <roles_upgrade>` in so odstranjene iz nastavitev,"
 
-#: ../installation/update.rst:70
+#: ../installation/update.rst:72
 msgid ""
 "**Maps**: maps are now part of Galette, and take over the positions the maps "
 "plugin stored. That plugin cannot be enabled anymore: do not copy it to the "
@@ -289,7 +295,7 @@ msgstr ""
 "vtičnika ni več mogoče omogočiti; ne kopirajte ga v mapo nove namestitve. "
 "Glejte :ref:`zemljevidi <maps>`,"
 
-#: ../installation/update.rst:71
+#: ../installation/update.rst:73
 msgid ""
 "**Two-factor authentication**: the *disabled* policy has been removed. "
 "Instances where it was selected switch to the *optional* one, see :ref:`two-"
@@ -299,7 +305,7 @@ msgstr ""
 "bil odstranjen. Primeri, kjer je bila izbrana ta možnost, se spremenijo v "
 "*izbirno* možnost; glejte :ref:`dvofaktorska avtentikacija <pref_2fa>`,"
 
-#: ../installation/update.rst:72
+#: ../installation/update.rst:74
 msgid ""
 "**Compulsory two-factor authentication**: it is always offered. The "
 "**Experimental features** tab of the advanced configuration, which allowed "
@@ -314,7 +320,7 @@ msgstr ""
 "ni veljala – zdaj je znova nastavljena na *neobvezno*, na kar opozarja tudi "
 "poročilo o posodobitvi,"
 
-#: ../installation/update.rst:73
+#: ../installation/update.rst:75
 msgid ""
 "**Uploaded files**: documents, mailing attachments and files of dynamic "
 "fields are restricted to a list of :ref:`allowed extensions "
@@ -325,7 +331,7 @@ msgstr ""
 "<upload_extensions>`. Preverite, ali ta seznam vključuje datoteke, ki jih "
 "uporablja vaše združenje,"
 
-#: ../installation/update.rst:74
+#: ../installation/update.rst:76
 msgid ""
 "**Currency**: amounts now have a currency, which an updated instance does "
 "not know. Choose it from the preferences; until then, amounts are displayed "
@@ -335,7 +341,7 @@ msgstr ""
 "Izberite jo v nastavitvah; do takrat so zneski prikazani brez nje. "
 "Glejte :ref:`valuta <pref_currency>`,"
 
-#: ../installation/update.rst:75
+#: ../installation/update.rst:77
 msgid ""
 "**PDF**: PDF files are generated with another library. PDF models from "
 "previous versions are kept as they are on update: check your :ref:`PDF "
@@ -346,7 +352,7 @@ msgstr ""
 "preverite, ali se vaše :ref:`predloge PDF <pdf_models>` izrišejo tako, kot "
 "pričakujete."
 
-#: ../installation/update.rst:79
+#: ../installation/update.rst:81
 msgid ""
 "The SMTP password, the second factors and the signing secrets of webhooks "
 "are also encrypted during the update, with a key created in the ``config/"
@@ -359,7 +365,7 @@ msgstr ""
 "**izdelajte varnostno kopijo te datoteke skupaj s svojo zbirko podatkov**; "
 "glejte :ref:`shranjene skrivnosti <stored_secrets>`."
 
-#: ../installation/update.rst:81
+#: ../installation/update.rst:83
 msgid ""
 "If the update report tells that the key could not be created, make the "
 "``config`` directory writable, then :ref:`encrypt the secrets from the "
@@ -369,11 +375,11 @@ msgstr ""
 "omogočite pisanje v imenik ``config``, nato pa :ref:`šifrirajte skrivnosti "
 "prek ukazne vrstice <cli_secrets>`."
 
-#: ../installation/update.rst:84
+#: ../installation/update.rst:86
 msgid "Updating database"
 msgstr "Posodabljanje baze podatkov"
 
-#: ../installation/update.rst:88
+#: ../installation/update.rst:90
 msgid ""
 "A new Galette release does not always need a database update: sometimes, "
 "updating the files is enough, even for a major release."
@@ -381,14 +387,14 @@ msgstr ""
 "Nova različica sistema Galette ne zahteva vedno posodobitve zbirke podatkov; "
 "včasih zadostuje le posodobitev datotek, kar velja tudi za večje izdaje."
 
-#: ../installation/update.rst:90
+#: ../installation/update.rst:92
 msgid ""
 "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
 "Galette vam bo povedal, če je potrebna posodobitev, ni vam treba \"force\" "
 "posodobitve."
 
-#: ../installation/update.rst:92
+#: ../installation/update.rst:94
 msgid ""
 "Update process is very similar to :doc:`Galette installation process "
 "<galette>`, with some steps that change. All is mostly transparent, "
@@ -398,18 +404,18 @@ msgstr ""
 "<galette>`, z nekaj spremembami v korakih. Vse je večinoma pregledno, "
 "informacije so podane za vsak korak."
 
-#: ../installation/update.rst:95
+#: ../installation/update.rst:97
 msgid "Database information"
 msgstr "Informacije o zbirki podatkov"
 
-#: ../installation/update.rst:99
+#: ../installation/update.rst:101
 msgid ""
 "Database information are not asked anymore, and neither is the installation "
 "type."
 msgstr ""
 "Podatki o bazi podatkov niso več zahtevani, prav tako ne vrsta namestitve."
 
-#: ../installation/update.rst:101
+#: ../installation/update.rst:103
 msgid ""
 "The update reads the database type, host, port, name, user, password and "
 "table prefix from your configuration file, and goes straight to the access "
@@ -423,16 +429,16 @@ msgstr ""
 "mogoče prebrati ali je nepopolna - izpolnite jo z enakimi informacijami kot "
 "prej, vključno s predpono tabele."
 
-#: ../installation/update.rst:104
+#: ../installation/update.rst:106
 msgid "Previous version selection"
 msgstr "Izbira prejšnje različice"
 
-#: ../installation/update.rst:108
+#: ../installation/update.rst:110
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 "Ko je različico mogoče prebrati iz baze podatkov, se ta korak preskoči."
 
-#: ../installation/update.rst:110
+#: ../installation/update.rst:112
 msgid ""
 "Galette reads the version its database holds and updates from there. The "
 "step below is only displayed when that reading is not conclusive - which is "
@@ -446,7 +452,7 @@ msgstr ""
 "Izberite različico, iz katere prihajate, tista, ki jo je Galette uganila, je "
 "prikazana kot krepko besedilo:"
 
-#: ../installation/update.rst:116
+#: ../installation/update.rst:118
 msgid ""
 "The step is also displayed when your database is already up to date, so you "
 "get a chance to stop before running the scripts again:"
@@ -454,21 +460,21 @@ msgstr ""
 "Korak je prikazan tudi, ko je vaša baza podatkov že posodobljena, tako da "
 "imate možnost, da se ustavite, preden znova zaženete skripte:"
 
-#: ../installation/update.rst:122
+#: ../installation/update.rst:124
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr "Ko se posodobitveni skripti zaženejo, se prikaže povzetek."
 
-#: ../installation/update.rst:126
+#: ../installation/update.rst:128
 msgid ""
 "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
 "Datoteka ``data/ENABLE_INSTALL`` se odstrani, ko je posodobitev končana."
 
-#: ../installation/update.rst:131
+#: ../installation/update.rst:133
 msgid "After the update"
 msgstr "Po posodobitvi"
 
-#: ../installation/update.rst:133
+#: ../installation/update.rst:135
 msgid ""
 "Each plugin has its own database version. Once Galette is updated, open "
 "the :ref:`plugins management interface <plugins_managment>`:"
@@ -476,17 +482,17 @@ msgstr ""
 "Vsak vtičnik ima svojo različico v zbirki podatkov. Ko posodobite sistem "
 "Galette, odprite :ref:`vmesnik za upravljanje vtičnikov <plugins_managment>`:"
 
-#: ../installation/update.rst:135
+#: ../installation/update.rst:137
 msgid ""
 "a plugin marked as *Need update* runs its update scripts with its **Update** "
 "button. The ``plugins:install-db`` :ref:`command <cli_plugins>` does the "
 "same from the command line,"
 msgstr ""
 "Vtičnik, označen kot *Potrebna posodobitev*, zažene svoje skripte za "
-"posodobitev s svojim gumbom **Posodobi**. Ukaz ``plugins:install-db`` "
-":ref:`command <cli_plugins>` naredi enako iz ukazne vrstice,"
+"posodobitev s svojim gumbom **Posodobi**. Ukaz ``plugins:install-"
+"db`` :ref:`command <cli_plugins>` naredi enako iz ukazne vrstice,"
 
-#: ../installation/update.rst:136
+#: ../installation/update.rst:138
 msgid ""
 "a plugin marked as *Incompatible with current version* is made for another "
 "Galette release: download a more recent version of it."
@@ -495,7 +501,7 @@ msgstr ""
 "trenutno različico), je namenjen drugi izdaji sistema Galette – poiščite in "
 "prenesite njegovo novejšo različico."
 
-#: ../installation/update.rst:138
+#: ../installation/update.rst:140
 msgid ""
 "If you enabled the maintenance mode, remove the ``GALETTE_MODE`` line from "
 "the ``config/behavior.inc.php`` file of the new installation directory: it "
@@ -505,7 +511,7 @@ msgstr ""
 "v novem namestitvenem imeniku odstranite vrstico ``GALETTE_MODE``; ta je "
 "bila namreč prenesena skupaj s konfiguracijo."
 
-#: ../installation/update.rst:140
+#: ../installation/update.rst:142
 msgid ""
 "Once everything works, you can remove the previous installation directory."
 msgstr "Ko vse deluje, lahko izbrišete imenik s prejšnjo namestitvijo."
