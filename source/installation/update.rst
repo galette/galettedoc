@@ -56,6 +56,8 @@ Once files are updated, go to your Galette instance. It will ask you if needed t
 
 If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: https://your.domain.name/installer.php). Galette sees your configuration file and runs an update, you have nothing to choose.
 
+Since Galette 1.3.6, you have to enter the code written in that file first, see :ref:`enabling the installer <enableinstaller>`.
+
 If it asks you nothing you're just done already ;)
 
 
