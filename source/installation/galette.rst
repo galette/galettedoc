@@ -30,6 +30,20 @@ Create that empty file on the server, then reload the page:
 
 Creating it proves you have an access to the server, which a visitor passing by has not.
 
+.. versionadded:: 1.3.6
+
+   The installer asks for a code before its first step.
+
+When the page is reloaded, Galette writes a random code in the file. Read it on the server, and enter it on the page:
+
+::
+
+   $ cat /path/to/galette/data/ENABLE_INSTALL
+
+If the file remains empty, or if you cannot read it, replace it with a file of the same name that holds a code of your own, at least 8 characters long and hard to guess.
+
+As long as the file is there, administrators see a message on every page of Galette.
+
 Galette removes the file by itself once the installation - or the :doc:`update <update>` - has completed, so the installer closes again behind you. That requires a write access on the |folder| ``data`` directory itself, which is not among the :ref:`directories Galette needs to write into <droitsfichiers>`. If it is read only for the web server, the last step displays a warning instead: remove the file by hand, the installation is complete all the same.
 
 .. note::
