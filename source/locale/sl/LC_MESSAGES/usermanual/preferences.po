@@ -8,10 +8,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-23 03:45+0100\n"
+"POT-Creation-Date: 2026-12-25 11:37+0100\n"
 "PO-Revision-Date: 2026-12-24 04:12+0000\n"
-"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Jože Felicijan "
+"<felicijan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-preferences/sl/>\n"
 "Language: sl\n"
@@ -1106,7 +1106,9 @@ msgstr ""
 "Za gesla članov (in super-administratorjev) lahko uveljavite nekaj pravil:"
 
 #: ../usermanual/preferences.rst:333
-msgid "minimum length (6 characters or more),"
+#, fuzzy
+#| msgid "minimum length (6 characters or more),"
+msgid "minimum length (from 8 to 72 characters),"
 msgstr "minimalna dolžina (6 znakov ali več),"
 
 #: ../usermanual/preferences.rst:334
@@ -1135,18 +1137,21 @@ msgstr ""
 "trenutno izbrane vrednosti; ne pozabite shraniti svojih nastavitev, ko ste "
 "zadovoljni z rezultatom."
 
-#: ../usermanual/preferences.rst:345
+#: ../usermanual/preferences.rst:347
 msgid ""
-"Length is still the only rule that is active per default, just configure the "
-"number of characters required. On passwords fields, failures will be "
-"displayed on the fly; as well as a \"strength meter\" displayed for "
-"information."
+"All rules are active per default: 8 characters, the **strong** level and the "
+"blacklist. Settings of an existing instance may be raised on update, "
+"see :ref:`updating to Galette 2.0 <update_20>`."
 msgstr ""
-"Dolžina je še vedno edino pravilo, ki je privzeto aktivno, le konfigurirajte "
-"zahtevano število znakov. V poljih za gesla se bodo napake prikazovale "
-"sproti, prav tako pa se bo prikazal \"merilnik moči\" za informacije."
 
 #: ../usermanual/preferences.rst:349
+msgid ""
+"Whatever the settings, a password over 72 bytes is refused: what follows "
+"would be ignored when it is stored. That makes 72 characters, but accented "
+"letters count for two, and an emoji for four."
+msgstr ""
+
+#: ../usermanual/preferences.rst:353
 msgid ""
 "If you enable password checks, it is not possible to know if some of "
 "existing ones does not respect them. Galette will display a warning at login "
@@ -1156,89 +1161,144 @@ msgstr ""
 "obstoječih gesel ne upošteva. Galette bo ob prijavi prikazal opozorilo, če "
 "preverjanja niso upoštevana, vendar bo prijava še vedno mogoča!"
 
-#: ../usermanual/preferences.rst:351
-msgid ""
-"But wait... Password security is important, but Galette does not enforce "
-"anything! Isn't that dumb? Well, not really. For tests or entirely private "
-"instances, security may be less important; and in some cases, being too "
-"restrictive may be an issue for your users; that's why this is up to you to "
-"secure as needed; just like using SSL or not :)"
-msgstr ""
-"Ampak počakajte ... Varnost gesla je pomembna, ampak Galette ne uveljavlja "
-"ničesar! Ali ni to neumno? No, pravzaprav ne. Za teste ali povsem zasebne "
-"primere je varnost morda manj pomembna; in v nekaterih primerih je lahko "
-"preveč omejevanja problem za vaše uporabnike; zato je odvisno od vas, da jo "
-"po potrebi zavarujete; tako kot uporabljate SSL ali ne :)"
-
-#: ../usermanual/preferences.rst:354
+#: ../usermanual/preferences.rst:356
 msgid "Password strength"
 msgstr "Moč gesla"
 
-#: ../usermanual/preferences.rst:356
-msgid "Password strength calculation is quite simple. It is based on 4 rules:"
-msgstr "Izračun moči gesla je precej preprost. Temelji na 4 pravilih:"
-
-#: ../usermanual/preferences.rst:358
-msgid "contains lower case characters,"
-msgstr "vsebuje male črke,"
-
-#: ../usermanual/preferences.rst:359
-msgid "contains upper case characters,"
-msgstr "vsebuje velike črke,"
-
 #: ../usermanual/preferences.rst:360
-msgid "contains number,"
-msgstr "vsebuje številko,"
+msgid ""
+"Strength was the number of kinds of characters: lower case, upper case, "
+"numbers and special ones. It is now how hard the password is to guess."
+msgstr ""
 
-#: ../usermanual/preferences.rst:361
-msgid "contains special characters."
-msgstr "vsebuje posebne znake."
+#: ../usermanual/preferences.rst:362
+msgid "Galette looks for what someone would try first:"
+msgstr ""
 
-#: ../usermanual/preferences.rst:363
-msgid "You can choose between 5 values for strength configuration:"
-msgstr "Za konfiguracijo moči lahko izbirate med 5 vrednostmi:"
+#: ../usermanual/preferences.rst:364
+msgid ""
+"common passwords, words and names, even reversed or with predictable "
+"substitutions, like *@* for *a*,"
+msgstr ""
 
 #: ../usermanual/preferences.rst:365
+msgid "dates and years,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:366
 msgid ""
-"**none**: (default): disables strength checks and check for personal "
-"information,"
+"keyboard patterns, sequences and repeats, like *qwerty*, *abc* or *aaa*,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:367
+msgid ""
+"what is known about the member, and the names of the association and of "
+"Galette."
+msgstr ""
+
+#: ../usermanual/preferences.rst:369
+msgid ""
+"The kinds of characters do not matter much: *P@ssw0rd* is very weak, while a "
+"few uncommon words that have nothing to do with each other make a strong "
+"password, easy to remember."
+msgstr ""
+
+#: ../usermanual/preferences.rst:371
+#, fuzzy
+#| msgid "You can choose between 5 values for strength configuration:"
+msgid "You can choose between 5 values for the level required:"
+msgstr "Za konfiguracijo moči lahko izbirate med 5 vrednostmi:"
+
+#: ../usermanual/preferences.rst:373
+#, fuzzy
+#| msgid ""
+#| "**none**: (default): disables strength checks and check for personal "
+#| "information,"
+msgid ""
+"**none**: disables strength checks and check for personal information. "
+"Length and blacklist still apply,"
 msgstr ""
 "**brez**: (privzeto): onemogoči preverjanje moči in preverjanje osebnih "
 "podatkov,"
 
-#: ../usermanual/preferences.rst:366
-msgid ""
-"**weaker**: enables check for personal information, only one of the rule is "
-"mandatory,"
+#: ../usermanual/preferences.rst:374
+msgid "**weak**: refuses passwords that are guessed at once,"
 msgstr ""
-"**šibkejše**: omogoča preverjanje osebnih podatkov, obvezno je le eno od "
-"pravil,"
 
-#: ../usermanual/preferences.rst:367
-msgid "**medium**: two rules are mandatory,"
-msgstr "**srednje**: dve pravili sta obvezni,"
+#: ../usermanual/preferences.rst:375
+msgid "**medium**: resists a few attempts on the login page,"
+msgstr ""
 
-#: ../usermanual/preferences.rst:368
-msgid "**strong**: three rules are mandatory,"
-msgstr "**močno**: tri pravila so obvezna,"
+#: ../usermanual/preferences.rst:376
+msgid ""
+"**strong**: (default): resists repeated attempts on the login page; "
+"recommended for most usages,"
+msgstr ""
 
-#: ../usermanual/preferences.rst:369
-msgid "**very strong**: the four rules are mandatory."
-msgstr "**zelo močno**: štiri pravila so obvezna."
+#: ../usermanual/preferences.rst:377
+msgid ""
+"**very strong**: also resists someone who stole the database. Many members "
+"will find it hard to reach."
+msgstr ""
 
-#: ../usermanual/preferences.rst:372
+#: ../usermanual/preferences.rst:382
+msgid "Strength gauge"
+msgstr ""
+
+#: ../usermanual/preferences.rst:386
+msgid "The gauge gives advice instead of a list of rules."
+msgstr ""
+
+#: ../usermanual/preferences.rst:388
+msgid ""
+"Strength gauge under a password field, with the reason why the password is "
+"refused"
+msgstr ""
+
+#: ../usermanual/preferences.rst:392
+msgid ""
+"When a new password is typed, a gauge is displayed under the field. It tells:"
+msgstr ""
+
+#: ../usermanual/preferences.rst:394
+msgid "the level of the password, from **very weak** to **very strong**,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:395
+msgid ""
+"the time needed to guess it by trying passwords on the login page. This is "
+"an estimate, to compare passwords with each other,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:396
+msgid ""
+"whether it is accepted; otherwise, the main reason why it is refused, and "
+"what to do about it."
+msgstr ""
+
+#: ../usermanual/preferences.rst:398
+msgid ""
+"The button with an eye, at the end of the field, shows what is being typed, "
+"in the confirmation field as well. Click on it again to hide it."
+msgstr ""
+
+#: ../usermanual/preferences.rst:401
 msgid "Blacklisted passwords"
 msgstr "Gesla na črni listi"
 
-#: ../usermanual/preferences.rst:374
+#: ../usermanual/preferences.rst:403
+#, fuzzy
+#| msgid ""
+#| "A default list of 500 common passwords is provided as a blacklist you can "
+#| "enable, \"galette\" is also blacklisted."
 msgid ""
-"A default list of 500 common passwords is provided as a blacklist you can "
-"enable, \"galette\" is also blacklisted."
+"A list of about 1,500 common passwords is provided with Galette, and enabled "
+"per default; \"galette\" is also blacklisted. Case does not matter."
 msgstr ""
 "Privzeti seznam 500 pogostih gesel je na voljo kot črni seznam, ki ga lahko "
 "omogočite, »galette« pa je prav tako na črnem seznamu."
 
-#: ../usermanual/preferences.rst:378
+#: ../usermanual/preferences.rst:407
 msgid ""
 "The ``galette/data/blacklist.txt`` file is used to list blacklisted terms "
 "(one per line). You can provide your own file, we advise you to complete the "
@@ -1248,11 +1308,18 @@ msgstr ""
 "črnem seznamu (enega na vrstico). Lahko posredujete svojo datoteko, "
 "priporočamo pa, da izpolnite obstoječo."
 
-#: ../usermanual/preferences.rst:381
+#: ../usermanual/preferences.rst:411
+msgid ""
+"The list provided with Galette always applies, even if you remove passwords "
+"from this file: only what you add to it matters. The passwords you add also "
+"make weaker the longer ones that contain them."
+msgstr ""
+
+#: ../usermanual/preferences.rst:414
 msgid "Personal information as password"
 msgstr "Osebni podatki kot geslo"
 
-#: ../usermanual/preferences.rst:383
+#: ../usermanual/preferences.rst:416
 msgid ""
 "This check relies on strength activation (all but **none** level). For the "
 "super-admin account, this will just ensure you are not using login as "
@@ -1263,35 +1330,35 @@ msgstr ""
 "prijavnega imena kot gesla. Za standardne račune je vključenih več "
 "informacij:"
 
-#: ../usermanual/preferences.rst:385
+#: ../usermanual/preferences.rst:418
 msgid "name,"
 msgstr "ime,"
 
-#: ../usermanual/preferences.rst:386
+#: ../usermanual/preferences.rst:419
 msgid "surname,"
 msgstr "priimek,"
 
-#: ../usermanual/preferences.rst:387
+#: ../usermanual/preferences.rst:420
 msgid "nickname,"
 msgstr "vzdevek,"
 
-#: ../usermanual/preferences.rst:388
+#: ../usermanual/preferences.rst:421
 msgid "login,"
 msgstr "prijava,"
 
-#: ../usermanual/preferences.rst:389
+#: ../usermanual/preferences.rst:422
 msgid "email,"
 msgstr "e-pošta,"
 
-#: ../usermanual/preferences.rst:390
+#: ../usermanual/preferences.rst:423
 msgid "birthdate,"
 msgstr "datum rojstva,"
 
-#: ../usermanual/preferences.rst:391
+#: ../usermanual/preferences.rst:424
 msgid "town"
 msgstr "mesto"
 
-#: ../usermanual/preferences.rst:393
+#: ../usermanual/preferences.rst:426
 msgid ""
 "Basically, user cannot use verbatim any of those information as password. "
 "Some possible combinations are also checked, like surname and name couple "
@@ -1305,11 +1372,18 @@ msgstr ""
 "preverjen tudi v različnih oblikah (lokalizirana, mednarodna in nekatere "
 "različice)."
 
-#: ../usermanual/preferences.rst:398
+#: ../usermanual/preferences.rst:430
+msgid ""
+"A password made of several of those information, or with fewer than four "
+"other characters, is refused too. Besides, personal information does not "
+"make a password any stronger: only the rest of it counts."
+msgstr ""
+
+#: ../usermanual/preferences.rst:435
 msgid "Two-factor authentication"
 msgstr "Dvostopenjska avtentikacija"
 
-#: ../usermanual/preferences.rst:402
+#: ../usermanual/preferences.rst:439
 msgid ""
 "A password is a single factor: whoever knows it is in. Two-factor "
 "authentication asks, right after the password, for a six digits code that "
@@ -1321,7 +1395,7 @@ msgstr ""
 "trideset sekund in prihaja iz aplikacije v uporabnikovem telefonu ali "
 "računalniku. Ukradeno geslo potem ni več dovolj."
 
-#: ../usermanual/preferences.rst:404
+#: ../usermanual/preferences.rst:441
 msgid ""
 "Galette implements the TOTP standard (:rfc:`6238`), the one every "
 "authenticator application speaks; no third party service is involved, and "
@@ -1331,7 +1405,7 @@ msgstr ""
 "preverjanje pristnosti; ni vključena nobena storitev tretje osebe in nič ne "
 "zapusti vašega strežnika."
 
-#: ../usermanual/preferences.rst:406
+#: ../usermanual/preferences.rst:443
 msgid ""
 "Two-factor authentication is always available: everybody may enable it from "
 "their own account, nobody has to. This is the **optional** policy, the "
@@ -1341,7 +1415,7 @@ msgstr ""
 "svojem računu, vendar to ni obvezno. To je **neobvezna** politika, ki je "
 "nastavljena kot privzeta."
 
-#: ../usermanual/preferences.rst:410
+#: ../usermanual/preferences.rst:447
 msgid ""
 "The **disabled** policy has been removed. Instances where it was selected "
 "switch to **optional** on update; second factors enabled before are asked "
@@ -1351,7 +1425,7 @@ msgstr ""
 "ta izbrana, se ob posodobitvi spremenijo v **izbirno**; za druge dejavnike, "
 "ki so bili predhodno omogočeni, bo sistem ponovno zahteval vnos."
 
-#: ../usermanual/preferences.rst:412
+#: ../usermanual/preferences.rst:449
 msgid ""
 "The **Two-factor authentication** list also offers to make the second factor "
 "**compulsory**: **Required for administrators and staff**, or **Required for "
@@ -1367,10 +1441,11 @@ msgstr ""
 "bodo ob naslednji prijavi pozvani, da ga aktivirajo. Če je drugi faktor "
 "obvezen, lahko zaradi zamika ure na strežniku ali napake pri nastavitvi "
 "dostopa celotna organizacija izgubi dostop do svoje instance; v takem "
-"primeru lahko drugi faktor :ref:`začasno onemogočite <cli_twofactor_suspend>"
-"` ali :ref:`ponastavite <cli_twofactor_reset>` prek ukazne vrstice."
+"primeru lahko drugi faktor :ref:`začasno onemogočite "
+"<cli_twofactor_suspend>` ali :ref:`ponastavite <cli_twofactor_reset>` prek "
+"ukazne vrstice."
 
-#: ../usermanual/preferences.rst:414
+#: ../usermanual/preferences.rst:451
 msgid ""
 "Every member who has no second factor, and does not have to hold one, is "
 "invited to set one up when they log in, with **Yes**, **No** and **Later** "
@@ -1384,7 +1459,7 @@ msgstr ""
 "brskalnika, zato se povabilo znova prikaže ob uporabi drugega brskalnika, po "
 "šestih mesecih (izbira **Pozneje**) ali po enem letu (izbira **Ne**)."
 
-#: ../usermanual/preferences.rst:416
+#: ../usermanual/preferences.rst:453
 msgid ""
 "When nobody can give a code the server accepts -- its clock drifted, for "
 "instance -- the second factor can be :ref:`suspended for a few hours "
@@ -1397,7 +1472,7 @@ msgstr ""
 "sicer za celotno instanco. Podatki o drugih faktorjih se ohranijo, po izteku "
 "obdobja začasne onemogočenosti pa bo sistem zanje znova zahteval vnos."
 
-#: ../usermanual/preferences.rst:418
+#: ../usermanual/preferences.rst:455
 msgid ""
 "The super administrator is covered as well, as any other account. As it is "
 "not a member, it has no recovery codes; see :ref:`what to do should you lose "
@@ -1406,7 +1481,7 @@ msgstr ""
 "Pokrit je tudi superskrbnik, kot kateri koli drug račun. Ker ni član, nima "
 "obnovitvenih kod; glejte :ref:`kaj storiti, če ga izgubite <faq_2fa>`."
 
-#: ../usermanual/preferences.rst:420
+#: ../usermanual/preferences.rst:457
 msgid ""
 "Members enable and manage their own second factor from their account; this "
 "is described in :ref:`the members part of this manual <man_2fa>`. "
@@ -1418,11 +1493,11 @@ msgstr ""
 "uslužbenci lahko :ref:`ponastavijo drugi faktor člana <member_2fa_reset>`, "
 "ki ga je izgubil."
 
-#: ../usermanual/preferences.rst:425
+#: ../usermanual/preferences.rst:462
 msgid "Webhooks and REST API"
 msgstr "Webhooks in REST API"
 
-#: ../usermanual/preferences.rst:429
+#: ../usermanual/preferences.rst:466
 msgid ""
 "Three settings, at the bottom of the tab, let Galette exchange data with "
 "other applications. All are disabled by default:"
@@ -1430,7 +1505,7 @@ msgstr ""
 "Tri nastavitve na dnu zavihka omogočajo Galette izmenjavo podatkov z drugimi "
 "aplikacijami. Vsi so privzeto onemogočeni:"
 
-#: ../usermanual/preferences.rst:431
+#: ../usermanual/preferences.rst:468
 msgid ""
 "**Enable webhooks**: Galette notifies the services set up from "
 "the :ref:`webhooks page <webhooks_enable>`,"
@@ -1438,7 +1513,7 @@ msgstr ""
 "**Omogoči webhooks**: Galette obvesti storitve, nastavljene na :ref:`strani "
 "webhooks <webhooks_enable>`,"
 
-#: ../usermanual/preferences.rst:432
+#: ../usermanual/preferences.rst:469
 msgid ""
 "**Enable the REST API**: other applications read Galette data, on behalf of "
 "the members who allow them to, see :ref:`the REST API <api>`,"
@@ -1446,7 +1521,7 @@ msgstr ""
 "**Omogoči REST API**: druge aplikacije berejo podatke Galette v imenu "
 "članov, ki jim to dovolijo, glejte :ref:`REST API <api>`,"
 
-#: ../usermanual/preferences.rst:433
+#: ../usermanual/preferences.rst:470
 msgid ""
 "**Enable signing in on other sites**: members sign in on the sites set up "
 "from the applications page with their Galette account, see :ref:`signing in "
@@ -1456,7 +1531,7 @@ msgstr ""
 "spletnih mestih, nastavljenih na strani z aplikacijami s svojim računom "
 "Galette, glejte :ref:`prijava na drugih spletnih mestih <openid_connect>`."
 
-#: ../usermanual/preferences.rst:435
+#: ../usermanual/preferences.rst:472
 msgid ""
 "These features are marked as experimental: they may still change in the next "
 "versions."
@@ -1464,7 +1539,7 @@ msgstr ""
 "Te funkcije so označene kot poskusne: v naslednjih različicah se lahko še "
 "spremenijo."
 
-#: ../usermanual/preferences.rst:437
+#: ../usermanual/preferences.rst:474
 msgid ""
 "The last setting is only displayed when the ``openssl`` PHP extension is "
 "loaded: without it, signing in on other sites does not exist, "
@@ -1474,7 +1549,7 @@ msgstr ""
 "``openssl``: brez nje prijava na drugih spletnih mestih ne obstaja, "
 "glejte :ref:`prerequisites <prerequis>`."
 
-#: ../usermanual/preferences.rst:439
+#: ../usermanual/preferences.rst:476
 msgid ""
 "They are also the quickest way to stop everything if something goes wrong: "
 "webhooks, tokens and applications are kept, and work again once the setting "
@@ -1486,11 +1561,11 @@ msgstr ""
 "vklopljena. :doc:`ukazna vrstica <../command-line>` jih lahko tudi spremeni, "
 "če strani Galette niso dosegljive."
 
-#: ../usermanual/preferences.rst:444
+#: ../usermanual/preferences.rst:481
 msgid "Authentication attempts"
 msgstr "Poskusi avtentikacije"
 
-#: ../usermanual/preferences.rst:448
+#: ../usermanual/preferences.rst:485
 msgid ""
 "To protect accounts against people trying passwords one after the other, "
 "Galette counts the failed logins. After too many failures, further attempts "
@@ -1502,36 +1577,36 @@ msgstr ""
 "nekaj časa zavrnjeni, tudi s pravim geslom. Enako velja za zahteve za "
 "obnovitev gesla in samoregistracije."
 
-#: ../usermanual/preferences.rst:450
+#: ../usermanual/preferences.rst:487
 msgid "By default:"
 msgstr "Privzeto:"
 
-#: ../usermanual/preferences.rst:452
+#: ../usermanual/preferences.rst:489
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
 msgstr "5 neuspešnih prijav na en račun, z enega naslova, v 15 minutah,"
 
-#: ../usermanual/preferences.rst:453
+#: ../usermanual/preferences.rst:490
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 "30 neuspešnih prijav z enega naslova, na kateri koli račun, v 15 minutah,"
 
-#: ../usermanual/preferences.rst:454
+#: ../usermanual/preferences.rst:491
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr "100 neuspešnih prijav v en račun, od koder koli, v enem dnevu,"
 
-#: ../usermanual/preferences.rst:455
+#: ../usermanual/preferences.rst:492
 msgid "3 password recovery requests within an hour,"
 msgstr "3 zahteve za obnovitev gesla v eni uri,"
 
-#: ../usermanual/preferences.rst:456
+#: ../usermanual/preferences.rst:493
 msgid "5 self registrations from one address within an hour,"
 msgstr "5 samoregistracij z enega naslova v eni uri,"
 
-#: ../usermanual/preferences.rst:457
+#: ../usermanual/preferences.rst:494
 msgid "5 wrong second factor codes on one account within 15 minutes,"
 msgstr "5 napačnih kod za drugi faktor na enem računu v 15 minutah,"
 
-#: ../usermanual/preferences.rst:459
+#: ../usermanual/preferences.rst:496
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
@@ -1539,7 +1614,7 @@ msgstr ""
 "zavrnitev nadaljnjih poskusov za 15 minut. Te pragove in trajanja je mogoče "
 "spremeniti v :ref:`napredni konfiguraciji <advanced_config>`."
 
-#: ../usermanual/preferences.rst:461
+#: ../usermanual/preferences.rst:498
 msgid ""
 "**Management**, then **Authentication attempts** lists what is refused right "
 "now: what is counted, the account, the address, the number of failures and "
@@ -1550,11 +1625,11 @@ msgstr ""
 "šteje, račun, naslov, število neuspelih poskusov ter do kdaj so poskusi "
 "zavrnjeni."
 
-#: ../usermanual/preferences.rst:463
+#: ../usermanual/preferences.rst:500
 msgid "Authentication attempts currently refused"
 msgstr "Poskusi avtentikacije trenutno zavrnjeni"
 
-#: ../usermanual/preferences.rst:468
+#: ../usermanual/preferences.rst:505
 msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
@@ -1563,11 +1638,11 @@ msgstr ""
 "omogoči, da takoj poskusi znova, **Dvigni jih vse** pa počisti celoten "
 "seznam."
 
-#: ../usermanual/preferences.rst:471
+#: ../usermanual/preferences.rst:508
 msgid "Super administrator credentials"
 msgstr "Poverilnice superskrbnika"
 
-#: ../usermanual/preferences.rst:475
+#: ../usermanual/preferences.rst:512
 msgid ""
 "The super administrator login and password are no longer in the preferences. "
 "Once logged in as super administrator, go to **My account**, then **My "
@@ -1577,13 +1652,70 @@ msgstr ""
 "prijavljeni kot super skrbnik, pojdite na **Moj račun** in nato na **Moje "
 "informacije**. Galette zahteva trenutno geslo, preden shrani novo."
 
-#: ../usermanual/preferences.rst:477
+#: ../usermanual/preferences.rst:514
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."
 msgstr ""
 "Če se to geslo izgubi, ga lahko spremenite :ref:`v ukazni vrstici "
 "<cli_superadmin_password>`."
+
+#~ msgid ""
+#~ "Length is still the only rule that is active per default, just configure "
+#~ "the number of characters required. On passwords fields, failures will be "
+#~ "displayed on the fly; as well as a \"strength meter\" displayed for "
+#~ "information."
+#~ msgstr ""
+#~ "Dolžina je še vedno edino pravilo, ki je privzeto aktivno, le "
+#~ "konfigurirajte zahtevano število znakov. V poljih za gesla se bodo napake "
+#~ "prikazovale sproti, prav tako pa se bo prikazal \"merilnik moči\" za "
+#~ "informacije."
+
+#~ msgid ""
+#~ "But wait... Password security is important, but Galette does not enforce "
+#~ "anything! Isn't that dumb? Well, not really. For tests or entirely "
+#~ "private instances, security may be less important; and in some cases, "
+#~ "being too restrictive may be an issue for your users; that's why this is "
+#~ "up to you to secure as needed; just like using SSL or not :)"
+#~ msgstr ""
+#~ "Ampak počakajte ... Varnost gesla je pomembna, ampak Galette ne "
+#~ "uveljavlja ničesar! Ali ni to neumno? No, pravzaprav ne. Za teste ali "
+#~ "povsem zasebne primere je varnost morda manj pomembna; in v nekaterih "
+#~ "primerih je lahko preveč omejevanja problem za vaše uporabnike; zato je "
+#~ "odvisno od vas, da jo po potrebi zavarujete; tako kot uporabljate SSL ali "
+#~ "ne :)"
+
+#~ msgid ""
+#~ "Password strength calculation is quite simple. It is based on 4 rules:"
+#~ msgstr "Izračun moči gesla je precej preprost. Temelji na 4 pravilih:"
+
+#~ msgid "contains lower case characters,"
+#~ msgstr "vsebuje male črke,"
+
+#~ msgid "contains upper case characters,"
+#~ msgstr "vsebuje velike črke,"
+
+#~ msgid "contains number,"
+#~ msgstr "vsebuje številko,"
+
+#~ msgid "contains special characters."
+#~ msgstr "vsebuje posebne znake."
+
+#~ msgid ""
+#~ "**weaker**: enables check for personal information, only one of the rule "
+#~ "is mandatory,"
+#~ msgstr ""
+#~ "**šibkejše**: omogoča preverjanje osebnih podatkov, obvezno je le eno od "
+#~ "pravil,"
+
+#~ msgid "**medium**: two rules are mandatory,"
+#~ msgstr "**srednje**: dve pravili sta obvezni,"
+
+#~ msgid "**strong**: three rules are mandatory,"
+#~ msgstr "**močno**: tri pravila so obvezna,"
+
+#~ msgid "**very strong**: the four rules are mandatory."
+#~ msgstr "**zelo močno**: štiri pravila so obvezna."
 
 #~ msgid ""
 #~ "**Appearance** : these settings allow you to adapt the default appearance "
