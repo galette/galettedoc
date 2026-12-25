@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.1\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-24 18:57+0100\n"
+"POT-Creation-Date: 2026-12-25 11:37+0100\n"
 "PO-Revision-Date: 2026-05-15 17:14+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/galette/doc-"
@@ -308,12 +308,23 @@ msgstr ""
 
 #: ../installation/update.rst:77
 msgid ""
+"**Passwords**: strength is now how hard a password is to guess. A minimum "
+"length under 8 characters is raised to 8, the *none* and *very strong* "
+"levels become *strong*, and the blacklist is enabled; the *weak* and "
+"*medium* levels are kept. Existing passwords still work, but members whose "
+"password does not follow the rules are warned when they log in. Once "
+"updated, you can change those settings, see :ref:`password rules "
+"<password_rules>`,"
+msgstr ""
+
+#: ../installation/update.rst:78
+msgid ""
 "**PDF**: PDF files are generated with another library. PDF models from "
 "previous versions are kept as they are on update: check your :ref:`PDF "
 "models <pdf_models>` render as expected."
 msgstr ""
 
-#: ../installation/update.rst:81
+#: ../installation/update.rst:82
 msgid ""
 "The SMTP password, the second factors and the signing secrets of webhooks "
 "are also encrypted during the update, with a key created in the ``config/"
@@ -321,18 +332,18 @@ msgid ""
 "database**, see :ref:`stored secrets <stored_secrets>`."
 msgstr ""
 
-#: ../installation/update.rst:83
+#: ../installation/update.rst:84
 msgid ""
 "If the update report tells that the key could not be created, make the "
 "``config`` directory writable, then :ref:`encrypt the secrets from the "
 "command line <cli_secrets>`."
 msgstr ""
 
-#: ../installation/update.rst:86
+#: ../installation/update.rst:87
 msgid "Updating database"
 msgstr "தரவுத்தளத்தைப் புதுப்பித்தல்"
 
-#: ../installation/update.rst:90
+#: ../installation/update.rst:91
 #, fuzzy
 #| msgid ""
 #| "Installing a new Galette release does not strictly means a database "
@@ -346,14 +357,14 @@ msgstr ""
 "பொருள்! சில நேரங்களில், கோப்புகளைப் புதுப்பிப்பது மட்டுமே போதுமானதாக இருக்கும்; ஒரு "
 "பெரிய வெளியீட்டிற்கு கூட."
 
-#: ../installation/update.rst:92
+#: ../installation/update.rst:93
 msgid ""
 "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
 "புதுப்பிப்பு தேவைப்பட்டால், புதுப்பிப்பை \"கட்டாயப்படுத்த\" தேவையில்லை என்று கலெட் "
 "உங்களுக்குச் சொல்லும்."
 
-#: ../installation/update.rst:94
+#: ../installation/update.rst:95
 msgid ""
 "Update process is very similar to :doc:`Galette installation process "
 "<galette>`, with some steps that change. All is mostly transparent, "
@@ -363,17 +374,17 @@ msgstr ""
 "<galette>`, மாறும் சில படிகளுடன். அனைத்தும் பெரும்பாலும் வெளிப்படையானவை, ஒவ்வொரு "
 "அடியிலும் தகவல்கள் வழங்கப்படுகின்றன."
 
-#: ../installation/update.rst:97
+#: ../installation/update.rst:98
 msgid "Database information"
 msgstr "தரவுத்தள செய்தி"
 
-#: ../installation/update.rst:101
+#: ../installation/update.rst:102
 msgid ""
 "Database information are not asked anymore, and neither is the installation "
 "type."
 msgstr ""
 
-#: ../installation/update.rst:103
+#: ../installation/update.rst:104
 msgid ""
 "The update reads the database type, host, port, name, user, password and "
 "table prefix from your configuration file, and goes straight to the access "
@@ -382,15 +393,15 @@ msgid ""
 "table prefix included."
 msgstr ""
 
-#: ../installation/update.rst:106
+#: ../installation/update.rst:107
 msgid "Previous version selection"
 msgstr "முந்தைய பதிப்பு தேர்வு"
 
-#: ../installation/update.rst:110
+#: ../installation/update.rst:111
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 
-#: ../installation/update.rst:112
+#: ../installation/update.rst:113
 msgid ""
 "Galette reads the version its database holds and updates from there. The "
 "step below is only displayed when that reading is not conclusive - which is "
@@ -399,52 +410,52 @@ msgid ""
 "is displayed as bold text:"
 msgstr ""
 
-#: ../installation/update.rst:118
+#: ../installation/update.rst:119
 msgid ""
 "The step is also displayed when your database is already up to date, so you "
 "get a chance to stop before running the scripts again:"
 msgstr ""
 
-#: ../installation/update.rst:124
+#: ../installation/update.rst:125
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr "புதுப்பிப்பு ச்கிரிப்ட்கள் இயங்கியதும், ஒரு சுருக்கம் காண்பிக்கப்படும்."
 
-#: ../installation/update.rst:128
+#: ../installation/update.rst:129
 msgid ""
 "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
 
-#: ../installation/update.rst:133
+#: ../installation/update.rst:134
 msgid "After the update"
 msgstr ""
 
-#: ../installation/update.rst:135
+#: ../installation/update.rst:136
 msgid ""
 "Each plugin has its own database version. Once Galette is updated, open "
 "the :ref:`plugins management interface <plugins_managment>`:"
 msgstr ""
 
-#: ../installation/update.rst:137
+#: ../installation/update.rst:138
 msgid ""
 "a plugin marked as *Need update* runs its update scripts with its **Update** "
 "button. The ``plugins:install-db`` :ref:`command <cli_plugins>` does the "
 "same from the command line,"
 msgstr ""
 
-#: ../installation/update.rst:138
+#: ../installation/update.rst:139
 msgid ""
 "a plugin marked as *Incompatible with current version* is made for another "
 "Galette release: download a more recent version of it."
 msgstr ""
 
-#: ../installation/update.rst:140
+#: ../installation/update.rst:141
 msgid ""
 "If you enabled the maintenance mode, remove the ``GALETTE_MODE`` line from "
 "the ``config/behavior.inc.php`` file of the new installation directory: it "
 "has been copied along with the configuration."
 msgstr ""
 
-#: ../installation/update.rst:142
+#: ../installation/update.rst:143
 msgid ""
 "Once everything works, you can remove the previous installation directory."
 msgstr ""
