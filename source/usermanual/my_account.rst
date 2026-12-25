@@ -40,6 +40,20 @@ Type your username or your email address, and click on **Recover password**. If 
 
 The email you receive contains a link. Follow it, then type your new password twice and click on **Change my password**. The link only works once, and for 24 hours.
 
+.. _my_account_choose_password:
+
+Choosing a password
+^^^^^^^^^^^^^^^^^^^
+
+.. versionadded:: 2.0.0
+
+While you type a new password, Galette tells how hard it is to guess, whether it is accepted, and what to do otherwise. The button with an eye shows what you are typing.
+
+* Put together a few uncommon words that have nothing to do with each other: such a password is hard to guess, and easy to remember,
+* avoid your name, your birth date, your town, and the name of your association,
+* replacing letters - *@* for *a*, for example - or adding a year at the end does not help much,
+* do not use the same password on another site.
+
 .. note::
 
    No email received? Check your spam folder first. If your member card holds no email address, or an invalid one, no message can be sent: ask a staff member to fix your account information.
@@ -95,6 +109,8 @@ Changing your information
 Click on **Modification** to change your information, then on **Save** at the bottom of the form. Your association decides which fields you can change: the others are read only, or not displayed at all.
 
 To change your password, type the new one in **Password:** and again in **Password confirmation:**. Leave both fields empty to keep your current password.
+
+See :ref:`choosing a password <my_account_choose_password>` for some advice.
 
 Confirming your email address
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

@@ -330,7 +330,7 @@ Security
 
 You can enforce some rules for members (and super-admin) passwords:
 
-* minimum length (6 characters or more),
+* minimum length (from 8 to 72 characters),
 * minimum "strength",
 * blacklist,
 * no personal information.
@@ -342,40 +342,73 @@ You can enforce some rules for members (and super-admin) passwords:
 
 The **Test a password:** field, at the bottom of the tab, checks any password against the values currently selected; do not forget to save your preferences once you are happy with the result.
 
-Length is still the only rule that is active per default, just configure the number of characters required. On passwords fields, failures will be displayed on the fly; as well as a "strength meter" displayed for information.
+.. versionchanged:: 2.0.0
+
+   All rules are active per default: 8 characters, the **strong** level and the blacklist. Settings of an existing instance may be raised on update, see :ref:`updating to Galette 2.0 <update_20>`.
+
+Whatever the settings, a password over 72 bytes is refused: what follows would be ignored when it is stored. That makes 72 characters, but accented letters count for two, and an emoji for four.
 
 .. note::
 
    If you enable password checks, it is not possible to know if some of existing ones does not respect them. Galette will display a warning at login if checks are not respected, but login will still be possible!
 
-But wait... Password security is important, but Galette does not enforce anything! Isn't that dumb? Well, not really. For tests or entirely private instances, security may be less important; and in some cases, being too restrictive may be an issue for your users; that's why this is up to you to secure as needed; just like using SSL or not :)
-
 Password strength
 ^^^^^^^^^^^^^^^^^
 
-Password strength calculation is quite simple. It is based on 4 rules:
+.. versionchanged:: 2.0.0
 
-* contains lower case characters,
-* contains upper case characters,
-* contains number,
-* contains special characters.
+   Strength was the number of kinds of characters: lower case, upper case, numbers and special ones. It is now how hard the password is to guess.
 
-You can choose between 5 values for strength configuration:
+Galette looks for what someone would try first:
 
-* **none**: (default): disables strength checks and check for personal information,
-* **weaker**: enables check for personal information, only one of the rule is mandatory,
-* **medium**: two rules are mandatory,
-* **strong**: three rules are mandatory,
-* **very strong**: the four rules are mandatory.
+* common passwords, words and names, even reversed or with predictable substitutions, like *@* for *a*,
+* dates and years,
+* keyboard patterns, sequences and repeats, like *qwerty*, *abc* or *aaa*,
+* what is known about the member, and the names of the association and of Galette.
+
+The kinds of characters do not matter much: *P@ssw0rd* is very weak, while a few uncommon words that have nothing to do with each other make a strong password, easy to remember.
+
+You can choose between 5 values for the level required:
+
+* **none**: disables strength checks and check for personal information. Length and blacklist still apply,
+* **weak**: refuses passwords that are guessed at once,
+* **medium**: resists a few attempts on the login page,
+* **strong**: (default): resists repeated attempts on the login page; recommended for most usages,
+* **very strong**: also resists someone who stole the database. Many members will find it hard to reach.
+
+.. _password_gauge:
+
+Strength gauge
+^^^^^^^^^^^^^^
+
+.. versionchanged:: 2.0.0
+
+   The gauge gives advice instead of a list of rules.
+
+.. image:: ../_styles/static/images/usermanual/password_gauge.png
+   :align: center
+   :alt: Strength gauge under a password field, with the reason why the password is refused
+
+When a new password is typed, a gauge is displayed under the field. It tells:
+
+* the level of the password, from **very weak** to **very strong**,
+* the time needed to guess it by trying passwords on the login page. This is an estimate, to compare passwords with each other,
+* whether it is accepted; otherwise, the main reason why it is refused, and what to do about it.
+
+The button with an eye, at the end of the field, shows what is being typed, in the confirmation field as well. Click on it again to hide it.
 
 Blacklisted passwords
 ^^^^^^^^^^^^^^^^^^^^^
 
-A default list of 500 common passwords is provided as a blacklist you can enable, "galette" is also blacklisted.
+A list of about 1,500 common passwords is provided with Galette, and enabled per default; "galette" is also blacklisted. Case does not matter.
 
 .. note::
 
    The ``galette/data/blacklist.txt`` file is used to list blacklisted terms (one per line). You can provide your own file, we advise you to complete the existing one.
+
+.. versionchanged:: 2.0.0
+
+   The list provided with Galette always applies, even if you remove passwords from this file: only what you add to it matters. The passwords you add also make weaker the longer ones that contain them.
 
 Personal information as password
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -391,6 +424,10 @@ This check relies on strength activation (all but **none** level). For the super
 * town
 
 Basically, user cannot use verbatim any of those information as password. Some possible combinations are also checked, like surname and name couple (or name and surname), first letter of surname with name, etc. Birthdate will be checked in different formats as well (localized, international, and some variants).
+
+.. versionchanged:: 2.0.0
+
+   A password made of several of those information, or with fewer than four other characters, is refused too. Besides, personal information does not make a password any stronger: only the rest of it counts.
 
 .. _pref_2fa:
 
