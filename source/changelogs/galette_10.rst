@@ -1,5 +1,46 @@
 :orphan:
 
+.. _v1360:
+
+**************
+1.3.5 -> 1.3.6
+**************
+
+- Security related fixes
+- Web installer asks for the code written in the ``ENABLE_INSTALL`` file, see :ref:`enabling the installer <enableinstaller>`
+- Emails sent from public pages require the Galette base URL to be set in the preferences
+- Tables CSV exports files have a new name; those written by previous versions are no longer listed nor available for download, and can be removed from the exports directory
+- Super administrator could not log in while Galette was under maintenance
+- Advanced search on a yes/no dynamic field found no member on PostgreSQL
+- Advanced search with groups criteria logged a warning about the groups logical operator
+- Lists with several pages could skip some entries and repeat others, when many of them shared the same date, amount, type...
+- Lists search forms had less space below their buttons than above their fields
+- Members mass change review failed with an error when the selection was lost from the session
+- Members CSV export left yes/no dynamic fields empty instead of No when they were never checked
+- Members import split lines longer than 1000 characters, and could hide the actual error when it failed
+- Links of dynamic fields were wrong when the address, or the file name, contained an ampersand or a quote
+- Transaction details are displayed in a popup from the contribution form, instead of leaving it and losing unsaved data
+- Contributions that can be attached to a transaction were filtered on a remaining amount without its decimals
+- Last part of a transaction, or of a scheduled payment, could be refused with decimal amounts (i.e. 0.20 when 0.20 was remaining)
+- Message on an invalid contribution or transaction amount wrongly asked for an integer
+- Contributions list legend and mass contributions type choice wrongly named membership fees and donations
+- Deleting a payment type also deleted scheduled payments using it on MySQL and MariaDB; a payment type in use can no longer be deleted
+- Mailing preview only shows the first recipients, and how many they are; a button displays the others
+- HTML mailings sent from the preview step displayed when JavaScript is disabled were sent as plain text
+- Mailings history filtered on dates left out the mailings sent on the last day of the period
+- Attachments column of the mailings list was headed by an abbreviation that is hard to translate; it is now an icon
+- Documents list kept filtering on a file name or a type once the field was emptied
+- PDF documents kept the former logo once it had been changed, when it is a WEBP image
+- Update from a version older than 1.2.0 failed on MariaDB 12, and on MySQL 9.6 and above
+- Installer database checks kept failing on CREATE once DROP had been refused, even after granting it
+- Installer wrote an invalid configuration file when the database password contained a quote or a backslash
+- Command line installer failed with an error, instead of a message, on a missing or unknown database type
+- Command line installer did not refuse unsupported database versions
+- Various dark mode behavior improvements
+- Focused form fields showed two borders
+- System information page manual link pointed to an unrelated section
+- Frontend assets are built much faster; only minified Fomantic UI files are built, components are no longer available as separate files
+
 .. _v1350:
 
 **************
