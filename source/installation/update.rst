@@ -74,6 +74,7 @@ Some changes are made on update to Galette 2.0:
 * **Compulsory two-factor authentication**: it is always offered. The **Experimental features** tab of the advanced configuration, which allowed it, has been removed, along with the ``GALETTE_FEATURE_FLAGS`` constant. A compulsory policy that was selected without enabling this feature did not apply: it goes back to *optional*, and the update report tells so,
 * **Uploaded files**: documents, mailing attachments and files of dynamic fields are restricted to a list of :ref:`allowed extensions <upload_extensions>`. Check it covers the files your association uses,
 * **Currency**: amounts now have a currency, which an updated instance does not know. Choose it from the preferences; until then, amounts are displayed without any. See :ref:`currency <pref_currency>`,
+* **Passwords**: strength is now how hard a password is to guess. A minimum length under 8 characters is raised to 8, the *none* and *very strong* levels become *strong*, and the blacklist is enabled; the *weak* and *medium* levels are kept. Existing passwords still work, but members whose password does not follow the rules are warned when they log in. Once updated, you can change those settings, see :ref:`password rules <password_rules>`,
 * **PDF**: PDF files are generated with another library. PDF models from previous versions are kept as they are on update: check your :ref:`PDF models <pdf_models>` render as expected.
 
 .. _update_20_secrets:

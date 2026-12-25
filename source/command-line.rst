@@ -169,6 +169,10 @@ The configuration file is only written with the ``--write-config`` option. Use i
 
 Required options that have not been provided on script call will be asked interactively.
 
+.. versionchanged:: 2.0.0
+
+   A warning is displayed when the administrator password does not follow the default :ref:`password rules <password_rules>`. The installation goes on: choose a stronger password unless this is a test instance.
+
 ::
 
     $ php bin/console install -vvv

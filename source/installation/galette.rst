@@ -154,6 +154,12 @@ Admin parameters
 
 Next screen will ask you for information to create the Galette super admin user. Using Galette, you can set some members as administrators, but the one created at installation time is not a member, cannot be removed, and has some extra rights.
 
+.. versionchanged:: 2.0.0
+
+   The password must follow the default :ref:`password rules <password_rules>`: at least 8 characters, hard to guess, and not a common one.
+
+A :ref:`gauge <password_gauge>` under the field tells whether the password is accepted, and what to do otherwise. A few uncommon words make a strong password that is easy to remember; do not use the username in it.
+
 .. image:: ../_styles/static/images/installation/6_admin.png
    :scale: 50%
    :align: center
