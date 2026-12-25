@@ -37,6 +37,8 @@ Fixes
 - The super administrator can log in during a maintenance
 - Dark mode is improved
 
+And many other fixes and improvements, in the installer, imports, mailings, forms display... See `the full list of changes <https://github.com/galette/galette/blob/1.3.6/galette/docs/CHANGES>`_.
+
 .. _v1350:
 
 **************
