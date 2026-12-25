@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-23 03:45+0100\n"
+"POT-Creation-Date: 2026-12-25 11:37+0100\n"
 "PO-Revision-Date: 2026-12-21 09:26+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -1071,7 +1071,9 @@ msgstr ""
 "lösenord:"
 
 #: ../usermanual/preferences.rst:333
-msgid "minimum length (6 characters or more),"
+#, fuzzy
+#| msgid "minimum length (6 characters or more),"
+msgid "minimum length (from 8 to 72 characters),"
 msgstr "minimilängd (6 tecken eller fler),"
 
 #: ../usermanual/preferences.rst:334
@@ -1100,18 +1102,21 @@ msgstr ""
 "lösenord mot de aktuella värdena. Glöm inte att spara inställningarna när du "
 "är nöjd."
 
-#: ../usermanual/preferences.rst:345
+#: ../usermanual/preferences.rst:347
 msgid ""
-"Length is still the only rule that is active per default, just configure the "
-"number of characters required. On passwords fields, failures will be "
-"displayed on the fly; as well as a \"strength meter\" displayed for "
-"information."
+"All rules are active per default: 8 characters, the **strong** level and the "
+"blacklist. Settings of an existing instance may be raised on update, "
+"see :ref:`updating to Galette 2.0 <update_20>`."
 msgstr ""
-"Längd är fortfarande den enda regel som är aktiv som standard. Ange bara "
-"antalet tecken som krävs. I lösenordsfält visas fel direkt, liksom en "
-"styrkemätare som information."
 
 #: ../usermanual/preferences.rst:349
+msgid ""
+"Whatever the settings, a password over 72 bytes is refused: what follows "
+"would be ignored when it is stored. That makes 72 characters, but accented "
+"letters count for two, and an emoji for four."
+msgstr ""
+
+#: ../usermanual/preferences.rst:353
 msgid ""
 "If you enable password checks, it is not possible to know if some of "
 "existing ones does not respect them. Galette will display a warning at login "
@@ -1121,87 +1126,143 @@ msgstr ""
 "lösenord uppfyller dem. Galette visar en varning vid inloggning om reglerna "
 "inte följs, men inloggning är fortfarande möjlig!"
 
-#: ../usermanual/preferences.rst:351
-msgid ""
-"But wait... Password security is important, but Galette does not enforce "
-"anything! Isn't that dumb? Well, not really. For tests or entirely private "
-"instances, security may be less important; and in some cases, being too "
-"restrictive may be an issue for your users; that's why this is up to you to "
-"secure as needed; just like using SSL or not :)"
-msgstr ""
-"Lösenordssäkerhet är viktig, men Galette framtvingar inget som standard. För "
-"tester eller helt privata instanser kan säkerheten vara mindre viktig, och "
-"alltför strikta regler kan vara ett problem för användarna. Därför får du "
-"anpassa skyddet efter behov, precis som valet att använda SSL eller inte :)"
-
-#: ../usermanual/preferences.rst:354
+#: ../usermanual/preferences.rst:356
 msgid "Password strength"
 msgstr "Lösenordsstyrka"
 
-#: ../usermanual/preferences.rst:356
-msgid "Password strength calculation is quite simple. It is based on 4 rules:"
-msgstr "Lösenordsstyrkan beräknas ganska enkelt utifrån 4 regler:"
-
-#: ../usermanual/preferences.rst:358
-msgid "contains lower case characters,"
-msgstr "innehåller gemener,"
-
-#: ../usermanual/preferences.rst:359
-msgid "contains upper case characters,"
-msgstr "innehåller versaler,"
-
 #: ../usermanual/preferences.rst:360
-msgid "contains number,"
-msgstr "innehåller siffror,"
+msgid ""
+"Strength was the number of kinds of characters: lower case, upper case, "
+"numbers and special ones. It is now how hard the password is to guess."
+msgstr ""
 
-#: ../usermanual/preferences.rst:361
-msgid "contains special characters."
-msgstr "innehåller specialtecken."
+#: ../usermanual/preferences.rst:362
+msgid "Galette looks for what someone would try first:"
+msgstr ""
 
-#: ../usermanual/preferences.rst:363
-msgid "You can choose between 5 values for strength configuration:"
-msgstr "Du kan välja mellan 5 värden för styrkan:"
+#: ../usermanual/preferences.rst:364
+msgid ""
+"common passwords, words and names, even reversed or with predictable "
+"substitutions, like *@* for *a*,"
+msgstr ""
 
 #: ../usermanual/preferences.rst:365
-msgid ""
-"**none**: (default): disables strength checks and check for personal "
-"information,"
+msgid "dates and years,"
 msgstr ""
-"**ingen** (standard): stänger av kontroll av styrka och personuppgifter,"
 
 #: ../usermanual/preferences.rst:366
 msgid ""
-"**weaker**: enables check for personal information, only one of the rule is "
-"mandatory,"
+"keyboard patterns, sequences and repeats, like *qwerty*, *abc* or *aaa*,"
 msgstr ""
-"**svagare**: aktiverar kontroll av personuppgifter, bara en regel är "
-"obligatorisk,"
 
 #: ../usermanual/preferences.rst:367
-msgid "**medium**: two rules are mandatory,"
-msgstr "**medel**: två regler är obligatoriska,"
-
-#: ../usermanual/preferences.rst:368
-msgid "**strong**: three rules are mandatory,"
-msgstr "**stark**: tre regler är obligatoriska,"
+msgid ""
+"what is known about the member, and the names of the association and of "
+"Galette."
+msgstr ""
 
 #: ../usermanual/preferences.rst:369
-msgid "**very strong**: the four rules are mandatory."
-msgstr "**mycket stark**: alla fyra regler är obligatoriska."
+msgid ""
+"The kinds of characters do not matter much: *P@ssw0rd* is very weak, while a "
+"few uncommon words that have nothing to do with each other make a strong "
+"password, easy to remember."
+msgstr ""
 
-#: ../usermanual/preferences.rst:372
+#: ../usermanual/preferences.rst:371
+#, fuzzy
+#| msgid "You can choose between 5 values for strength configuration:"
+msgid "You can choose between 5 values for the level required:"
+msgstr "Du kan välja mellan 5 värden för styrkan:"
+
+#: ../usermanual/preferences.rst:373
+#, fuzzy
+#| msgid ""
+#| "**none**: (default): disables strength checks and check for personal "
+#| "information,"
+msgid ""
+"**none**: disables strength checks and check for personal information. "
+"Length and blacklist still apply,"
+msgstr ""
+"**ingen** (standard): stänger av kontroll av styrka och personuppgifter,"
+
+#: ../usermanual/preferences.rst:374
+msgid "**weak**: refuses passwords that are guessed at once,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:375
+msgid "**medium**: resists a few attempts on the login page,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:376
+msgid ""
+"**strong**: (default): resists repeated attempts on the login page; "
+"recommended for most usages,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:377
+msgid ""
+"**very strong**: also resists someone who stole the database. Many members "
+"will find it hard to reach."
+msgstr ""
+
+#: ../usermanual/preferences.rst:382
+msgid "Strength gauge"
+msgstr ""
+
+#: ../usermanual/preferences.rst:386
+msgid "The gauge gives advice instead of a list of rules."
+msgstr ""
+
+#: ../usermanual/preferences.rst:388
+msgid ""
+"Strength gauge under a password field, with the reason why the password is "
+"refused"
+msgstr ""
+
+#: ../usermanual/preferences.rst:392
+msgid ""
+"When a new password is typed, a gauge is displayed under the field. It tells:"
+msgstr ""
+
+#: ../usermanual/preferences.rst:394
+msgid "the level of the password, from **very weak** to **very strong**,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:395
+msgid ""
+"the time needed to guess it by trying passwords on the login page. This is "
+"an estimate, to compare passwords with each other,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:396
+msgid ""
+"whether it is accepted; otherwise, the main reason why it is refused, and "
+"what to do about it."
+msgstr ""
+
+#: ../usermanual/preferences.rst:398
+msgid ""
+"The button with an eye, at the end of the field, shows what is being typed, "
+"in the confirmation field as well. Click on it again to hide it."
+msgstr ""
+
+#: ../usermanual/preferences.rst:401
 msgid "Blacklisted passwords"
 msgstr "Spärrade lösenord"
 
-#: ../usermanual/preferences.rst:374
+#: ../usermanual/preferences.rst:403
+#, fuzzy
+#| msgid ""
+#| "A default list of 500 common passwords is provided as a blacklist you can "
+#| "enable, \"galette\" is also blacklisted."
 msgid ""
-"A default list of 500 common passwords is provided as a blacklist you can "
-"enable, \"galette\" is also blacklisted."
+"A list of about 1,500 common passwords is provided with Galette, and enabled "
+"per default; \"galette\" is also blacklisted. Case does not matter."
 msgstr ""
 "En standardlista med 500 vanliga lösenord finns som spärrlista och kan "
 "aktiveras. Även ”galette” är spärrat."
 
-#: ../usermanual/preferences.rst:378
+#: ../usermanual/preferences.rst:407
 msgid ""
 "The ``galette/data/blacklist.txt`` file is used to list blacklisted terms "
 "(one per line). You can provide your own file, we advise you to complete the "
@@ -1211,11 +1272,18 @@ msgstr ""
 "kan tillhandahålla en egen fil. Vi rekommenderar att du kompletterar den "
 "befintliga."
 
-#: ../usermanual/preferences.rst:381
+#: ../usermanual/preferences.rst:411
+msgid ""
+"The list provided with Galette always applies, even if you remove passwords "
+"from this file: only what you add to it matters. The passwords you add also "
+"make weaker the longer ones that contain them."
+msgstr ""
+
+#: ../usermanual/preferences.rst:414
 msgid "Personal information as password"
 msgstr "Personuppgifter som lösenord"
 
-#: ../usermanual/preferences.rst:383
+#: ../usermanual/preferences.rst:416
 msgid ""
 "This check relies on strength activation (all but **none** level). For the "
 "super-admin account, this will just ensure you are not using login as "
@@ -1226,35 +1294,35 @@ msgstr ""
 "inloggningsnamnet inte används som lösenord. För vanliga konton ingår flera "
 "uppgifter:"
 
-#: ../usermanual/preferences.rst:385
+#: ../usermanual/preferences.rst:418
 msgid "name,"
 msgstr "namn,"
 
-#: ../usermanual/preferences.rst:386
+#: ../usermanual/preferences.rst:419
 msgid "surname,"
 msgstr "efternamn,"
 
-#: ../usermanual/preferences.rst:387
+#: ../usermanual/preferences.rst:420
 msgid "nickname,"
 msgstr "smeknamn,"
 
-#: ../usermanual/preferences.rst:388
+#: ../usermanual/preferences.rst:421
 msgid "login,"
 msgstr "inloggningsnamn,"
 
-#: ../usermanual/preferences.rst:389
+#: ../usermanual/preferences.rst:422
 msgid "email,"
 msgstr "e-post,"
 
-#: ../usermanual/preferences.rst:390
+#: ../usermanual/preferences.rst:423
 msgid "birthdate,"
 msgstr "födelsedatum,"
 
-#: ../usermanual/preferences.rst:391
+#: ../usermanual/preferences.rst:424
 msgid "town"
 msgstr "ort"
 
-#: ../usermanual/preferences.rst:393
+#: ../usermanual/preferences.rst:426
 msgid ""
 "Basically, user cannot use verbatim any of those information as password. "
 "Some possible combinations are also checked, like surname and name couple "
@@ -1268,11 +1336,18 @@ msgstr ""
 "med förnamnet. Födelsedatum kontrolleras även i olika lokala och "
 "internationella format och några varianter."
 
-#: ../usermanual/preferences.rst:398
+#: ../usermanual/preferences.rst:430
+msgid ""
+"A password made of several of those information, or with fewer than four "
+"other characters, is refused too. Besides, personal information does not "
+"make a password any stronger: only the rest of it counts."
+msgstr ""
+
+#: ../usermanual/preferences.rst:435
 msgid "Two-factor authentication"
 msgstr "Tvåfaktorsautentisering"
 
-#: ../usermanual/preferences.rst:402
+#: ../usermanual/preferences.rst:439
 msgid ""
 "A password is a single factor: whoever knows it is in. Two-factor "
 "authentication asks, right after the password, for a six digits code that "
@@ -1284,7 +1359,7 @@ msgstr ""
 "ändras var trettionde sekund och kommer från ett program på användarens egen "
 "telefon eller dator. Då räcker ett stulet lösenord inte längre."
 
-#: ../usermanual/preferences.rst:404
+#: ../usermanual/preferences.rst:441
 msgid ""
 "Galette implements the TOTP standard (:rfc:`6238`), the one every "
 "authenticator application speaks; no third party service is involved, and "
@@ -1293,7 +1368,7 @@ msgstr ""
 "Galette använder TOTP-standarden (:rfc:`6238`), som alla autentiseringsappar "
 "använder. Ingen tredjepartstjänst är inblandad och inget lämnar din server."
 
-#: ../usermanual/preferences.rst:406
+#: ../usermanual/preferences.rst:443
 msgid ""
 "Two-factor authentication is always available: everybody may enable it from "
 "their own account, nobody has to. This is the **optional** policy, the "
@@ -1302,7 +1377,7 @@ msgstr ""
 "Tvåfaktorsautentisering är alltid tillgänglig. Alla får aktivera den från "
 "sitt eget konto och ingen måste. Det är policyn **Valfri**, som är standard."
 
-#: ../usermanual/preferences.rst:410
+#: ../usermanual/preferences.rst:447
 msgid ""
 "The **disabled** policy has been removed. Instances where it was selected "
 "switch to **optional** on update; second factors enabled before are asked "
@@ -1312,7 +1387,7 @@ msgstr ""
 "**Valfri** vid uppdatering. Tidigare aktiverade andra faktorer efterfrågas "
 "igen."
 
-#: ../usermanual/preferences.rst:412
+#: ../usermanual/preferences.rst:449
 #, fuzzy
 #| msgid ""
 #| "Making the second factor **compulsory** — **Required for administrators "
@@ -1342,7 +1417,7 @@ msgstr ""
 "faktorn kan då :ref:`pausas <cli_twofactor_suspend>` eller :ref:`återställas "
 "<cli_twofactor_reset>` från kommandoraden."
 
-#: ../usermanual/preferences.rst:414
+#: ../usermanual/preferences.rst:451
 #, fuzzy
 #| msgid ""
 #| "Since nobody is forced to enrol, every member who has no second factor is "
@@ -1363,7 +1438,7 @@ msgstr ""
 "kommer igen i en ny webbläsare, efter sex månader (**Senare**) eller efter "
 "ett år (**Nej**)."
 
-#: ../usermanual/preferences.rst:416
+#: ../usermanual/preferences.rst:453
 msgid ""
 "When nobody can give a code the server accepts -- its clock drifted, for "
 "instance -- the second factor can be :ref:`suspended for a few hours "
@@ -1375,7 +1450,7 @@ msgstr ""
 "<cli_twofactor_suspend>` från kommandoraden för hela instansen. Faktorerna "
 "behålls och efterfrågas igen när pausen är slut."
 
-#: ../usermanual/preferences.rst:418
+#: ../usermanual/preferences.rst:455
 msgid ""
 "The super administrator is covered as well, as any other account. As it is "
 "not a member, it has no recovery codes; see :ref:`what to do should you lose "
@@ -1385,7 +1460,7 @@ msgstr ""
 "kontot inte tillhör en medlem saknar det återställningskoder. Se :ref:`vad "
 "du gör om du förlorar det <faq_2fa>`."
 
-#: ../usermanual/preferences.rst:420
+#: ../usermanual/preferences.rst:457
 msgid ""
 "Members enable and manage their own second factor from their account; this "
 "is described in :ref:`the members part of this manual <man_2fa>`. "
@@ -1397,49 +1472,49 @@ msgstr ""
 "personal kan :ref:`återställa en medlems andra faktor <member_2fa_reset>` om "
 "den har förlorats."
 
-#: ../usermanual/preferences.rst:425
+#: ../usermanual/preferences.rst:462
 msgid "Webhooks and REST API"
 msgstr ""
 
-#: ../usermanual/preferences.rst:429
+#: ../usermanual/preferences.rst:466
 msgid ""
 "Three settings, at the bottom of the tab, let Galette exchange data with "
 "other applications. All are disabled by default:"
 msgstr ""
 
-#: ../usermanual/preferences.rst:431
+#: ../usermanual/preferences.rst:468
 msgid ""
 "**Enable webhooks**: Galette notifies the services set up from "
 "the :ref:`webhooks page <webhooks_enable>`,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:432
+#: ../usermanual/preferences.rst:469
 msgid ""
 "**Enable the REST API**: other applications read Galette data, on behalf of "
 "the members who allow them to, see :ref:`the REST API <api>`,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:433
+#: ../usermanual/preferences.rst:470
 msgid ""
 "**Enable signing in on other sites**: members sign in on the sites set up "
 "from the applications page with their Galette account, see :ref:`signing in "
 "on other sites <openid_connect>`."
 msgstr ""
 
-#: ../usermanual/preferences.rst:435
+#: ../usermanual/preferences.rst:472
 msgid ""
 "These features are marked as experimental: they may still change in the next "
 "versions."
 msgstr ""
 
-#: ../usermanual/preferences.rst:437
+#: ../usermanual/preferences.rst:474
 msgid ""
 "The last setting is only displayed when the ``openssl`` PHP extension is "
 "loaded: without it, signing in on other sites does not exist, "
 "see :ref:`prerequisites <prerequis>`."
 msgstr ""
 
-#: ../usermanual/preferences.rst:439
+#: ../usermanual/preferences.rst:476
 msgid ""
 "They are also the quickest way to stop everything if something goes wrong: "
 "webhooks, tokens and applications are kept, and work again once the setting "
@@ -1447,11 +1522,11 @@ msgid ""
 "should Galette pages be out of reach."
 msgstr ""
 
-#: ../usermanual/preferences.rst:444
+#: ../usermanual/preferences.rst:481
 msgid "Authentication attempts"
 msgstr "Autentiseringsförsök"
 
-#: ../usermanual/preferences.rst:448
+#: ../usermanual/preferences.rst:485
 msgid ""
 "To protect accounts against people trying passwords one after the other, "
 "Galette counts the failed logins. After too many failures, further attempts "
@@ -1463,38 +1538,38 @@ msgstr ""
 "en tid, även med rätt lösenord. Detsamma gäller begäranden om "
 "lösenordsåterställning och självregistreringar."
 
-#: ../usermanual/preferences.rst:450
+#: ../usermanual/preferences.rst:487
 msgid "By default:"
 msgstr "Som standard:"
 
-#: ../usermanual/preferences.rst:452
+#: ../usermanual/preferences.rst:489
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
 msgstr ""
 "5 misslyckade inloggningar på ett konto från en adress inom 15 minuter,"
 
-#: ../usermanual/preferences.rst:453
+#: ../usermanual/preferences.rst:490
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 "30 misslyckade inloggningar från en adress på valfritt konto inom 15 minuter,"
 
-#: ../usermanual/preferences.rst:454
+#: ../usermanual/preferences.rst:491
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr ""
 "100 misslyckade inloggningar på ett konto från valfri adress inom ett dygn,"
 
-#: ../usermanual/preferences.rst:455
+#: ../usermanual/preferences.rst:492
 msgid "3 password recovery requests within an hour,"
 msgstr "3 begäranden om lösenordsåterställning inom en timme,"
 
-#: ../usermanual/preferences.rst:456
+#: ../usermanual/preferences.rst:493
 msgid "5 self registrations from one address within an hour,"
 msgstr "5 självregistreringar från en adress inom en timme,"
 
-#: ../usermanual/preferences.rst:457
+#: ../usermanual/preferences.rst:494
 msgid "5 wrong second factor codes on one account within 15 minutes,"
 msgstr "5 felaktiga koder för den andra faktorn på ett konto inom 15 minuter,"
 
-#: ../usermanual/preferences.rst:459
+#: ../usermanual/preferences.rst:496
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
@@ -1502,7 +1577,7 @@ msgstr ""
 "leder till att fler försök avvisas i 15 minuter. Trösklarna och tiderna kan "
 "ändras i :ref:`avancerad konfiguration <advanced_config>`."
 
-#: ../usermanual/preferences.rst:461
+#: ../usermanual/preferences.rst:498
 msgid ""
 "**Management**, then **Authentication attempts** lists what is refused right "
 "now: what is counted, the account, the address, the number of failures and "
@@ -1512,11 +1587,11 @@ msgstr ""
 "avvisas, vad som räknas, konto, adress, antal misslyckanden och hur länge "
 "försöken avvisas."
 
-#: ../usermanual/preferences.rst:463
+#: ../usermanual/preferences.rst:500
 msgid "Authentication attempts currently refused"
 msgstr "Autentiseringsförsök som för närvarande avvisas"
 
-#: ../usermanual/preferences.rst:468
+#: ../usermanual/preferences.rst:505
 msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
@@ -1525,11 +1600,11 @@ msgstr ""
 "**Häv** låter personen försöka igen direkt och **Häv alla** tömmer hela "
 "listan."
 
-#: ../usermanual/preferences.rst:471
+#: ../usermanual/preferences.rst:508
 msgid "Super administrator credentials"
 msgstr "Superadministratörens inloggningsuppgifter"
 
-#: ../usermanual/preferences.rst:475
+#: ../usermanual/preferences.rst:512
 msgid ""
 "The super administrator login and password are no longer in the preferences. "
 "Once logged in as super administrator, go to **My account**, then **My "
@@ -1540,13 +1615,68 @@ msgstr ""
 "sedan **Mina uppgifter**. Galette frågar efter det nuvarande lösenordet "
 "innan ett nytt sparas."
 
-#: ../usermanual/preferences.rst:477
+#: ../usermanual/preferences.rst:514
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."
 msgstr ""
 "Om lösenordet förloras kan det ändras :ref:`från kommandoraden "
 "<cli_superadmin_password>`."
+
+#~ msgid ""
+#~ "Length is still the only rule that is active per default, just configure "
+#~ "the number of characters required. On passwords fields, failures will be "
+#~ "displayed on the fly; as well as a \"strength meter\" displayed for "
+#~ "information."
+#~ msgstr ""
+#~ "Längd är fortfarande den enda regel som är aktiv som standard. Ange bara "
+#~ "antalet tecken som krävs. I lösenordsfält visas fel direkt, liksom en "
+#~ "styrkemätare som information."
+
+#~ msgid ""
+#~ "But wait... Password security is important, but Galette does not enforce "
+#~ "anything! Isn't that dumb? Well, not really. For tests or entirely "
+#~ "private instances, security may be less important; and in some cases, "
+#~ "being too restrictive may be an issue for your users; that's why this is "
+#~ "up to you to secure as needed; just like using SSL or not :)"
+#~ msgstr ""
+#~ "Lösenordssäkerhet är viktig, men Galette framtvingar inget som standard. "
+#~ "För tester eller helt privata instanser kan säkerheten vara mindre "
+#~ "viktig, och alltför strikta regler kan vara ett problem för användarna. "
+#~ "Därför får du anpassa skyddet efter behov, precis som valet att använda "
+#~ "SSL eller inte :)"
+
+#~ msgid ""
+#~ "Password strength calculation is quite simple. It is based on 4 rules:"
+#~ msgstr "Lösenordsstyrkan beräknas ganska enkelt utifrån 4 regler:"
+
+#~ msgid "contains lower case characters,"
+#~ msgstr "innehåller gemener,"
+
+#~ msgid "contains upper case characters,"
+#~ msgstr "innehåller versaler,"
+
+#~ msgid "contains number,"
+#~ msgstr "innehåller siffror,"
+
+#~ msgid "contains special characters."
+#~ msgstr "innehåller specialtecken."
+
+#~ msgid ""
+#~ "**weaker**: enables check for personal information, only one of the rule "
+#~ "is mandatory,"
+#~ msgstr ""
+#~ "**svagare**: aktiverar kontroll av personuppgifter, bara en regel är "
+#~ "obligatorisk,"
+
+#~ msgid "**medium**: two rules are mandatory,"
+#~ msgstr "**medel**: två regler är obligatoriska,"
+
+#~ msgid "**strong**: three rules are mandatory,"
+#~ msgstr "**stark**: tre regler är obligatoriska,"
+
+#~ msgid "**very strong**: the four rules are mandatory."
+#~ msgstr "**mycket stark**: alla fyra regler är obligatoriska."
 
 #~ msgid ""
 #~ "**Appearance** : these settings allow you to adapt the default appearance "

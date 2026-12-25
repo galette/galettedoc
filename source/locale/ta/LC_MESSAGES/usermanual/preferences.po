@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.1\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-23 03:45+0100\n"
+"POT-Creation-Date: 2026-12-25 11:37+0100\n"
 "PO-Revision-Date: 2026-12-20 08:38+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -998,7 +998,9 @@ msgstr ""
 "செயல்படுத்தலாம்:"
 
 #: ../usermanual/preferences.rst:333
-msgid "minimum length (6 characters or more),"
+#, fuzzy
+#| msgid "minimum length (6 characters or more),"
+msgid "minimum length (from 8 to 72 characters),"
 msgstr "குறைந்தபட்ச நீளம் (6 எழுத்துகள் அல்லது அதற்கு மேல்),"
 
 #: ../usermanual/preferences.rst:334
@@ -1024,18 +1026,21 @@ msgid ""
 "preferences once you are happy with the result."
 msgstr ""
 
-#: ../usermanual/preferences.rst:345
+#: ../usermanual/preferences.rst:347
 msgid ""
-"Length is still the only rule that is active per default, just configure the "
-"number of characters required. On passwords fields, failures will be "
-"displayed on the fly; as well as a \"strength meter\" displayed for "
-"information."
+"All rules are active per default: 8 characters, the **strong** level and the "
+"blacklist. Settings of an existing instance may be raised on update, "
+"see :ref:`updating to Galette 2.0 <update_20>`."
 msgstr ""
-"நீளம் என்பது ஒரு இயல்புநிலைக்கு செயலில் இருக்கும் ஒரே விதி, தேவையான எழுத்துகளின் "
-"எண்ணிக்கையை உள்ளமைக்கவும். கடவுச்சொற்கள் புலங்களில், தோல்விகள் பறக்கும்போது காட்டப்படும்; "
-"அத்துடன் தகவலுக்காக காட்டப்படும் \"வலிமை மீட்டர்\"."
 
 #: ../usermanual/preferences.rst:349
+msgid ""
+"Whatever the settings, a password over 72 bytes is refused: what follows "
+"would be ignored when it is stored. That makes 72 characters, but accented "
+"letters count for two, and an emoji for four."
+msgstr ""
+
+#: ../usermanual/preferences.rst:353
 msgid ""
 "If you enable password checks, it is not possible to know if some of "
 "existing ones does not respect them. Galette will display a warning at login "
@@ -1045,90 +1050,144 @@ msgstr ""
 "அறிய முடியாது. காசோலைகள் மதிக்கப்படாவிட்டால், உள்நுழைவில் கேலட் ஒரு எச்சரிக்கையைக் "
 "காண்பிக்கும், ஆனால் உள்நுழைவு இன்னும் சாத்தியமாகும்!"
 
-#: ../usermanual/preferences.rst:351
-msgid ""
-"But wait... Password security is important, but Galette does not enforce "
-"anything! Isn't that dumb? Well, not really. For tests or entirely private "
-"instances, security may be less important; and in some cases, being too "
-"restrictive may be an issue for your users; that's why this is up to you to "
-"secure as needed; just like using SSL or not :)"
-msgstr ""
-"ஆனால் காத்திருங்கள்... கடவுச்சொல் பாதுகாப்பு முதன்மை, ஆனால் கேலட் எதையும் "
-"செயல்படுத்தவில்லை! அது ஊமை இல்லையா? சரி, உண்மையில் இல்லை. சோதனைகள் அல்லது முற்றிலும் "
-"தனிப்பட்ட நிகழ்வுகளுக்கு, பாதுகாப்பு குறைவான முக்கியத்துவம் வாய்ந்ததாக இருக்கலாம்; சில "
-"சந்தர்ப்பங்களில், மிகவும் கட்டுப்படுத்துவது உங்கள் பயனர்களுக்கு ஒரு சிக்கலாக இருக்கலாம்; "
-"அதனால்தான் தேவைக்கேற்ப பாதுகாப்பது உங்களுடையது; SSL ஐப் பயன்படுத்துகிறதோ இல்லையோ :)"
-
-#: ../usermanual/preferences.rst:354
+#: ../usermanual/preferences.rst:356
 msgid "Password strength"
 msgstr "கடவுச்சொல் வலிமை"
 
-#: ../usermanual/preferences.rst:356
-msgid "Password strength calculation is quite simple. It is based on 4 rules:"
-msgstr ""
-"கடவுச்சொல் வலிமையைக் கணக்கிடுவது மிகவும் எளிது. இது 4 விதிகளை அடிப்படையாகக் கொண்டது:"
-
-#: ../usermanual/preferences.rst:358
-msgid "contains lower case characters,"
-msgstr "சிறிய எழுத்துக்களைக் கொண்டுள்ளது,"
-
-#: ../usermanual/preferences.rst:359
-msgid "contains upper case characters,"
-msgstr "பெரிய எழுத்துகளைக் கொண்டுள்ளது,"
-
 #: ../usermanual/preferences.rst:360
-msgid "contains number,"
-msgstr "எண் கொண்டது,"
+msgid ""
+"Strength was the number of kinds of characters: lower case, upper case, "
+"numbers and special ones. It is now how hard the password is to guess."
+msgstr ""
 
-#: ../usermanual/preferences.rst:361
-msgid "contains special characters."
-msgstr "சிறப்பு எழுத்துக்களைக் கொண்டுள்ளது."
+#: ../usermanual/preferences.rst:362
+msgid "Galette looks for what someone would try first:"
+msgstr ""
 
-#: ../usermanual/preferences.rst:363
-msgid "You can choose between 5 values for strength configuration:"
-msgstr "வலிமை உள்ளமைவுக்கு 5 மதிப்புகளுக்கு இடையே நீங்கள் தேர்வு செய்யலாம்:"
+#: ../usermanual/preferences.rst:364
+msgid ""
+"common passwords, words and names, even reversed or with predictable "
+"substitutions, like *@* for *a*,"
+msgstr ""
 
 #: ../usermanual/preferences.rst:365
+msgid "dates and years,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:366
 msgid ""
-"**none**: (default): disables strength checks and check for personal "
-"information,"
+"keyboard patterns, sequences and repeats, like *qwerty*, *abc* or *aaa*,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:367
+msgid ""
+"what is known about the member, and the names of the association and of "
+"Galette."
+msgstr ""
+
+#: ../usermanual/preferences.rst:369
+msgid ""
+"The kinds of characters do not matter much: *P@ssw0rd* is very weak, while a "
+"few uncommon words that have nothing to do with each other make a strong "
+"password, easy to remember."
+msgstr ""
+
+#: ../usermanual/preferences.rst:371
+#, fuzzy
+#| msgid "You can choose between 5 values for strength configuration:"
+msgid "You can choose between 5 values for the level required:"
+msgstr "வலிமை உள்ளமைவுக்கு 5 மதிப்புகளுக்கு இடையே நீங்கள் தேர்வு செய்யலாம்:"
+
+#: ../usermanual/preferences.rst:373
+#, fuzzy
+#| msgid ""
+#| "**none**: (default): disables strength checks and check for personal "
+#| "information,"
+msgid ""
+"**none**: disables strength checks and check for personal information. "
+"Length and blacklist still apply,"
 msgstr ""
 "**இல்லை**: (இயல்புநிலை): வலிமை சோதனைகளை முடக்குகிறது மற்றும் தனிப்பட்ட தகவலை "
 "சரிபார்க்கிறது,"
 
-#: ../usermanual/preferences.rst:366
-msgid ""
-"**weaker**: enables check for personal information, only one of the rule is "
-"mandatory,"
+#: ../usermanual/preferences.rst:374
+msgid "**weak**: refuses passwords that are guessed at once,"
 msgstr ""
-"**பலவீனமானது**: தனிப்பட்ட தகவலைச் சரிபார்க்க உதவுகிறது, விதிகளில் ஒன்று மட்டுமே "
-"கட்டாயமாகும்,"
 
-#: ../usermanual/preferences.rst:367
-msgid "**medium**: two rules are mandatory,"
-msgstr "**நடுத்தர**: இரண்டு விதிகள் கட்டாயம்,"
+#: ../usermanual/preferences.rst:375
+msgid "**medium**: resists a few attempts on the login page,"
+msgstr ""
 
-#: ../usermanual/preferences.rst:368
-msgid "**strong**: three rules are mandatory,"
-msgstr "**வலுவான**: மூன்று விதிகள் கட்டாயம்,"
+#: ../usermanual/preferences.rst:376
+msgid ""
+"**strong**: (default): resists repeated attempts on the login page; "
+"recommended for most usages,"
+msgstr ""
 
-#: ../usermanual/preferences.rst:369
-msgid "**very strong**: the four rules are mandatory."
-msgstr "**மிகவும் வலுவான**: நான்கு விதிகள் கட்டாயம்."
+#: ../usermanual/preferences.rst:377
+msgid ""
+"**very strong**: also resists someone who stole the database. Many members "
+"will find it hard to reach."
+msgstr ""
 
-#: ../usermanual/preferences.rst:372
+#: ../usermanual/preferences.rst:382
+msgid "Strength gauge"
+msgstr ""
+
+#: ../usermanual/preferences.rst:386
+msgid "The gauge gives advice instead of a list of rules."
+msgstr ""
+
+#: ../usermanual/preferences.rst:388
+msgid ""
+"Strength gauge under a password field, with the reason why the password is "
+"refused"
+msgstr ""
+
+#: ../usermanual/preferences.rst:392
+msgid ""
+"When a new password is typed, a gauge is displayed under the field. It tells:"
+msgstr ""
+
+#: ../usermanual/preferences.rst:394
+msgid "the level of the password, from **very weak** to **very strong**,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:395
+msgid ""
+"the time needed to guess it by trying passwords on the login page. This is "
+"an estimate, to compare passwords with each other,"
+msgstr ""
+
+#: ../usermanual/preferences.rst:396
+msgid ""
+"whether it is accepted; otherwise, the main reason why it is refused, and "
+"what to do about it."
+msgstr ""
+
+#: ../usermanual/preferences.rst:398
+msgid ""
+"The button with an eye, at the end of the field, shows what is being typed, "
+"in the confirmation field as well. Click on it again to hide it."
+msgstr ""
+
+#: ../usermanual/preferences.rst:401
 msgid "Blacklisted passwords"
 msgstr "தடைப்பட்ட கடவுச்சொற்கள்"
 
-#: ../usermanual/preferences.rst:374
+#: ../usermanual/preferences.rst:403
+#, fuzzy
+#| msgid ""
+#| "A default list of 500 common passwords is provided as a blacklist you can "
+#| "enable, \"galette\" is also blacklisted."
 msgid ""
-"A default list of 500 common passwords is provided as a blacklist you can "
-"enable, \"galette\" is also blacklisted."
+"A list of about 1,500 common passwords is provided with Galette, and enabled "
+"per default; \"galette\" is also blacklisted. Case does not matter."
 msgstr ""
 "500 பொதுவான கடவுச்சொற்களின் இயல்புநிலை பட்டியல் நீங்கள் செயல்படுத்தக்கூடிய "
 "தடுப்புப்பட்டியலாக வழங்கப்படுகிறது, \"கேலட்\" கூட தடுப்புப்பட்டியலில் சேர்க்கப்பட்டுள்ளது."
 
-#: ../usermanual/preferences.rst:378
+#: ../usermanual/preferences.rst:407
 msgid ""
 "The ``galette/data/blacklist.txt`` file is used to list blacklisted terms "
 "(one per line). You can provide your own file, we advise you to complete the "
@@ -1138,11 +1197,18 @@ msgstr ""
 "ஒன்று) பட்டியலிடப் பயன்படுகிறது. உங்கள் சொந்த கோப்பை நீங்கள் வழங்கலாம், ஏற்கனவே உள்ளதை "
 "முடிக்க நாங்கள் உங்களுக்கு அறிவுறுத்துகிறோம்."
 
-#: ../usermanual/preferences.rst:381
+#: ../usermanual/preferences.rst:411
+msgid ""
+"The list provided with Galette always applies, even if you remove passwords "
+"from this file: only what you add to it matters. The passwords you add also "
+"make weaker the longer ones that contain them."
+msgstr ""
+
+#: ../usermanual/preferences.rst:414
 msgid "Personal information as password"
 msgstr "கடவுச்சொல்லாக தனிப்பட்ட தகவல்கள்"
 
-#: ../usermanual/preferences.rst:383
+#: ../usermanual/preferences.rst:416
 msgid ""
 "This check relies on strength activation (all but **none** level). For the "
 "super-admin account, this will just ensure you are not using login as "
@@ -1152,35 +1218,35 @@ msgstr ""
 "சூப்பர்-நிர்வாகக் கணக்கிற்கு, நீங்கள் உள்நுழைவை கடவுச்சொல்லாகப் பயன்படுத்தவில்லை என்பதை இது "
 "உறுதி செய்யும். நிலையான கணக்குகளுக்கு, இதில் பல தகவல்கள் உள்ளன:"
 
-#: ../usermanual/preferences.rst:385
+#: ../usermanual/preferences.rst:418
 msgid "name,"
 msgstr "பெயர்,"
 
-#: ../usermanual/preferences.rst:386
+#: ../usermanual/preferences.rst:419
 msgid "surname,"
 msgstr "குடும்பப்பெயர்,"
 
-#: ../usermanual/preferences.rst:387
+#: ../usermanual/preferences.rst:420
 msgid "nickname,"
 msgstr "புனைப்பெயர்,"
 
-#: ../usermanual/preferences.rst:388
+#: ../usermanual/preferences.rst:421
 msgid "login,"
 msgstr "உள்நுழைய,"
 
-#: ../usermanual/preferences.rst:389
+#: ../usermanual/preferences.rst:422
 msgid "email,"
 msgstr "மின்னஞ்சல்,"
 
-#: ../usermanual/preferences.rst:390
+#: ../usermanual/preferences.rst:423
 msgid "birthdate,"
 msgstr "பிறந்த தேதி,"
 
-#: ../usermanual/preferences.rst:391
+#: ../usermanual/preferences.rst:424
 msgid "town"
 msgstr "நகரம்"
 
-#: ../usermanual/preferences.rst:393
+#: ../usermanual/preferences.rst:426
 msgid ""
 "Basically, user cannot use verbatim any of those information as password. "
 "Some possible combinations are also checked, like surname and name couple "
@@ -1194,11 +1260,18 @@ msgstr ""
 "பிறந்த தேதி வெவ்வேறு வடிவங்களிலும் (உள்ளூர், பன்னாட்டு மற்றும் சில மாறுபாடுகள்) "
 "சரிபார்க்கப்படும்."
 
-#: ../usermanual/preferences.rst:398
+#: ../usermanual/preferences.rst:430
+msgid ""
+"A password made of several of those information, or with fewer than four "
+"other characters, is refused too. Besides, personal information does not "
+"make a password any stronger: only the rest of it counts."
+msgstr ""
+
+#: ../usermanual/preferences.rst:435
 msgid "Two-factor authentication"
 msgstr ""
 
-#: ../usermanual/preferences.rst:402
+#: ../usermanual/preferences.rst:439
 msgid ""
 "A password is a single factor: whoever knows it is in. Two-factor "
 "authentication asks, right after the password, for a six digits code that "
@@ -1206,28 +1279,28 @@ msgid ""
 "phone or computer. A stolen password is then not enough anymore."
 msgstr ""
 
-#: ../usermanual/preferences.rst:404
+#: ../usermanual/preferences.rst:441
 msgid ""
 "Galette implements the TOTP standard (:rfc:`6238`), the one every "
 "authenticator application speaks; no third party service is involved, and "
 "nothing leaves your server."
 msgstr ""
 
-#: ../usermanual/preferences.rst:406
+#: ../usermanual/preferences.rst:443
 msgid ""
 "Two-factor authentication is always available: everybody may enable it from "
 "their own account, nobody has to. This is the **optional** policy, the "
 "default one."
 msgstr ""
 
-#: ../usermanual/preferences.rst:410
+#: ../usermanual/preferences.rst:447
 msgid ""
 "The **disabled** policy has been removed. Instances where it was selected "
 "switch to **optional** on update; second factors enabled before are asked "
 "for again."
 msgstr ""
 
-#: ../usermanual/preferences.rst:412
+#: ../usermanual/preferences.rst:449
 msgid ""
 "The **Two-factor authentication** list also offers to make the second factor "
 "**compulsory**: **Required for administrators and staff**, or **Required for "
@@ -1238,7 +1311,7 @@ msgid ""
 "or :ref:`reset <cli_twofactor_reset>` from the command line."
 msgstr ""
 
-#: ../usermanual/preferences.rst:414
+#: ../usermanual/preferences.rst:451
 msgid ""
 "Every member who has no second factor, and does not have to hold one, is "
 "invited to set one up when they log in, with **Yes**, **No** and **Later** "
@@ -1247,7 +1320,7 @@ msgid ""
 "after a year (**No**)."
 msgstr ""
 
-#: ../usermanual/preferences.rst:416
+#: ../usermanual/preferences.rst:453
 msgid ""
 "When nobody can give a code the server accepts -- its clock drifted, for "
 "instance -- the second factor can be :ref:`suspended for a few hours "
@@ -1255,14 +1328,14 @@ msgid ""
 "Second factors are kept, and asked for again once the suspension ends."
 msgstr ""
 
-#: ../usermanual/preferences.rst:418
+#: ../usermanual/preferences.rst:455
 msgid ""
 "The super administrator is covered as well, as any other account. As it is "
 "not a member, it has no recovery codes; see :ref:`what to do should you lose "
 "it <faq_2fa>`."
 msgstr ""
 
-#: ../usermanual/preferences.rst:420
+#: ../usermanual/preferences.rst:457
 msgid ""
 "Members enable and manage their own second factor from their account; this "
 "is described in :ref:`the members part of this manual <man_2fa>`. "
@@ -1270,49 +1343,49 @@ msgid ""
 "member <member_2fa_reset>` who lost it."
 msgstr ""
 
-#: ../usermanual/preferences.rst:425
+#: ../usermanual/preferences.rst:462
 msgid "Webhooks and REST API"
 msgstr ""
 
-#: ../usermanual/preferences.rst:429
+#: ../usermanual/preferences.rst:466
 msgid ""
 "Three settings, at the bottom of the tab, let Galette exchange data with "
 "other applications. All are disabled by default:"
 msgstr ""
 
-#: ../usermanual/preferences.rst:431
+#: ../usermanual/preferences.rst:468
 msgid ""
 "**Enable webhooks**: Galette notifies the services set up from "
 "the :ref:`webhooks page <webhooks_enable>`,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:432
+#: ../usermanual/preferences.rst:469
 msgid ""
 "**Enable the REST API**: other applications read Galette data, on behalf of "
 "the members who allow them to, see :ref:`the REST API <api>`,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:433
+#: ../usermanual/preferences.rst:470
 msgid ""
 "**Enable signing in on other sites**: members sign in on the sites set up "
 "from the applications page with their Galette account, see :ref:`signing in "
 "on other sites <openid_connect>`."
 msgstr ""
 
-#: ../usermanual/preferences.rst:435
+#: ../usermanual/preferences.rst:472
 msgid ""
 "These features are marked as experimental: they may still change in the next "
 "versions."
 msgstr ""
 
-#: ../usermanual/preferences.rst:437
+#: ../usermanual/preferences.rst:474
 msgid ""
 "The last setting is only displayed when the ``openssl`` PHP extension is "
 "loaded: without it, signing in on other sites does not exist, "
 "see :ref:`prerequisites <prerequis>`."
 msgstr ""
 
-#: ../usermanual/preferences.rst:439
+#: ../usermanual/preferences.rst:476
 msgid ""
 "They are also the quickest way to stop everything if something goes wrong: "
 "webhooks, tokens and applications are kept, and work again once the setting "
@@ -1320,11 +1393,11 @@ msgid ""
 "should Galette pages be out of reach."
 msgstr ""
 
-#: ../usermanual/preferences.rst:444
+#: ../usermanual/preferences.rst:481
 msgid "Authentication attempts"
 msgstr ""
 
-#: ../usermanual/preferences.rst:448
+#: ../usermanual/preferences.rst:485
 msgid ""
 "To protect accounts against people trying passwords one after the other, "
 "Galette counts the failed logins. After too many failures, further attempts "
@@ -1332,73 +1405,131 @@ msgid ""
 "password recovery requests and to self registrations."
 msgstr ""
 
-#: ../usermanual/preferences.rst:450
+#: ../usermanual/preferences.rst:487
 msgid "By default:"
 msgstr ""
 
-#: ../usermanual/preferences.rst:452
+#: ../usermanual/preferences.rst:489
 msgid "5 failed logins on one account, from one address, within 15 minutes,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:453
+#: ../usermanual/preferences.rst:490
 msgid "30 failed logins from one address, on any account, within 15 minutes,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:454
+#: ../usermanual/preferences.rst:491
 msgid "100 failed logins on one account, from anywhere, within a day,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:455
+#: ../usermanual/preferences.rst:492
 msgid "3 password recovery requests within an hour,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:456
+#: ../usermanual/preferences.rst:493
 msgid "5 self registrations from one address within an hour,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:457
+#: ../usermanual/preferences.rst:494
 msgid "5 wrong second factor codes on one account within 15 minutes,"
 msgstr ""
 
-#: ../usermanual/preferences.rst:459
+#: ../usermanual/preferences.rst:496
 msgid ""
 "get further attempts refused for 15 minutes. Those thresholds and durations "
 "can be changed from the :ref:`advanced configuration <advanced_config>`."
 msgstr ""
 
-#: ../usermanual/preferences.rst:461
+#: ../usermanual/preferences.rst:498
 msgid ""
 "**Management**, then **Authentication attempts** lists what is refused right "
 "now: what is counted, the account, the address, the number of failures and "
 "until when attempts are refused."
 msgstr ""
 
-#: ../usermanual/preferences.rst:463
+#: ../usermanual/preferences.rst:500
 msgid "Authentication attempts currently refused"
 msgstr ""
 
-#: ../usermanual/preferences.rst:468
+#: ../usermanual/preferences.rst:505
 msgid ""
 "When a member tells you they cannot log in anymore, look here: **Lift** lets "
 "them try again at once, and **Lift them all** clears the whole list."
 msgstr ""
 
-#: ../usermanual/preferences.rst:471
+#: ../usermanual/preferences.rst:508
 msgid "Super administrator credentials"
 msgstr ""
 
-#: ../usermanual/preferences.rst:475
+#: ../usermanual/preferences.rst:512
 msgid ""
 "The super administrator login and password are no longer in the preferences. "
 "Once logged in as super administrator, go to **My account**, then **My "
 "information**. Galette asks for the current password before saving a new one."
 msgstr ""
 
-#: ../usermanual/preferences.rst:477
+#: ../usermanual/preferences.rst:514
 msgid ""
 "Should that password be lost, it can be changed :ref:`from the command line "
 "<cli_superadmin_password>`."
 msgstr ""
+
+#~ msgid ""
+#~ "Length is still the only rule that is active per default, just configure "
+#~ "the number of characters required. On passwords fields, failures will be "
+#~ "displayed on the fly; as well as a \"strength meter\" displayed for "
+#~ "information."
+#~ msgstr ""
+#~ "நீளம் என்பது ஒரு இயல்புநிலைக்கு செயலில் இருக்கும் ஒரே விதி, தேவையான எழுத்துகளின் "
+#~ "எண்ணிக்கையை உள்ளமைக்கவும். கடவுச்சொற்கள் புலங்களில், தோல்விகள் பறக்கும்போது காட்டப்படும்; "
+#~ "அத்துடன் தகவலுக்காக காட்டப்படும் \"வலிமை மீட்டர்\"."
+
+#~ msgid ""
+#~ "But wait... Password security is important, but Galette does not enforce "
+#~ "anything! Isn't that dumb? Well, not really. For tests or entirely "
+#~ "private instances, security may be less important; and in some cases, "
+#~ "being too restrictive may be an issue for your users; that's why this is "
+#~ "up to you to secure as needed; just like using SSL or not :)"
+#~ msgstr ""
+#~ "ஆனால் காத்திருங்கள்... கடவுச்சொல் பாதுகாப்பு முதன்மை, ஆனால் கேலட் எதையும் "
+#~ "செயல்படுத்தவில்லை! அது ஊமை இல்லையா? சரி, உண்மையில் இல்லை. சோதனைகள் அல்லது முற்றிலும் "
+#~ "தனிப்பட்ட நிகழ்வுகளுக்கு, பாதுகாப்பு குறைவான முக்கியத்துவம் வாய்ந்ததாக இருக்கலாம்; "
+#~ "சில சந்தர்ப்பங்களில், மிகவும் கட்டுப்படுத்துவது உங்கள் பயனர்களுக்கு ஒரு சிக்கலாக "
+#~ "இருக்கலாம்; அதனால்தான் தேவைக்கேற்ப பாதுகாப்பது உங்களுடையது; SSL ஐப் பயன்படுத்துகிறதோ "
+#~ "இல்லையோ :)"
+
+#~ msgid ""
+#~ "Password strength calculation is quite simple. It is based on 4 rules:"
+#~ msgstr ""
+#~ "கடவுச்சொல் வலிமையைக் கணக்கிடுவது மிகவும் எளிது. இது 4 விதிகளை அடிப்படையாகக் "
+#~ "கொண்டது:"
+
+#~ msgid "contains lower case characters,"
+#~ msgstr "சிறிய எழுத்துக்களைக் கொண்டுள்ளது,"
+
+#~ msgid "contains upper case characters,"
+#~ msgstr "பெரிய எழுத்துகளைக் கொண்டுள்ளது,"
+
+#~ msgid "contains number,"
+#~ msgstr "எண் கொண்டது,"
+
+#~ msgid "contains special characters."
+#~ msgstr "சிறப்பு எழுத்துக்களைக் கொண்டுள்ளது."
+
+#~ msgid ""
+#~ "**weaker**: enables check for personal information, only one of the rule "
+#~ "is mandatory,"
+#~ msgstr ""
+#~ "**பலவீனமானது**: தனிப்பட்ட தகவலைச் சரிபார்க்க உதவுகிறது, விதிகளில் ஒன்று மட்டுமே "
+#~ "கட்டாயமாகும்,"
+
+#~ msgid "**medium**: two rules are mandatory,"
+#~ msgstr "**நடுத்தர**: இரண்டு விதிகள் கட்டாயம்,"
+
+#~ msgid "**strong**: three rules are mandatory,"
+#~ msgstr "**வலுவான**: மூன்று விதிகள் கட்டாயம்,"
+
+#~ msgid "**very strong**: the four rules are mandatory."
+#~ msgstr "**மிகவும் வலுவான**: நான்கு விதிகள் கட்டாயம்."
 
 #~ msgid ""
 #~ "**Appearance** : these settings allow you to adapt the default appearance "
