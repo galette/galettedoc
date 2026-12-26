@@ -35,6 +35,7 @@ Fixes
 - Documents are all listed again once the file name or type filter is emptied
 - When you change a WEBP logo, PDF documents follow
 - The super administrator can log in during a maintenance
+- The preferences page, and others with an upload size limit, can be displayed on Windows
 - Dark mode is improved
 
 And many other fixes and improvements...
