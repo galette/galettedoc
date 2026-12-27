@@ -10,8 +10,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-25 11:37+0100\n"
 "PO-Revision-Date: 2026-12-27 18:48+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-preferences/sl/>\n"
 "Language: sl\n"
@@ -399,7 +399,7 @@ msgstr "**URL vira RSS**: povezava do vira RSS za prikaz na nadzorni plošči,"
 
 #: ../usermanual/preferences.rst:108
 msgid "Currency"
-msgstr "Valuta:"
+msgstr "Valuta"
 
 #: ../usermanual/preferences.rst:112
 msgid ""
@@ -1106,10 +1106,8 @@ msgstr ""
 "Za gesla članov (in super-administratorjev) lahko uveljavite nekaj pravil:"
 
 #: ../usermanual/preferences.rst:333
-#, fuzzy
-#| msgid "minimum length (6 characters or more),"
 msgid "minimum length (from 8 to 72 characters),"
-msgstr "minimalna dolžina (6 znakov ali več),"
+msgstr "minimalna dolžina (od 8 do 72 znakov),"
 
 #: ../usermanual/preferences.rst:334
 msgid "minimum \"strength\","
@@ -1143,6 +1141,9 @@ msgid ""
 "blacklist. Settings of an existing instance may be raised on update, "
 "see :ref:`updating to Galette 2.0 <update_20>`."
 msgstr ""
+"Vsa pravila so privzeto aktivna: 8 znakov, raven **močno** in črni seznam. "
+"Pri posodobitvi se lahko nastavitve obstoječe namestitve zaostrijo; glejte "
+":ref:`posodobitev na Galette 2.0 <update_20>`."
 
 #: ../usermanual/preferences.rst:349
 msgid ""
@@ -1150,6 +1151,10 @@ msgid ""
 "would be ignored when it is stored. That makes 72 characters, but accented "
 "letters count for two, and an emoji for four."
 msgstr ""
+"Ne glede na nastavitve so gesla, daljša od 72 bajtov, zavrnjena; vse, kar "
+"presega to dolžino, se ob shranjevanju ignorira. To pomeni 72 znakov, pri "
+"čemer znaki s diakritičnimi znamenji (naglasi) štejejo za dva znaka, emojiji "
+"pa za štiri."
 
 #: ../usermanual/preferences.rst:353
 msgid ""
@@ -1170,31 +1175,38 @@ msgid ""
 "Strength was the number of kinds of characters: lower case, upper case, "
 "numbers and special ones. It is now how hard the password is to guess."
 msgstr ""
+"Včasih je »moč« gesla pomenila zgolj nabor uporabljenih vrst znakov: male "
+"črke, velike črke, številke in posebne znake. Danes pa se moč nanaša na to, "
+"kako težko je geslo uganiti."
 
 #: ../usermanual/preferences.rst:362
 msgid "Galette looks for what someone would try first:"
-msgstr ""
+msgstr "Galette preverja tisto, kar bi napadalec najprej poskusil:"
 
 #: ../usermanual/preferences.rst:364
 msgid ""
 "common passwords, words and names, even reversed or with predictable "
 "substitutions, like *@* for *a*,"
 msgstr ""
+"pogosta gesla, besede in imena – tudi v obratnem vrstnem redu ali s "
+"predvidljivimi zamenjavami (npr. uporaba znaka *@* namesto črke *a*),"
 
 #: ../usermanual/preferences.rst:365
 msgid "dates and years,"
-msgstr ""
+msgstr "datume in leta,"
 
 #: ../usermanual/preferences.rst:366
 msgid ""
 "keyboard patterns, sequences and repeats, like *qwerty*, *abc* or *aaa*,"
 msgstr ""
+"vzorca na tipkovnici, zaporedja in ponavljajoče se znake (npr. *qwerty*, "
+"*abc* ali *aaa*),"
 
 #: ../usermanual/preferences.rst:367
 msgid ""
 "what is known about the member, and the names of the association and of "
 "Galette."
-msgstr ""
+msgstr "podatke, ki so znani o članu, ter imena društva in sistema Galette."
 
 #: ../usermanual/preferences.rst:369
 msgid ""
@@ -1202,101 +1214,109 @@ msgid ""
 "few uncommon words that have nothing to do with each other make a strong "
 "password, easy to remember."
 msgstr ""
+"Vrste uporabljenih znakov niso tako pomembne: geslo, kot je *P@ssw0rd*, je "
+"zelo šibko, medtem ko lahko nekaj nenavadnih besed, ki med seboj nimajo "
+"nobene povezave, tvori močno geslo, ki si ga je hkrati lahko zapomniti."
 
 #: ../usermanual/preferences.rst:371
-#, fuzzy
-#| msgid "You can choose between 5 values for strength configuration:"
 msgid "You can choose between 5 values for the level required:"
-msgstr "Za konfiguracijo moči lahko izbirate med 5 vrednostmi:"
+msgstr "Izbirate lahko med 5 vrednostmi za zahtevano raven:"
 
 #: ../usermanual/preferences.rst:373
-#, fuzzy
-#| msgid ""
-#| "**none**: (default): disables strength checks and check for personal "
-#| "information,"
 msgid ""
 "**none**: disables strength checks and check for personal information. "
 "Length and blacklist still apply,"
 msgstr ""
-"**brez**: (privzeto): onemogoči preverjanje moči in preverjanje osebnih "
-"podatkov,"
+"**brez**: onemogoči preverjanje moči in preverjanje osebnih podatkov. "
+"Dolžina in črni seznam še vedno veljata,"
 
 #: ../usermanual/preferences.rst:374
 msgid "**weak**: refuses passwords that are guessed at once,"
-msgstr ""
+msgstr "**šibko**: zavrne gesla, ki jih je mogoče uganiti takoj,"
 
 #: ../usermanual/preferences.rst:375
 msgid "**medium**: resists a few attempts on the login page,"
 msgstr ""
+"**srednje**: nudi odpor proti nekaj poskusom ugibanja na prijavni strani,"
 
 #: ../usermanual/preferences.rst:376
 msgid ""
 "**strong**: (default): resists repeated attempts on the login page; "
 "recommended for most usages,"
 msgstr ""
+"**močno** (privzeto): nudi odpor proti večkratnim poskusom ugibanja na "
+"prijavni strani; priporočljivo za večino primerov uporabe,"
 
 #: ../usermanual/preferences.rst:377
 msgid ""
 "**very strong**: also resists someone who stole the database. Many members "
 "will find it hard to reach."
 msgstr ""
+"**zelo močno**: nudi odpor celo v primeru, če nekdo ukrade zbirko podatkov. "
+"Za mnoge člane bo težko doseči to raven."
 
 #: ../usermanual/preferences.rst:382
 msgid "Strength gauge"
-msgstr ""
+msgstr "Kazalnik moči"
 
 #: ../usermanual/preferences.rst:386
 msgid "The gauge gives advice instead of a list of rules."
-msgstr ""
+msgstr "Kazalnik namesto seznama pravil ponuja nasvete."
 
 #: ../usermanual/preferences.rst:388
 msgid ""
 "Strength gauge under a password field, with the reason why the password is "
 "refused"
 msgstr ""
+"Kazalnik moči pod poljem za vnos gesla, ki prikazuje razlog za zavrnitev "
+"gesla"
 
 #: ../usermanual/preferences.rst:392
 msgid ""
 "When a new password is typed, a gauge is displayed under the field. It tells:"
-msgstr ""
+msgstr "Ko vnašate novo geslo, se pod poljem prikaže kazalnik. Ta prikazuje:"
 
 #: ../usermanual/preferences.rst:394
 msgid "the level of the password, from **very weak** to **very strong**,"
-msgstr ""
+msgstr "raven moči gesla, od **zelo šibko** do **zelo močno**,"
 
 #: ../usermanual/preferences.rst:395
 msgid ""
 "the time needed to guess it by trying passwords on the login page. This is "
 "an estimate, to compare passwords with each other,"
 msgstr ""
+"ocenjen čas, potreben za uganitev gesla s poskusi na prijavni strani (gre za "
+"oceno, ki služi primerjavi gesel med seboj),"
 
 #: ../usermanual/preferences.rst:396
 msgid ""
 "whether it is accepted; otherwise, the main reason why it is refused, and "
 "what to do about it."
 msgstr ""
+"ali je geslo sprejeto; v nasprotnem primeru prikaže glavni razlog za "
+"zavrnitev in nasvet, kako težavo odpraviti. Gumb z ikono očesa na koncu "
+"polja prikazuje vneseno vsebino – tudi v polju za potrditev. S ponovnim "
+"klikom nanj vsebino skrijete."
 
 #: ../usermanual/preferences.rst:398
 msgid ""
 "The button with an eye, at the end of the field, shows what is being typed, "
 "in the confirmation field as well. Click on it again to hide it."
 msgstr ""
+"Gumb z ikono očesa na koncu polja prikazuje vneseno vsebino – tudi v polju "
+"za potrditev. S ponovnim klikom nanj vsebino skrijete."
 
 #: ../usermanual/preferences.rst:401
 msgid "Blacklisted passwords"
 msgstr "Gesla na črni listi"
 
 #: ../usermanual/preferences.rst:403
-#, fuzzy
-#| msgid ""
-#| "A default list of 500 common passwords is provided as a blacklist you can "
-#| "enable, \"galette\" is also blacklisted."
 msgid ""
 "A list of about 1,500 common passwords is provided with Galette, and enabled "
 "per default; \"galette\" is also blacklisted. Case does not matter."
 msgstr ""
-"Privzeti seznam 500 pogostih gesel je na voljo kot črni seznam, ki ga lahko "
-"omogočite, »galette« pa je prav tako na črnem seznamu."
+"Galette vključuje seznam približno 1500 pogostih gesel, ki je privzeto "
+"omogočen; na črnem seznamu je tudi geslo »galette«. Velikost črk ni pomembna."
 
 #: ../usermanual/preferences.rst:407
 msgid ""
@@ -1314,6 +1334,9 @@ msgid ""
 "from this file: only what you add to it matters. The passwords you add also "
 "make weaker the longer ones that contain them."
 msgstr ""
+"Seznam, ki je priložen sistemu Galette, velja vedno – tudi če iz te datoteke "
+"odstranite določena gesla; upošteva se namreč le tisto, kar v datoteko "
+"dodate. Gesla, ki jih dodate, oslabijo tudi daljša gesla, ki jih vsebujejo."
 
 #: ../usermanual/preferences.rst:414
 msgid "Personal information as password"
@@ -1378,6 +1401,9 @@ msgid ""
 "other characters, is refused too. Besides, personal information does not "
 "make a password any stronger: only the rest of it counts."
 msgstr ""
+"Sistem zavrne tudi gesla, sestavljena iz več takšnih podatkov ali pa takšna, "
+"ki vsebujejo manj kot štiri dodatne znake. Poleg tega osebni podatki gesla "
+"ne okrepijo; šteje le preostali del gesla."
 
 #: ../usermanual/preferences.rst:435
 msgid "Two-factor authentication"
