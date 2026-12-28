@@ -51,3 +51,13 @@ jobs:
           -D language=${{ matrix.language }}
           -D suppress_warnings=sitemap.configuration,i18n.babel
           source build/html
+
+  # The check develop requires: the list of languages changes
+  all:
+    name: All builds
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - if: needs.build.result != 'success'
+        run: exit 1
