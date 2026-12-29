@@ -1,5 +1,29 @@
 :orphan:
 
+.. _v1370:
+
+**************
+1.3.6 -> 1.3.7
+**************
+
+.. _maj_137:
+
+When updating
+=============
+
+- Logs no longer receive information messages by default; set ``GALETTE_LOG_LVL`` if you need them
+- When updating from 1.3.5 or older, see also :ref:`the notes of the 1.3.6 <maj_136>`
+
+.. _bogues_137:
+
+Fixes
+=====
+
+- Some messages were displayed in English whatever the language, because they were missing from the translation catalogs
+- Translations update, Swedish and Catalan especially
+- The base URL detected by Galette is displayed beside the setting, instead of looking like a value already set
+- The logging level is applied: debug and information messages were written to the logs whatever the configuration
+
 .. _v1360:
 
 **************
