@@ -12,6 +12,8 @@ If you are using an old Galette release, it's time to update.
 
    A backup of all Galette files is also recommended: it will help if a bug prevents the update and you have to restore the previous version.
 
+   If you need to go back to the previous version, see :ref:`restoring a backup <update_restore>`.
+
 .. note::
 
    Updating from a 0.6x release is deprecated since Galette 1.3. It is not tested anymore (those releases are more than 15 years old!), and your attempt may fail.
@@ -42,6 +44,7 @@ Some directories keep data and/or configurations and should be copied back to th
 * ``data/plugins`` remembers which plugins have been disabled,
 * ``config/behavior.inc.php``, ``config/local_paths.inc.php``, ``config/local_acls.inc.php``, ``config/local_export_fields.inc.php`` and ``config/exports.yaml``, if you created any of them,
 * ``lang/*_local_lang.php``, if you overrode some translations,
+* ``config/local``, since Galette 2.0: :ref:`your own styles and scripts <local_files>`. In previous versions, they were in ``webroot/themes/default``: see :ref:`updating to Galette 2.0 <update_20>`,
 * ``plugins`` your current plugins. It is a good idea to check if new plugins versions are available ;)
 
 Finally, change your web server configuration so it points to the ``galette/webroot`` directory of the new installation directory (see :ref:`web server directory exposition <installationsubdir>`), and reload it. Keep the previous installation directory until the update is over: along with your database backup, it is your way back.
@@ -75,6 +78,14 @@ Some changes are made on update to Galette 2.0:
 * **Uploaded files**: documents, mailing attachments and files of dynamic fields are restricted to a list of :ref:`allowed extensions <upload_extensions>`. Check it covers the files your association uses,
 * **Currency**: amounts now have a currency, which an updated instance does not know. Choose it from the preferences; until then, amounts are displayed without any. See :ref:`currency <pref_currency>`,
 * **Passwords**: strength is now how hard a password is to guess. A minimum length under 8 characters is raised to 8, the *none* and *very strong* levels become *strong*, and the blacklist is enabled; the *weak* and *medium* levels are kept. Existing passwords still work, but members whose password does not follow the rules are warned when they log in. Once updated, you can change those settings, see :ref:`password rules <password_rules>`,
+* **Your own styles and scripts**: they are now in the ``config/local`` directory, see :ref:`local files <local_files>`. If you had created some of these files in ``webroot/themes/default``, copy them from your previous installation directory. The installer does not remind you of it: without them, your changes are just not applied.
+
+  * ``galette_local.css`` becomes ``config/local/galette_local.classic.css``,
+  * ``galette_print_local.css`` becomes ``config/local/galette_print_local.classic.css``,
+  * ``tracking.js`` becomes ``config/local/tracking.js``.
+
+  Styles are renamed because they were written for the look of previous versions, now the *Classic* theme, which your instance keeps. If they use images or fonts, copy these files to ``config/local`` as well, and check their addresses.
+
 * **PDF**: PDF files are generated with another library. PDF models from previous versions are kept as they are on update: check your :ref:`PDF models <pdf_models>` render as expected.
 
 .. _update_20_secrets:
@@ -124,9 +135,48 @@ The step is also displayed when your database is already up to date, so you get 
 
 Once update scripts have run, a summary will be displayed.
 
+.. versionadded:: 2.0.0
+
+   What is left for you to do or check, such as choosing the currency, is listed above the summary, under **To be checked**.
+
 .. note::
 
    The ``data/ENABLE_INSTALL`` file is removed once the update has completed.
+
+If the update fails
+-------------------
+
+.. versionchanged:: 2.0.0
+
+   The update stops at the first error, and can be started again.
+
+The summary tells which operation failed, and why. Fix the cause, then click on **Retry**. You can also close the page and open the installer again later: the update resumes where it stopped. Until it is complete, Galette keeps asking for it.
+
+If it still fails, :ref:`restore your backup <update_restore>` to get your previous version back.
+
+If the installer refuses to update
+----------------------------------
+
+.. versionadded:: 2.0.0
+
+Before changing anything, the installer checks where the database comes from. It refuses to go further in two cases:
+
+* **The database comes from a newer version of Galette**: the files you have installed are older than the database. Install the files of the newer version, or restore a backup that matches your files,
+* **A backup has been restored over a more recent database**: tables of the newer version are still there, mixed with those of the backup. Restore the backup again, following all the steps below.
+
+.. _update_restore:
+
+Restoring a backup
+==================
+
+An update cannot be undone: restoring the backup you made before it is the only way to go back. Everything entered in Galette since that backup is lost.
+
+A backup only replaces the tables it contains: those added by a newer version would remain. This is why the current tables must be removed first:
+
+#. Make sure your backup is complete and readable, since the next step erases the current data.
+#. Remove **all** the tables whose name starts with the prefix of Galette: ``galette_``, unless you chose another one. It is the ``PREFIX_DB`` value of the ``config/config.inc.php`` file. If the database is only used by Galette, you can remove it and create an empty one instead.
+#. Restore the backup, with the tool you made it with.
+#. To go back to the previous version, point your web server to the previous installation directory again. To update again, open the installer as explained above.
 
 .. _update_after:
 

@@ -10,10 +10,12 @@ Experienced users
 
 The **Advanced configuration** and **Administration tools** pages of the **Configuration** menu are described in :ref:`advanced configuration <advanced_config>`.
 
+.. _local_files:
+
 Adapt to your graphical chart
 =============================
 
-If you are comfortable with CSS stylesheets, you can adapt Galette CSS to fit your own colors. To achieve that, it is strongly discouraged to edit Galette CSS files, but rather the specific mechanism designed for that. Create a ``galette_local.css`` file in your ``webroot/themes/default`` directory with your styles, it will be automatically included.
+If you are comfortable with CSS stylesheets, you can adapt Galette CSS to fit your own colors. To achieve that, it is strongly discouraged to edit Galette CSS files, but rather the specific mechanism designed for that. Create a ``galette_local.css`` file with your styles in the ``config/local`` directory, it will be automatically included.
 
 Try to keep things as simple as possible. For example, if you want to change association name color (displayed under its logo, in the menu and on top of public pages), you will find in Galette the CSS rule `.ui.block.brand.header` that defines several parameters. Then, in your stylesheet, you will just need the following:
 
@@ -26,6 +28,18 @@ Try to keep things as simple as possible. For example, if you want to change ass
 This will be enough to display your association name in red. Note that local CSS file and all issues it may cause will not be taken into account by the Galette team, no support will be provided.
 
 You also can override the print stylesheet, just create a ``galette_print_local.css`` file.
+
+These styles apply whatever the :ref:`theme <pref_appearance>` is. For styles made for one theme only, add its name to the file name: ``galette_local.classic.css`` for *Classic*, ``galette_local.biscuit.css`` for *Biscuit*. This file is loaded after ``galette_local.css``, so you can use both. The same goes for ``galette_print_local.classic.css``.
+
+Images and fonts used by your styles can be stored in ``config/local`` too. In your stylesheet, write their address relative to that directory: ``url(background.png)`` for ``config/local/background.png``.
+
+.. warning::
+
+   Anyone can read the stylesheets, scripts, images and fonts of the ``config/local`` directory, even without being logged in: do not store anything private in it.
+
+.. versionchanged:: 2.0.0
+
+   These files were in the ``webroot/themes/default`` directory, and are not read from there anymore. See :ref:`updating to Galette 2.0 <update_20>`.
 
 Add and change strings
 ======================
@@ -164,7 +178,11 @@ External stats
 
 .. versionadded:: 0.9
 
-Many statistics platforms rely on an extra  Javascript block to work. You can create a ``tracking.js`` file under ``webroot/themes/default`` directory, it will be automatically included.
+Many statistics platforms rely on an extra  Javascript block to work. You can create a ``tracking.js`` file in the ``config/local`` directory, it will be automatically included.
+
+.. versionchanged:: 2.0.0
+
+   This file was in the ``webroot/themes/default`` directory, and is not read from there anymore.
 
 Galette uses Javascript to work. If the code you add in the ``tracking.js`` file is incorrect, this may break Galette!
 

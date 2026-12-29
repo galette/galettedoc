@@ -49,7 +49,15 @@ msgstr ""
 "vous servira si un bogue empêche la mise à jour et que vous devez restaurer "
 "la version précédente."
 
-#: ../installation/update.rst:17
+#: ../installation/update.rst:15
+msgid ""
+"If you need to go back to the previous version, see :ref:`restoring a backup "
+"<update_restore>`."
+msgstr ""
+"Si vous devez revenir à la version précédente, voir :ref:`restaurer une "
+"sauvegarde <update_restore>`."
+
+#: ../installation/update.rst:19
 msgid ""
 "Updating from a 0.6x release is deprecated since Galette 1.3. It is not "
 "tested anymore (those releases are more than 15 years old!), and your "
@@ -59,7 +67,7 @@ msgstr ""
 "plus testé (ces versions ont plus de 15 ans !), et votre tentative peut "
 "échouer."
 
-#: ../installation/update.rst:19
+#: ../installation/update.rst:21
 msgid ""
 "If this is your case, you should first `migrate to Galette 0.7.8 <https://"
 "galette.eu/download/archives/galette-0.7.8.tar.bz2>`_; and do another "
@@ -69,11 +77,11 @@ msgstr ""
 "galette.eu/download/archives/galette-0.7.8.tar.bz2>`_ ; et faire une autre "
 "migration vers la dernière version."
 
-#: ../installation/update.rst:22
+#: ../installation/update.rst:24
 msgid "Updating files"
 msgstr "Mise à jour des fichiers"
 
-#: ../installation/update.rst:24
+#: ../installation/update.rst:26
 msgid ""
 "First, logout from your instance, and make sure to use a maintenance mode to "
 "prevent other users to reach the instance."
@@ -81,7 +89,7 @@ msgstr ""
 "D'abord, déconnectez vous de votre instance, et assurez-vous d'activer le "
 "mode maintenance pour que d'autres utilisateurs ne puissent y accéder."
 
-#: ../installation/update.rst:26
+#: ../installation/update.rst:28
 msgid ""
 "Galette has its own :ref:`maintenance mode <galettemodes>`: only the super "
 "administrator can log in. To enable it, add the ``define('GALETTE_MODE', "
@@ -96,7 +104,7 @@ msgstr ""
 "de sauvegarder la base de données, pour que personne ne modifie les données "
 "après la sauvegarde."
 
-#: ../installation/update.rst:28
+#: ../installation/update.rst:30
 msgid ""
 "Then, download latest Galette version and uncompress it in a "
 "new :ref:`installation directory <installationdir>`. For more information on "
@@ -108,7 +116,7 @@ msgstr ""
 "d'informations sur l'installation des fichiers, référez-vous à la "
 "section :ref:`préparation de l'installation <preparation>`."
 
-#: ../installation/update.rst:30
+#: ../installation/update.rst:32
 msgid ""
 "Put the new installation directory next to the current one - for example ``/"
 "var/www/galette-1.3.1`` beside ``/var/www/galette-1.3.0``. Do not copy new "
@@ -123,7 +131,7 @@ msgstr ""
 "les :ref:`permissions des fichiers <droitsfichiers>` sur le nouveau "
 "répertoire."
 
-#: ../installation/update.rst:32
+#: ../installation/update.rst:34
 msgid ""
 "Some directories keep data and/or configurations and should be copied back "
 "to the new instance:"
@@ -131,7 +139,7 @@ msgstr ""
 "Quelques répertoires conservent des données et/ou des informations de "
 "configuration et devraient être recopiés sur la nouvelle instance :"
 
-#: ../installation/update.rst:34
+#: ../installation/update.rst:36
 msgid ""
 "``config/config.inc.php``. If the file is present, the update reads "
 "everything from it - database password included - and never asks you for a "
@@ -144,7 +152,7 @@ msgstr ""
 "qu'il s'agit d'une mise à jour : elle offrirait une nouvelle installation à "
 "la place,"
 
-#: ../installation/update.rst:35
+#: ../installation/update.rst:37
 msgid ""
 "``config/encryption.key``, since Galette 2.0: without it, :ref:`stored "
 "secrets <stored_secrets>` such as the SMTP password cannot be read anymore,"
@@ -153,28 +161,28 @@ msgstr ""
 "les :ref:`secrets stockés <stored_secrets>` tels que le mot de passe SMTP ne "
 "peuvent plus être lus,"
 
-#: ../installation/update.rst:36
+#: ../installation/update.rst:38
 msgid "``data/photos`` your members photos and logos,"
 msgstr "``data/photos`` les photos de vos adhérents et vos logos,"
 
-#: ../installation/update.rst:37
+#: ../installation/update.rst:39
 msgid "``data/exports`` contains CSV exports,"
 msgstr "``data/exports`` contient les exports CSV,"
 
-#: ../installation/update.rst:38
+#: ../installation/update.rst:40
 msgid "``data/imports`` contains the CSV files uploaded to be imported,"
 msgstr "``data/imports`` contient les fichiers CSV envoyés pour être importés,"
 
-#: ../installation/update.rst:39
+#: ../installation/update.rst:41
 msgid "``data/files`` contains files from dynamic fields of type file,"
 msgstr ""
 "``data/files`` contient les fichiers des champs dynamiques de type fichier,"
 
-#: ../installation/update.rst:40
+#: ../installation/update.rst:42
 msgid "``data/attachments`` contains mailing attached documents."
 msgstr "``data/attachments`` contient les pièces jointes aux mailings."
 
-#: ../installation/update.rst:41
+#: ../installation/update.rst:43
 msgid ""
 "``data/documents`` contains the :ref:`documents <documents>` of the "
 "association,"
@@ -182,11 +190,11 @@ msgstr ""
 "``data/documents`` contient les :ref:`documents <documents>` de "
 "l'association,"
 
-#: ../installation/update.rst:42
+#: ../installation/update.rst:44
 msgid "``data/plugins`` remembers which plugins have been disabled,"
 msgstr "``data/plugins`` garde la trace des plugins désactivés,"
 
-#: ../installation/update.rst:43
+#: ../installation/update.rst:45
 msgid ""
 "``config/behavior.inc.php``, ``config/local_paths.inc.php``, ``config/"
 "local_acls.inc.php``, ``config/local_export_fields.inc.php`` and ``config/"
@@ -196,11 +204,21 @@ msgstr ""
 "local_acls.inc.php``, ``config/local_export_fields.inc.php`` et ``config/"
 "exports.yaml``, si vous avez créé l'un d'eux,"
 
-#: ../installation/update.rst:44
+#: ../installation/update.rst:46
 msgid "``lang/*_local_lang.php``, if you overrode some translations,"
 msgstr "``lang/*_local_lang.php``, si vous avez surchargé des traductions,"
 
-#: ../installation/update.rst:45
+#: ../installation/update.rst:47
+msgid ""
+"``config/local``, since Galette 2.0: :ref:`your own styles and scripts "
+"<local_files>`. In previous versions, they were in ``webroot/themes/"
+"default``: see :ref:`updating to Galette 2.0 <update_20>`,"
+msgstr ""
+"``config/local``, depuis Galette 2.0 : :ref:`vos propres styles et scripts "
+"<local_files>`. Dans les versions précédentes, ils étaient dans ``webroot/"
+"themes/default`` : voir :ref:`la mise à jour vers Galette 2.0 <update_20>`,"
+
+#: ../installation/update.rst:48
 msgid ""
 "``plugins`` your current plugins. It is a good idea to check if new plugins "
 "versions are available ;)"
@@ -208,7 +226,7 @@ msgstr ""
 "``plugins`` vos actuels plugins. C'est une bonne idée d'en profiter pour "
 "vérifier si de nouvelles versions de vos plugins sont disponibles ;)"
 
-#: ../installation/update.rst:47
+#: ../installation/update.rst:50
 msgid ""
 "Finally, change your web server configuration so it points to the ``galette/"
 "webroot`` directory of the new installation directory (see :ref:`web server "
@@ -223,7 +241,7 @@ msgstr ""
 "jour soit terminée : avec votre sauvegarde de base de données, c'est votre "
 "ticket de retour."
 
-#: ../installation/update.rst:51
+#: ../installation/update.rst:54
 msgid ""
 "If the new files are reached through the same path as the old ones (a "
 "symbolic link, for example), PHP may keep running the previous version from "
@@ -233,14 +251,14 @@ msgstr ""
 "lien symbolique, par exemple), PHP peut continuer à exécuter la version "
 "précédente depuis son cache, et Galette demande une mise à jour déjà faite."
 
-#: ../installation/update.rst:53
+#: ../installation/update.rst:56
 msgid ""
 "Reload PHP (PHP-FPM, or your web server) once the new files are in place."
 msgstr ""
 "Rechargez PHP (PHP-FPM, ou votre serveur web) une fois les nouveaux fichiers "
 "en place."
 
-#: ../installation/update.rst:55
+#: ../installation/update.rst:58
 msgid ""
 "Once files are updated, go to your Galette instance. It will ask you if "
 "needed to proceed to the update of your database."
@@ -248,7 +266,7 @@ msgstr ""
 "Une fois les fichiers mis à jour, allez sur votre instance de Galette. Elle "
 "vous demandera si besoin de procéder à la mise à jour de la base de données."
 
-#: ../installation/update.rst:57
+#: ../installation/update.rst:60
 msgid ""
 "If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/"
 "ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: "
@@ -261,7 +279,7 @@ msgstr ""
 "votre fichier de configuration et exécute une mise à jour, vous n'avez rien "
 "à choisir."
 
-#: ../installation/update.rst:59
+#: ../installation/update.rst:62
 msgid ""
 "Since Galette 1.3.6, you have to enter the code written in that file first, "
 "see :ref:`enabling the installer <enableinstaller>`."
@@ -269,20 +287,20 @@ msgstr ""
 "Depuis Galette 1.3.6, vous devez d'abord saisir le code écrit dans ce "
 "fichier, voir :ref:`activer l'installateur <enableinstaller>`."
 
-#: ../installation/update.rst:61
+#: ../installation/update.rst:64
 msgid "If it asks you nothing you're just done already ;)"
 msgstr "Si rien ne vous est demandé, c'est que c'est déjà bon ;)"
 
-#: ../installation/update.rst:67
+#: ../installation/update.rst:70
 msgid "Updating to Galette 2.0"
 msgstr "Mise à jour vers Galette 2.0"
 
-#: ../installation/update.rst:69
+#: ../installation/update.rst:72
 msgid "Some changes are made on update to Galette 2.0:"
 msgstr ""
 "Certains changements sont faits lors de la mise à jour vers Galette 2.0 :"
 
-#: ../installation/update.rst:71
+#: ../installation/update.rst:74
 msgid ""
 "**Roles**: the rights that were set from the preferences - members creation, "
 "and what groups managers can do on members, groups, mailings, exports, "
@@ -295,7 +313,7 @@ msgstr ""
 "transactions - deviennent des :ref:`rôles système <roles_upgrade>`, et sont "
 "retirés des préférences,"
 
-#: ../installation/update.rst:72
+#: ../installation/update.rst:75
 msgid ""
 "**Maps**: maps are now part of Galette, and take over the positions the maps "
 "plugin stored. That plugin cannot be enabled anymore: do not copy it to the "
@@ -306,7 +324,7 @@ msgstr ""
 "activé : ne le copiez pas dans le nouveau dossier d'installation. Voir "
 "les :ref:`cartes <maps>`,"
 
-#: ../installation/update.rst:73
+#: ../installation/update.rst:76
 msgid ""
 "**Two-factor authentication**: the *disabled* policy has been removed. "
 "Instances where it was selected switch to the *optional* one, see :ref:`two-"
@@ -316,7 +334,7 @@ msgstr ""
 "supprimée. Les instances où elle était choisie passent à la politique "
 "*facultative*, voir :ref:`l'authentification à deux facteurs <pref_2fa>`,"
 
-#: ../installation/update.rst:74
+#: ../installation/update.rst:77
 msgid ""
 "**Compulsory two-factor authentication**: it is always offered. The "
 "**Experimental features** tab of the advanced configuration, which allowed "
@@ -331,7 +349,7 @@ msgstr ""
 "cette fonctionnalité ne s'appliquait pas : elle redevient *facultative*, et "
 "le rapport de mise à jour le signale,"
 
-#: ../installation/update.rst:75
+#: ../installation/update.rst:78
 msgid ""
 "**Uploaded files**: documents, mailing attachments and files of dynamic "
 "fields are restricted to a list of :ref:`allowed extensions "
@@ -342,7 +360,7 @@ msgstr ""
 "autorisées <upload_extensions>`. Vérifiez qu'elle couvre les fichiers "
 "qu'utilise votre association,"
 
-#: ../installation/update.rst:76
+#: ../installation/update.rst:79
 msgid ""
 "**Currency**: amounts now have a currency, which an updated instance does "
 "not know. Choose it from the preferences; until then, amounts are displayed "
@@ -352,7 +370,7 @@ msgstr ""
 "jour ne connaît pas. Choisissez-la depuis les préférences ; d'ici là, les "
 "montants sont affichés sans devise. Voir :ref:`devise <pref_currency>`,"
 
-#: ../installation/update.rst:77
+#: ../installation/update.rst:80
 msgid ""
 "**Passwords**: strength is now how hard a password is to guess. A minimum "
 "length under 8 characters is raised to 8, the *none* and *very strong* "
@@ -371,7 +389,52 @@ msgstr ""
 "faite, vous pouvez changer ces réglages, voir les :ref:`règles de mot de "
 "passe <password_rules>`,"
 
-#: ../installation/update.rst:78
+#: ../installation/update.rst:81
+msgid ""
+"**Your own styles and scripts**: they are now in the ``config/local`` "
+"directory, see :ref:`local files <local_files>`. If you had created some of "
+"these files in ``webroot/themes/default``, copy them from your previous "
+"installation directory. The installer does not remind you of it: without "
+"them, your changes are just not applied."
+msgstr ""
+"**Vos propres styles et scripts** : ils sont maintenant dans le dossier "
+"``config/local``, voir :ref:`les fichiers locaux <local_files>`. Si vous "
+"aviez créé certains de ces fichiers dans ``webroot/themes/default``, copiez-"
+"les depuis votre ancien dossier d'installation. L'installateur ne vous le "
+"rappelle pas : sans eux, vos modifications ne sont tout simplement pas "
+"appliquées."
+
+#: ../installation/update.rst:83
+msgid ""
+"``galette_local.css`` becomes ``config/local/galette_local.classic.css``,"
+msgstr ""
+"``galette_local.css`` devient ``config/local/galette_local.classic.css``,"
+
+#: ../installation/update.rst:84
+msgid ""
+"``galette_print_local.css`` becomes ``config/local/"
+"galette_print_local.classic.css``,"
+msgstr ""
+"``galette_print_local.css`` devient ``config/local/"
+"galette_print_local.classic.css``,"
+
+#: ../installation/update.rst:85
+msgid "``tracking.js`` becomes ``config/local/tracking.js``."
+msgstr "``tracking.js`` devient ``config/local/tracking.js``."
+
+#: ../installation/update.rst:87
+msgid ""
+"Styles are renamed because they were written for the look of previous "
+"versions, now the *Classic* theme, which your instance keeps. If they use "
+"images or fonts, copy these files to ``config/local`` as well, and check "
+"their addresses."
+msgstr ""
+"Les styles sont renommés car ils ont été écrits pour l'apparence des "
+"versions précédentes, qui est maintenant le thème *Classic*, et que votre "
+"instance garde. S'ils utilisent des images ou des polices, copiez aussi ces "
+"fichiers dans ``config/local``, et vérifiez leurs adresses."
+
+#: ../installation/update.rst:89
 msgid ""
 "**PDF**: PDF files are generated with another library. PDF models from "
 "previous versions are kept as they are on update: check your :ref:`PDF "
@@ -382,7 +445,7 @@ msgstr ""
 "mise à jour : vérifiez que vos :ref:`modèles PDF <pdf_models>` s'affichent "
 "comme prévu."
 
-#: ../installation/update.rst:82
+#: ../installation/update.rst:93
 msgid ""
 "The SMTP password, the second factors and the signing secrets of webhooks "
 "are also encrypted during the update, with a key created in the ``config/"
@@ -395,7 +458,7 @@ msgstr ""
 "fichier en même temps que votre base de données**, voir :ref:`secrets "
 "stockés <stored_secrets>`."
 
-#: ../installation/update.rst:84
+#: ../installation/update.rst:95
 msgid ""
 "If the update report tells that the key could not be created, make the "
 "``config`` directory writable, then :ref:`encrypt the secrets from the "
@@ -405,11 +468,11 @@ msgstr ""
 "rendez le dossier ``config`` accessible en écriture, puis :ref:`chiffrez les "
 "secrets depuis la ligne de commande <cli_secrets>`."
 
-#: ../installation/update.rst:87
+#: ../installation/update.rst:98
 msgid "Updating database"
 msgstr "Mise à jour de la base de données"
 
-#: ../installation/update.rst:91
+#: ../installation/update.rst:102
 msgid ""
 "A new Galette release does not always need a database update: sometimes, "
 "updating the files is enough, even for a major release."
@@ -418,14 +481,14 @@ msgstr ""
 "la base de données : parfois, mettre à jour les fichiers suffit, même pour "
 "une version majeure."
 
-#: ../installation/update.rst:93
+#: ../installation/update.rst:104
 msgid ""
 "Galette will tell you if an update is needed, no need to \"force\" an update."
 msgstr ""
 "Galette vous dira qu'une mise à jour est nécessaire, pas la peine d'essayer "
 "de « forcer » une mise à jour."
 
-#: ../installation/update.rst:95
+#: ../installation/update.rst:106
 msgid ""
 "Update process is very similar to :doc:`Galette installation process "
 "<galette>`, with some steps that change. All is mostly transparent, "
@@ -435,11 +498,11 @@ msgstr ""
 "d'installation de Galette <galette>`, avec quelques étapes qui changent. "
 "Tout est assez transparent, des informations sont fournies à chaque étape."
 
-#: ../installation/update.rst:98
+#: ../installation/update.rst:109
 msgid "Database information"
 msgstr "Informations de la base de données"
 
-#: ../installation/update.rst:102
+#: ../installation/update.rst:113
 msgid ""
 "Database information are not asked anymore, and neither is the installation "
 "type."
@@ -447,7 +510,7 @@ msgstr ""
 "Les informations de base de données ne sont plus demandées nulle part, ni le "
 "type d'installation."
 
-#: ../installation/update.rst:104
+#: ../installation/update.rst:115
 msgid ""
 "The update reads the database type, host, port, name, user, password and "
 "table prefix from your configuration file, and goes straight to the access "
@@ -461,17 +524,17 @@ msgstr ""
 "pas être lu ou est incomplet - pour le remplir avec les mêmes informations "
 "qu'avant, le préfixe de table inclus."
 
-#: ../installation/update.rst:107
+#: ../installation/update.rst:118
 msgid "Previous version selection"
 msgstr "Sélection de la version précédente"
 
-#: ../installation/update.rst:111
+#: ../installation/update.rst:122
 msgid "When the version can be read from the database, this step is skipped."
 msgstr ""
 "Lorsque la version peut être lue de la base de données, cette étape est "
 "ignorée."
 
-#: ../installation/update.rst:113
+#: ../installation/update.rst:124
 msgid ""
 "Galette reads the version its database holds and updates from there. The "
 "step below is only displayed when that reading is not conclusive - which is "
@@ -485,7 +548,7 @@ msgstr ""
 "tenant la version n'existait pas encore. Sélectionnez la version depuis "
 "laquelle vous venez, celle que Galette a devinée est affichée en texte gras :"
 
-#: ../installation/update.rst:119
+#: ../installation/update.rst:130
 msgid ""
 "The step is also displayed when your database is already up to date, so you "
 "get a chance to stop before running the scripts again:"
@@ -494,24 +557,151 @@ msgstr ""
 "jour, vous obtenez donc une chance de s'arrêter avant de lancer les scripts "
 "à nouveau :"
 
-#: ../installation/update.rst:125
+#: ../installation/update.rst:136
 msgid "Once update scripts have run, a summary will be displayed."
 msgstr ""
 "Une fois que les scripts de mise à jour auront été exécutés, un "
 "récapitulatif sera affiché."
 
-#: ../installation/update.rst:129
+#: ../installation/update.rst:140
+msgid ""
+"What is left for you to do or check, such as choosing the currency, is "
+"listed above the summary, under **To be checked**."
+msgstr ""
+"Ce qu'il vous reste à faire ou à vérifier, comme choisir la devise, est "
+"listé au-dessus du résumé, sous **À vérifier**."
+
+#: ../installation/update.rst:144
 msgid ""
 "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgstr ""
 "Le fichier ``data/ENABLE_INSTALL`` est supprimé une fois la mise à jour "
 "terminée."
 
-#: ../installation/update.rst:134
+#: ../installation/update.rst:147
+msgid "If the update fails"
+msgstr "Si la mise à jour échoue"
+
+#: ../installation/update.rst:151
+msgid "The update stops at the first error, and can be started again."
+msgstr "La mise à jour s'arrête à la première erreur, et peut être relancée."
+
+#: ../installation/update.rst:153
+msgid ""
+"The summary tells which operation failed, and why. Fix the cause, then click "
+"on **Retry**. You can also close the page and open the installer again "
+"later: the update resumes where it stopped. Until it is complete, Galette "
+"keeps asking for it."
+msgstr ""
+"Le résumé indique quelle opération a échoué, et pourquoi. Corrigez la cause, "
+"puis cliquez sur **Réessayer**. Vous pouvez aussi fermer la page et rouvrir "
+"l'installateur plus tard : la mise à jour reprend là où elle s'est arrêtée. "
+"Tant qu'elle n'est pas terminée, Galette continue de la demander."
+
+#: ../installation/update.rst:155
+msgid ""
+"If it still fails, :ref:`restore your backup <update_restore>` to get your "
+"previous version back."
+msgstr ""
+"Si elle échoue encore, :ref:`restaurez votre sauvegarde <update_restore>` "
+"pour retrouver votre version précédente."
+
+#: ../installation/update.rst:158
+msgid "If the installer refuses to update"
+msgstr "Si l'installateur refuse la mise à jour"
+
+#: ../installation/update.rst:162
+msgid ""
+"Before changing anything, the installer checks where the database comes "
+"from. It refuses to go further in two cases:"
+msgstr ""
+"Avant toute modification, l'installateur vérifie d'où vient la base de "
+"données. Il refuse de continuer dans deux cas :"
+
+#: ../installation/update.rst:164
+msgid ""
+"**The database comes from a newer version of Galette**: the files you have "
+"installed are older than the database. Install the files of the newer "
+"version, or restore a backup that matches your files,"
+msgstr ""
+"**La base de données provient d'une version plus récente de Galette** : les "
+"fichiers que vous avez installés sont plus anciens que la base. Installez "
+"les fichiers de la version plus récente, ou restaurez une sauvegarde qui "
+"correspond à vos fichiers,"
+
+#: ../installation/update.rst:165
+msgid ""
+"**A backup has been restored over a more recent database**: tables of the "
+"newer version are still there, mixed with those of the backup. Restore the "
+"backup again, following all the steps below."
+msgstr ""
+"**Une sauvegarde a été restaurée par-dessus une base plus récente** : des "
+"tables de la version plus récente sont toujours là, mélangées à celles de la "
+"sauvegarde. Restaurez à nouveau la sauvegarde, en suivant toutes les étapes "
+"ci-dessous."
+
+#: ../installation/update.rst:170
+msgid "Restoring a backup"
+msgstr "Restaurer une sauvegarde"
+
+#: ../installation/update.rst:172
+msgid ""
+"An update cannot be undone: restoring the backup you made before it is the "
+"only way to go back. Everything entered in Galette since that backup is lost."
+msgstr ""
+"Une mise à jour ne peut pas être annulée : restaurer la sauvegarde faite "
+"juste avant est le seul moyen de revenir en arrière. Tout ce qui a été saisi "
+"dans Galette depuis cette sauvegarde est perdu."
+
+#: ../installation/update.rst:174
+msgid ""
+"A backup only replaces the tables it contains: those added by a newer "
+"version would remain. This is why the current tables must be removed first:"
+msgstr ""
+"Une sauvegarde ne remplace que les tables qu'elle contient : celles ajoutées "
+"par une version plus récente resteraient. C'est pourquoi il faut d'abord "
+"supprimer les tables actuelles :"
+
+#: ../installation/update.rst:176
+msgid ""
+"Make sure your backup is complete and readable, since the next step erases "
+"the current data."
+msgstr ""
+"Assurez-vous que votre sauvegarde est complète et lisible, car l'étape "
+"suivante efface les données actuelles."
+
+#: ../installation/update.rst:177
+msgid ""
+"Remove **all** the tables whose name starts with the prefix of Galette: "
+"``galette_``, unless you chose another one. It is the ``PREFIX_DB`` value of "
+"the ``config/config.inc.php`` file. If the database is only used by Galette, "
+"you can remove it and create an empty one instead."
+msgstr ""
+"Supprimez **toutes** les tables dont le nom commence par le préfixe de "
+"Galette : ``galette_``, sauf si vous en avez choisi un autre. C'est la "
+"valeur de ``PREFIX_DB`` dans le fichier ``config/config.inc.php``. Si la "
+"base de données ne sert qu'à Galette, vous pouvez la supprimer et en créer "
+"une vide à la place."
+
+#: ../installation/update.rst:178
+msgid "Restore the backup, with the tool you made it with."
+msgstr "Restaurez la sauvegarde, avec l'outil qui a servi à la faire."
+
+#: ../installation/update.rst:179
+msgid ""
+"To go back to the previous version, point your web server to the previous "
+"installation directory again. To update again, open the installer as "
+"explained above."
+msgstr ""
+"Pour revenir à la version précédente, faites à nouveau pointer votre serveur "
+"web vers l'ancien dossier d'installation. Pour refaire la mise à jour, "
+"ouvrez l'installateur comme expliqué plus haut."
+
+#: ../installation/update.rst:184
 msgid "After the update"
 msgstr "Après la mise à jour"
 
-#: ../installation/update.rst:136
+#: ../installation/update.rst:186
 msgid ""
 "Each plugin has its own database version. Once Galette is updated, open "
 "the :ref:`plugins management interface <plugins_managment>`:"
@@ -519,7 +709,7 @@ msgstr ""
 "Chaque plugin a sa propre version de base de données. Une fois Galette mis à "
 "jour, ouvrez la page de :ref:`gestion des plugins <plugins_managment>` :"
 
-#: ../installation/update.rst:138
+#: ../installation/update.rst:188
 msgid ""
 "a plugin marked as *Need update* runs its update scripts with its **Update** "
 "button. The ``plugins:install-db`` :ref:`command <cli_plugins>` does the "
@@ -529,7 +719,7 @@ msgstr ""
 "leur bouton **Mise à jour**. La :ref:`commande <cli_plugins>` "
 "``plugins:install-db`` fait de même en ligne de commande,"
 
-#: ../installation/update.rst:139
+#: ../installation/update.rst:189
 msgid ""
 "a plugin marked as *Incompatible with current version* is made for another "
 "Galette release: download a more recent version of it."
@@ -537,7 +727,7 @@ msgstr ""
 "un plugin marqué *Incompatible avec la version courante* est prévu pour une "
 "autre version de Galette : téléchargez-en une version plus récente."
 
-#: ../installation/update.rst:141
+#: ../installation/update.rst:191
 msgid ""
 "If you enabled the maintenance mode, remove the ``GALETTE_MODE`` line from "
 "the ``config/behavior.inc.php`` file of the new installation directory: it "
@@ -547,7 +737,7 @@ msgstr ""
 "du fichier ``config/behavior.inc.php`` du nouveau répertoire "
 "d'installation : il a été copié avec la configuration."
 
-#: ../installation/update.rst:143
+#: ../installation/update.rst:193
 msgid ""
 "Once everything works, you can remove the previous installation directory."
 msgstr ""
