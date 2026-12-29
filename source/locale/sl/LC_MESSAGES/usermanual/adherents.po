@@ -8,10 +8,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-23 03:45+0100\n"
+"POT-Creation-Date: 2026-12-29 11:14+0100\n"
 "PO-Revision-Date: 2026-12-24 04:12+0000\n"
-"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Jože Felicijan "
+"<felicijan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-members/sl/>\n"
 "Language: sl\n"
@@ -412,11 +412,19 @@ msgstr ""
 "skupine, ki jih upravlja. Uporabite ključa ``groups`` in ``groups_managed``, "
 "da obdržite te stolpce v datoteki ``local_export_fields.inc.php``."
 
-#: ../usermanual/adherents.rst:163
+#: ../usermanual/adherents.rst:162
+msgid ""
+"A `Parents` column follows, with the identifiers of the :ref:`parents "
+"<linkmembers>` of each member, separated with a pipe (``|``) as well. Its "
+"key is ``parents`` in the ``local_export_fields.inc.php`` file; the former "
+"``parent_id`` key still works."
+msgstr ""
+
+#: ../usermanual/adherents.rst:167
 msgid "E-Mailing"
 msgstr "Pošiljanje e-pošte"
 
-#: ../usermanual/adherents.rst:166
+#: ../usermanual/adherents.rst:170
 msgid ""
 "From Galette, you can send mailings to a selection of members. Each sent "
 "mailing is stored in order to be reused, so you can select a stored mailing "
@@ -428,7 +436,7 @@ msgstr ""
 "boste uporabili kot predlogo, pri čemer pridobite izbrani seznam članov, "
 "zadevo in vsebino pošte."
 
-#: ../usermanual/adherents.rst:168
+#: ../usermanual/adherents.rst:172
 msgid ""
 "To send a new mailing, select members from the list and then choose **Mail** "
 "in the **For the selection:** menu above the list. If some of selected "
@@ -440,11 +448,11 @@ msgstr ""
 "članov nima e-poštnega naslova, vam bo Galette predlagala tiskanje ustreznih "
 "nalepk."
 
-#: ../usermanual/adherents.rst:170
+#: ../usermanual/adherents.rst:174
 msgid "Selected members for mailing"
 msgstr "Izbrani člani za pošiljanje po pošti"
 
-#: ../usermanual/adherents.rst:177
+#: ../usermanual/adherents.rst:181
 msgid ""
 "The **Manage selected members** button lets you change the recipients from "
 "the mailing form: search a member by name or ID to add them, or remove one "
@@ -454,11 +462,11 @@ msgstr ""
 "obrazcu za pošiljanje: člana lahko poiščete po imenu ali ID-ju in ga dodate, "
 "oziroma ga s seznama odstranite. Spremembe se uveljavijo po potrditvi."
 
-#: ../usermanual/adherents.rst:179
+#: ../usermanual/adherents.rst:183
 msgid "Manage mailing recipients"
 msgstr "Upravljanje prejemnikov pošiljk"
 
-#: ../usermanual/adherents.rst:186
+#: ../usermanual/adherents.rst:190
 msgid ""
 "Mailings are always sent with the sender name and address set in "
 "the :ref:`email preferences <pref_email>`; they can no longer be changed "
@@ -468,7 +476,7 @@ msgstr ""
 "v :ref:`nastavitvah e-pošte <pref_email>`; teh podatkov ob samem pošiljanju "
 "sporočila ni več mogoče spremeniti."
 
-#: ../usermanual/adherents.rst:188
+#: ../usermanual/adherents.rst:192
 msgid ""
 "Once the subject has been filled, you can work on the contents. You can send "
 "email in text only, or in HTML (keep in mind sending HTML messages by mail "
@@ -479,7 +487,7 @@ msgstr ""
 "po pošti pogosto ni prava pot). Na voljo je preprost WYSIWYG urejevalnik "
 "HTML."
 
-#: ../usermanual/adherents.rst:190
+#: ../usermanual/adherents.rst:194
 msgid ""
 "Once the HTML editor is enabled, the checkbox to handle HTML tags is "
 "automatically checked, remember to check the box if you do not use the "
@@ -489,7 +497,7 @@ msgstr ""
 "samodejno potrdi. Ne pozabite potrditi polja, če urejevalnika ne "
 "uporabljate, vendar želite poslati HTML!"
 
-#: ../usermanual/adherents.rst:192
+#: ../usermanual/adherents.rst:196
 msgid ""
 "Even if Galette is able to send HTML emails, this is discouraged. Messages "
 "length will be way larger (for almost nothing), and some (like me!) read "
@@ -502,7 +510,7 @@ msgstr ""
 "Galette **vedno** zagotovil besedilno različico e-poštnih sporočil v obliki "
 "HTML."
 
-#: ../usermanual/adherents.rst:194
+#: ../usermanual/adherents.rst:198
 msgid ""
 "It is also possible to add attachments, just click on the `Add attachment` "
 "button in that attachments section. If your browser is compatible, you can "
@@ -516,7 +524,7 @@ msgstr ""
 "mapo, poimenovano z identifikatorjem pošiljanja (ki se samodejno določi na "
 "podlagi podatkov v zbirki podatkov)."
 
-#: ../usermanual/adherents.rst:197
+#: ../usermanual/adherents.rst:201
 msgid ""
 "Each attachment has a maximum size of its own, which you can :ref:`change "
 "from the advanced configuration <upload_sizes>` page."
@@ -524,7 +532,7 @@ msgstr ""
 "Vsaka priloga ima lastno največjo velikost, ki jo lahko :ref:`spremenite na "
 "strani za napredno konfiguracijo <upload_sizes>`."
 
-#: ../usermanual/adherents.rst:199
+#: ../usermanual/adherents.rst:203
 msgid ""
 "Only files whose extension is in the list of :ref:`allowed extensions "
 "<upload_extensions>` can be attached."
@@ -532,15 +540,15 @@ msgstr ""
 "Priložiti je mogoče le datoteke, katerih končnica je na "
 "seznamu :ref:`dovoljenih končnic <upload_extensions>`."
 
-#: ../usermanual/adherents.rst:201
+#: ../usermanual/adherents.rst:205
 msgid "`Preview` button let you preview your message before sending it."
 msgstr "Gumb »Predogled« vam omogoča predogled sporočila, preden ga pošljete."
 
-#: ../usermanual/adherents.rst:203
+#: ../usermanual/adherents.rst:207
 msgid "Preview message"
 msgstr "Predogled sporočila"
 
-#: ../usermanual/adherents.rst:208
+#: ../usermanual/adherents.rst:212
 msgid ""
 "Any started emailings will be stored in your session to be retrieved in the "
 "future. An icon will be displayed in pages titles when a mailing is in "
@@ -550,7 +558,7 @@ msgstr ""
 "Med pošiljanjem e-pošte bo v naslovih strani prikazana ikona, ki bo "
 "vsebovala povezavo do nje."
 
-#: ../usermanual/adherents.rst:210
+#: ../usermanual/adherents.rst:214
 msgid ""
 "If you want, you can cancel this mailing using the `Cancel mailing` button, "
 "it will be deleted from your session. If you want to store it for a longer "
@@ -562,11 +570,11 @@ msgstr ""
 "dodate gumb »Shrani«. Sporočilo bo nato shranjeno na seznam prejemnikov in "
 "ga boste lahko prevzeli pozneje."
 
-#: ../usermanual/adherents.rst:215
+#: ../usermanual/adherents.rst:219
 msgid "Sending large mailings"
 msgstr "Pošiljanje obsežnih pošiljk"
 
-#: ../usermanual/adherents.rst:219
+#: ../usermanual/adherents.rst:223
 msgid ""
 "By default, a mailing is a single message, sent right away, carrying every "
 "recipient in blind copy - but mail servers restrict what one message may "
@@ -576,7 +584,7 @@ msgstr ""
 "prejemnika v slepi kopiji - vendar poštni strežniki omejujejo, kaj lahko eno "
 "sporočilo nosi in kako hitro lahko pošljete."
 
-#: ../usermanual/adherents.rst:223
+#: ../usermanual/adherents.rst:227
 msgid ""
 "Using your \"personal\" SMTP provider is often not a good idea; dedicated "
 "services are better suited for large mailings."
@@ -584,11 +592,11 @@ msgstr ""
 "Uporaba \"osebnega\" ponudnika SMTP pogosto ni dobra ideja; namenske "
 "storitve so bolj primerne za velika sporočila."
 
-#: ../usermanual/adherents.rst:225
+#: ../usermanual/adherents.rst:229
 msgid "And you even may have limits on a dedicated service."
 msgstr "Morda imate celo omejitve glede namenske storitve."
 
-#: ../usermanual/adherents.rst:227
+#: ../usermanual/adherents.rst:231
 msgid ""
 "Galette :ref:`sending limits <mail_throttling>` changes what happens once "
 "you confirm the sending:"
@@ -596,7 +604,7 @@ msgstr ""
 "Galette :ref:`omejitve pošiljanja <mail_throttling>` spremeni, kaj se zgodi, "
 "ko potrdite pošiljanje:"
 
-#: ../usermanual/adherents.rst:229
+#: ../usermanual/adherents.rst:233
 msgid ""
 "with a **batch size** set, Galette splits the recipients into several "
 "messages of at most that size, and waits the configured delay between two of "
@@ -607,7 +615,7 @@ msgstr ""
 "sporočil največ te velikosti in počaka na konfigurirano zakasnitev med dvema "
 "od njih. Pošiljanje ostane sinhrono: potrditev pride, ko vse odide,"
 
-#: ../usermanual/adherents.rst:230
+#: ../usermanual/adherents.rst:234
 msgid ""
 "with an **hourly or daily limit** set, sending cannot be done in one go any "
 "more. Galette stores the mailing, queues one entry per recipient, and takes "
@@ -617,7 +625,7 @@ msgstr ""
 "naenkrat. Galette shrani pošto, postavi v čakalno vrsto en vnos na "
 "prejemnika in vas popelje na stran napredka."
 
-#: ../usermanual/adherents.rst:232
+#: ../usermanual/adherents.rst:236
 msgid ""
 "The progress page sends the mailing batch after batch and shows how far it "
 "is: recipients sent, remaining and failed, and what the quota has consumed "
@@ -627,11 +635,11 @@ msgstr ""
 "je: poslani prejemniki, preostali in neuspešni ter koliko je kvota doslej "
 "porabila. Pustite ga odprtega, dokler ne sporoči, da je bila pošta poslana."
 
-#: ../usermanual/adherents.rst:234
+#: ../usermanual/adherents.rst:238
 msgid "A mailing being sent, halfway through its queue"
 msgstr "Pošiljanje je poslano na polovici čakalne vrste"
 
-#: ../usermanual/adherents.rst:239
+#: ../usermanual/adherents.rst:243
 msgid ""
 "Nothing is lost if you close it, or if the quota runs out before the end: "
 "the queue is stored in database. The page then tells you sending will resume "
@@ -645,7 +653,7 @@ msgstr ""
 "znova odprete pošto, bodisi iz :ref:`drainerja, ki teče zunaj brskalnika "
 "<mailing_queue_cron>`."
 
-#: ../usermanual/adherents.rst:243
+#: ../usermanual/adherents.rst:247
 msgid ""
 "The progress page is the only thing a queued mailing *needs*. Galette "
 "proposes alternative methods to :ref:`drain the mail queue "
@@ -655,7 +663,7 @@ msgstr ""
 "vrsti. Galette predlaga alternativne metode za :ref:`izčrpavanje poštne "
 "čakalne vrste <mailing_queue_cron>`, ki jih resnično priporočamo ;-)"
 
-#: ../usermanual/adherents.rst:245
+#: ../usermanual/adherents.rst:249
 msgid ""
 "A queued mailing is stored in the history right away, and only counts as "
 "**sent** once its last recipient has left the queue."
@@ -663,11 +671,11 @@ msgstr ""
 "Pošiljka v čakalni vrsti se takoj shrani v zgodovino in se šteje kot "
 "**poslana** šele, ko zadnji prejemnik zapusti čakalno vrsto."
 
-#: ../usermanual/adherents.rst:248
+#: ../usermanual/adherents.rst:252
 msgid "Mailings history"
 msgstr "Zgodovina pošiljanja"
 
-#: ../usermanual/adherents.rst:250
+#: ../usermanual/adherents.rst:254
 msgid ""
 "When you start a mailing, it is stored into your session. Session ends when "
 "users log out, or on a server defined timeout. Mailing history stores the "
@@ -679,7 +687,7 @@ msgstr ""
 "Zgodovina pošiljanja shrani pošto v podatkovno bazo, kar zagotavlja, da bo v "
 "prihodnje vedno na voljo."
 
-#: ../usermanual/adherents.rst:252
+#: ../usermanual/adherents.rst:256
 msgid ""
 "Every sent mailing is stored into the database, and can be used as a "
 "template to write a new one. In this case, a new mailing will be created "
@@ -690,7 +698,7 @@ msgstr ""
 "ustvarjeno z uporabo podatkov iz zgodovine, prvotno sporočilo pa bo "
 "ohranjeno takšno, kot je."
 
-#: ../usermanual/adherents.rst:254
+#: ../usermanual/adherents.rst:258
 msgid ""
 "Mailings can be stored before they are sent. In this case, it is possible to "
 "continue it later. When you use history on a draft mailing, original entry "
@@ -700,7 +708,7 @@ msgstr ""
 "nadaljevati pozneje. Ko uporabite zgodovino za osnutek pošte, bo prvotni "
 "vnos ob pošiljanju zamenjan."
 
-#: ../usermanual/adherents.rst:256
+#: ../usermanual/adherents.rst:260
 msgid ""
 "When you use an existing history entry, here are the information that will "
 "be used:"
@@ -708,31 +716,31 @@ msgstr ""
 "Ko uporabite obstoječi vnos v zgodovino, bodo uporabljene naslednje "
 "informacije:"
 
-#: ../usermanual/adherents.rst:258
+#: ../usermanual/adherents.rst:262
 msgid "recipients,"
 msgstr "prejemniki,"
 
-#: ../usermanual/adherents.rst:259
+#: ../usermanual/adherents.rst:263
 msgid "attachments,"
 msgstr "priloge,"
 
-#: ../usermanual/adherents.rst:260
+#: ../usermanual/adherents.rst:264
 msgid "subject,"
 msgstr "predmet,"
 
-#: ../usermanual/adherents.rst:261
+#: ../usermanual/adherents.rst:265
 msgid "message,"
 msgstr "sporočilo,"
 
-#: ../usermanual/adherents.rst:262
+#: ../usermanual/adherents.rst:266
 msgid "html/text flag."
 msgstr "oznaka html/text."
 
-#: ../usermanual/adherents.rst:267
+#: ../usermanual/adherents.rst:271
 msgid "Public mailings"
 msgstr "Javna pošiljanja"
 
-#: ../usermanual/adherents.rst:271
+#: ../usermanual/adherents.rst:275
 msgid ""
 "A mailing is private by default: only its recipients receive it. You can "
 "also make it public, for example to let future members read the newsletters "
@@ -741,10 +749,10 @@ msgid ""
 msgstr ""
 "Pošiljka je privzeto zasebna: prejmejo jo le njeni prejemniki. Lahko pa jo "
 "tudi javno objavite – na primer zato, da si lahko novi člani preberejo "
-"glasila, poslana še preden so se pridružili. Javne pošiljke so navedene na "
-":ref:`javni strani <public_mailings_page>`."
+"glasila, poslana še preden so se pridružili. Javne pošiljke so navedene "
+"na :ref:`javni strani <public_mailings_page>`."
 
-#: ../usermanual/adherents.rst:273
+#: ../usermanual/adherents.rst:277
 msgid ""
 "To make a mailing public, turn on **Public mailing** below the message when "
 "you write it. It is displayed on the public page once it has been sent."
@@ -753,7 +761,7 @@ msgstr ""
 "**Javno sporočilo** pod vsebino sporočila. Ko je sporočilo poslano, se "
 "prikaže na javni strani."
 
-#: ../usermanual/adherents.rst:275
+#: ../usermanual/adherents.rst:279
 msgid ""
 "You can change your mind after the mailing has been sent, or publish an "
 "older one. In the mailings list, open the actions menu of the mailing, then "
@@ -765,7 +773,7 @@ msgstr ""
 "meni dejanj za izbrano sporočilo in izberite **Objavi** ali **Skrij**. V "
 "stolpcu **Javno** je razvidno, katera sporočila so javna."
 
-#: ../usermanual/adherents.rst:279
+#: ../usermanual/adherents.rst:283
 msgid ""
 "Attachments follow the message: when a mailing is public, anyone who can see "
 "the public page can download them. Check that neither the message nor the "
@@ -775,7 +783,7 @@ msgstr ""
 "vsakdo, ki ima dostop do javne strani. Preden sporočilo objavite, preverite, "
 "ali to ali priloge vsebujejo osebne podatke."
 
-#: ../usermanual/adherents.rst:281
+#: ../usermanual/adherents.rst:285
 msgid ""
 "Both the switch and the actions require the *Browse and delete sent "
 "mailings* :doc:`permission <roles>`. Without it, you can still send "
@@ -785,7 +793,7 @@ msgstr ""
 "in brisanje poslanih sporočil*. Brez njega lahko še vedno pošiljate "
 "sporočila, vendar so ta zasebna."
 
-#: ../usermanual/adherents.rst:283
+#: ../usermanual/adherents.rst:287
 msgid ""
 "A saved draft keeps your choice when you continue it later. When you use a "
 "sent mailing as a template, the new one is private, even if the original is "
@@ -795,11 +803,11 @@ msgstr ""
 "Če kot predlogo uporabite že poslano sporočilo, bo novo sporočilo zasebno, "
 "tudi če je bilo izvirno sporočilo javno."
 
-#: ../usermanual/adherents.rst:288
+#: ../usermanual/adherents.rst:292
 msgid "CSV imports"
 msgstr "Uvoz CSV-ja"
 
-#: ../usermanual/adherents.rst:290
+#: ../usermanual/adherents.rst:294
 msgid ""
 "It is possible to import member data from a predefined model. A default "
 "model is provided, but you can configure it to suit your needs, using the "
@@ -809,7 +817,7 @@ msgstr ""
 "privzeti model, vendar ga lahko konfigurirate glede na svoje potrebe z "
 "uporabo menija »Uvozi«."
 
-#: ../usermanual/adherents.rst:292
+#: ../usermanual/adherents.rst:296
 msgid ""
 "Contributions can be imported from the same page; see :ref:`contributions "
 "CSV import <contributions_csv_import>`."
@@ -817,11 +825,11 @@ msgstr ""
 "Prispevke je mogoče uvoziti z iste strani; glejte :ref:`uvoz prispevkov iz "
 "datoteke CSV <contributions_csv_import>`."
 
-#: ../usermanual/adherents.rst:295
+#: ../usermanual/adherents.rst:299
 msgid "Model"
 msgstr "Model"
 
-#: ../usermanual/adherents.rst:297
+#: ../usermanual/adherents.rst:301
 msgid ""
 "Import model defines fields and their order in a CSV file. When importing, "
 "current model will be used to check your CSV file integrity."
@@ -829,7 +837,7 @@ msgstr ""
 "Model uvoza določa polja in njihov vrstni red v datoteki CSV. Pri uvozu bo "
 "za preverjanje celovitosti datoteke CSV uporabljen trenutni model."
 
-#: ../usermanual/adherents.rst:299
+#: ../usermanual/adherents.rst:303
 msgid ""
 "To configure the model, click on the `Configure import model` button from "
 "the UI."
@@ -837,11 +845,11 @@ msgstr ""
 "Za konfiguracijo modela v uporabniškem vmesniku kliknite gumb `Configure "
 "import model`."
 
-#: ../usermanual/adherents.rst:301
+#: ../usermanual/adherents.rst:305
 msgid "Default import model"
 msgstr "Privzeti model uvoza"
 
-#: ../usermanual/adherents.rst:306
+#: ../usermanual/adherents.rst:310
 msgid ""
 "If proposed model is not ok for you, open the `Change model` tab and choose "
 "your fields:"
@@ -849,16 +857,16 @@ msgstr ""
 "Če predlagani model zate ni ustrezen, odpri zavihek `Spremeni model` in "
 "izberi svoja polja:"
 
-#: ../usermanual/adherents.rst:308
+#: ../usermanual/adherents.rst:312
 msgid "Import model configuration"
 msgstr "Uvozi konfiguracijo modela"
 
-#: ../usermanual/adherents.rst:313
+#: ../usermanual/adherents.rst:317
 msgid ""
 "Once you have selected your fields, click on the `Store new model` button."
 msgstr "Ko izberete polja, kliknite gumb »Shrani nov model«."
 
-#: ../usermanual/adherents.rst:315
+#: ../usermanual/adherents.rst:319
 msgid ""
 "Dynamic fields of the members can be imported as well, except file fields. "
 "A :ref:`repeatable field <dynamic_fields_repeat>` gets one column per value; "
@@ -868,7 +876,7 @@ msgstr ""
 "datoteke. :ref:`ponovljivo polje <dynamic_fields_repeat>` dobi en stolpec na "
 "vrednost; polje brez omejitve dobi 10 stolpcev."
 
-#: ../usermanual/adherents.rst:317
+#: ../usermanual/adherents.rst:321
 msgid ""
 "When in the current model tab, you can download an empty model from the "
 "`Generate empty CSV file` button. Of course, you can change model if you "
@@ -878,24 +886,24 @@ msgstr ""
 "CSV file` prenesete prazen model. Seveda lahko model po želji spremenite ali "
 "pa ga odstranite, s čimer povrnete privzeti model."
 
-#: ../usermanual/adherents.rst:322
+#: ../usermanual/adherents.rst:326
 msgid "Groups"
 msgstr "Skupine"
 
-#: ../usermanual/adherents.rst:326
+#: ../usermanual/adherents.rst:330
 msgid ""
 "Once at least one group exists, two more fields can be added to the model:"
 msgstr "Ko obstaja vsaj ena skupina, lahko modelu dodate še dve polji:"
 
-#: ../usermanual/adherents.rst:328
+#: ../usermanual/adherents.rst:332
 msgid "**Groups**: the groups the member belongs to,"
 msgstr "**Skupine**: skupine, ki jim član pripada,"
 
-#: ../usermanual/adherents.rst:329
+#: ../usermanual/adherents.rst:333
 msgid "**Managed groups**: the groups the member manages."
 msgstr "**Upravljane skupine**: skupine, ki jih upravlja član."
 
-#: ../usermanual/adherents.rst:331
+#: ../usermanual/adherents.rst:335
 msgid ""
 "Several groups are separated with a pipe (``|``) in the same cell, for "
 "example ``Section 33|Section 47``. A group can be named:"
@@ -903,11 +911,11 @@ msgstr ""
 "Več skupin je ločenih s črto (``|``) v isti celici, na primer ``Section 33|"
 "Section 47``. Skupina se lahko imenuje:"
 
-#: ../usermanual/adherents.rst:333
+#: ../usermanual/adherents.rst:337
 msgid "**by its name**, when no other group has the same name,"
 msgstr "**po imenu**, kadar nobena druga skupina nima enakega imena,"
 
-#: ../usermanual/adherents.rst:334
+#: ../usermanual/adherents.rst:338
 msgid ""
 "**by its full name** otherwise, with its parents, each followed by a slash "
 "surrounded by spaces, for example ``Federation / Section 33``."
@@ -915,7 +923,7 @@ msgstr ""
 "**s polnim imenom** sicer s svojimi starši, vsakemu sledi poševnica, obdana "
 "s presledki, na primer ``Federation / Section 33``."
 
-#: ../usermanual/adherents.rst:336
+#: ../usermanual/adherents.rst:340
 msgid ""
 "An unknown group, or a name several groups share, stops the import; the "
 "error message gives the line and, for a shared name, the full names to "
@@ -925,7 +933,26 @@ msgstr ""
 "napaki podaja vrstico in, za ime v skupni rabi, polna imena, med katerimi "
 "lahko izbirate. Prazna celica ne dodaja člana nobeni skupini."
 
-#: ../usermanual/adherents.rst:340
+#: ../usermanual/adherents.rst:345
+msgid "Parents"
+msgstr ""
+
+#: ../usermanual/adherents.rst:349
+msgid ""
+"Add the **Parents** field to the model to attach imported members to "
+"their :ref:`parents <linkmembers>`. The cell contains the identifiers of the "
+"parents, separated with a pipe (``|``), for example ``12|15``. An empty cell "
+"attaches the member to no parent."
+msgstr ""
+
+#: ../usermanual/adherents.rst:351
+msgid ""
+"Parents must already exist in Galette: import them first, then use their "
+"identifiers in a second file. An identifier that is not the one of a member, "
+"or a member who cannot be a parent, stops the import."
+msgstr ""
+
+#: ../usermanual/adherents.rst:355
 msgid ""
 "The header of a CSV export is translated, while the import only relies on "
 "columns order in the model: an exported file has to be adapted before it can "
@@ -935,11 +962,11 @@ msgstr ""
 "stolpcev v modelu: izvoženo datoteko je treba prilagoditi, preden jo je "
 "mogoče znova uvoziti."
 
-#: ../usermanual/adherents.rst:343
+#: ../usermanual/adherents.rst:358
 msgid "Import"
 msgstr "Uvoz"
 
-#: ../usermanual/adherents.rst:345
+#: ../usermanual/adherents.rst:360
 msgid ""
 "Once you have retrieved and filled the empty file, you have to send it using "
 "the form `Upload new file`. At this step, Galette will check your file "
@@ -952,7 +979,7 @@ msgstr ""
 "presega :ref:`največje dovoljene velikosti za uvoz <upload_sizes>` (privzeto "
 "2 meseca)."
 
-#: ../usermanual/adherents.rst:349
+#: ../usermanual/adherents.rst:364
 msgid ""
 "If you want to import a huge file, you can put it from your FTP client in "
 "the ``galette/data/imports`` directory, or split it into several smaller "
@@ -962,7 +989,7 @@ msgstr ""
 "imenik ``galette/data/imports`` ali pa jo razdelite na več manjših datotek, "
 "ki jih lahko uvozite eno za drugo."
 
-#: ../usermanual/adherents.rst:351
+#: ../usermanual/adherents.rst:366
 msgid ""
 "Sent files are listed in the `Existing files` section. You can show, remove "
 "or import it:"
@@ -970,11 +997,11 @@ msgstr ""
 "Poslane datoteke so navedene v razdelku »Obstoječe datoteke«. Lahko jih "
 "prikažete, odstranite ali uvozite:"
 
-#: ../usermanual/adherents.rst:353
+#: ../usermanual/adherents.rst:368
 msgid "Select and import file"
 msgstr "Izberite in uvozite datoteko"
 
-#: ../usermanual/adherents.rst:358
+#: ../usermanual/adherents.rst:373
 msgid ""
 "The `dry run` checkbox (checked per default) is designed to test your file "
 "data are valid (mandatory fields filled, data formatting is correct, ...) "
@@ -985,7 +1012,7 @@ msgstr ""
 "pravilno oblikovanje podatkov itd.), ne da bi se pri tem karkoli shranilo v "
 "bazo podatkov."
 
-#: ../usermanual/adherents.rst:362
+#: ../usermanual/adherents.rst:377
 msgid ""
 "When one line is incorrect, nothing from the file is stored in the database. "
 "Using the dry run first is still advised, to fix all errors before importing."
@@ -994,7 +1021,7 @@ msgstr ""
 "vedno priporočamo, da najprej uporabite suhi zagon, da odpravite vse napake "
 "pred uvozom."
 
-#: ../usermanual/adherents.rst:364
+#: ../usermanual/adherents.rst:379
 msgid ""
 "Galette displays error messages if something went wrong, in dry-run mode or "
 "not. A successful dry run says nothing has been stored."
@@ -1003,7 +1030,7 @@ msgstr ""
 "gre za poskusni zagon ali ne. Uspešen poskusni zagon pomeni, da ni bilo "
 "ničesar shranjeno."
 
-#: ../usermanual/adherents.rst:368
+#: ../usermanual/adherents.rst:383
 msgid ""
 "Rows with the same name as an existing member, or as a previous row of the "
 "file, are listed as well, compared as on the :ref:`member form "
@@ -1015,7 +1042,7 @@ msgstr ""
 "način kot v :ref:`obrazcu za člane <member_homonyms>`. Možnost **Vrstice z "
 "imenom, enakim imenu člana** določa, kako naj sistem ravna v takih primerih:"
 
-#: ../usermanual/adherents.rst:370
+#: ../usermanual/adherents.rst:385
 msgid ""
 "**Stop and list them**, the default: nothing is imported; each row is listed "
 "with the members or rows having the same name,"
@@ -1024,21 +1051,21 @@ msgstr ""
 "sporna vrstica je navedena skupaj s člani ali drugimi vrsticami, ki imajo "
 "enako ime,"
 
-#: ../usermanual/adherents.rst:371
+#: ../usermanual/adherents.rst:386
 msgid ""
 "**Skip them**: other rows are imported; skipped rows are listed, and counted,"
 msgstr ""
 "**Preskoči**: ostale vrstice se uvozijo; preskočene vrstice so navedene na "
 "seznamu in preštete,"
 
-#: ../usermanual/adherents.rst:372
+#: ../usermanual/adherents.rst:387
 msgid ""
 "**Import them anyway**: rows are imported as any other one, and still listed."
 msgstr ""
 "**Vseeno uvozi**: vrstice se uvozijo enako kot vse druge, vendar so kljub "
 "temu navedene na seznamu."
 
-#: ../usermanual/adherents.rst:374
+#: ../usermanual/adherents.rst:389
 msgid ""
 "A dry run behaves as the import would. Galette remembers your choice for the "
 "next imports. This choice is not offered when the check is turned off in "
@@ -1048,7 +1075,7 @@ msgstr ""
 "za prihodnje uvoze. Ta možnost ni na voljo, če je preverjanje izklopljeno "
 "v :ref:`nastavitvah <pref_parameters>`."
 
-#: ../usermanual/adherents.rst:378
+#: ../usermanual/adherents.rst:393
 msgid ""
 "You may see mandatory missing fields even if import is ok. This may happen "
 "when all the fields you set as required in Galette configuration are not "
@@ -1058,11 +1085,11 @@ msgstr ""
 "pride, če vsa polja, ki ste jih v konfiguraciji Galette nastavili kot "
 "obvezna, niso navedena v vašem modelu uvoza."
 
-#: ../usermanual/adherents.rst:383
+#: ../usermanual/adherents.rst:398
 msgid "Links between members"
 msgstr "Povezave med člani"
 
-#: ../usermanual/adherents.rst:387
+#: ../usermanual/adherents.rst:402
 msgid ""
 "You can link several members to a \"parent\" one. This may be used to store "
 "families for example, or members of a same company. You can access children "
@@ -1073,7 +1100,7 @@ msgstr ""
 "članov lahko dostopate iz nadrejenega člana, do nadrejenih pa iz podrejenih "
 "članov."
 
-#: ../usermanual/adherents.rst:389
+#: ../usermanual/adherents.rst:404
 msgid ""
 "You can add as many children as you want for a member, but a child cannot "
 "become a parent."
@@ -1081,7 +1108,7 @@ msgstr ""
 "Članu lahko dodate poljubno število otrok, vendar otrok ne more postati "
 "starš."
 
-#: ../usermanual/adherents.rst:391
+#: ../usermanual/adherents.rst:406
 msgid ""
 "Attaching a member to a parent, or detaching it, requires the *Manage "
 "members administrative information* permission, see :ref:`roles <roles>`."
@@ -1090,7 +1117,7 @@ msgstr ""
 "dovoljenje *Upravljanje administrativnih podatkov o članih*; "
 "glejte :ref:`vloge <roles>`."
 
-#: ../usermanual/adherents.rst:393
+#: ../usermanual/adherents.rst:408
 msgid ""
 "The other interesting point of this system is you can retrieve some "
 "information from the parent when sending mailings or labels. In the children "
@@ -1104,7 +1131,7 @@ msgstr ""
 "določa konfiguracija. Če kateri od teh podatkov manjka, bo pridobljen od "
 "nadrejenega elementa."
 
-#: ../usermanual/adherents.rst:395
+#: ../usermanual/adherents.rst:410
 msgid ""
 "Members without email addresses cannot use the \"retrieve password\" "
 "feature. This does not affect the uniqueness email constraint in the "
@@ -1114,11 +1141,93 @@ msgstr ""
 "geslo«. To ne vpliva na omejitev edinstvenosti e-poštnih naslovov v zbirki "
 "podatkov."
 
-#: ../usermanual/adherents.rst:400
+#: ../usermanual/adherents.rst:414
+msgid ""
+"A member can be attached to several parents, for example when they are "
+"separated. All parents are equal: each of them can see and change the card "
+"of the child. There is still a single level: a parent has no parent, and a "
+"child has no children."
+msgstr ""
+
+#: ../usermanual/adherents.rst:416
+msgid ""
+"The card of a member shows their **Parents** or their **Children**, with "
+"links to the cards you are allowed to see."
+msgstr ""
+
+#: ../usermanual/adherents.rst:418
+msgid ""
+"To change them, edit the member and click on the button beside the list. "
+"When the list is empty, use **Manage parents** or **Manage children** "
+"instead. A child can therefore be attached from its own form, or from the "
+"form of a parent. This also works when you create a member."
+msgstr ""
+
+#: ../usermanual/adherents.rst:420
+msgid "Parents in the card of a member being edited"
+msgstr ""
+
+#: ../usermanual/adherents.rst:425
+msgid "In the window that opens:"
+msgstr ""
+
+#: ../usermanual/adherents.rst:427
+msgid ""
+"to attach a member, search for them by name or ID, then click on **Add**,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:428
+msgid ""
+"to detach a member, click on the cross beside their name; **Cancel** keeps "
+"them attached."
+msgstr ""
+
+#: ../usermanual/adherents.rst:430
+msgid "Window to change the parents of a member"
+msgstr ""
+
+#: ../usermanual/adherents.rst:435
+msgid "Close the window, then **save the form**: nothing is stored before."
+msgstr ""
+
+#: ../usermanual/adherents.rst:437
+#, fuzzy
+#| msgid ""
+#| "Attaching a member to a parent, or detaching it, requires the *Manage "
+#| "members administrative information* permission, see :ref:`roles <roles>`."
+msgid ""
+"Those who do not have the *Manage members administrative information* "
+"permission, parents included, only see the lists."
+msgstr ""
+"Za dodajanje člana nadrejenemu elementu ali njegovo odstranitev je potrebno "
+"dovoljenje *Upravljanje administrativnih podatkov o članih*; "
+"glejte :ref:`vloge <roles>`."
+
+#: ../usermanual/adherents.rst:439
+msgid ""
+"When a member has no email or postal address, it is taken from the parent "
+"attached first, among those who have one. If the email address comes from a "
+"parent, the card says so: **Email of** is followed by the name of that "
+"parent."
+msgstr ""
+
+#: ../usermanual/adherents.rst:441
+msgid ""
+"The only parent of a member cannot be removed: detach the child first, or "
+"remove both together."
+msgstr ""
+
+#: ../usermanual/adherents.rst:443
+msgid ""
+"When you update Galette from a previous version, members remain attached to "
+"the parent they had."
+msgstr ""
+
+#: ../usermanual/adherents.rst:448
 msgid "Resetting a second factor"
 msgstr "Ponastavitev drugega faktorja"
 
-#: ../usermanual/adherents.rst:404
+#: ../usermanual/adherents.rst:452
 msgid ""
 "A member who lost the device computing their codes, and has "
 "no :ref:`recovery code <man_2fa>` left either, cannot log in anymore. From "
@@ -1137,7 +1246,7 @@ msgstr ""
 "in preostale obnovitvene kode se izbrišejo, član pa se nato prijavlja zgolj "
 "z geslom, dokler postopka dvofaktorske avtentikacije ponovno ne nastavi."
 
-#: ../usermanual/adherents.rst:406
+#: ../usermanual/adherents.rst:454
 msgid ""
 "A reset only ever goes downwards. Your own second factor is not reset from "
 "here -- use your own page, which asks for a code first, so that a session "
@@ -1151,7 +1260,7 @@ msgstr ""
 "sejo, ta faktor odstranil. Ponastavitev za člana osebja lahko izvede le "
 "administrator, ponastavitev za administratorja pa le superadministrator."
 
-#: ../usermanual/adherents.rst:410
+#: ../usermanual/adherents.rst:458
 msgid ""
 "Do check who is asking. Resetting a second factor removes a protection, and "
 "a phone call claiming to be a member is exactly how somebody would go about "
@@ -1163,11 +1272,11 @@ msgstr ""
 "lotil odstranitve enega. Reset je zapisan v zgodovini, kdo je to naredil in "
 "za koga."
 
-#: ../usermanual/adherents.rst:413
+#: ../usermanual/adherents.rst:461
 msgid "Impersonating"
 msgstr "Lažno predstavljanje"
 
-#: ../usermanual/adherents.rst:417
+#: ../usermanual/adherents.rst:465
 msgid ""
 "Some issues may be related to a particular account, because of its ACLs, "
 "groups, ... In this case, it is unfortunately frequent to see some "
@@ -1178,7 +1287,7 @@ msgstr ""
 "poverilnice poslane prek nezaščitenih e-poštnih sporočil; čemur se je res "
 "treba izogniti."
 
-#: ../usermanual/adherents.rst:419
+#: ../usermanual/adherents.rst:467
 msgid ""
 "As super administrator user, you will see an extra **Impersonate** entry in "
 "the actions menu (**⋮**) of the members list, allowing you to log in as "
