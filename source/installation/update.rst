@@ -121,7 +121,7 @@ Previous version selection
 
    When the version can be read from the database, this step is skipped.
 
-Galette reads the version its database holds and updates from there. The step below is only displayed when that reading is not conclusive - which is the case for a pre 0.7 database, since the table holding the version did not exist yet. Select the version you are coming from, the one Galette guessed is displayed as bold text:
+Galette reads the version its database holds and updates from there. The step below is only displayed when that version cannot be read. Select the version you are coming from:
 
 .. image:: ../_styles/static/images/installation/5_update_version_select.png
    :scale: 50%
