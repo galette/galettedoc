@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-22 18:54+0100\n"
+"POT-Creation-Date: 2026-12-29 11:14+0100\n"
 "PO-Revision-Date: 2026-12-21 08:38+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -234,6 +234,15 @@ msgstr ""
 
 #: ../usermanual/webhooks.rst:98
 msgid ""
+"Members carry a ``parents`` key: the list of the members they "
+"are :ref:`attached to <linkmembers>`, each with its identifier, such as "
+"``[{\"id\": 12}, {\"id\": 15}]``. The parent attached first comes first; the "
+"list is empty when the member has no parent. It is sent whatever the access "
+"rights are."
+msgstr ""
+
+#: ../usermanual/webhooks.rst:100
+msgid ""
 "Members fields follow the :ref:`core fields access rights <fields_acls>`: a "
 "field is sent only if a user with the webhook **data access level** - staff "
 "member or administrator - is allowed to see it. The password is never sent, "
@@ -245,7 +254,7 @@ msgstr ""
 "Lösenordet skickas aldrig, oavsett nivå. Välj den lägsta nivå som tjänsten "
 "faktiskt behöver."
 
-#: ../usermanual/webhooks.rst:100
+#: ../usermanual/webhooks.rst:102
 msgid ""
 "Since a webhook gives access to the data it sends, through its address and "
 "its deliveries log, a webhook whose access level is higher than yours is not "
@@ -257,7 +266,7 @@ msgstr ""
 "dig. En anställd med behörigheten **Hantera webhooks** ser och hanterar "
 "alltså bara webhooks på personalnivå."
 
-#: ../usermanual/webhooks.rst:102
+#: ../usermanual/webhooks.rst:104
 msgid ""
 "Data is filtered when the notification is queued. If the access level of a "
 "webhook is lowered afterwards, its notifications still waiting are given up "
@@ -268,7 +277,7 @@ msgstr ""
 "sedan sänks överges väntande aviseringar i stället för att skickas med data "
 "som webhooken inte längre får ta emot. Detta gäller även **Skicka igen**."
 
-#: ../usermanual/webhooks.rst:104
+#: ../usermanual/webhooks.rst:106
 msgid ""
 "Contributions and transactions carry their type and payment type labels as "
 "they are stored, not translated, and a short summary of the member they "
@@ -285,11 +294,11 @@ msgstr ""
 "för den borttagna medlemmen, eftersom inget annat finns kvar efter "
 "borttagningen."
 
-#: ../usermanual/webhooks.rst:106
+#: ../usermanual/webhooks.rst:108
 msgid "Requests also have the following headers:"
 msgstr "Begäranden har också följande huvuden:"
 
-#: ../usermanual/webhooks.rst:108
+#: ../usermanual/webhooks.rst:110
 msgid ""
 "**webhook-id**: an identifier of the notification. It stays the same when a "
 "notification is sent again, so the receiver can ignore one it already "
@@ -299,26 +308,26 @@ msgstr ""
 "aviseringen skickas igen, så att mottagaren kan ignorera en avisering som "
 "redan har hanterats,"
 
-#: ../usermanual/webhooks.rst:109
+#: ../usermanual/webhooks.rst:111
 msgid ""
 "**webhook-timestamp**: when the request was signed, as a Unix timestamp,"
 msgstr ""
 "**webhook-timestamp**: tidpunkten då begäran signerades, som Unix-"
 "tidsstämpel,"
 
-#: ../usermanual/webhooks.rst:110
+#: ../usermanual/webhooks.rst:112
 msgid "**webhook-signature**: the signature of the request,"
 msgstr "**webhook-signature**: begärans signatur,"
 
-#: ../usermanual/webhooks.rst:111
+#: ../usermanual/webhooks.rst:113
 msgid "**User-Agent**: ``Galette/`` followed by the Galette version."
 msgstr "**User-Agent**: ``Galette/`` följt av Galettes version."
 
-#: ../usermanual/webhooks.rst:116
+#: ../usermanual/webhooks.rst:118
 msgid "Checking signatures"
 msgstr "Kontrollera signaturer"
 
-#: ../usermanual/webhooks.rst:118
+#: ../usermanual/webhooks.rst:120
 msgid ""
 "Requests are signed following the `Standard Webhooks <https://"
 "www.standardwebhooks.com/>`_ specification, and libraries checking them "
@@ -332,7 +341,7 @@ msgstr ""
 "bör avvisa varje begäran vars signatur inte stämmer, liksom begäranden som "
 "signerades för mer än några minuter sedan."
 
-#: ../usermanual/webhooks.rst:120
+#: ../usermanual/webhooks.rst:122
 msgid ""
 "Without such a library, the check goes as follows: the secret is the part "
 "after ``whsec_``, base64 decoded. The signature is the base64 encoded HMAC-"
@@ -344,7 +353,7 @@ msgstr ""
 "värdena för ``webhook-id``, ``webhook-timestamp`` och den råa kroppen, "
 "sammanfogade med punkter och med prefixet ``v1,``. I PHP:"
 
-#: ../usermanual/webhooks.rst:143
+#: ../usermanual/webhooks.rst:145
 msgid ""
 "Use the raw body exactly as received: decoding then encoding JSON again "
 "changes it, and the signature no longer matches."
@@ -352,11 +361,11 @@ msgstr ""
 "Använd den råa kroppen precis som den togs emot. Om JSON avkodas och sedan "
 "kodas igen ändras den, och signaturen stämmer inte längre."
 
-#: ../usermanual/webhooks.rst:146
+#: ../usermanual/webhooks.rst:148
 msgid "Deliveries and retries"
 msgstr "Leveranser och nya försök"
 
-#: ../usermanual/webhooks.rst:148
+#: ../usermanual/webhooks.rst:150
 msgid ""
 "A notification is delivered when the service answers with a ``2xx`` status "
 "code. Any other answer, no answer within 5 seconds, or a redirection - "
@@ -370,7 +379,7 @@ msgstr ""
 "minut, 5 minuter, 30 minuter, 2 timmar och sedan 8 timmar efter föregående "
 "försök. Efter 6 misslyckade försök ger Galette upp."
 
-#: ../usermanual/webhooks.rst:150
+#: ../usermanual/webhooks.rst:152
 msgid ""
 "A ``410 Gone`` answer means the service no longer wants notifications: "
 "Galette deactivates the webhook right away. Activate it again from its form "
@@ -380,7 +389,7 @@ msgstr ""
 "Galette inaktiverar omedelbart webhooken. Aktivera den igen via formuläret "
 "vid behov."
 
-#: ../usermanual/webhooks.rst:152
+#: ../usermanual/webhooks.rst:154
 msgid ""
 "The **Deliveries** page of each webhook lists the last notifications, with "
 "their status, the last answer received, the number of attempts and the data "
@@ -389,7 +398,7 @@ msgstr ""
 "På sidan **Leveranser** för varje webhook listas de senaste aviseringarna "
 "med status, senast mottagna svar, antal försök och skickade data:"
 
-#: ../usermanual/webhooks.rst:154
+#: ../usermanual/webhooks.rst:156
 msgid ""
 "**Send a test event**: sends a ``webhook.ping`` event right away, and tells "
 "whether it was delivered. Handy to check the address and the signature check "
@@ -399,7 +408,7 @@ msgstr ""
 "``webhook.ping`` och visar om den levererades. Det är användbart för att "
 "kontrollera adressen och mottagarens signaturkontroll,"
 
-#: ../usermanual/webhooks.rst:155
+#: ../usermanual/webhooks.rst:157
 msgid ""
 "**Send again**: sends a notification again right away, failed or not, with "
 "the same ``webhook-id``."
@@ -407,7 +416,7 @@ msgstr ""
 "**Skicka igen**: skickar genast en avisering igen, oavsett om den "
 "misslyckades, med samma ``webhook-id``."
 
-#: ../usermanual/webhooks.rst:157
+#: ../usermanual/webhooks.rst:159
 msgid ""
 "An inactive webhook does not receive new notifications. Those already "
 "waiting are kept, and sent once it is activated again. **Send a test event** "
@@ -417,11 +426,11 @@ msgstr ""
 "behålls och skickas när den aktiveras igen. **Skicka en testhändelse** och "
 "**Skicka igen** fungerar även för en inaktiv webhook."
 
-#: ../usermanual/webhooks.rst:159
+#: ../usermanual/webhooks.rst:161
 msgid "Webhook deliveries"
 msgstr "Webhook-leveranser"
 
-#: ../usermanual/webhooks.rst:164
+#: ../usermanual/webhooks.rst:166
 msgid ""
 "Delivered and failed notifications are removed 30 days after their last "
 "attempt, each time notifications are sent, at the end of a request "
@@ -431,11 +440,11 @@ msgstr ""
 "försök, varje gång aviseringar skickas, vid slutet av en begäran "
 "eller :ref:`i bakgrunden <webhooks_cron>`."
 
-#: ../usermanual/webhooks.rst:169
+#: ../usermanual/webhooks.rst:171
 msgid "Sending in the background"
 msgstr "Skicka i bakgrunden"
 
-#: ../usermanual/webhooks.rst:171
+#: ../usermanual/webhooks.rst:173
 msgid ""
 "Galette only stores notifications while it records a change, and sends them "
 "afterwards: a failing service never prevents a change from being recorded."
@@ -444,7 +453,7 @@ msgstr ""
 "efteråt. En tjänst som inte fungerar hindrar aldrig att en ändring "
 "registreras."
 
-#: ../usermanual/webhooks.rst:173
+#: ../usermanual/webhooks.rst:175
 msgid ""
 "Per default, notifications are sent at the end of the request that recorded "
 "the change:"
@@ -452,7 +461,7 @@ msgstr ""
 "Som standard skickas aviseringar i slutet av begäran som registrerade "
 "ändringen:"
 
-#: ../usermanual/webhooks.rst:175
+#: ../usermanual/webhooks.rst:177
 msgid ""
 "when PHP runs with PHP-FPM, the page goes to the browser first, then up to 5 "
 "notifications due are sent - those waiting for a new attempt included. "
@@ -462,7 +471,7 @@ msgstr ""
 "skickas upp till 5 aviseringar som ska skickas, även de som väntar på ett "
 "nytt försök. Försök görs alltså nästa gång något ändras,"
 
-#: ../usermanual/webhooks.rst:176
+#: ../usermanual/webhooks.rst:178
 msgid ""
 "otherwise, the page waits until the notifications of that change are sent, "
 "and those waiting for a new attempt are never sent again."
@@ -470,7 +479,7 @@ msgstr ""
 "annars väntar sidan tills aviseringarna för ändringen har skickats, och de "
 "som väntar på ett nytt försök skickas aldrig igen."
 
-#: ../usermanual/webhooks.rst:178
+#: ../usermanual/webhooks.rst:180
 msgid ""
 "In both cases, Galette starts no new notification after 10 seconds. Those "
 "left are sent by the next requests that record a change with PHP-FPM, and "
@@ -480,7 +489,7 @@ msgstr ""
 "återstående skickas av nästa begäran som registrerar en ändring med PHP-FPM, "
 "och annars enbart av cron-uppgiften."
 
-#: ../usermanual/webhooks.rst:180
+#: ../usermanual/webhooks.rst:182
 msgid ""
 "When notifications should have been sent for more than 15 minutes, the "
 "webhooks list shows a warning: this usually means the cron task is needed, "
@@ -490,24 +499,24 @@ msgstr ""
 "varning i listan över webhooks. Det betyder oftast att cron-uppgiften behövs "
 "och inte är schemalagd."
 
-#: ../usermanual/webhooks.rst:182
+#: ../usermanual/webhooks.rst:184
 msgid "For regular attempts, schedule a cron task:"
 msgstr "För regelbundna försök, schemalägg en cron-uppgift:"
 
-#: ../usermanual/webhooks.rst:188
+#: ../usermanual/webhooks.rst:190
 msgid ""
 "Or use the console command, :doc:`from the command line </command-line>`:"
 msgstr ""
 "Eller använd konsolkommandot, :doc:`från kommandoraden </command-line>`:"
 
-#: ../usermanual/webhooks.rst:194
+#: ../usermanual/webhooks.rst:196
 msgid ""
 "The :ref:`cron command <cli_cron>` sends them as well, along with the other "
 "scheduled tasks of Galette: a single cron task is then enough for the whole "
 "instance."
 msgstr ""
 
-#: ../usermanual/webhooks.rst:196
+#: ../usermanual/webhooks.rst:198
 msgid ""
 "Then set ``pref_webhooks_cron`` from the :ref:`advanced configuration "
 "<advanced_config>`: Galette stops sending at the end of requests, and leaves "
@@ -517,7 +526,7 @@ msgstr ""
 "<advanced_config>`. Galette slutar skicka vid slutet av begäranden och "
 "överlåter allt till cron-uppgiften."
 
-#: ../usermanual/webhooks.rst:198
+#: ../usermanual/webhooks.rst:200
 msgid ""
 "The command ends in error when it gave up on a notification during its run - "
 "after its last failed attempt - so that a monitored cron task reports it."
@@ -526,11 +535,11 @@ msgstr ""
 "efter dess senaste misslyckade försök, så att en övervakad cron-uppgift "
 "rapporterar det."
 
-#: ../usermanual/webhooks.rst:203
+#: ../usermanual/webhooks.rst:205
 msgid "Local services"
 msgstr "Lokala tjänster"
 
-#: ../usermanual/webhooks.rst:205
+#: ../usermanual/webhooks.rst:207
 msgid ""
 "Galette refuses webhooks to loopback, private, link-local or reserved "
 "addresses, such as ``127.0.0.1``, ``localhost``, ``192.168.1.10`` or "
@@ -548,7 +557,7 @@ msgstr ""
 "början av deras svar i leveransloggen. Adresser kontrolleras när webhooken "
 "sparas och igen innan varje avisering skickas."
 
-#: ../usermanual/webhooks.rst:207
+#: ../usermanual/webhooks.rst:209
 msgid ""
 "A webhook stored inactive with its address unchanged is not checked again: a "
 "webhook whose address is no longer accepted can still be deactivated."
@@ -557,7 +566,7 @@ msgstr ""
 "kontrolleras inte igen. En webhook vars adress inte längre godtas kan därmed "
 "fortfarande inaktiveras."
 
-#: ../usermanual/webhooks.rst:209
+#: ../usermanual/webhooks.rst:211
 msgid ""
 "If the receiving service runs on the same server or the same private network "
 "- an automation tool installed next to Galette, for instance - set "
@@ -571,7 +580,7 @@ msgstr ""
 "<advanced_config>`. Gör det bara om alla som kan hantera webhooks också får "
 "nå dessa tjänster."
 
-#: ../usermanual/webhooks.rst:213
+#: ../usermanual/webhooks.rst:215
 msgid ""
 "Webhooks ignore proxies, such as those set with the ``HTTPS_PROXY`` or "
 "``HTTP_PROXY`` environment variables: a proxy resolves the address of the "
