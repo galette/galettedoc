@@ -14,11 +14,11 @@ You have to follow some preparation steps for Galette installation. The way to g
 Archive contents
 ================
 
-The archive contains a single ``galette-1.3.5`` directory, laid out as follows:
+The archive contains a single ``galette-1.3.7`` directory, laid out as follows:
 
 ::
 
-   galette-1.3.5/
+   galette-1.3.7/
    ├── bin/
    │   └── console        command line interface
    ├── galette/           the application itself
@@ -43,7 +43,7 @@ What you have to copy on your server:
 Installation directory
 ======================
 
-The :ref:`installation example <installation>` extracts the archive in ``/var/www/galette-1.3.5``. This directory, which holds ``bin`` and ``galette``, is called the **installation directory** in this documentation. Unless stated otherwise, paths such as ``config`` or ``data`` are relative to its |folder| ``galette`` subdirectory: ``data`` stands for ``/var/www/galette-1.3.5/galette/data``.
+The :ref:`installation example <installation>` extracts the archive in ``/var/www/galette-1.3.7``. This directory, which holds ``bin`` and ``galette``, is called the **installation directory** in this documentation. Unless stated otherwise, paths such as ``config`` or ``data`` are relative to its |folder| ``galette`` subdirectory: ``data`` stands for ``/var/www/galette-1.3.7/galette/data``.
 
 Keeping the version in the directory name is not mandatory, but it makes updates easier: each release gets its own directory, next to the previous one. Updating consists in copying your configuration and data into the new directory, then pointing the web server to it - the previous version stays untouched until you remove it. See :doc:`update <update>`.
 
@@ -122,7 +122,7 @@ Galette installation may consist in copying a complete directory to a location t
 
 It is possible to limit that by exposing only the ``webroot`` directory. All other directories are more safe: it is not possible to reach them from the web server!
 
-The examples below use ``/var/www/galette-1.3.5`` as :ref:`installation directory <installationdir>`.
+The examples below use ``/var/www/galette-1.3.7`` as :ref:`installation directory <installationdir>`.
 
 .. warning::
 
@@ -147,8 +147,8 @@ Here is a virtual host configuration example, including the hide of `index.php`:
        #SSLCertificateChainFile /etc/pki/tls/certs/galette.localhost.chain.crt
        #SSLCertificateKeyFile /etc/pki/tls/private/galette.localhost.key
 
-       DocumentRoot /var/www/galette-1.3.5/galette/webroot/
-       <Directory /var/www/galette-1.3.5/galette/webroot/>
+       DocumentRoot /var/www/galette-1.3.7/galette/webroot/
+       <Directory /var/www/galette-1.3.7/galette/webroot/>
            RewriteEngine On
            #You may need to set RewriteBase if you setup
            #rewriting in a .htaccess file for example.
@@ -175,7 +175,7 @@ Nginx would be:
 
        server_name galette.localhost;
 
-       root /var/www/galette-1.3.5/galette/webroot;
+       root /var/www/galette-1.3.7/galette/webroot;
 
        index index.html index.php;
 
@@ -212,8 +212,8 @@ An alternative secured configuration, if you do not have a specific subdomain fo
 
        DocumentRoot /var/www/mydomain.tld
 
-       Alias /mygalette/ /var/www/galette-1.3.5/galette/webroot/
-       <Directory /var/www/galette-1.3.5/galette/webroot/>
+       Alias /mygalette/ /var/www/galette-1.3.7/galette/webroot/
+       <Directory /var/www/galette-1.3.7/galette/webroot/>
            RewriteEngine On
            #You need to set RewriteBase to Alias path
            RewriteBase /mygalette/
@@ -235,7 +235,7 @@ As an example, on `Fedora <https://fedoraproject.org>`_, you will run (as root):
 
 ::
 
-   # cd /var/www/galette-1.3.5/galette/
+   # cd /var/www/galette-1.3.7/galette/
    # chown -R apache:apache config data
 
 Under `Debian <https://debian.org/>`_, we'll replace ``apache:apache`` with ``www-data:www-data``.
@@ -244,9 +244,9 @@ On SELinux enabled systems, we'll also add:
 
 ::
 
-   # semanage fcontext -a -t httpd_sys_rw_content_t '/var/www/galette-1.3.5/galette/config(/.*)?'
-   # semanage fcontext -a -t httpd_sys_rw_content_t '/var/www/galette-1.3.5/galette/data(/.*)?'
-   # restorecon -R -v /var/www/galette-1.3.5/
+   # semanage fcontext -a -t httpd_sys_rw_content_t '/var/www/galette-1.3.7/galette/config(/.*)?'
+   # semanage fcontext -a -t httpd_sys_rw_content_t '/var/www/galette-1.3.7/galette/data(/.*)?'
+   # restorecon -R -v /var/www/galette-1.3.7/
 
 You will also have to authorize webserver to connect to the network, with a SELinux boolean:
 
