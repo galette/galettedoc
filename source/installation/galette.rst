@@ -40,6 +40,10 @@ When the page is reloaded, Galette writes a random code in the file. Read it on 
 
    $ cat /path/to/galette/data/ENABLE_INSTALL
 
+.. image:: ../_styles/static/images/installation/2bis_installation_code.png
+   :scale: 50%
+   :align: center
+
 If the file remains empty, or if you cannot read it, replace it with a file of the same name that holds a code of your own, at least 8 characters long and hard to guess.
 
 As long as the file is there, administrators see a message on every page of Galette.
