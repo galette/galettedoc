@@ -157,6 +157,10 @@ Per default, CSV export for a members selection will provide same fields as the 
 
 The export ends with two columns listing the groups of each member: `Groups` and `Managed groups`. Groups are written with their full name (``Parent / Child``) and separated with a pipe (``|``), the format the :ref:`import <csv_imports_groups>` expects. Users whose roles are granted for some groups only see those groups. Use the ``groups`` and ``groups_managed`` keys to keep those columns in the ``local_export_fields.inc.php`` file.
 
+.. versionadded:: 2.0.0
+
+A `Parents` column follows, with the identifiers of the :ref:`parents <linkmembers>` of each member, separated with a pipe (``|``) as well. Its key is ``parents`` in the ``local_export_fields.inc.php`` file; the former ``parent_id`` key still works.
+
 .. _emailing:
 
 E-Mailing
@@ -335,6 +339,17 @@ Several groups are separated with a pipe (``|``) in the same cell, for example `
 
 An unknown group, or a name several groups share, stops the import; the error message gives the line and, for a shared name, the full names to choose from. An empty cell attaches the member to no group.
 
+.. _csv_imports_parents:
+
+Parents
+^^^^^^^
+
+.. versionadded:: 2.0.0
+
+Add the **Parents** field to the model to attach imported members to their :ref:`parents <linkmembers>`. The cell contains the identifiers of the parents, separated with a pipe (``|``), for example ``12|15``. An empty cell attaches the member to no parent.
+
+Parents must already exist in Galette: import them first, then use their identifiers in a second file. An identifier that is not the one of a member, or a member who cannot be a parent, stops the import.
+
 .. note::
 
    The header of a CSV export is translated, while the import only relies on columns order in the model: an exported file has to be adapted before it can be imported again.
@@ -393,6 +408,39 @@ Attaching a member to a parent, or detaching it, requires the *Manage members ad
 The other interesting point of this system is you can retrieve some information from the parent when sending mailings or labels. In the children members, email and postal addresses automatically become optional, whatever the configuration says. If any of those information is missing, it will be retrieved from the parent.
 
 .. note:: Members without email addresses cannot use the "retrieve password" feature. This does not affect the uniqueness email constraint in the database.
+
+.. versionchanged:: 2.0.0
+
+A member can be attached to several parents, for example when they are separated. All parents are equal: each of them can see and change the card of the child. There is still a single level: a parent has no parent, and a child has no children.
+
+The card of a member shows their **Parents** or their **Children**, with links to the cards you are allowed to see.
+
+To change them, edit the member and click on the button beside the list. When the list is empty, use **Manage parents** or **Manage children** instead. A child can therefore be attached from its own form, or from the form of a parent. This also works when you create a member.
+
+.. image:: ../_styles/static/images/usermanual/member_parents.png
+   :scale: 50%
+   :align: center
+   :alt: Parents in the card of a member being edited
+
+In the window that opens:
+
+* to attach a member, search for them by name or ID, then click on **Add**,
+* to detach a member, click on the cross beside their name; **Cancel** keeps them attached.
+
+.. image:: ../_styles/static/images/usermanual/member_parents_edit.png
+   :scale: 50%
+   :align: center
+   :alt: Window to change the parents of a member
+
+Close the window, then **save the form**: nothing is stored before.
+
+Those who do not have the *Manage members administrative information* permission, parents included, only see the lists.
+
+When a member has no email or postal address, it is taken from the parent attached first, among those who have one. If the email address comes from a parent, the card says so: **Email of** is followed by the name of that parent.
+
+The only parent of a member cannot be removed: detach the child first, or remove both together.
+
+When you update Galette from a previous version, members remain attached to the parent they had.
 
 .. _member_2fa_reset:
 
