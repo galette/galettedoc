@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-25 11:37+0100\n"
+"POT-Creation-Date: 2026-12-30 14:52+0100\n"
 "PO-Revision-Date: 2025-10-13 09:07+0000\n"
 "Last-Translator: Marco Ciampa <ciampix@posteo.net>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/galette/doc-"
@@ -393,90 +393,114 @@ msgid ""
 msgstr ""
 
 #: ../installation/galette.rst:172
-msgid "Telemetry"
-msgstr "Telemetria"
-
-#: ../installation/galette.rst:174
-msgid ""
-"To know more about Galette installed instances, we try to collect anonymous "
-"telemetry data. You can also register as a Galette user :)"
-msgstr ""
-"Per saperne di più sulle istanze installate di Galette, raccogliamo dati di "
-"telemetria anonimi. Ci si può anche registrare come utente Galette :)"
-
-#: ../installation/galette.rst:182
 msgid "Initialize"
 msgstr "Inizializza"
 
+#: ../installation/galette.rst:176
+msgid ""
+"Initialization starts along with the previous step: it is no longer a step "
+"to confirm, and neither is telemetry."
+msgstr ""
+
 # 20bd677763c64af2bd7b2a776f88b5e1
-#: ../installation/galette.rst:184
+#: ../installation/galette.rst:178
 #, fuzzy
 #| msgid ""
 #| "The last step will write the configuration file if needed, and initialize "
 #| "some values in your fresh database, as exemple:"
 msgid ""
-"The last step will write the configuration file if needed, remove the "
-"``ENABLE_INSTALL`` file, and initialize some values in your fresh database, "
-"for example:"
+"Click on **Install** below the admin parameters: Galette writes the "
+"configuration file, then initializes some values in your fresh database, for "
+"example:"
 msgstr ""
 "L'ultimo passo scriverà il file di configurazione e inizializzerà alcuni "
 "valori nel nuovo database, per esempio:"
 
 # 06338ed4c31a4bf68b472a13b5d7ee16
-#: ../installation/galette.rst:186
-msgid "add Galette default preferences"
+#: ../installation/galette.rst:180
+#, fuzzy
+#| msgid "add Galette default preferences"
+msgid "default preferences,"
 msgstr "Aggiungi le preferenze predefinite per Galette"
 
 # d48ed529251f45b9bb8b6fe3f5882f09
-#: ../installation/galette.rst:187
-msgid "add default contributions and status types,"
+#: ../installation/galette.rst:181
+#, fuzzy
+#| msgid "add default contributions and status types,"
+msgid "default contributions and status types,"
 msgstr "aggiungi i contributi e i tipi di stato predefiniti,"
 
 # 83b528c80f864ef0a58b4981a14ced4c
-#: ../installation/galette.rst:188
+#: ../installation/galette.rst:182
 msgid "fields configuration and permissions,"
 msgstr "configurazione dei campi e permessi,"
 
-#: ../installation/galette.rst:189
+#: ../installation/galette.rst:183
 msgid "roles and their permissions,"
 msgstr ""
 
 # 82905e865cdb4290a315c1be895c6ba2
-#: ../installation/galette.rst:190
+#: ../installation/galette.rst:184
 msgid "members default titles,"
 msgstr "titoli predefiniti per i membri,"
 
 # da2a9de79a8d4d8a828feb48de515e7f
-#: ../installation/galette.rst:191
-msgid "default PDF models"
+#: ../installation/galette.rst:185
+#, fuzzy
+#| msgid "default PDF models"
+msgid "default PDF models,"
 msgstr "modelli PDF predefiniti"
 
 # 45f29540c44546729522139772582506
-#: ../installation/galette.rst:192
+#: ../installation/galette.rst:186
 msgid "..."
 msgstr "..."
 
-# b50ed6bbc7db4c869fa03438b305d475
+#: ../installation/galette.rst:188
+msgid ""
+"It may take a few minutes. Do not close the page, the result will be "
+"displayed."
+msgstr ""
+
 #: ../installation/galette.rst:194
 msgid ""
-"When updating, only the missing preferences and the new default data if any "
-"will be handled."
+"If something fails, the page tells what went wrong. Fix it, then click on "
+"**Retry**: only the initialization is run again, the tables are already "
+"there."
 msgstr ""
-"Al momento dell'aggiornamento, verranno gestite solo le preferenze mancanti "
-"e i nuovi dati."
 
 # b4615aade17247beb26e209d0e601d7c
-#: ../installation/galette.rst:201
+#: ../installation/galette.rst:197
 msgid "Installation end"
 msgstr "Fine installazione"
 
-# e1aff3c9deb24eeda3447fdfe7fb08f9
-#: ../installation/galette.rst:203
-msgid "Installation is now finished, congratulations!"
-msgstr "Installazione completata, congratulazioni!"
+#: ../installation/galette.rst:199
+msgid ""
+"Installation is now finished, congratulations! Galette has removed the "
+"``ENABLE_INSTALL`` file; if it could not, a warning asks you to :ref:`remove "
+"it by hand <enableinstaller>`."
+msgstr ""
+
+#: ../installation/galette.rst:205
+msgid ""
+"Two panels offer to help the project. Both are optional, and nothing is sent "
+"unless you ask for it:"
+msgstr ""
+
+#: ../installation/galette.rst:207
+msgid ""
+"**Send** sends anonymous :ref:`telemetry <telemetry>` data, and **What will "
+"be sent?** shows them first. Once sent, they are refreshed every week,"
+msgstr ""
+
+#: ../installation/galette.rst:208
+msgid ""
+"**Register** opens the page of the Galette website where you can register "
+"your organization as a Galette user."
+msgstr ""
 
 # 13c1ea06b773428fa6b12f465ca0ccee
-#: ../installation/galette.rst:209
+#: ../installation/galette.rst:210
 msgid ""
 "You can now login to Galette, using super admin information you used at "
 "installation time. You can now go to the :doc:`Galette user manual <../"
@@ -487,9 +511,31 @@ msgstr ""
 "consultare il :doc:`Manuale utente di Galette <../usermanual/index>`."
 
 # c7dd4ced05714c2195b411e95588fa9d
-#: ../installation/galette.rst:215
+#: ../installation/galette.rst:216
 msgid "Happy Galette!"
 msgstr "Buona Galette!"
+
+#~ msgid "Telemetry"
+#~ msgstr "Telemetria"
+
+#~ msgid ""
+#~ "To know more about Galette installed instances, we try to collect "
+#~ "anonymous telemetry data. You can also register as a Galette user :)"
+#~ msgstr ""
+#~ "Per saperne di più sulle istanze installate di Galette, raccogliamo dati "
+#~ "di telemetria anonimi. Ci si può anche registrare come utente Galette :)"
+
+# b50ed6bbc7db4c869fa03438b305d475
+#~ msgid ""
+#~ "When updating, only the missing preferences and the new default data if "
+#~ "any will be handled."
+#~ msgstr ""
+#~ "Al momento dell'aggiornamento, verranno gestite solo le preferenze "
+#~ "mancanti e i nuovi dati."
+
+# e1aff3c9deb24eeda3447fdfe7fb08f9
+#~ msgid "Installation is now finished, congratulations!"
+#~ msgstr "Installazione completata, congratulazioni!"
 
 # b046d392e16149efa5cef902f0ee5d63
 #~ msgid "texts for administrative emails,"
