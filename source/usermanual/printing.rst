@@ -34,12 +34,18 @@ The content and the look of the cards are set in the **Cards** tab of **Configur
 
 Members can also print their own card, from **My Account**, then :ref:`My information <my_account_information>`, when **Allow members to print card ?** is checked in the same tab. They can only do it while their membership is up to date.
 
+.. _printing_labels:
+
 Labels
 ======
 
 **Generate labels** produces a PDF file with the name, the company name if any, and the postal address of each selected member, for sheets of self-adhesive labels.
 
 The size of the labels, the number of columns and lines on a page, the margins and the spacing are set in the **Labels** tab of the settings. Measure your sheets of labels, set the values, and make a first try on plain paper before printing on the labels themselves.
+
+.. versionadded:: 2.0.0
+
+A member who has no postal address, but has :ref:`parents <parents_messages>`, gets one label for each different address of their parents, with the name of the member.
 
 .. _attendance_sheet:
 

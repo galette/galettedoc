@@ -437,7 +437,7 @@ Close the window, then **save the form**: nothing is stored before.
 
 Those who do not have the *Manage members administrative information* permission, parents included, only see the lists.
 
-When a member has no email or postal address, it is taken from the parent attached first, among those who have one. If the email address comes from a parent, the card says so: **Email of** is followed by the name of that parent.
+When a member has no email or postal address, their card shows the one of the parent attached first, among those who have one. If the email address comes from a parent, the card says so: **Email of** is followed by the name of that parent. Messages and letters :ref:`reach every parent <parents_messages>`.
 
 The only parent of a member cannot be removed: detach the child first, or remove both together.
 
@@ -461,6 +461,26 @@ A **read only** parent sees the card of the child and its picture, its contribut
 In the card of the child, **(read only)** follows the name of such a parent. Only those who manage the member, and that parent, see it: the other parents are not told.
 
 Parents cannot change what they can do, nor what another parent can do: this requires the *Manage members administrative information* permission. After an update from a previous version, every parent can edit the profile of their children, as before.
+
+.. _parents_messages:
+
+Writing to the parents
+^^^^^^^^^^^^^^^^^^^^^^
+
+.. versionadded:: 2.0.0
+
+A member who has no email address is reached through all their parents, whatever they can do:
+
+* :ref:`reminders <reminders>`, contribution receipts and account emails are sent to each parent, in a message of their own,
+* :ref:`mailings <emailing>` are sent to the address of each parent. The member still is a single recipient in the list.
+
+The email sent when an account is created is an exception: it holds the link to set the password, so only the parents who can edit the profile receive it.
+
+A member who has no postal address gets one :ref:`label <printing_labels>` for each different address of their parents. Parents who live together get a single one; in the same way, parents who share an email address get a single message.
+
+A parent never gets the contact details of another one: on the card of their child, and in the messages they receive, they only find their own. This does not apply to parents who also manage the member.
+
+With a :ref:`sending limit <mail_throttling>`, each address counts.
 
 .. _member_2fa_reset:
 
