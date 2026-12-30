@@ -411,7 +411,7 @@ The other interesting point of this system is you can retrieve some information 
 
 .. versionchanged:: 2.0.0
 
-A member can be attached to several parents, for example when they are separated. All parents are equal: each of them can see and change the card of the child. There is still a single level: a parent has no parent, and a child has no children.
+A member can be attached to several parents, for example when they are separated. All parents see the card of the child; you choose, for each of them, :ref:`whether they can change it <parents_rights>`. There is still a single level: a parent has no parent, and a child has no children.
 
 The card of a member shows their **Parents** or their **Children**, with links to the cards you are allowed to see.
 
@@ -425,12 +425,13 @@ To change them, edit the member and click on the button beside the list. When th
 In the window that opens:
 
 * to attach a member, search for them by name or ID, then click on **Add**,
+* to choose what a parent can do, use the list on their row: **Can edit the profile**, the default, or **Read only**,
 * to detach a member, click on the cross beside their name; **Cancel** keeps them attached.
 
 .. image:: ../_styles/static/images/usermanual/member_parents_edit.png
    :scale: 50%
    :align: center
-   :alt: Window to change the parents of a member
+   :alt: Window to change the parents of a member, and what each of them can do
 
 Close the window, then **save the form**: nothing is stored before.
 
@@ -441,6 +442,25 @@ When a member has no email or postal address, it is taken from the parent attach
 The only parent of a member cannot be removed: detach the child first, or remove both together.
 
 When you update Galette from a previous version, members remain attached to the parent they had.
+
+.. _parents_rights:
+
+What parents can do
+^^^^^^^^^^^^^^^^^^^
+
+.. versionadded:: 2.0.0
+
+A parent who **can edit the profile** changes the card of the child as their own.
+
+A **read only** parent sees the card of the child and its picture, its contributions and its transactions. They can also print its member card and its adhesion form, when **Allow members to print card ?** is checked in the settings. But they cannot:
+
+* change the card,
+* change the username or the password of the child,
+* confirm the email address of the child.
+
+In the card of the child, **(read only)** follows the name of such a parent. Only those who manage the member, and that parent, see it: the other parents are not told.
+
+Parents cannot change what they can do, nor what another parent can do: this requires the *Manage members administrative information* permission. After an update from a previous version, every parent can edit the profile of their children, as before.
 
 .. _member_2fa_reset:
 

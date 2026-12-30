@@ -66,6 +66,8 @@ What members own
 
 Some permissions are always granted on what a member owns: their own information, contributions and transactions, and those of their children. They are flagged **Always on own** in the permissions lists. This cannot be changed: a member can always see their own card, even if the **Member** role has no permission at all. Printing their own membership card still depends on the **Allow members to print card ?** preference.
 
+A parent who can only see their child, see :ref:`what parents can do <parents_rights>`, only gets on that child the permissions to display information, contributions and transactions.
+
 Roles list and edition
 ======================
 

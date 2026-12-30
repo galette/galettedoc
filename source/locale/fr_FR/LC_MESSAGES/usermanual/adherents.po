@@ -1181,14 +1181,15 @@ msgstr ""
 #: ../usermanual/adherents.rst:414
 msgid ""
 "A member can be attached to several parents, for example when they are "
-"separated. All parents are equal: each of them can see and change the card "
-"of the child. There is still a single level: a parent has no parent, and a "
-"child has no children."
+"separated. All parents see the card of the child; you choose, for each of "
+"them, :ref:`whether they can change it <parents_rights>`. There is still a "
+"single level: a parent has no parent, and a child has no children."
 msgstr ""
 "Un adhérent peut être rattaché à plusieurs parents, par exemple quand ils "
-"sont séparés. Tous les parents sont à égalité : chacun peut voir et modifier "
-"la fiche de l'enfant. Il n'y a toujours qu'un seul niveau : un parent n'a "
-"pas de parent, et un enfant n'a pas d'enfant."
+"sont séparés. Tous les parents voient la fiche de l'enfant ; vous "
+"choisissez, pour chacun d'eux, :ref:`s'il peut la modifier "
+"<parents_rights>`. Il n'y a toujours qu'un seul niveau : un parent n'a pas "
+"de parent, et un enfant n'a pas d'enfant."
 
 #: ../usermanual/adherents.rst:416
 msgid ""
@@ -1228,23 +1229,33 @@ msgstr ""
 
 #: ../usermanual/adherents.rst:428
 msgid ""
+"to choose what a parent can do, use the list on their row: **Can edit the "
+"profile**, the default, or **Read only**,"
+msgstr ""
+"pour choisir ce que peut faire un parent, utilisez la liste de sa ligne : "
+"**Peut modifier la fiche**, par défaut, ou **Consultation seule**,"
+
+#: ../usermanual/adherents.rst:429
+msgid ""
 "to detach a member, click on the cross beside their name; **Cancel** keeps "
 "them attached."
 msgstr ""
 "pour détacher un adhérent, cliquez sur la croix à côté de son nom ; "
 "**Annuler** le garde rattaché."
 
-#: ../usermanual/adherents.rst:430
-msgid "Window to change the parents of a member"
-msgstr "Fenêtre de modification des parents d'un adhérent"
+#: ../usermanual/adherents.rst:431
+msgid "Window to change the parents of a member, and what each of them can do"
+msgstr ""
+"Fenêtre de modification des parents d'un adhérent, et de ce que chacun peut "
+"faire"
 
-#: ../usermanual/adherents.rst:435
+#: ../usermanual/adherents.rst:436
 msgid "Close the window, then **save the form**: nothing is stored before."
 msgstr ""
 "Fermez la fenêtre, puis **enregistrez le formulaire** : rien n'est "
 "enregistré avant."
 
-#: ../usermanual/adherents.rst:437
+#: ../usermanual/adherents.rst:438
 msgid ""
 "Those who do not have the *Manage members administrative information* "
 "permission, parents included, only see the lists."
@@ -1252,7 +1263,7 @@ msgstr ""
 "Les personnes qui n'ont pas la permission *Gérer les informations "
 "administratives des adhérents*, parents compris, voient seulement les listes."
 
-#: ../usermanual/adherents.rst:439
+#: ../usermanual/adherents.rst:440
 msgid ""
 "When a member has no email or postal address, it is taken from the parent "
 "attached first, among those who have one. If the email address comes from a "
@@ -1264,7 +1275,7 @@ msgstr ""
 "l'adresse de courriel vient d'un parent, la carte le dit : **Courriel de** "
 "est suivi du nom de ce parent."
 
-#: ../usermanual/adherents.rst:441
+#: ../usermanual/adherents.rst:442
 msgid ""
 "The only parent of a member cannot be removed: detach the child first, or "
 "remove both together."
@@ -1272,7 +1283,7 @@ msgstr ""
 "Le seul parent d'un adhérent ne peut pas être supprimé : détachez d'abord "
 "l'enfant, ou supprimez les deux ensemble."
 
-#: ../usermanual/adherents.rst:443
+#: ../usermanual/adherents.rst:444
 msgid ""
 "When you update Galette from a previous version, members remain attached to "
 "the parent they had."
@@ -1280,11 +1291,70 @@ msgstr ""
 "Quand vous mettez à jour Galette depuis une version précédente, les "
 "adhérents restent rattachés au parent qu'ils avaient."
 
-#: ../usermanual/adherents.rst:448
+#: ../usermanual/adherents.rst:449
+msgid "What parents can do"
+msgstr "Ce que peuvent faire les parents"
+
+#: ../usermanual/adherents.rst:453
+msgid ""
+"A parent who **can edit the profile** changes the card of the child as their "
+"own."
+msgstr ""
+"Un parent qui **peut modifier la fiche** modifie celle de l'enfant comme la "
+"sienne."
+
+#: ../usermanual/adherents.rst:455
+msgid ""
+"A **read only** parent sees the card of the child and its picture, its "
+"contributions and its transactions. They can also print its member card and "
+"its adhesion form, when **Allow members to print card ?** is checked in the "
+"settings. But they cannot:"
+msgstr ""
+"Un parent en **consultation seule** voit la fiche de l'enfant et sa photo, "
+"ses contributions et ses transactions. Il peut aussi imprimer sa carte de "
+"membre et son formulaire d'adhésion, quand **Permettre aux membres "
+"d'imprimer leur carte ?** est coché dans les préférences. Mais il ne peut "
+"pas :"
+
+#: ../usermanual/adherents.rst:457
+msgid "change the card,"
+msgstr "modifier la fiche,"
+
+#: ../usermanual/adherents.rst:458
+msgid "change the username or the password of the child,"
+msgstr "changer l'identifiant ou le mot de passe de l'enfant,"
+
+#: ../usermanual/adherents.rst:459
+msgid "confirm the email address of the child."
+msgstr "confirmer l'adresse de courriel de l'enfant."
+
+#: ../usermanual/adherents.rst:461
+msgid ""
+"In the card of the child, **(read only)** follows the name of such a parent. "
+"Only those who manage the member, and that parent, see it: the other parents "
+"are not told."
+msgstr ""
+"Sur la carte de l'enfant, **(consultation seule)** suit le nom de ce parent. "
+"Seuls les gestionnaires de l'adhérent et ce parent voient cette mention : "
+"les autres parents ne sont pas informés."
+
+#: ../usermanual/adherents.rst:463
+msgid ""
+"Parents cannot change what they can do, nor what another parent can do: this "
+"requires the *Manage members administrative information* permission. After "
+"an update from a previous version, every parent can edit the profile of "
+"their children, as before."
+msgstr ""
+"Un parent ne peut changer ni ses propres droits, ni ceux d'un autre parent : "
+"il faut la permission *Gérer les informations administratives des "
+"adhérents*. Après une mise à jour depuis une version précédente, chaque "
+"parent peut modifier la fiche de ses enfants, comme avant."
+
+#: ../usermanual/adherents.rst:468
 msgid "Resetting a second factor"
 msgstr "Réinitialisation d’un deuxième facteur"
 
-#: ../usermanual/adherents.rst:452
+#: ../usermanual/adherents.rst:472
 msgid ""
 "A member who lost the device computing their codes, and has "
 "no :ref:`recovery code <man_2fa>` left either, cannot log in anymore. From "
@@ -1304,7 +1374,7 @@ msgstr ""
 "supprimés, et le membre se connecte uniquement avec son mot de passe jusqu’à "
 "ce qu’il s’inscrive à nouveau."
 
-#: ../usermanual/adherents.rst:454
+#: ../usermanual/adherents.rst:474
 msgid ""
 "A reset only ever goes downwards. Your own second factor is not reset from "
 "here -- use your own page, which asks for a code first, so that a session "
@@ -1319,7 +1389,7 @@ msgstr ""
 "celui d'un membre du bureau, et seul le super administrateur celui d'un "
 "administrateur."
 
-#: ../usermanual/adherents.rst:458
+#: ../usermanual/adherents.rst:478
 msgid ""
 "Do check who is asking. Resetting a second factor removes a protection, and "
 "a phone call claiming to be a member is exactly how somebody would go about "
@@ -1332,11 +1402,11 @@ msgstr ""
 "réinitialisation est enregistrée dans l’historique, avec qui l’a faite et "
 "pour qui."
 
-#: ../usermanual/adherents.rst:461
+#: ../usermanual/adherents.rst:481
 msgid "Impersonating"
 msgstr "Prise d'identité"
 
-#: ../usermanual/adherents.rst:465
+#: ../usermanual/adherents.rst:485
 msgid ""
 "Some issues may be related to a particular account, because of its ACLs, "
 "groups, ... In this case, it is unfortunately frequent to see some "
@@ -1348,7 +1418,7 @@ msgstr ""
 "envoyées par le biais de courriels non sécurisés ; ce qui doit absolument "
 "être évité."
 
-#: ../usermanual/adherents.rst:467
+#: ../usermanual/adherents.rst:487
 msgid ""
 "As super administrator user, you will see an extra **Impersonate** entry in "
 "the actions menu (**⋮**) of the members list, allowing you to log in as "
@@ -1362,6 +1432,20 @@ msgstr ""
 "informations de connexion. Une fois cela fait, vous pourrez reproduire le "
 "problème et le corriger ou obtenir les informations nécessaires à un rapport "
 "de bogue."
+
+#~ msgid ""
+#~ "A member can be attached to several parents, for example when they are "
+#~ "separated. All parents are equal: each of them can see and change the "
+#~ "card of the child. There is still a single level: a parent has no parent, "
+#~ "and a child has no children."
+#~ msgstr ""
+#~ "Un adhérent peut être rattaché à plusieurs parents, par exemple quand ils "
+#~ "sont séparés. Tous les parents sont à égalité : chacun peut voir et "
+#~ "modifier la fiche de l'enfant. Il n'y a toujours qu'un seul niveau : un "
+#~ "parent n'a pas de parent, et un enfant n'a pas d'enfant."
+
+#~ msgid "Window to change the parents of a member"
+#~ msgstr "Fenêtre de modification des parents d'un adhérent"
 
 #~ msgid "mass changes."
 #~ msgstr "modifications en masse."
