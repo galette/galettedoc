@@ -174,7 +174,9 @@ Adding a child member
 
 If your :ref:`roles <roles>` allow it (*Create child members* permission), **Add a child member** in the **My Account** menu lets you create the member card of a child, or of any person you are responsible for. That card is then attached to yours: you can see and change it, and see its contributions. See also :ref:`links between members <linkmembers>`.
 
-A child can have several parents: its card lists them all, and each of them can see and change it. To attach another parent, ask the people who manage members in your association.
+A child can have several parents: its card lists them all. To attach another parent, ask the people who manage members in your association.
+
+They also choose what each parent can do. If **(read only)** follows your name in the card of your child, you can see that card, and the contributions of your child, but you cannot change anything; see :ref:`what parents can do <parents_rights>`.
 
 Two-factor authentication
 =========================

@@ -132,6 +132,8 @@ Then, use **I live here!**, or **Member lives here!**, to store the position. Cl
 
 Members can always set their own position, and those of their children. Users with the *Edit members* permission set the position of the members they can edit. Those who can only display a member see their position, if there is one, with **Show on map**.
 
+A parent who :ref:`can only see their child <parents_rights>` sees the position of that child, but cannot set it.
+
 .. _maps_public:
 
 Public map
