@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-29 22:00+0100\n"
-"PO-Revision-Date: 2026-12-27 18:48+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-30 17:12+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "install-update/sl/>\n"
 "Language: sl\n"
@@ -53,6 +53,8 @@ msgid ""
 "If you need to go back to the previous version, see :ref:`restoring a backup "
 "<update_restore>`."
 msgstr ""
+"Če se morate vrniti na prejšnjo različico, glejte :ref:`obnovitev varnostne "
+"kopije <update_restore>`."
 
 #: ../installation/update.rst:19
 msgid ""
@@ -205,6 +207,9 @@ msgid ""
 "<local_files>`. In previous versions, they were in ``webroot/themes/"
 "default``: see :ref:`updating to Galette 2.0 <update_20>`,"
 msgstr ""
+"``config/local`` – od različice Galette 2.0 naprej: :ref:`vaši lastni slogi "
+"in skripti <local_files>`. V prejšnjih različicah so se nahajali v ``webroot/"
+"themes/default``; glejte :ref:`posodobitev na Galette 2.0 <update_20>`,"
 
 #: ../installation/update.rst:48
 msgid ""
@@ -382,21 +387,29 @@ msgid ""
 "installation directory. The installer does not remind you of it: without "
 "them, your changes are just not applied."
 msgstr ""
+"**Vaši lastni slogi in skripti**: zdaj se nahajajo v mapi ``config/local``; "
+"glejte :ref:`lokalne datoteke <local_files>`. Če ste nekatere od teh datotek "
+"ustvarili v mapi ``webroot/themes/default``, jih kopirajte iz mape prejšnje "
+"namestitve. Namestitveni program vas na to ne bo opozoril – če jih ne "
+"kopirate, vaše spremembe preprosto ne bodo uveljavljene."
 
 #: ../installation/update.rst:83
 msgid ""
 "``galette_local.css`` becomes ``config/local/galette_local.classic.css``,"
 msgstr ""
+"``galette_local.css`` postane ``config/local/galette_local.classic.css``,"
 
 #: ../installation/update.rst:84
 msgid ""
 "``galette_print_local.css`` becomes ``config/local/"
 "galette_print_local.classic.css``,"
 msgstr ""
+"``galette_print_local.css`` postane ``config/local/"
+"galette_print_local.classic.css``,"
 
 #: ../installation/update.rst:85
 msgid "``tracking.js`` becomes ``config/local/tracking.js``."
-msgstr ""
+msgstr "``tracking.js`` postane ``config/local/tracking.js``."
 
 #: ../installation/update.rst:87
 msgid ""
@@ -405,6 +418,10 @@ msgid ""
 "images or fonts, copy these files to ``config/local`` as well, and check "
 "their addresses."
 msgstr ""
+"Slogi so preimenovani, ker so bili zasnovani za videz prejšnjih različic – "
+"to je zdaj tema *Classic* (klasična tema), ki jo vaša namestitev ohranja. Če "
+"uporabljajo slike ali pisave, kopirajte tudi te datoteke v mapo ``config/"
+"local`` in preverite njihove poti (naslove)."
 
 #: ../installation/update.rst:89
 msgid ""
@@ -504,23 +521,14 @@ msgstr ""
 "Ko je različico mogoče prebrati iz baze podatkov, se ta korak preskoči."
 
 #: ../installation/update.rst:124
-#, fuzzy
-#| msgid ""
-#| "Galette reads the version its database holds and updates from there. The "
-#| "step below is only displayed when that reading is not conclusive - which "
-#| "is the case for a pre 0.7 database, since the table holding the version "
-#| "did not exist yet. Select the version you are coming from, the one "
-#| "Galette guessed is displayed as bold text:"
 msgid ""
 "Galette reads the version its database holds and updates from there. The "
 "step below is only displayed when that version cannot be read. Select the "
 "version you are coming from:"
 msgstr ""
-"Galette prebere različico, ki jo ima njena baza podatkov, in jo posodablja "
-"od tam. Spodnji korak je prikazan le, če to branje ni dokončno - kar velja "
-"za zbirko podatkov pred 0.7, ker tabela z različico še ni obstajala. "
-"Izberite različico, iz katere prihajate, tista, ki jo je Galette uganila, je "
-"prikazana kot krepko besedilo:"
+"Galette prebere različico, ki jo ima njena zbirka podatkov, in jo posodablja "
+"od tam. Spodnji korak je prikazan le, če te različice ni mogoče prebrati. "
+"Izberite različico, iz katere prihajate:"
 
 #: ../installation/update.rst:130
 msgid ""
@@ -539,6 +547,9 @@ msgid ""
 "What is left for you to do or check, such as choosing the currency, is "
 "listed above the summary, under **To be checked**."
 msgstr ""
+"Opravila ali nastavitve, ki jih morate še urediti oziroma preveriti (na "
+"primer izbira valute), so navedena nad povzetkom, pod razdelkom **Za "
+"preverjanje**."
 
 #: ../installation/update.rst:144
 msgid ""
@@ -547,14 +558,13 @@ msgstr ""
 "Datoteka ``data/ENABLE_INSTALL`` se odstrani, ko je posodobitev končana."
 
 #: ../installation/update.rst:147
-#, fuzzy
-#| msgid "After the update"
 msgid "If the update fails"
-msgstr "Po posodobitvi"
+msgstr "Če posodobitev ne uspe"
 
 #: ../installation/update.rst:151
 msgid "The update stops at the first error, and can be started again."
 msgstr ""
+"Posodobitev se ob prvi napaki ustavi, vendar jo je mogoče znova zagnati."
 
 #: ../installation/update.rst:153
 msgid ""
@@ -563,22 +573,31 @@ msgid ""
 "later: the update resumes where it stopped. Until it is complete, Galette "
 "keeps asking for it."
 msgstr ""
+"Povzetek navaja, katera operacija ni uspela in zakaj. Odpravite vzrok, nato "
+"kliknite **Poskusi znova**. Stran lahko tudi zaprete in namestitveni program "
+"znova odprete pozneje – posodobitev se bo nadaljevala tam, kjer se je "
+"ustavila. Dokler postopek ni dokončan, bo Galette še naprej zahteval izvedbo "
+"posodobitve."
 
 #: ../installation/update.rst:155
 msgid ""
 "If it still fails, :ref:`restore your backup <update_restore>` to get your "
 "previous version back."
 msgstr ""
+"Če težava še vedno vztraja, :ref:`obnovite varnostno kopijo <update_restore>"
+"`, da povrnete prejšnjo različico."
 
 #: ../installation/update.rst:158
 msgid "If the installer refuses to update"
-msgstr ""
+msgstr "Če namestitveni program zavrne posodobitev"
 
 #: ../installation/update.rst:162
 msgid ""
 "Before changing anything, the installer checks where the database comes "
 "from. It refuses to go further in two cases:"
 msgstr ""
+"Pred kakršnimi koli spremembami namestitveni program preveri izvor zbirke "
+"podatkov. V dveh primerih postopek ustavi:"
 
 #: ../installation/update.rst:164
 msgid ""
@@ -586,6 +605,9 @@ msgid ""
 "installed are older than the database. Install the files of the newer "
 "version, or restore a backup that matches your files,"
 msgstr ""
+"**Zbirka podatkov izvira iz novejše različice sistema Galette**: nameščene "
+"datoteke so starejše od zbirke podatkov. Namestite datoteke novejše "
+"različice ali obnovite varnostno kopijo, ki ustreza vašim datotekam,"
 
 #: ../installation/update.rst:165
 msgid ""
@@ -593,28 +615,41 @@ msgid ""
 "newer version are still there, mixed with those of the backup. Restore the "
 "backup again, following all the steps below."
 msgstr ""
+"**Varnostna kopija je bila obnovljena čez novejšo zbirko podatkov**: tabele "
+"novejše različice so še vedno prisotne in pomešane s tistimi iz varnostne "
+"kopije. Ponovno obnovite varnostno kopijo, pri čemer sledite vsem spodnjim "
+"korakom."
 
 #: ../installation/update.rst:170
 msgid "Restoring a backup"
-msgstr ""
+msgstr "Obnovitev varnostne kopije"
 
 #: ../installation/update.rst:172
 msgid ""
 "An update cannot be undone: restoring the backup you made before it is the "
 "only way to go back. Everything entered in Galette since that backup is lost."
 msgstr ""
+"Posodobitve ni mogoče razveljaviti; edini način za vrnitev na prejšnje "
+"stanje je obnovitev varnostne kopije, ki ste jo ustvarili pred "
+"posodobitvijo. Vsi podatki, vneseni v sistem Galette po izdelavi te "
+"varnostne kopije, bodo izgubljeni."
 
 #: ../installation/update.rst:174
 msgid ""
 "A backup only replaces the tables it contains: those added by a newer "
 "version would remain. This is why the current tables must be removed first:"
 msgstr ""
+"Varnostna kopija nadomesti le tiste tabele, ki jih vsebuje; tabele, dodane z "
+"novejšo različico, bi sicer ostale. Zato je treba trenutne tabele najprej "
+"odstraniti:"
 
 #: ../installation/update.rst:176
 msgid ""
 "Make sure your backup is complete and readable, since the next step erases "
 "the current data."
 msgstr ""
+"Prepričajte se, da je vaša varnostna kopija popolna in berljiva, saj "
+"naslednji korak izbriše trenutne podatke."
 
 #: ../installation/update.rst:177
 msgid ""
@@ -623,10 +658,16 @@ msgid ""
 "the ``config/config.inc.php`` file. If the database is only used by Galette, "
 "you can remove it and create an empty one instead."
 msgstr ""
+"Odstranite **vse** tabele, katerih ime se začne s predpono sistema Galette: "
+"``galette_`` (razen če ste izbrali drugo). To ustreza vrednosti "
+"``PREFIX_DB`` v datoteki ``config/config.inc.php``. Če zbirko podatkov "
+"uporablja izključno sistem Galette, jo lahko v celoti odstranite in namesto "
+"nje ustvarite prazno."
 
 #: ../installation/update.rst:178
 msgid "Restore the backup, with the tool you made it with."
 msgstr ""
+"Obnovite varnostno kopijo z orodjem, ki ste ga uporabili za njeno izdelavo."
 
 #: ../installation/update.rst:179
 msgid ""
@@ -634,6 +675,9 @@ msgid ""
 "installation directory again. To update again, open the installer as "
 "explained above."
 msgstr ""
+"Za vrnitev na prejšnjo različico usmerite spletni strežnik nazaj na imenik "
+"prejšnje namestitve. Če želite ponovno izvesti posodobitev, zaženite "
+"namestitveni program, kot je opisano zgoraj."
 
 #: ../installation/update.rst:184
 msgid "After the update"
