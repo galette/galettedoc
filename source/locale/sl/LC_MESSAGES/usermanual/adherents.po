@@ -9,9 +9,9 @@ msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-29 11:14+0100\n"
-"PO-Revision-Date: 2026-12-24 04:12+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-30 17:12+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-members/sl/>\n"
 "Language: sl\n"
@@ -419,6 +419,10 @@ msgid ""
 "key is ``parents`` in the ``local_export_fields.inc.php`` file; the former "
 "``parent_id`` key still works."
 msgstr ""
+"Sledi stolpec `Parents` (Starši), ki vsebuje identifikatorje :ref:`staršev "
+"<linkmembers>` posameznega člana, prav tako ločene z navpično črtico (``|``)"
+". V datoteki ``local_export_fields.inc.php`` je ključ zanj ``parents``; "
+"prejšnji ključ ``parent_id`` še vedno deluje."
 
 #: ../usermanual/adherents.rst:167
 msgid "E-Mailing"
@@ -935,7 +939,7 @@ msgstr ""
 
 #: ../usermanual/adherents.rst:345
 msgid "Parents"
-msgstr ""
+msgstr "Starši"
 
 #: ../usermanual/adherents.rst:349
 msgid ""
@@ -944,6 +948,10 @@ msgid ""
 "parents, separated with a pipe (``|``), for example ``12|15``. An empty cell "
 "attaches the member to no parent."
 msgstr ""
+"V model dodajte polje **Starši** (Parents), da uvožene člane povežete z "
+"njihovimi :ref:`starši <linkmembers>`. Celica vsebuje identifikatorje "
+"staršev, ločene z navpično črtico (``|``), na primer ``12|15``. Če je celica "
+"prazna, član ni povezan z nobenim staršem."
 
 #: ../usermanual/adherents.rst:351
 msgid ""
@@ -951,6 +959,10 @@ msgid ""
 "identifiers in a second file. An identifier that is not the one of a member, "
 "or a member who cannot be a parent, stops the import."
 msgstr ""
+"Starši morajo v sistemu Galette že obstajati: najprej uvozite njih, nato pa "
+"v drugi datoteki uporabite njihove identifikatorje. Če identifikator ne "
+"pripada nobenemu članu ali če član ne more biti starš, se postopek uvoza "
+"ustavi."
 
 #: ../usermanual/adherents.rst:355
 msgid ""
@@ -1148,12 +1160,18 @@ msgid ""
 "of the child. There is still a single level: a parent has no parent, and a "
 "child has no children."
 msgstr ""
+"Član je lahko povezan z več starši, na primer v primeru ločenih staršev. Vsi "
+"starši so enakovredni: vsak izmed njih lahko vidi in spreminja karton "
+"otroka. Še vedno velja enonivojska struktura: starš nima staršev, otrok pa "
+"nima otrok."
 
 #: ../usermanual/adherents.rst:416
 msgid ""
 "The card of a member shows their **Parents** or their **Children**, with "
 "links to the cards you are allowed to see."
 msgstr ""
+"V kartonu člana so prikazani njegovi **Starši** ali **Otroci**, s povezavami "
+"do kartonov, ki jih smete videti."
 
 #: ../usermanual/adherents.rst:418
 msgid ""
@@ -1162,46 +1180,51 @@ msgid ""
 "instead. A child can therefore be attached from its own form, or from the "
 "form of a parent. This also works when you create a member."
 msgstr ""
+"Za spremembe uredite podatke o članu in kliknite gumb ob seznamu. Če je "
+"seznam prazen, uporabite možnost **Upravljanje staršev** (Manage parents) "
+"ali **Upravljanje otrok** (Manage children). Otroka je torej mogoče povezati "
+"prek njegovega lastnega obrazca ali prek obrazca starša. To velja tudi pri "
+"ustvarjanju novega člana."
 
 #: ../usermanual/adherents.rst:420
 msgid "Parents in the card of a member being edited"
-msgstr ""
+msgstr "Starši v kartonu člana, ki ga urejate"
 
 #: ../usermanual/adherents.rst:425
 msgid "In the window that opens:"
-msgstr ""
+msgstr "V oknu, ki se odpre:"
 
 #: ../usermanual/adherents.rst:427
 msgid ""
 "to attach a member, search for them by name or ID, then click on **Add**,"
 msgstr ""
+"za povezavo člana poiščite osebo po imenu ali identifikatorju in kliknite "
+"**Dodaj** (Add),"
 
 #: ../usermanual/adherents.rst:428
 msgid ""
 "to detach a member, click on the cross beside their name; **Cancel** keeps "
 "them attached."
 msgstr ""
+"za odstranitev povezave kliknite križec ob imenu osebe; z izbiro "
+"**Prekliči** (Cancel) povezava ostane nespremenjena."
 
 #: ../usermanual/adherents.rst:430
 msgid "Window to change the parents of a member"
-msgstr ""
+msgstr "Okno za spreminjanje staršev člana"
 
 #: ../usermanual/adherents.rst:435
 msgid "Close the window, then **save the form**: nothing is stored before."
 msgstr ""
+"Zaprite okno in nato **shranite obrazec**: pred tem se podatki ne shranijo."
 
 #: ../usermanual/adherents.rst:437
-#, fuzzy
-#| msgid ""
-#| "Attaching a member to a parent, or detaching it, requires the *Manage "
-#| "members administrative information* permission, see :ref:`roles <roles>`."
 msgid ""
 "Those who do not have the *Manage members administrative information* "
 "permission, parents included, only see the lists."
 msgstr ""
-"Za dodajanje člana nadrejenemu elementu ali njegovo odstranitev je potrebno "
-"dovoljenje *Upravljanje administrativnih podatkov o članih*; "
-"glejte :ref:`vloge <roles>`."
+"Tisti, ki nimajo dovoljenja *Upravljanje administrativnih podatkov o članih* "
+"– vključno s starši –, vidijo le sezname."
 
 #: ../usermanual/adherents.rst:439
 msgid ""
@@ -1210,18 +1233,26 @@ msgid ""
 "parent, the card says so: **Email of** is followed by the name of that "
 "parent."
 msgstr ""
+"Če član nima e-poštnega ali poštnega naslova, se ta pridobi od enega od "
+"povezanih staršev – prednost imajo tisti, ki ta podatek imajo. Če je e-"
+"poštni naslov pridobljen od starša, je to na kartici navedeno: za oznako **E-"
+"poštni naslov:** sledi ime tega starša."
 
 #: ../usermanual/adherents.rst:441
 msgid ""
 "The only parent of a member cannot be removed: detach the child first, or "
 "remove both together."
 msgstr ""
+"Edinega nadrejenega elementa člana ni mogoče odstraniti: najprej odstranite "
+"povezavo s podrejenim elementom ali pa odstranite oba hkrati."
 
 #: ../usermanual/adherents.rst:443
 msgid ""
 "When you update Galette from a previous version, members remain attached to "
 "the parent they had."
 msgstr ""
+"Pri posodabljanju sistema Galette iz prejšnje različice ostanejo člani "
+"povezani z nadrejenim elementom, ki so ga imeli prej."
 
 #: ../usermanual/adherents.rst:448
 msgid "Resetting a second factor"
