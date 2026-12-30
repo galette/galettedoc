@@ -9,10 +9,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-23 03:45+0100\n"
+"POT-Creation-Date: 2026-12-30 14:52+0100\n"
 "PO-Revision-Date: 2026-12-24 04:12+0000\n"
-"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Jože Felicijan "
+"<felicijan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "plugins-index/sl/>\n"
 "Language: sl\n"
@@ -188,15 +188,26 @@ msgstr ""
 
 #: ../plugins/index.rst:76
 msgid ""
-"When several plugins have a database to update, after a Galette update for "
-"example, a message above the list offers to update all of them at once with "
-"**Update all**."
+"When you :ref:`update Galette <update>`, the databases of its plugins are "
+"updated along. You only have to do it from this page when you install a new "
+"version of a plugin afterwards, or when its update failed."
+msgstr ""
+
+#: ../plugins/index.rst:78
+#, fuzzy
+#| msgid ""
+#| "When several plugins have a database to update, after a Galette update "
+#| "for example, a message above the list offers to update all of them at "
+#| "once with **Update all**."
+msgid ""
+"When several plugins have a database to update, a message above the list "
+"offers to update all of them at once with **Update all**."
 msgstr ""
 "Ko ima več vtičnikov bazo podatkov za posodobitev, na primer po posodobitvi "
 "Galette, se nad seznamom prikaže sporočilo, ki ponuja hkratno posodobitev "
 "vseh z **Posodobi vse**."
 
-#: ../plugins/index.rst:78
+#: ../plugins/index.rst:80
 msgid ""
 "Enabling a disabled plugin whose database is missing or outdated opens its "
 "installation or update right away."
@@ -204,7 +215,7 @@ msgstr ""
 "Če omogočite onemogočen vtičnik, katerega baza podatkov manjka ali je "
 "zastarela, se takoj odpre njegova namestitev ali posodobitev."
 
-#: ../plugins/index.rst:82
+#: ../plugins/index.rst:84
 msgid ""
 "Each plugin now has its own database version, and is updated on its own. The "
 "page lists the active plugins first, then the inactive ones, with the reason "
@@ -214,12 +225,12 @@ msgstr ""
 "Na strani so najprej navedeni aktivni vtičniki, nato neaktivni, z razlogom, "
 "zakaj so neaktivni."
 
-#: ../plugins/index.rst:84
+#: ../plugins/index.rst:86
 msgid ""
 "An icon next to the name of an inactive plugin tells why it is not active:"
 msgstr "Ikona poleg imena neaktivnega vtičnika pove, zakaj ni aktiven:"
 
-#: ../plugins/index.rst:86
+#: ../plugins/index.rst:88
 msgid ""
 "**Not installed**: the plugin needs database tables that have not been "
 "created yet. Click on **Install** to create them,"
@@ -228,7 +239,7 @@ msgstr ""
 "ustvarjene. Kliknite ikono zbirke podatkov v stolpcu **Dejanja**, da jih "
 "namestite,"
 
-#: ../plugins/index.rst:87
+#: ../plugins/index.rst:89
 msgid ""
 "**Need update**: the plugin files are more recent than its database. Click "
 "on **Update** to run the update,"
@@ -236,17 +247,17 @@ msgstr ""
 "**Potrebna posodobitev**: datoteke vtičnika so novejše od njegove baze "
 "podatkov. Kliknite **Posodobi**, da zaženete posodobitev,"
 
-#: ../plugins/index.rst:88
+#: ../plugins/index.rst:90
 msgid ""
 "**Explicitly disabled**: the plugin has been disabled from this page, or "
 "from the :doc:`command line </command-line>`. Choose **Enable** in its "
 "actions menu (**⋮**) to enable it again,"
 msgstr ""
-"**Izrecno onemogočeno**: vtičnik je bil onemogočen na tej strani ali v "
-":doc:`ukazni vrstici </command-line>`. Izberite **Omogoči** v njegovem "
+"**Izrecno onemogočeno**: vtičnik je bil onemogočen na tej strani ali "
+"v :doc:`ukazni vrstici </command-line>`. Izberite **Omogoči** v njegovem "
 "meniju dejanj (**⋮**), da ga znova omogočite,"
 
-#: ../plugins/index.rst:89
+#: ../plugins/index.rst:91
 msgid ""
 "**Incompatible with current version**: the plugin is made for another "
 "version of Galette; look for a more recent version of the plugin,"
@@ -254,7 +265,7 @@ msgstr ""
 "**Nezdružljivo s trenutno različico**: vtičnik je narejen za drugo različico "
 "Galette; poiščite novejšo različico vtičnika,"
 
-#: ../plugins/index.rst:90
+#: ../plugins/index.rst:92
 msgid ""
 "**A required file is missing**: the plugin files are incomplete; download "
 "the plugin again,"
@@ -262,7 +273,7 @@ msgstr ""
 "**Manjka zahtevana datoteka**: datoteke vtičnika so nepopolne; znova "
 "prenesite vtičnik,"
 
-#: ../plugins/index.rst:91
+#: ../plugins/index.rst:93
 msgid ""
 "**Database version missing**: Galette cannot tell which version of the "
 "plugin database is installed,"
@@ -270,7 +281,7 @@ msgstr ""
 "**Manjka različica baze podatkov**: Galette ne more ugotoviti, katera "
 "različica baze podatkov vtičnika je nameščena,"
 
-#: ../plugins/index.rst:92
+#: ../plugins/index.rst:94
 msgid ""
 "**Invalid plugin definition**: the ``_define.php`` file of the plugin is not "
 "valid; look for a more recent version of the plugin,"
@@ -278,7 +289,7 @@ msgstr ""
 "**Neveljavna definicija vtičnika**: datoteka ``_define.php`` vtičnika ni "
 "veljavna; poiščite novejšo različico vtičnika,"
 
-#: ../plugins/index.rst:93
+#: ../plugins/index.rst:95
 msgid ""
 "**Part of Galette now, can be removed**: the feature is now provided by "
 "Galette itself, as :ref:`maps <maps>` are; remove the plugin directory."
@@ -286,7 +297,7 @@ msgstr ""
 "**Zdaj del Galette, lahko se odstrani**: to funkcionalnost zdaj zagotavlja "
 "Galette sam, podobno kot :ref:`zemljevide <maps>`; odstranite mapo vtičnika."
 
-#: ../plugins/index.rst:95
+#: ../plugins/index.rst:97
 msgid ""
 "A plugin whose database is more recent than the plugin itself, after going "
 "back to a previous version of the plugin, is reported as incompatible: "
@@ -296,7 +307,7 @@ msgstr ""
 "na prejšnjo različico vtičnika označi kot nezdružljiv: znova namestite "
 "različico vtičnika, ki se ujema z njegovo bazo podatkov."
 
-#: ../plugins/index.rst:97
+#: ../plugins/index.rst:99
 msgid ""
 "Settings of active plugins are found in the **Configuration** menu, under "
 "**Plugin settings**; see the :ref:`main menu <main_menu>`."
@@ -304,7 +315,7 @@ msgstr ""
 "Nastavitve aktivnih vtičnikov najdete v meniju **Konfiguracija**, pod "
 "**Nastavitve vtičnikov**; glejte :ref:`glavni meni <main_menu>`."
 
-#: ../plugins/index.rst:99
+#: ../plugins/index.rst:101
 msgid ""
 "The name of an active plugin opens a window with information about it: "
 "version, author, routes and access rights."
@@ -312,7 +323,7 @@ msgstr ""
 "Ime aktivnega vtičnika odpre okno z informacijami o njem: različica, avtor, "
 "poti in pravice dostopa."
 
-#: ../plugins/index.rst:103
+#: ../plugins/index.rst:105
 msgid ""
 "Back up your database before installing or updating a plugin database, as "
 "you would before updating Galette itself."
