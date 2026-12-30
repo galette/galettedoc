@@ -178,6 +178,8 @@ A child can have several parents: its card lists them all. To attach another par
 
 They also choose what each parent can do. If **(read only)** follows your name in the card of your child, you can see that card, and the contributions of your child, but you cannot change anything; see :ref:`what parents can do <parents_rights>`.
 
+If your child has no email address, you receive the messages sent to them, as the other parents do: reminders, receipts, mailings... The other parents do not see your address or your email through the card of the child, unless they manage members.
+
 Two-factor authentication
 =========================
 

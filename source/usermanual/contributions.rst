@@ -159,6 +159,10 @@ Per default (this is currently not configurable), reminders are sent one month, 
 
 Galette will tell you if some members do not have an email address, you can print labels for those ones.
 
+.. versionadded:: 2.0.0
+
+   A member who has no email address, but has parents, is reminded :ref:`through all of them <parents_messages>`: each parent receives the reminder.
+
 .. versionadded:: 1.3.0
 
    Reminders obey the :ref:`sending limits <mail_throttling>`, following the very same rule as :ref:`mass mailings <mailing_queue>`: as long as no hourly or daily quota is set, they are sent while the page loads, exactly as they always were.
