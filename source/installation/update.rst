@@ -16,9 +16,7 @@ If you are using an old Galette release, it's time to update.
 
 .. note::
 
-   Updating from a 0.6x release is deprecated since Galette 1.3. It is not tested anymore (those releases are more than 15 years old!), and your attempt may fail.
-
-   If this is your case, you should first `migrate to Galette 0.7.8 <https://galette.eu/download/archives/galette-0.7.8.tar.bz2>`_; and do another migration to the latest version.
+   Since Galette 2.0, a database older than Galette 0.70 cannot be updated directly. Install the `latest Galette 1.3 release <https://galette.eu/download/>`_ first and update your database with it, then install the current version and update again.
 
 Updating files
 ==============
@@ -57,7 +55,7 @@ Finally, change your web server configuration so it points to the ``galette/webr
 
 Once files are updated, go to your Galette instance. It will ask you if needed to proceed to the update of your database.
 
-If so, :ref:`enable the installer <enableinstaller>` by creating the ``data/ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: https://your.domain.name/installer.php). Galette sees your configuration file and runs an update, you have nothing to choose.
+If so, you can run the update :ref:`from the command line <update_cli>`, or from your browser: :ref:`enable the installer <enableinstaller>` by creating the ``data/ENABLE_INSTALL`` file, then visit the install URL ``/installer.php`` (ex: https://your.domain.name/installer.php). Galette sees your configuration file and runs an update, you have nothing to choose.
 
 Since Galette 1.3.6, you have to enter the code written in that file first, see :ref:`enabling the installer <enableinstaller>`.
 
@@ -92,7 +90,7 @@ Some changes are made on update to Galette 2.0:
 
 The SMTP password, the second factors and the signing secrets of webhooks are also encrypted during the update, with a key created in the ``config/encryption.key`` file. From then on, **back up that file along with your database**, see :ref:`stored secrets <stored_secrets>`.
 
-If the update report tells that the key could not be created, make the ``config`` directory writable, then :ref:`encrypt the secrets from the command line <cli_secrets>`.
+The update does not start if the key cannot be created: make the ``config`` directory writable, then try again.
 
 Updating database
 =================
@@ -103,45 +101,116 @@ Updating database
 
    Galette will tell you if an update is needed, no need to "force" an update.
 
-Update process is very similar to :doc:`Galette installation process <galette>`, with some steps that change. All is mostly transparent, information are provided on each step.
+.. versionchanged:: 2.0.0
 
-Database information
----------------------
+   Galette and its plugins are updated together, from a single page and in one click, or :ref:`from the command line <update_cli>`. Former steps, such as the selection of the previous version, have been removed.
 
-.. versionchanged:: 1.3.0
+Everything the update needs, database password included, is read from your configuration file. Database information is only asked if that file cannot be read or is incomplete: fill it in with the very same information as before, the table prefix included.
 
-   Database information are not asked anymore, and neither is the installation type.
+Before the update
+-----------------
 
-The update reads the database type, host, port, name, user, password and table prefix from your configuration file, and goes straight to the access and permissions check. The form only comes back if that file cannot be read or is incomplete - fill it in with the very same information as before, the table prefix included.
+Once you have entered the code of the installer, a page tells what is going to be updated. Nothing is changed until you click on **Update**:
 
-Previous version selection
---------------------------
-
-.. versionchanged:: 1.3.0
-
-   When the version can be read from the database, this step is skipped.
-
-Galette reads the version its database holds and updates from there. The step below is only displayed when that version cannot be read. Select the version you are coming from:
-
-.. image:: ../_styles/static/images/installation/5_update_version_select.png
+.. image:: ../_styles/static/images/installation/update_1_before.png
    :scale: 50%
    :align: center
+   :alt: What is going to be updated, and the reminder to back up
 
-The step is also displayed when your database is already up to date, so you get a chance to stop before running the scripts again:
+* the installed version, and the new one,
+* **Plugins to update**: their database will be updated right after the one of Galette,
+* **Incompatible plugins**: they are made for another version of Galette, and stay disabled until you install a version that works with this one. Their data are kept,
+* **Plugins that are now part of Galette**: remove their directories once the update is done.
 
-.. image:: ../_styles/static/images/installation/5bis_already_updated.png
+Requirements, access to the database and permissions are checked as well, but only displayed when something is wrong. Fix it, then click on **Retry**.
+
+Make sure your backup is done, then click on **Update**.
+
+If the database of Galette is already up to date, the page tells so and nothing is run again: it only offers to update the plugins that need it, if any.
+
+During the update
+-----------------
+
+A window covers the page while Galette, then its plugins, are updated. It may take a few minutes: do not close the page, the result is displayed at the end.
+
+.. image:: ../_styles/static/images/installation/update_2_progress.png
    :scale: 50%
    :align: center
+   :alt: Update in progress
 
-Once update scripts have run, a summary will be displayed.
+If the update is interrupted anyway, open the installer again: it goes on from where it stopped.
 
-.. versionadded:: 2.0.0
+Result
+------
 
-   What is left for you to do or check, such as choosing the currency, is listed above the summary, under **To be checked**.
+.. image:: ../_styles/static/images/installation/update_3_result.png
+   :scale: 50%
+   :align: center
+   :alt: Result of a successful update
+
+What is left for you to do or check, such as choosing the currency, is listed under **To be checked**. The details of what has been done for Galette and for each plugin are folded at the bottom of the page.
+
+The page also offers to send :ref:`telemetry <telemetry>` data. **What will be sent?** describes them, and displays the raw data. The update never sends them by itself: click on **Send** if you agree.
 
 .. note::
 
-   The ``data/ENABLE_INSTALL`` file is removed once the update has completed.
+   The ``data/ENABLE_INSTALL`` file is removed once the update has completed. If Galette cannot remove it, the page tells so: remove it by hand.
+
+.. _update_cli:
+
+From the command line
+---------------------
+
+.. versionadded:: 2.0.0
+
+The ``update`` :doc:`command </command-line>` does the same as the page: it updates Galette, then its plugins. The installer does not have to be enabled.
+
+Once the files are in place and your backup is done, run it from the new installation directory, as the user of your web server: files created during the update, such as the encryption key, must be readable from there.
+
+::
+
+    $ cd /var/www/galette-2.0.0
+    $ sudo -u apache php bin/console update
+
+It shows what is going to be updated, and asks for a confirmation. Two options are available:
+
+* ``--dry-run`` only shows what would be done, without changing anything,
+* ``--no-interaction`` does not ask for a confirmation, for scripts.
+
+::
+
+    $ sudo -u apache php bin/console update --dry-run
+     ---------------------- ---------------------
+      Galette                1.3.7 -> 2.0.0
+      Galette Auto           database 1.1 -> 1.2
+      Galette Events         database 1.1 -> 1.3
+      Galette Objects Lend   database 1.1 -> 1.7
+     ---------------------- ---------------------
+
+     [WARNING] Plugins that are not compatible with this version, they will not be
+               loaded:
+
+               Galette Paypal
+
+     ! [NOTE] Plugins that are now part of Galette, they can be removed:
+     !
+     !        Galette Maps
+
+    Operations
+    ----------
+
+     * Texts and contents
+     * Roles and permissions
+     * Members
+     * API and webhooks
+     * Security
+     * Preferences
+     * Foreign keys
+     * Parents of members
+
+     ! [NOTE] Nothing has been changed.
+
+The exit code is not zero if the update of Galette, or of a plugin, has failed. Run the command again once the cause is fixed: it starts from what has failed.
 
 If the update fails
 -------------------
@@ -150,17 +219,30 @@ If the update fails
 
    The update stops at the first error, and can be started again.
 
-The summary tells which operation failed, and why. Fix the cause, then click on **Retry**. You can also close the page and open the installer again later: the update resumes where it stopped. Until it is complete, Galette keeps asking for it.
+If the update of Galette itself fails, plugins are not updated. The page tells which operation failed, and why. Fix the cause, then click on **Retry**. You can also close the page and open the installer again later: the update resumes where it stopped. Until it is complete, Galette keeps asking for it.
 
 If it still fails, :ref:`restore your backup <update_restore>` to get your previous version back.
+
+A plugin that fails does not prevent Galette and the other plugins from being updated:
+
+.. image:: ../_styles/static/images/installation/update_4_failed_plugin.png
+   :scale: 50%
+   :align: center
+   :alt: Galette has been updated, but not one of its plugins
+
+**Retry** only runs again the plugins that failed. You can also use Galette, and update them later from the :ref:`plugins management interface <plugins_managment>`.
+
+If the page tells that a plugin prevents Galette from starting, install a version of this plugin that works, or remove its directory, then click on **Retry**. Its data are kept.
 
 If the installer refuses to update
 ----------------------------------
 
 .. versionadded:: 2.0.0
 
-Before changing anything, the installer checks where the database comes from. It refuses to go further in two cases:
+Before changing anything, the installer and the ``update`` command check where the database comes from. They refuse to go further in four cases:
 
+* **No version of Galette has been found in the database**: either it is older than Galette 0.70, and has to be updated with the latest Galette 1.3 release first; or the installer does not look at the right place: check the name of the database and the tables prefix in the ``config/config.inc.php`` file,
+* **The version of the database cannot be read**: the logs of Galette, in the ``data/logs`` directory, tell why,
 * **The database comes from a newer version of Galette**: the files you have installed are older than the database. Install the files of the newer version, or restore a backup that matches your files,
 * **A backup has been restored over a more recent database**: tables of the newer version are still there, mixed with those of the backup. Restore the backup again, following all the steps below.
 
@@ -183,10 +265,11 @@ A backup only replaces the tables it contains: those added by a newer version wo
 After the update
 ================
 
-Each plugin has its own database version. Once Galette is updated, open the :ref:`plugins management interface <plugins_managment>`:
+The databases of your plugins have been updated along with Galette. The :ref:`plugins management interface <plugins_managment>` tells what remains to be done:
 
-* a plugin marked as *Need update* runs its update scripts with its **Update** button. The ``plugins:install-db`` :ref:`command <cli_plugins>` does the same from the command line,
-* a plugin marked as *Incompatible with current version* is made for another Galette release: download a more recent version of it.
+* a plugin marked as *Need update* has not been updated: click on its **Update** button,
+* a plugin marked as *Incompatible with current version* is made for another Galette release: download a more recent version of it, then update it from the same page,
+* a plugin marked as *Part of Galette now, can be removed* is of no use anymore: remove its directory.
 
 If you enabled the maintenance mode, remove the ``GALETTE_MODE`` line from the ``config/behavior.inc.php`` file of the new installation directory: it has been copied along with the configuration.
 

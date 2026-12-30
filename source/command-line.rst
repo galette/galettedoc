@@ -32,6 +32,7 @@ Galette now proposes a command line interface to manage some tasks. This is acce
       install              Install Galette
       list                 List commands
       status               Tell what is enabled on this instance, and what needs attention
+      update               Update the database of Galette and its plugins
      api
       api:disable          Disable the REST API; tokens and applications are kept
       api:enable           Enable the REST API
@@ -215,6 +216,23 @@ Required options that have not been provided on script call will be asked intera
 
      Do you want to continue? (yes/no) [no]:
      >
+
+.. _cli_update:
+
+Update
+======
+
+.. versionadded:: 2.0.0
+
+``update`` updates the database of Galette, then those of its plugins, once the files of the new version are in place. Back up your database first, and run it as the user of your web server:
+
+::
+
+    $ sudo -u apache php bin/console update
+
+With ``--dry-run``, it only shows what would be done. With ``--no-interaction``, it does not ask for a confirmation. The exit code is not zero if the update of Galette, or of a plugin, has failed.
+
+See :ref:`updating Galette <update_cli>` for the whole procedure.
 
 .. _cli_superadmin_password:
 

@@ -73,7 +73,9 @@ Click on **Install** or **Update**, on the row of the plugin. Galette tells whet
 
 Database permissions are checked, and only displayed when they are not sufficient: fix them, then click on **Retry**. A plugin whose database is up to date cannot be installed again over its data.
 
-When several plugins have a database to update, after a Galette update for example, a message above the list offers to update all of them at once with **Update all**.
+When you :ref:`update Galette <update>`, the databases of its plugins are updated along. You only have to do it from this page when you install a new version of a plugin afterwards, or when its update failed.
+
+When several plugins have a database to update, a message above the list offers to update all of them at once with **Update all**.
 
 Enabling a disabled plugin whose database is missing or outdated opens its installation or update right away.
 

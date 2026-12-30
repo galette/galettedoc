@@ -233,7 +233,7 @@ Galette proposes to send some telemetry information:
 * **deliberately blurred**: we retrieve an estimation of members count, never a real count,
 * sent by a **secured** way (`HTTPS`) on https://telemetry.galette.eu.
 
-The installer offers to send telemetry data, and the option is checked by default: uncheck it if you do not want to. Once data has been sent, Galette sends it again on its own every week. With those information, we can have a better knowledge of different usages of Galette, their number of member or contributions, plugins used, ...
+At the end of an installation or of an :ref:`update <update>`, a panel offers to send them: nothing is sent unless you click on **Send**. Once data has been sent, Galette sends it again on its own every week. With those information, we can have a better knowledge of different usages of Galette, their number of member or contributions, plugins used, ...
 
 This information is useful for the project development and promotion. When you send this information, you can review data that would be sent.
 

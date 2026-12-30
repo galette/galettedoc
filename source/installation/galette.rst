@@ -168,43 +168,44 @@ A :ref:`gauge <password_gauge>` under the field tells whether the password is ac
    :scale: 50%
    :align: center
 
-Telemetry
-=========
-
-To know more about Galette installed instances, we try to collect anonymous telemetry data. You can also register as a Galette user :)
-
-.. image:: ../_styles/static/images/installation/7_telemetry.png
-   :scale: 50%
-   :align: center
-
-
 Initialize
 ==========
 
-The last step will write the configuration file if needed, remove the ``ENABLE_INSTALL`` file, and initialize some values in your fresh database, for example:
+.. versionchanged:: 2.0.0
 
-* add Galette default preferences
-* add default contributions and status types,
+   Initialization starts along with the previous step: it is no longer a step to confirm, and neither is telemetry.
+
+Click on **Install** below the admin parameters: Galette writes the configuration file, then initializes some values in your fresh database, for example:
+
+* default preferences,
+* default contributions and status types,
 * fields configuration and permissions,
 * roles and their permissions,
 * members default titles,
-* default PDF models
+* default PDF models,
 * ...
 
-When updating, only the missing preferences and the new default data if any will be handled.
+It may take a few minutes. Do not close the page, the result will be displayed.
 
-.. image:: ../_styles/static/images/installation/8_initialization.png
+.. image:: ../_styles/static/images/installation/7_progress.png
    :scale: 50%
    :align: center
+
+If something fails, the page tells what went wrong. Fix it, then click on **Retry**: only the initialization is run again, the tables are already there.
 
 Installation end
 ================
 
-Installation is now finished, congratulations!
+Installation is now finished, congratulations! Galette has removed the ``ENABLE_INSTALL`` file; if it could not, a warning asks you to :ref:`remove it by hand <enableinstaller>`.
 
-.. image:: ../_styles/static/images/installation/9_the_end.png
+.. image:: ../_styles/static/images/installation/8_result.png
    :scale: 50%
    :align: center
+
+Two panels offer to help the project. Both are optional, and nothing is sent unless you ask for it:
+
+* **Send** sends anonymous :ref:`telemetry <telemetry>` data, and **What will be sent?** shows them first. Once sent, they are refreshed every week,
+* **Register** opens the page of the Galette website where you can register your organization as a Galette user.
 
 You can now login to Galette, using super admin information you used at installation time. You can now go to the :doc:`Galette user manual <../usermanual/index>`.
 
