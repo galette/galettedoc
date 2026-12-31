@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.5\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-29 11:14+0100\n"
+"POT-Creation-Date: 2026-12-31 00:39+0100\n"
 "PO-Revision-Date: 2021-08-29 12:32+0000\n"
 "Last-Translator: Ahmet Aylin Öztürk <ahmetaylinozturk@gmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/galette/doc-user-"
@@ -945,9 +945,9 @@ msgstr ""
 #: ../usermanual/adherents.rst:414
 msgid ""
 "A member can be attached to several parents, for example when they are "
-"separated. All parents are equal: each of them can see and change the card "
-"of the child. There is still a single level: a parent has no parent, and a "
-"child has no children."
+"separated. All parents see the card of the child; you choose, for each of "
+"them, :ref:`whether they can change it <parents_rights>`. There is still a "
+"single level: a parent has no parent, and a child has no children."
 msgstr ""
 
 #: ../usermanual/adherents.rst:416
@@ -979,25 +979,31 @@ msgstr ""
 
 #: ../usermanual/adherents.rst:428
 msgid ""
+"to choose what a parent can do, use the list on their row: **Can edit the "
+"profile**, the default, or **Read only**,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:429
+msgid ""
 "to detach a member, click on the cross beside their name; **Cancel** keeps "
 "them attached."
 msgstr ""
 
-#: ../usermanual/adherents.rst:430
-msgid "Window to change the parents of a member"
+#: ../usermanual/adherents.rst:431
+msgid "Window to change the parents of a member, and what each of them can do"
 msgstr ""
 
-#: ../usermanual/adherents.rst:435
+#: ../usermanual/adherents.rst:436
 msgid "Close the window, then **save the form**: nothing is stored before."
 msgstr ""
 
-#: ../usermanual/adherents.rst:437
+#: ../usermanual/adherents.rst:438
 msgid ""
 "Those who do not have the *Manage members administrative information* "
 "permission, parents included, only see the lists."
 msgstr ""
 
-#: ../usermanual/adherents.rst:439
+#: ../usermanual/adherents.rst:440
 msgid ""
 "When a member has no email or postal address, it is taken from the parent "
 "attached first, among those who have one. If the email address comes from a "
@@ -1005,23 +1011,68 @@ msgid ""
 "parent."
 msgstr ""
 
-#: ../usermanual/adherents.rst:441
+#: ../usermanual/adherents.rst:442
 msgid ""
 "The only parent of a member cannot be removed: detach the child first, or "
 "remove both together."
 msgstr ""
 
-#: ../usermanual/adherents.rst:443
+#: ../usermanual/adherents.rst:444
 msgid ""
 "When you update Galette from a previous version, members remain attached to "
 "the parent they had."
 msgstr ""
 
-#: ../usermanual/adherents.rst:448
+#: ../usermanual/adherents.rst:449
+msgid "What parents can do"
+msgstr ""
+
+#: ../usermanual/adherents.rst:453
+msgid ""
+"A parent who **can edit the profile** changes the card of the child as their "
+"own."
+msgstr ""
+
+#: ../usermanual/adherents.rst:455
+msgid ""
+"A **read only** parent sees the card of the child and its picture, its "
+"contributions and its transactions. They can also print its member card and "
+"its adhesion form, when **Allow members to print card ?** is checked in the "
+"settings. But they cannot:"
+msgstr ""
+
+#: ../usermanual/adherents.rst:457
+msgid "change the card,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:458
+msgid "change the username or the password of the child,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:459
+msgid "confirm the email address of the child."
+msgstr ""
+
+#: ../usermanual/adherents.rst:461
+msgid ""
+"In the card of the child, **(read only)** follows the name of such a parent. "
+"Only those who manage the member, and that parent, see it: the other parents "
+"are not told."
+msgstr ""
+
+#: ../usermanual/adherents.rst:463
+msgid ""
+"Parents cannot change what they can do, nor what another parent can do: this "
+"requires the *Manage members administrative information* permission. After "
+"an update from a previous version, every parent can edit the profile of "
+"their children, as before."
+msgstr ""
+
+#: ../usermanual/adherents.rst:468
 msgid "Resetting a second factor"
 msgstr ""
 
-#: ../usermanual/adherents.rst:452
+#: ../usermanual/adherents.rst:472
 msgid ""
 "A member who lost the device computing their codes, and has "
 "no :ref:`recovery code <man_2fa>` left either, cannot log in anymore. From "
@@ -1032,7 +1083,7 @@ msgid ""
 "member logs in with their password alone until they enrol again."
 msgstr ""
 
-#: ../usermanual/adherents.rst:454
+#: ../usermanual/adherents.rst:474
 msgid ""
 "A reset only ever goes downwards. Your own second factor is not reset from "
 "here -- use your own page, which asks for a code first, so that a session "
@@ -1041,7 +1092,7 @@ msgid ""
 "administrator's."
 msgstr ""
 
-#: ../usermanual/adherents.rst:458
+#: ../usermanual/adherents.rst:478
 msgid ""
 "Do check who is asking. Resetting a second factor removes a protection, and "
 "a phone call claiming to be a member is exactly how somebody would go about "
@@ -1050,19 +1101,19 @@ msgid ""
 msgstr ""
 
 # 223e5cf58e9a4d5ba43063bb9c04959a
-#: ../usermanual/adherents.rst:461
+#: ../usermanual/adherents.rst:481
 msgid "Impersonating"
 msgstr ""
 
 # bb0f420d1f604de1b8cd064e390f2a6d
-#: ../usermanual/adherents.rst:465
+#: ../usermanual/adherents.rst:485
 msgid ""
 "Some issues may be related to a particular account, because of its ACLs, "
 "groups, ... In this case, it is unfortunately frequent to see some "
 "credentials sent by insecure emails; which should really be avoided."
 msgstr ""
 
-#: ../usermanual/adherents.rst:467
+#: ../usermanual/adherents.rst:487
 msgid ""
 "As super administrator user, you will see an extra **Impersonate** entry in "
 "the actions menu (**⋮**) of the members list, allowing you to log in as "
