@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-31 00:39+0100\n"
+"POT-Creation-Date: 2026-12-31 13:53+0100\n"
 "PO-Revision-Date: 2026-11-30 10:31+0000\n"
 "Last-Translator: Pèire Bréchet <osm-oc@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Occitan <https://hosted.weblate.org/projects/galette/doc-user-"
@@ -57,7 +57,7 @@ msgid ""
 "removed nor given by hand:"
 msgstr ""
 
-#: ../usermanual/roles.rst:24 ../usermanual/roles.rst:170
+#: ../usermanual/roles.rst:24 ../usermanual/roles.rst:172
 msgid "Role"
 msgstr ""
 
@@ -86,7 +86,7 @@ msgid "members whose account is active and whose membership is up to date"
 msgstr ""
 
 #: ../usermanual/roles.rst:32 ../usermanual/roles.rst:35
-#: ../usermanual/roles.rst:38 ../usermanual/roles.rst:173
+#: ../usermanual/roles.rst:38 ../usermanual/roles.rst:175
 msgid "Member"
 msgstr ""
 
@@ -218,22 +218,32 @@ msgid ""
 "information, contributions and transactions."
 msgstr ""
 
-#: ../usermanual/roles.rst:72
-msgid "Roles list and edition"
+#: ../usermanual/roles.rst:71
+msgid ""
+"*Invite another parent for their children* is the only permission the "
+"**Member** role grants by default: parents who can change the card of their "
+"child :ref:`invite another member <my_family>` to become a parent too. "
+"Switch it off in this role to leave it to those who manage members. "
+"Invitations are only offered when the :ref:`sending of emails <pref_email>` "
+"is enabled."
 msgstr ""
 
 #: ../usermanual/roles.rst:74
+msgid "Roles list and edition"
+msgstr ""
+
+#: ../usermanual/roles.rst:76
 msgid ""
 "The roles list displays each role, the role it inherits from, the number of "
 "permissions it grants (inherited ones are not counted) and how many members "
 "have it. System roles are flagged as such."
 msgstr ""
 
-#: ../usermanual/roles.rst:76
+#: ../usermanual/roles.rst:78
 msgid "Roles list"
 msgstr ""
 
-#: ../usermanual/roles.rst:81
+#: ../usermanual/roles.rst:83
 msgid ""
 "Type a name at the bottom of the list and use **Add** to create a role; you "
 "can choose the role it inherits from. A role can inherit from a system role "
@@ -241,7 +251,7 @@ msgid ""
 "inherit from itself is refused."
 msgstr ""
 
-#: ../usermanual/roles.rst:83
+#: ../usermanual/roles.rst:85
 msgid ""
 "Editing a role displays its name, how many permissions it grants (inherited "
 "ones included), how many it inherits from its parent role, and how many "
@@ -255,29 +265,29 @@ msgid ""
 "permissions can be changed."
 msgstr ""
 
-#: ../usermanual/roles.rst:85
+#: ../usermanual/roles.rst:87
 msgid "Role edition, permissions by domain"
 msgstr ""
 
-#: ../usermanual/roles.rst:90
+#: ../usermanual/roles.rst:92
 msgid ""
 "Plugins may add their own permissions, in a domain of their own. Permissions "
 "of a plugin you disable are kept, and come back when the plugin is enabled "
 "again."
 msgstr ""
 
-#: ../usermanual/roles.rst:92
+#: ../usermanual/roles.rst:94
 msgid ""
 "When a new permission appears, from a plugin enabled later or from a newer "
 "version of Galette, system roles get it once, as their default permissions "
 "would. If you remove it from a role afterwards, it is not given back."
 msgstr ""
 
-#: ../usermanual/roles.rst:95
+#: ../usermanual/roles.rst:97
 msgid "Giving a role"
 msgstr ""
 
-#: ../usermanual/roles.rst:97
+#: ../usermanual/roles.rst:99
 msgid ""
 "Roles you have created are given from their edition page, in the **Members** "
 "block beside the permissions: choose a member, a group or **All groups**, "
@@ -286,26 +296,26 @@ msgid ""
 "editing a member, see below."
 msgstr ""
 
-#: ../usermanual/roles.rst:99
+#: ../usermanual/roles.rst:101
 msgid "Members a role has been given to"
 msgstr ""
 
-#: ../usermanual/roles.rst:104
+#: ../usermanual/roles.rst:106
 msgid "Changes apply at once: there is no need for the member to log in again."
 msgstr ""
 
-#: ../usermanual/roles.rst:106
+#: ../usermanual/roles.rst:108
 msgid ""
 "Users who can manage roles see the roles of a member on their card: those "
 "computed from member information, with a cog icon, and those you have given, "
 "in blue. Each one links to the role page."
 msgstr ""
 
-#: ../usermanual/roles.rst:108
+#: ../usermanual/roles.rst:110
 msgid "Roles on a member card"
 msgstr ""
 
-#: ../usermanual/roles.rst:113
+#: ../usermanual/roles.rst:115
 msgid ""
 "When editing an existing member, the **Roles** block lists the same roles, "
 "and where computed ones come from. Those cannot be changed there: "
@@ -316,15 +326,15 @@ msgid ""
 "member: give roles once the member has been saved."
 msgstr ""
 
-#: ../usermanual/roles.rst:115
+#: ../usermanual/roles.rst:117
 msgid "Roles when editing a member"
 msgstr ""
 
-#: ../usermanual/roles.rst:123
+#: ../usermanual/roles.rst:125
 msgid "Roles for one group"
 msgstr ""
 
-#: ../usermanual/roles.rst:125
+#: ../usermanual/roles.rst:127
 msgid ""
 "A role given for one group grants its permissions on the members of that "
 "group only, as for group managers: on their information, their contributions "
@@ -333,7 +343,7 @@ msgid ""
 "does not cover its subgroups."
 msgstr ""
 
-#: ../usermanual/roles.rst:129
+#: ../usermanual/roles.rst:131
 msgid ""
 "Some permissions do not apply to members: creating groups, browsing sent "
 "mailings, managing documents, settings, fields configuration, references "
@@ -344,32 +354,32 @@ msgid ""
 "all groups."
 msgstr ""
 
-#: ../usermanual/roles.rst:131
+#: ../usermanual/roles.rst:133
 msgid ""
 "Managing :ref:`webhooks <webhooks>` does not apply to members either, and is "
 "not granted for one group."
 msgstr ""
 
-#: ../usermanual/roles.rst:133
+#: ../usermanual/roles.rst:135
 msgid ""
 "Managing the :ref:`API tokens <api_tokens>` of all members, and API "
 "applications, is not granted for one group either."
 msgstr ""
 
-#: ../usermanual/roles.rst:135
+#: ../usermanual/roles.rst:137
 msgid ""
 "Some others would reach beyond the group, and are not granted for one group "
 "either: granting administrator rights, sending reminders to late members, "
 "importing members and exporting data. The role page flags them the same way."
 msgstr ""
 
-#: ../usermanual/roles.rst:137
+#: ../usermanual/roles.rst:139
 msgid ""
 "The lists also display the user and their children, as their own information "
 "is always reachable."
 msgstr ""
 
-#: ../usermanual/roles.rst:139
+#: ../usermanual/roles.rst:141
 msgid ""
 "With *Manage members administrative information* for a group, the status of "
 "its members can be changed, but staff statuses (President, Treasurer, "
@@ -378,22 +388,22 @@ msgid ""
 "for the groups the role is given for."
 msgstr ""
 
-#: ../usermanual/roles.rst:141
+#: ../usermanual/roles.rst:143
 msgid ""
 "A contribution of a group member may be part of a transaction of someone "
 "outside the group. Such a transaction is not displayed: the contribution "
 "stays attached to it when saved, and its amount cannot be changed."
 msgstr ""
 
-#: ../usermanual/roles.rst:144
+#: ../usermanual/roles.rst:146
 msgid "Examples"
 msgstr ""
 
-#: ../usermanual/roles.rst:146
+#: ../usermanual/roles.rst:148
 msgid "A treasurer"
 msgstr ""
 
-#: ../usermanual/roles.rst:147
+#: ../usermanual/roles.rst:149
 msgid ""
 "Create a *Treasurer* role with all the permissions of the **Contributions** "
 "and **Transactions** domains, and *Display members* so the members can be "
@@ -401,11 +411,11 @@ msgid ""
 "will not be able to edit members."
 msgstr ""
 
-#: ../usermanual/roles.rst:149
+#: ../usermanual/roles.rst:151
 msgid "A secretary for a section"
 msgstr ""
 
-#: ../usermanual/roles.rst:150
+#: ../usermanual/roles.rst:152
 msgid ""
 "Create a *Section secretary* role with *Display members*, *Edit members*, "
 "*Display groups* and *Send mailings*. Give it for the section group: the "
@@ -413,32 +423,32 @@ msgid ""
 "and nobody else."
 msgstr ""
 
-#: ../usermanual/roles.rst:152
+#: ../usermanual/roles.rst:154
 msgid "Members who register their children"
 msgstr ""
 
-#: ../usermanual/roles.rst:153
+#: ../usermanual/roles.rst:155
 msgid ""
 "Check *Create child members* in the **Member** role: every logged in member "
 "gets an **Add a child member** entry; created members are attached to them "
 "as children."
 msgstr ""
 
-#: ../usermanual/roles.rst:155
+#: ../usermanual/roles.rst:157
 msgid "Group managers who update their members"
 msgstr ""
 
-#: ../usermanual/roles.rst:156
+#: ../usermanual/roles.rst:158
 msgid ""
 "Check *Edit members* in the **Group manager** role: every group manager can "
 "then edit the members of the groups they manage."
 msgstr ""
 
-#: ../usermanual/roles.rst:161
+#: ../usermanual/roles.rst:163
 msgid "Upgrading from 1.3"
 msgstr ""
 
-#: ../usermanual/roles.rst:163
+#: ../usermanual/roles.rst:165
 msgid ""
 "Before 2.0, a few settings in the :ref:`rights tab of preferences "
 "<pref_rights>` gave group managers and members extra rights. When upgrading, "
@@ -446,152 +456,152 @@ msgid ""
 "system role, then the setting is removed:"
 msgstr ""
 
-#: ../usermanual/roles.rst:169
+#: ../usermanual/roles.rst:171
 msgid "Former setting"
 msgstr ""
 
-#: ../usermanual/roles.rst:171
+#: ../usermanual/roles.rst:173
 msgid "Permissions"
 msgstr ""
 
-#: ../usermanual/roles.rst:172
+#: ../usermanual/roles.rst:174
 msgid "Can members create child members?"
 msgstr ""
 
-#: ../usermanual/roles.rst:174
+#: ../usermanual/roles.rst:176
 msgid "Create child members"
 msgstr "Traduccion"
 
-#: ../usermanual/roles.rst:175
+#: ../usermanual/roles.rst:177
 msgid "Can group managers edit their groups?"
 msgstr ""
 
-#: ../usermanual/roles.rst:176 ../usermanual/roles.rst:179
-#: ../usermanual/roles.rst:182 ../usermanual/roles.rst:185
-#: ../usermanual/roles.rst:188 ../usermanual/roles.rst:191
-#: ../usermanual/roles.rst:194 ../usermanual/roles.rst:197
-#: ../usermanual/roles.rst:200
+#: ../usermanual/roles.rst:178 ../usermanual/roles.rst:181
+#: ../usermanual/roles.rst:184 ../usermanual/roles.rst:187
+#: ../usermanual/roles.rst:190 ../usermanual/roles.rst:193
+#: ../usermanual/roles.rst:196 ../usermanual/roles.rst:199
+#: ../usermanual/roles.rst:202
 msgid "Group manager"
 msgstr ""
 
-#: ../usermanual/roles.rst:177
+#: ../usermanual/roles.rst:179
 msgid "Edit groups"
 msgstr ""
 
-#: ../usermanual/roles.rst:178
+#: ../usermanual/roles.rst:180
 msgid "Can group managers create members?"
 msgstr ""
 
-#: ../usermanual/roles.rst:180
+#: ../usermanual/roles.rst:182
 msgid "Create members"
 msgstr "Crear leis aderents"
 
-#: ../usermanual/roles.rst:181
+#: ../usermanual/roles.rst:183
 msgid "Can group managers edit members?"
 msgstr ""
 
-#: ../usermanual/roles.rst:183
+#: ../usermanual/roles.rst:185
 msgid "Edit members"
 msgstr "Modificar leis aderents"
 
-#: ../usermanual/roles.rst:184
+#: ../usermanual/roles.rst:186
 msgid "Can group managers send mailings?"
 msgstr ""
 
-#: ../usermanual/roles.rst:186
+#: ../usermanual/roles.rst:188
 msgid "Send mailings"
 msgstr ""
 
-#: ../usermanual/roles.rst:187
+#: ../usermanual/roles.rst:189
 msgid "Can group managers do exports?"
 msgstr ""
 
-#: ../usermanual/roles.rst:189
+#: ../usermanual/roles.rst:191
 msgid ""
 "Export members as CSV; print members cards, labels and attendance sheets; "
 "export groups as PDF"
 msgstr ""
 
-#: ../usermanual/roles.rst:190
+#: ../usermanual/roles.rst:192
 msgid "Can group managers see contributions?"
 msgstr ""
 
-#: ../usermanual/roles.rst:192
+#: ../usermanual/roles.rst:194
 msgid "Display contributions; attach contributions to transactions"
 msgstr ""
 
-#: ../usermanual/roles.rst:193
+#: ../usermanual/roles.rst:195
 msgid "Can group managers create contributions?"
 msgstr ""
 
-#: ../usermanual/roles.rst:195
+#: ../usermanual/roles.rst:197
 msgid "Create contributions; attach contributions to transactions"
 msgstr ""
 
-#: ../usermanual/roles.rst:196
+#: ../usermanual/roles.rst:198
 msgid "Can group managers see transactions?"
 msgstr ""
 
-#: ../usermanual/roles.rst:198
+#: ../usermanual/roles.rst:200
 msgid "Display transactions"
 msgstr ""
 
-#: ../usermanual/roles.rst:199
+#: ../usermanual/roles.rst:201
 msgid "Can group managers create transactions?"
 msgstr ""
 
-#: ../usermanual/roles.rst:201
+#: ../usermanual/roles.rst:203
 msgid "Create transactions"
 msgstr ""
 
-#: ../usermanual/roles.rst:203
+#: ../usermanual/roles.rst:205
 msgid ""
 "Nothing changes for users: everyone keeps what they were allowed to do. "
 "After the upgrade, open **Configuration**, then **Roles**, and check that "
 "**Group manager** and **Member** roles match what you expect."
 msgstr ""
 
-#: ../usermanual/roles.rst:205
+#: ../usermanual/roles.rst:207
 msgid "A few differences with previous versions:"
 msgstr ""
 
-#: ../usermanual/roles.rst:207
+#: ../usermanual/roles.rst:209
 msgid ""
 "staff members now see the **Configuration** menu, with the references lists "
 "and the emails and PDF models they could already reach,"
 msgstr ""
 
-#: ../usermanual/roles.rst:208
+#: ../usermanual/roles.rst:210
 msgid ""
 "*Create members* and *Create child members* are two permissions: a member "
 "allowed to register their children no longer sees **Add a member**."
 msgstr ""
 
-#: ../usermanual/roles.rst:211
+#: ../usermanual/roles.rst:213
 msgid "What roles do not cover"
 msgstr ""
 
-#: ../usermanual/roles.rst:213
+#: ../usermanual/roles.rst:215
 msgid ""
 "which fields of member cards each level can see or change, still set "
 "in :ref:`fields configuration <fields_acls>`,"
 msgstr ""
 
-#: ../usermanual/roles.rst:214
+#: ../usermanual/roles.rst:216
 msgid "documents visibility, set on each document,"
 msgstr ""
 
-#: ../usermanual/roles.rst:215
+#: ../usermanual/roles.rst:217
 msgid "public pages, set in preferences,"
 msgstr ""
 
-#: ../usermanual/roles.rst:216
+#: ../usermanual/roles.rst:218
 msgid ""
 "pages reserved to the super administrator, such as the advanced "
 "configuration,"
 msgstr ""
 
-#: ../usermanual/roles.rst:217
+#: ../usermanual/roles.rst:219
 msgid ""
 "plugins that have not been updated yet: they keep working with access levels."
 msgstr ""
