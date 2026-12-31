@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-23 03:45+0100\n"
+"POT-Creation-Date: 2026-12-31 00:40+0100\n"
 "PO-Revision-Date: 2026-12-21 09:16+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
@@ -512,6 +512,13 @@ msgstr ""
 
 #: ../usermanual/contributions.rst:164
 msgid ""
+"A member who has no email address, but has parents, is "
+"reminded :ref:`through all of them <parents_messages>`: each parent receives "
+"the reminder."
+msgstr ""
+
+#: ../usermanual/contributions.rst:168
+msgid ""
 "Reminders obey the :ref:`sending limits <mail_throttling>`, following the "
 "very same rule as :ref:`mass mailings <mailing_queue>`: as long as no hourly "
 "or daily quota is set, they are sent while the page loads, exactly as they "
@@ -521,7 +528,7 @@ msgstr ""
 "regel som :ref:`massutskick <mailing_queue>`. Så länge ingen tim- eller "
 "dygnskvot anges skickas de medan sidan laddas, precis som tidigare."
 
-#: ../usermanual/contributions.rst:166
+#: ../usermanual/contributions.rst:170
 msgid ""
 "Each reminder stays an individual message, written in the language of its "
 "recipient, either way. The quota counters are shared with mass mailings."
@@ -529,7 +536,7 @@ msgstr ""
 "Varje påminnelse är i båda fallen ett individuellt meddelande på mottagarens "
 "språk. Kviewportäknarna delas med massutskick."
 
-#: ../usermanual/contributions.rst:168
+#: ../usermanual/contributions.rst:172
 msgid ""
 "Finally, it is possible to automate reminders with a cron task which will "
 "call the ``galette/cron/reminder.php`` file. If you want reminders to be "
@@ -543,7 +550,7 @@ msgstr ""
 "innehåll. På Fedora och liknande system kan du läsa systemdokumentationen om "
 "hur en crontab läggs till:"
 
-#: ../usermanual/contributions.rst:174
+#: ../usermanual/contributions.rst:178
 msgid ""
 "The script queues the reminders that are due, then drains the queue itself, "
 "respecting the same limits. It stays silent unless something failed, so cron "
@@ -553,14 +560,14 @@ msgstr ""
 "samma begränsningar. Det är tyst om inget går fel, så cron skriver bara till "
 "dig när det finns anledning."
 
-#: ../usermanual/contributions.rst:176
+#: ../usermanual/contributions.rst:180
 msgid ""
 "The :ref:`cron command <cli_cron>` sends the reminders as well, along with "
 "the other scheduled tasks of Galette: a single cron task is then enough for "
 "the whole instance."
 msgstr ""
 
-#: ../usermanual/contributions.rst:180
+#: ../usermanual/contributions.rst:184
 msgid ""
 "Since the ``cron`` command runs every few minutes, it does not send "
 "reminders before the hour set in the :ref:`email preferences <pref_email>`, "
@@ -569,25 +576,25 @@ msgid ""
 "send at once."
 msgstr ""
 
-#: ../usermanual/contributions.rst:183
+#: ../usermanual/contributions.rst:187
 msgid "Invoices and receipts"
 msgstr "Fakturor och kvitton"
 
-#: ../usermanual/contributions.rst:185
+#: ../usermanual/contributions.rst:189
 msgid ""
 "In the contributions list, open the actions menu (**⋮**) of a contribution, "
 "then choose **Export as PDF** to generate its invoice or its receipt."
 msgstr ""
 
-#: ../usermanual/contributions.rst:187
+#: ../usermanual/contributions.rst:191
 msgid "You can customize the PDF using :ref:`PDF models <pdf_models>`."
 msgstr "Du kan anpassa PDF-filen med :ref:`PDF-mallar <pdf_models>`."
 
-#: ../usermanual/contributions.rst:192
+#: ../usermanual/contributions.rst:196
 msgid "Scheduled payments"
 msgstr "Planerade betalningar"
 
-#: ../usermanual/contributions.rst:196
+#: ../usermanual/contributions.rst:200
 #, fuzzy
 #| msgid ""
 #| "It is possible to dispatch a contribution among one or several scheduled "
@@ -604,11 +611,11 @@ msgstr ""
 "”Planerad betalning” som betalningstyp för bidraget. Galette erbjuder då att "
 "skapa en kopplad planerad betalning."
 
-#: ../usermanual/contributions.rst:198
+#: ../usermanual/contributions.rst:202
 msgid "Add scheduled payment to a contribution"
 msgstr "Lägg till en planerad betalning till ett bidrag"
 
-#: ../usermanual/contributions.rst:203
+#: ../usermanual/contributions.rst:207
 #, fuzzy
 #| msgid ""
 #| "By default, the entire remaining amount will be set into scheduled "
@@ -623,7 +630,7 @@ msgstr ""
 "betalningen, men du kan ange valfritt belopp. Du kan också välja valfri "
 "betalningstyp utom planerad betalning."
 
-#: ../usermanual/contributions.rst:205
+#: ../usermanual/contributions.rst:209
 msgid ""
 "When you edit a contribution that already has attached scheduled payments, "
 "you can see a summary, and you can also see list of entries."
@@ -631,19 +638,19 @@ msgstr ""
 "När du redigerar ett bidrag med kopplade planerade betalningar visas både en "
 "sammanfattning och en lista över posterna."
 
-#: ../usermanual/contributions.rst:207
+#: ../usermanual/contributions.rst:211
 msgid "Summary of scheduled payments"
 msgstr "Sammanfattning av planerade betalningar"
 
-#: ../usermanual/contributions.rst:212
+#: ../usermanual/contributions.rst:216
 msgid "List of attached scheduled payments"
 msgstr "Lista över kopplade planerade betalningar"
 
-#: ../usermanual/contributions.rst:218
+#: ../usermanual/contributions.rst:222
 msgid "Transactions"
 msgstr "Transaktioner"
 
-#: ../usermanual/contributions.rst:220
+#: ../usermanual/contributions.rst:224
 msgid ""
 "As seen in the example from this chapter introduction, a transaction is a "
 "global payment for a member."
@@ -651,27 +658,27 @@ msgstr ""
 "Som i exemplet i början av kapitlet är en transaktion en samlad betalning "
 "för en medlem."
 
-#: ../usermanual/contributions.rst:222
+#: ../usermanual/contributions.rst:226
 msgid "Only a few information are required to add a new transaction:"
 msgstr "Bara några uppgifter behövs för att lägga till en ny transaktion:"
 
-#: ../usermanual/contributions.rst:224
+#: ../usermanual/contributions.rst:228
 msgid "a description,"
 msgstr "en beskrivning,"
 
-#: ../usermanual/contributions.rst:225
+#: ../usermanual/contributions.rst:229
 msgid "the originator,"
 msgstr "avsändaren,"
 
-#: ../usermanual/contributions.rst:226
+#: ../usermanual/contributions.rst:230
 msgid "the date (current date per default),"
 msgstr "datumet (som standard dagens datum),"
 
-#: ../usermanual/contributions.rst:227
+#: ../usermanual/contributions.rst:231
 msgid "the amount."
 msgstr "beloppet."
 
-#: ../usermanual/contributions.rst:229
+#: ../usermanual/contributions.rst:233
 msgid ""
 "A payment type can also be set on the transaction; the cash, check or "
 "transfer that paid it, for example."
@@ -679,11 +686,11 @@ msgstr ""
 "Du kan också ange en betalningstyp för transaktionen, exempelvis kontant, "
 "check eller överföring."
 
-#: ../usermanual/contributions.rst:231
+#: ../usermanual/contributions.rst:235
 msgid "Transactions list"
 msgstr "Transaktionslista"
 
-#: ../usermanual/contributions.rst:236
+#: ../usermanual/contributions.rst:240
 msgid ""
 "Each transaction is dispatched among contributions, in the limit of the "
 "transaction amount. A transaction has itself no effect on members due dates."
@@ -691,11 +698,11 @@ msgstr ""
 "Varje transaktion fördelas på bidrag upp till transaktionens belopp. "
 "Transaktionen i sig påverkar inte medlemmarnas förfallodatum."
 
-#: ../usermanual/contributions.rst:238
+#: ../usermanual/contributions.rst:242
 msgid "Add a transaction"
 msgstr "Lägg till en transaktion"
 
-#: ../usermanual/contributions.rst:243
+#: ../usermanual/contributions.rst:247
 msgid ""
 "After adding a new transaction, you will be redirected to a new contribution "
 "creation. If this new contribution does not dispatch the remaining amount of "
@@ -708,33 +715,33 @@ msgstr ""
 "Galette att skapa ett till. Som standard är beloppet för ett nytt bidrag "
 "från en transaktion transaktionens återstående belopp."
 
-#: ../usermanual/contributions.rst:245
+#: ../usermanual/contributions.rst:249
 msgid "Add a contribution linked to a partially dispatched transaction"
 msgstr "Lägg till ett bidrag kopplat till en delvis fördelad transaktion"
 
-#: ../usermanual/contributions.rst:250
+#: ../usermanual/contributions.rst:254
 msgid "Of course, it is also possible to edit a transaction:"
 msgstr "Det går förstås också att redigera en transaktion:"
 
-#: ../usermanual/contributions.rst:252
+#: ../usermanual/contributions.rst:256
 msgid "Transaction edition"
 msgstr "Redigera transaktion"
 
-#: ../usermanual/contributions.rst:257
+#: ../usermanual/contributions.rst:261
 msgid ""
 "You can also attach an existing contribution instead of creating a new one."
 msgstr ""
 "Du kan också koppla ett befintligt bidrag i stället för att skapa ett nytt."
 
-#: ../usermanual/contributions.rst:259
+#: ../usermanual/contributions.rst:263
 msgid "Add an already existing contribution to a transaction"
 msgstr "Lägg till ett befintligt bidrag till en transaktion"
 
-#: ../usermanual/contributions.rst:267
+#: ../usermanual/contributions.rst:271
 msgid "Members selection"
 msgstr "Välj medlemmar"
 
-#: ../usermanual/contributions.rst:271
+#: ../usermanual/contributions.rst:275
 msgid ""
 "The dropdown list to choose a member is available from contributions and "
 "transactions (as well as from several plugins) displays only a few members, "
@@ -743,11 +750,11 @@ msgstr ""
 "Av prestandaskäl visar rullistan för val av medlem bara ett fåtal medlemmar. "
 "Den finns för bidrag och transaktioner samt i flera insticksmoduler."
 
-#: ../usermanual/contributions.rst:273
+#: ../usermanual/contributions.rst:277
 msgid "Dropdown members list"
 msgstr "Rullista med medlemmar"
 
-#: ../usermanual/contributions.rst:277
+#: ../usermanual/contributions.rst:281
 msgid ""
 "You can display more members using arrow buttons or entering any text (this "
 "will search in first name, last name and identifiers)."
