@@ -151,7 +151,7 @@ Result
 
 What is left for you to do or check, such as choosing the currency, is listed under **To be checked**. The details of what has been done for Galette and for each plugin are folded at the bottom of the page.
 
-The page also offers to send :ref:`telemetry <telemetry>` data. **What will be sent?** describes them, and displays the raw data. The update never sends them by itself: click on **Send** if you agree.
+If your instance has never sent :ref:`telemetry <telemetry>` data, the page tells that they will now be sent every week. **What will be sent?** describes them, and displays the raw data; click on **Do not send** there to disable telemetry.
 
 .. note::
 

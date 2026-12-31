@@ -132,7 +132,7 @@ Next to the tiles:
 
 * administrators and staff members see the latest news of the Galette project,
 * everyone sees the news of your association, when an **RSS feed URL** is set in the :ref:`preferences <man_preferences>`,
-* administrators are invited to send :ref:`telemetry <telemetry>` data, until it is sent or the panel is hidden.
+* administrators are invited to :ref:`register <telemetry>` their organization, until it is done or the panel is hidden.
 
 Administrators and staff members can uncheck **Show dashboard on login** to go straight to the members list after logging in; this choice is kept by the browser. The dashboard remains available from the **Dashboard** menu entry.
 
@@ -233,18 +233,23 @@ Galette proposes to send some telemetry information:
 * **deliberately blurred**: we retrieve an estimation of members count, never a real count,
 * sent by a **secured** way (`HTTPS`) on https://telemetry.galette.eu.
 
-At the end of an installation or of an :ref:`update <update>`, a panel offers to send them: nothing is sent unless you click on **Send**. Once data has been sent, Galette sends it again on its own every week. With those information, we can have a better knowledge of different usages of Galette, their number of member or contributions, plugins used, ...
+Data are sent from the first page displayed after an installation or an :ref:`update <update>`, then every week. A demonstration instance never sends any.
 
-This information is useful for the project development and promotion. When you send this information, you can review data that would be sent.
+With those information, we can have a better knowledge of different usages of Galette, their number of member or contributions, plugins used, ...
+
+This information is useful for the project development and promotion. **What will be sent?**, at the end of an installation or of an update, and **send**, in the preferences, describe the data and display them as they are sent.
 
 .. image:: ../_styles/static/images/usermanual/telemetry_data.png
-   :scale: 50%
+   :scale: 70%
    :align: center
    :alt: Preview Telemetry data
 
-If the last data sent is more than a year old, Galette also offers to send it again. You can also send it from Galette preferences.
+To disable telemetry, click on **Do not send** at the end of the installation or of the update, or on **Disable** in the preferences at any time. Nothing is sent anymore; sending data from the preferences enables telemetry again.
+
+A year after telemetry has been disabled, the dashboard asks administrators whether to enable it again. Once answered, it is never asked again.
 
 .. image:: ../_styles/static/images/usermanual/telemetry_reminder.png
+   :scale: 70%
    :align: center
    :alt: Telemetry update reminder
 
@@ -256,9 +261,9 @@ You can update your registration information from Galette preferences. The form 
    :align: center
    :alt: Telemetry from preferences
 
-A new panel has been added on Galette dashboard to send telemetry information and/or register your instance. Once those steps have been completed, the panel will disappear. You also can choose to just disable it.
+A panel on the dashboard offers administrators to register, until it is done. You can also choose to hide it.
 
 .. image:: ../_styles/static/images/usermanual/telemetry_dashboard.png
    :scale: 70%
    :align: center
-   :alt: Telemetry on dashboard
+   :alt: Registration on dashboard

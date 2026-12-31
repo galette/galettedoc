@@ -202,9 +202,9 @@ Installation is now finished, congratulations! Galette has removed the ``ENABLE_
    :scale: 50%
    :align: center
 
-Two panels offer to help the project. Both are optional, and nothing is sent unless you ask for it:
+Two panels are about helping the project:
 
-* **Send** sends anonymous :ref:`telemetry <telemetry>` data, and **What will be sent?** shows them first. Once sent, they are refreshed every week,
+* anonymous :ref:`telemetry <telemetry>` data are sent every week, from the first page displayed once Galette is installed. **What will be sent?** shows them; click on **Do not send** there to disable telemetry,
 * **Register** opens the page of the Galette website where you can register your organization as a Galette user.
 
 You can now login to Galette, using super admin information you used at installation time. You can now go to the :doc:`Galette user manual <../usermanual/index>`.

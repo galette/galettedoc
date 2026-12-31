@@ -37,6 +37,10 @@ This tab defines some parameters related to your association:
 * **Website**: website URL,
 * **Prevent search engines indexation**: asks search engines not to list the pages of your Galette,
 * **Telemetry date**: date on which `telemetry information <https://telemetry.galette.eu>`_ was sent,
+
+  * **send** shows the :ref:`telemetry <telemetry>` data, that can then be sent right away,
+  * **Disable** stops sending them,
+
 * **Registration date**: date of `registration of your Galette instance <https://telemetry.galette.eu/reference>`_
 * **Galette base URL**: Galette instance URL, if the one proposed is incorrect,
 
