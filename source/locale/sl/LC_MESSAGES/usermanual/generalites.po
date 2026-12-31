@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-30 14:52+0100\n"
+"POT-Creation-Date: 2026-12-31 08:48+0100\n"
 "PO-Revision-Date: 2026-12-24 04:12+0000\n"
 "Last-Translator: Jože Felicijan "
 "<felicijan@users.noreply.hosted.weblate.org>\n"
@@ -433,9 +433,13 @@ msgstr ""
 "v :ref:`preferences <man_preferences>`,"
 
 #: ../usermanual/generalites.rst:135
+#, fuzzy
+#| msgid ""
+#| "administrators are invited to send :ref:`telemetry <telemetry>` data, "
+#| "until it is sent or the panel is hidden."
 msgid ""
-"administrators are invited to send :ref:`telemetry <telemetry>` data, until "
-"it is sent or the panel is hidden."
+"administrators are invited to :ref:`register <telemetry>` their "
+"organization, until it is done or the panel is hidden."
 msgstr ""
 "skrbniki so povabljeni, da pošiljajo podatke :ref:`telemetry <telemetry>`, "
 "dokler niso poslani ali pa je plošča skrita."
@@ -721,51 +725,55 @@ msgstr ""
 "poslano po **zaščitenem** načinu (`HTTPS`) na https://telemetry.galette.eu."
 
 #: ../usermanual/generalites.rst:236
-#, fuzzy
-#| msgid ""
-#| "The installer offers to send telemetry data, and the option is checked by "
-#| "default: uncheck it if you do not want to. Once data has been sent, "
-#| "Galette sends it again on its own every week. With those information, we "
-#| "can have a better knowledge of different usages of Galette, their number "
-#| "of member or contributions, plugins used, ..."
 msgid ""
-"At the end of an installation or of an :ref:`update <update>`, a panel "
-"offers to send them: nothing is sent unless you click on **Send**. Once data "
-"has been sent, Galette sends it again on its own every week. With those "
-"information, we can have a better knowledge of different usages of Galette, "
-"their number of member or contributions, plugins used, ..."
+"Data are sent from the first page displayed after an installation or "
+"an :ref:`update <update>`, then every week. A demonstration instance never "
+"sends any."
 msgstr ""
-"Namestitveni program ponuja možnost pošiljanja telemetričnih podatkov, ki je "
-"privzeto označena – če tega ne želite, jo odznačite. Ko so podatki enkrat "
-"poslani, jih bo sistem Galette nato samodejno pošiljal vsak teden. S temi "
-"podatki dobimo boljši vpogled v različne načine uporabe sistema Galette, "
-"število članov ali prispevkov, uporabljene vtičnike itd."
 
 #: ../usermanual/generalites.rst:238
 msgid ""
-"This information is useful for the project development and promotion. When "
-"you send this information, you can review data that would be sent."
+"With those information, we can have a better knowledge of different usages "
+"of Galette, their number of member or contributions, plugins used, ..."
+msgstr ""
+
+#: ../usermanual/generalites.rst:240
+#, fuzzy
+#| msgid ""
+#| "This information is useful for the project development and promotion. "
+#| "When you send this information, you can review data that would be sent."
+msgid ""
+"This information is useful for the project development and promotion. **What "
+"will be sent?**, at the end of an installation or of an update, and "
+"**send**, in the preferences, describe the data and display them as they are "
+"sent."
 msgstr ""
 "Te informacije so koristne za razvoj in promocijo projekta. Ko pošljete te "
 "informacije, lahko pregledate podatke, ki bi bili poslani."
 
-#: ../usermanual/generalites.rst:240
+#: ../usermanual/generalites.rst:242
 msgid "Preview Telemetry data"
 msgstr "Predogled telemetričnih podatkov"
 
-#: ../usermanual/generalites.rst:245
-msgid ""
-"If the last data sent is more than a year old, Galette also offers to send "
-"it again. You can also send it from Galette preferences."
-msgstr ""
-"Če so zadnji poslani podatki starejši od enega leta, Galette ponudi možnost, "
-"da jih pošljete znova. To lahko storite tudi v nastavitvah programa Galette."
-
 #: ../usermanual/generalites.rst:247
+msgid ""
+"To disable telemetry, click on **Do not send** at the end of the "
+"installation or of the update, or on **Disable** in the preferences at any "
+"time. Nothing is sent anymore; sending data from the preferences enables "
+"telemetry again."
+msgstr ""
+
+#: ../usermanual/generalites.rst:249
+msgid ""
+"A year after telemetry has been disabled, the dashboard asks administrators "
+"whether to enable it again. Once answered, it is never asked again."
+msgstr ""
+
+#: ../usermanual/generalites.rst:251
 msgid "Telemetry update reminder"
 msgstr "Opomnik za posodobitev telemetrije"
 
-#: ../usermanual/generalites.rst:251
+#: ../usermanual/generalites.rst:256
 msgid ""
 "It is also possible to register your association on the website, of course, "
 "not anonymously, but it is not possible to link telemetry and registration. "
@@ -775,7 +783,7 @@ msgstr ""
 "anonimno, vendar ni mogoče povezati telemetrije in registracije. Nove "
 "reference so moderirane."
 
-#: ../usermanual/generalites.rst:253
+#: ../usermanual/generalites.rst:258
 msgid ""
 "You can update your registration information from Galette preferences. The "
 "form will be blank (because it is not possible to retrieve data you've sent) "
@@ -787,23 +795,60 @@ msgstr ""
 "vsi podatki posodobljeni, ker ima vaš primerek edinstven identifikator "
 "registracije, zasnovan za to."
 
-#: ../usermanual/generalites.rst:255
+#: ../usermanual/generalites.rst:260
 msgid "Telemetry from preferences"
 msgstr "Telemetrija iz nastavitev"
 
-#: ../usermanual/generalites.rst:259
+#: ../usermanual/generalites.rst:264
 msgid ""
-"A new panel has been added on Galette dashboard to send telemetry "
-"information and/or register your instance. Once those steps have been "
-"completed, the panel will disappear. You also can choose to just disable it."
+"A panel on the dashboard offers administrators to register, until it is "
+"done. You can also choose to hide it."
 msgstr ""
-"Na nadzorni plošči Galette je bila dodana nova plošča za pošiljanje "
-"telemetričnih podatkov in/ali registracijo vašega primerka. Ko so ti koraki "
-"zaključeni, bo plošča izginila. Lahko pa jo tudi preprosto onemogočite."
 
-#: ../usermanual/generalites.rst:261
-msgid "Telemetry on dashboard"
+#: ../usermanual/generalites.rst:266
+#, fuzzy
+#| msgid "Telemetry on dashboard"
+msgid "Registration on dashboard"
 msgstr "Telemetrija na nadzorni plošči"
+
+#, fuzzy
+#~| msgid ""
+#~| "The installer offers to send telemetry data, and the option is checked "
+#~| "by default: uncheck it if you do not want to. Once data has been sent, "
+#~| "Galette sends it again on its own every week. With those information, we "
+#~| "can have a better knowledge of different usages of Galette, their number "
+#~| "of member or contributions, plugins used, ..."
+#~ msgid ""
+#~ "At the end of an installation or of an :ref:`update <update>`, a panel "
+#~ "offers to send them: nothing is sent unless you click on **Send**. Once "
+#~ "data has been sent, Galette sends it again on its own every week. With "
+#~ "those information, we can have a better knowledge of different usages of "
+#~ "Galette, their number of member or contributions, plugins used, ..."
+#~ msgstr ""
+#~ "Namestitveni program ponuja možnost pošiljanja telemetričnih podatkov, ki "
+#~ "je privzeto označena – če tega ne želite, jo odznačite. Ko so podatki "
+#~ "enkrat poslani, jih bo sistem Galette nato samodejno pošiljal vsak teden. "
+#~ "S temi podatki dobimo boljši vpogled v različne načine uporabe sistema "
+#~ "Galette, število članov ali prispevkov, uporabljene vtičnike itd."
+
+#~ msgid ""
+#~ "If the last data sent is more than a year old, Galette also offers to "
+#~ "send it again. You can also send it from Galette preferences."
+#~ msgstr ""
+#~ "Če so zadnji poslani podatki starejši od enega leta, Galette ponudi "
+#~ "možnost, da jih pošljete znova. To lahko storite tudi v nastavitvah "
+#~ "programa Galette."
+
+#~ msgid ""
+#~ "A new panel has been added on Galette dashboard to send telemetry "
+#~ "information and/or register your instance. Once those steps have been "
+#~ "completed, the panel will disappear. You also can choose to just disable "
+#~ "it."
+#~ msgstr ""
+#~ "Na nadzorni plošči Galette je bila dodana nova plošča za pošiljanje "
+#~ "telemetričnih podatkov in/ali registracijo vašega primerka. Ko so ti "
+#~ "koraki zaključeni, bo plošča izginila. Lahko pa jo tudi preprosto "
+#~ "onemogočite."
 
 #~ msgid ""
 #~ "Marked **experimental**: it is complete and tested, but it is new, and "
