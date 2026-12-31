@@ -271,6 +271,7 @@ An email will be sent to member when:
 * they register on their own. This mail contains authentication information,
 * their card is added or edited by someone else (if the corresponding box is checked),
 * they use the lost password feature,
+* another member :ref:`invites them to become a parent <my_family>` of their child,
 * a new contribution is attached to their account (if the corresponding box is checked).
 
 An email will be send to administrators when:

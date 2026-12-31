@@ -462,6 +462,8 @@ In the card of the child, **(read only)** follows the name of such a parent. Onl
 
 Parents cannot change what they can do, nor what another parent can do: this requires the *Manage members administrative information* permission. After an update from a previous version, every parent can edit the profile of their children, as before.
 
+A parent who can edit the profile can also :ref:`invite another member <my_family>` to become a parent of the child, and choose what they will be able to do. The invited member becomes a parent once they have accepted, and is then a parent like any other: only those who manage members can detach them, or change what they can do. This depends on a permission, see :ref:`roles <roles_own>`.
+
 .. _parents_messages:
 
 Writing to the parents

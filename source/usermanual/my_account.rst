@@ -83,6 +83,8 @@ When your association lets you :ref:`sign in on other sites <openid_connect>` wi
 
 When your association uses :ref:`maps <maps>`, **My localization** lets you set your position on the members map; see :ref:`members positions <maps_positions>`.
 
+When you have children in Galette, or an invitation to become a parent, **My family** gathers them; see :ref:`my family <my_family>`.
+
 .. _my_account_information:
 
 My information
@@ -179,6 +181,58 @@ A child can have several parents: its card lists them all. To attach another par
 They also choose what each parent can do. If **(read only)** follows your name in the card of your child, you can see that card, and the contributions of your child, but you cannot change anything; see :ref:`what parents can do <parents_rights>`.
 
 If your child has no email address, you receive the messages sent to them, as the other parents do: reminders, receipts, mailings... The other parents do not see your address or your email through the card of the child, unless they manage members.
+
+You can also invite the other parent yourself, if you can change the card of your child: see :ref:`my family <my_family>`.
+
+.. _my_family:
+
+My family
+=========
+
+.. versionadded:: 2.0.0
+
+**My family**, in the **My Account** menu and on the dashboard, is displayed when you have children in Galette, or when an invitation concerns you. It lists your children, with the state of their membership and what you can do on their card.
+
+.. image:: ../_styles/static/images/usermanual/my_account_family.png
+   :scale: 50%
+   :align: center
+   :alt: My family: an invitation received, the children, and an invitation sent
+
+Inviting another parent
+^^^^^^^^^^^^^^^^^^^^^^^
+
+If you can change the card of your child, you can invite another member to become their parent too. The button beside the parents, in the card of the child, leads to the same form.
+
+This is only offered when your association has configured the sending of emails, and depends on your :ref:`roles <roles>`.
+
+* Choose the **Child**,
+* enter the **Email address of the other parent**, exactly as it is on their member card,
+* choose **Their rights**: whether they will be able to change the card, or only to see it; see :ref:`what parents can do <parents_rights>`,
+* click on **Send the invitation**.
+
+The other parent becomes one only once they have accepted. Until then, they do not see the card of the child.
+
+Galette does not tell whether the address is the one of a member: the answer is the same in every case, and the invitation is listed under **Invitations waiting for an answer**. If nothing happens, check the address with the other parent. They must have an active member card of their own, not attached to a parent; if they have none, ask the people who manage members in your association.
+
+An invitation expires after 30 days; **Cancel the invitation** takes it back before. To change what the other parent will be able to do, invite the same address again with other rights.
+
+An invitation that has been refused leaves the list, and the same person cannot be invited again for this child for 30 days.
+
+Five of your invitations can wait for the same child, and you can send ten of them in an hour.
+
+Answering an invitation
+^^^^^^^^^^^^^^^^^^^^^^^
+
+When a parent invites you, you receive an email, and the invitation is displayed at the top of every page once you are logged in. It tells who invites you, for which child, and what you will be able to do.
+
+.. image:: ../_styles/static/images/usermanual/my_account_family_invitation.png
+   :scale: 50%
+   :align: center
+   :alt: Invitation to become a parent of a member
+
+Click on **Accept** or on **Refuse**. To answer later, hide the invitation with the cross: it stays on **My family**.
+
+An invitation is no longer valid when it has expired, when it has been cancelled, when your email address has changed, or when whoever sent it can no longer change the card of the child.
 
 Two-factor authentication
 =========================

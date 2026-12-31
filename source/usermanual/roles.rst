@@ -68,6 +68,8 @@ Some permissions are always granted on what a member owns: their own information
 
 A parent who can only see their child, see :ref:`what parents can do <parents_rights>`, only gets on that child the permissions to display information, contributions and transactions.
 
+*Invite another parent for their children* is the only permission the **Member** role grants by default: parents who can change the card of their child :ref:`invite another member <my_family>` to become a parent too. Switch it off in this role to leave it to those who manage members. Invitations are only offered when the :ref:`sending of emails <pref_email>` is enabled.
+
 Roles list and edition
 ======================
 
