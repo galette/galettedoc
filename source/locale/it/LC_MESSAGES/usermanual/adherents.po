@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 0.9.4\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-31 00:39+0100\n"
+"POT-Creation-Date: 2026-12-31 00:40+0100\n"
 "PO-Revision-Date: 2026-12-20 08:38+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -1208,10 +1208,11 @@ msgstr ""
 
 #: ../usermanual/adherents.rst:440
 msgid ""
-"When a member has no email or postal address, it is taken from the parent "
-"attached first, among those who have one. If the email address comes from a "
-"parent, the card says so: **Email of** is followed by the name of that "
-"parent."
+"When a member has no email or postal address, their card shows the one of "
+"the parent attached first, among those who have one. If the email address "
+"comes from a parent, the card says so: **Email of** is followed by the name "
+"of that parent. Messages and letters :ref:`reach every parent "
+"<parents_messages>`."
 msgstr ""
 
 #: ../usermanual/adherents.rst:442
@@ -1272,10 +1273,57 @@ msgid ""
 msgstr ""
 
 #: ../usermanual/adherents.rst:468
-msgid "Resetting a second factor"
+msgid "Writing to the parents"
 msgstr ""
 
 #: ../usermanual/adherents.rst:472
+msgid ""
+"A member who has no email address is reached through all their parents, "
+"whatever they can do:"
+msgstr ""
+
+#: ../usermanual/adherents.rst:474
+msgid ""
+":ref:`reminders <reminders>`, contribution receipts and account emails are "
+"sent to each parent, in a message of their own,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:475
+msgid ""
+":ref:`mailings <emailing>` are sent to the address of each parent. The "
+"member still is a single recipient in the list."
+msgstr ""
+
+#: ../usermanual/adherents.rst:477
+msgid ""
+"The email sent when an account is created is an exception: it holds the link "
+"to set the password, so only the parents who can edit the profile receive it."
+msgstr ""
+
+#: ../usermanual/adherents.rst:479
+msgid ""
+"A member who has no postal address gets one :ref:`label <printing_labels>` "
+"for each different address of their parents. Parents who live together get a "
+"single one; in the same way, parents who share an email address get a single "
+"message."
+msgstr ""
+
+#: ../usermanual/adherents.rst:481
+msgid ""
+"A parent never gets the contact details of another one: on the card of their "
+"child, and in the messages they receive, they only find their own. This does "
+"not apply to parents who also manage the member."
+msgstr ""
+
+#: ../usermanual/adherents.rst:483
+msgid "With a :ref:`sending limit <mail_throttling>`, each address counts."
+msgstr ""
+
+#: ../usermanual/adherents.rst:488
+msgid "Resetting a second factor"
+msgstr ""
+
+#: ../usermanual/adherents.rst:492
 msgid ""
 "A member who lost the device computing their codes, and has "
 "no :ref:`recovery code <man_2fa>` left either, cannot log in anymore. From "
@@ -1286,7 +1334,7 @@ msgid ""
 "member logs in with their password alone until they enrol again."
 msgstr ""
 
-#: ../usermanual/adherents.rst:474
+#: ../usermanual/adherents.rst:494
 msgid ""
 "A reset only ever goes downwards. Your own second factor is not reset from "
 "here -- use your own page, which asks for a code first, so that a session "
@@ -1295,7 +1343,7 @@ msgid ""
 "administrator's."
 msgstr ""
 
-#: ../usermanual/adherents.rst:478
+#: ../usermanual/adherents.rst:498
 msgid ""
 "Do check who is asking. Resetting a second factor removes a protection, and "
 "a phone call claiming to be a member is exactly how somebody would go about "
@@ -1304,12 +1352,12 @@ msgid ""
 msgstr ""
 
 # 223e5cf58e9a4d5ba43063bb9c04959a
-#: ../usermanual/adherents.rst:481
+#: ../usermanual/adherents.rst:501
 msgid "Impersonating"
 msgstr "Impersonare"
 
 # bb0f420d1f604de1b8cd064e390f2a6d
-#: ../usermanual/adherents.rst:485
+#: ../usermanual/adherents.rst:505
 msgid ""
 "Some issues may be related to a particular account, because of its ACLs, "
 "groups, ... In this case, it is unfortunately frequent to see some "
@@ -1321,7 +1369,7 @@ msgstr ""
 "assolutamente evitata."
 
 # a8ed88e12f534928933fcd5ab047b5a1
-#: ../usermanual/adherents.rst:487
+#: ../usermanual/adherents.rst:507
 #, fuzzy
 #| msgid ""
 #| "As super administrator user, you will see an extra icon in the members "
