@@ -84,6 +84,7 @@ Some changes are made on update to Galette 2.0:
 
   Styles are renamed because they were written for the look of previous versions, now the *Classic* theme, which your instance keeps. If they use images or fonts, copy these files to ``config/local`` as well, and check their addresses.
 
+* **Parents of members**: a member can now have :ref:`several parents <linkmembers>`. Members stay attached to the parent they had, who can still change their card. In the database, the ``parent_id`` column of the members table is replaced by the ``galette_members_parents`` table (``id_adh`` for the member, ``id_parent`` for the parent). If you wrote :ref:`parameted exports <csv_exports>`, or if other tools read the database, change the queries that use ``parent_id``. CSV import models and local export fields that name ``parent_id`` still work,
 * **PDF**: PDF files are generated with another library. PDF models from previous versions are kept as they are on update: check your :ref:`PDF models <pdf_models>` render as expected.
 
 .. _update_20_secrets:
