@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.3\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-12-31 00:39+0100\n"
+"POT-Creation-Date: 2026-12-31 00:40+0100\n"
 "PO-Revision-Date: 2026-12-20 08:39+0000\n"
 "Last-Translator: Johan Cwiklinski "
 "<trasher@users.noreply.hosted.weblate.org>\n"
@@ -1154,10 +1154,11 @@ msgstr ""
 
 #: ../usermanual/adherents.rst:440
 msgid ""
-"When a member has no email or postal address, it is taken from the parent "
-"attached first, among those who have one. If the email address comes from a "
-"parent, the card says so: **Email of** is followed by the name of that "
-"parent."
+"When a member has no email or postal address, their card shows the one of "
+"the parent attached first, among those who have one. If the email address "
+"comes from a parent, the card says so: **Email of** is followed by the name "
+"of that parent. Messages and letters :ref:`reach every parent "
+"<parents_messages>`."
 msgstr ""
 
 #: ../usermanual/adherents.rst:442
@@ -1218,10 +1219,63 @@ msgid ""
 msgstr ""
 
 #: ../usermanual/adherents.rst:468
+msgid "Writing to the parents"
+msgstr ""
+
+#: ../usermanual/adherents.rst:472
+msgid ""
+"A member who has no email address is reached through all their parents, "
+"whatever they can do:"
+msgstr ""
+
+#: ../usermanual/adherents.rst:474
+msgid ""
+":ref:`reminders <reminders>`, contribution receipts and account emails are "
+"sent to each parent, in a message of their own,"
+msgstr ""
+
+#: ../usermanual/adherents.rst:475
+msgid ""
+":ref:`mailings <emailing>` are sent to the address of each parent. The "
+"member still is a single recipient in the list."
+msgstr ""
+
+#: ../usermanual/adherents.rst:477
+msgid ""
+"The email sent when an account is created is an exception: it holds the link "
+"to set the password, so only the parents who can edit the profile receive it."
+msgstr ""
+
+#: ../usermanual/adherents.rst:479
+msgid ""
+"A member who has no postal address gets one :ref:`label <printing_labels>` "
+"for each different address of their parents. Parents who live together get a "
+"single one; in the same way, parents who share an email address get a single "
+"message."
+msgstr ""
+
+#: ../usermanual/adherents.rst:481
+msgid ""
+"A parent never gets the contact details of another one: on the card of their "
+"child, and in the messages they receive, they only find their own. This does "
+"not apply to parents who also manage the member."
+msgstr ""
+
+#: ../usermanual/adherents.rst:483
+#, fuzzy
+#| msgid ""
+#| "Galette :ref:`sending limits <mail_throttling>` changes what happens once "
+#| "you confirm the sending:"
+msgid "With a :ref:`sending limit <mail_throttling>`, each address counts."
+msgstr ""
+"Galetteova :ref:`ograničenja slanja <mail_throttling>` mijenjaju postupak "
+"nakon što potvrdite slanje:"
+
+#: ../usermanual/adherents.rst:488
 msgid "Resetting a second factor"
 msgstr "Poništavanje drugog faktora"
 
-#: ../usermanual/adherents.rst:472
+#: ../usermanual/adherents.rst:492
 #, fuzzy
 #| msgid ""
 #| "A member who lost the device computing their codes, and has "
@@ -1244,7 +1298,7 @@ msgstr ""
 "ključ i preostali kodovi za oporavak. Član se tada prijavljuje samo lozinkom "
 "dok ponovno ne postavi drugi faktor."
 
-#: ../usermanual/adherents.rst:474
+#: ../usermanual/adherents.rst:494
 #, fuzzy
 #| msgid ""
 #| "A reset only ever goes downwards. Your own second factor is not reset "
@@ -1265,7 +1319,7 @@ msgstr ""
 "Član uprave ne može poništiti faktor administratora, a administrator ne može "
 "poništiti faktor drugog administratora; to može samo glavni administrator."
 
-#: ../usermanual/adherents.rst:478
+#: ../usermanual/adherents.rst:498
 msgid ""
 "Do check who is asking. Resetting a second factor removes a protection, and "
 "a phone call claiming to be a member is exactly how somebody would go about "
@@ -1277,11 +1331,11 @@ msgstr ""
 "koji bi je netko pokušao ukloniti. Poništavanje se bilježi u povijesti, "
 "zajedno s podacima tko ga je izvršio i za koga."
 
-#: ../usermanual/adherents.rst:481
+#: ../usermanual/adherents.rst:501
 msgid "Impersonating"
 msgstr "Prijava kao drugi korisnik"
 
-#: ../usermanual/adherents.rst:485
+#: ../usermanual/adherents.rst:505
 msgid ""
 "Some issues may be related to a particular account, because of its ACLs, "
 "groups, ... In this case, it is unfortunately frequent to see some "
@@ -1291,7 +1345,7 @@ msgstr ""
 "slično. U takvim se slučajevima, nažalost, često šalju pristupni podaci "
 "nezaštićenom e-poštom, što treba izbjegavati."
 
-#: ../usermanual/adherents.rst:487
+#: ../usermanual/adherents.rst:507
 #, fuzzy
 #| msgid ""
 #| "As super administrator user, you will see an extra icon in the members "
