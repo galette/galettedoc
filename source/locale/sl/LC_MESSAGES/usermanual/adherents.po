@@ -2,7 +2,7 @@
 # Copyright (C) 2011-2024, Johan Cwiklinski
 # This file is distributed under the same license as the Galette package.
 # Jože Felicijan <joze@felicijan.com>, 2026.
-# Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>, 2026.
+# Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>, 2026, 2027.
 # Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2026, 2027.
 msgid ""
 msgstr ""
@@ -10,8 +10,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-31 13:53+0100\n"
 "PO-Revision-Date: 2027-01-01 18:09+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "user-members/sl/>\n"
 "Language: sl\n"
@@ -1160,10 +1160,10 @@ msgid ""
 "them, :ref:`whether they can change it <parents_rights>`. There is still a "
 "single level: a parent has no parent, and a child has no children."
 msgstr ""
-"Član je lahko povezan z več starši, na primer v primeru ločenih staršev. Vsi "
-"starši so enakovredni: vsak izmed njih lahko vidi in spreminja karton "
-"otroka. Še vedno velja enonivojska struktura: starš nima staršev, otrok pa "
-"nima otrok."
+"Člana je mogoče povezati z več starši, na primer v primeru ločitve. Vsi "
+"starši vidijo kartico otroka; za vsakega od njih lahko določite, :ref:`ali "
+"jo lahko spreminja <parents_rights>`. Še vedno velja enonivojska struktura: "
+"starš nima starša, otrok pa nima otrok."
 
 #: ../usermanual/adherents.rst:416
 msgid ""
@@ -1206,6 +1206,9 @@ msgid ""
 "to choose what a parent can do, use the list on their row: **Can edit the "
 "profile**, the default, or **Read only**,"
 msgstr ""
+"Če želite določiti, kaj lahko posamezen starš počne, uporabite seznam v "
+"njegovi vrstici: izberete lahko možnost **Lahko ureja profil** (privzeto) "
+"ali **Samo za branje**,"
 
 #: ../usermanual/adherents.rst:429
 msgid ""
@@ -1216,10 +1219,9 @@ msgstr ""
 "**Prekliči** (Cancel) povezava ostane nespremenjena."
 
 #: ../usermanual/adherents.rst:431
-#, fuzzy
-#| msgid "Window to change the parents of a member"
 msgid "Window to change the parents of a member, and what each of them can do"
-msgstr "Okno za spreminjanje staršev člana"
+msgstr ""
+"Okno za spremembo staršev člana in opis tega, kaj lahko vsak od njih počne"
 
 #: ../usermanual/adherents.rst:436
 msgid "Close the window, then **save the form**: nothing is stored before."
@@ -1242,10 +1244,11 @@ msgid ""
 "of that parent. Messages and letters :ref:`reach every parent "
 "<parents_messages>`."
 msgstr ""
-"Če član nima e-poštnega ali poštnega naslova, se ta pridobi od enega od "
-"povezanih staršev – prednost imajo tisti, ki ta podatek imajo. Če je e-"
-"poštni naslov pridobljen od starša, je to na kartici navedeno: za oznako **E-"
-"poštni naslov:** sledi ime tega starša."
+"Če član nima e-poštnega ali poštnega naslova, je na njegovi kartici prikazan "
+"naslov enega od povezanih staršev (če ga le-ta ima). Če je e-poštni naslov "
+"prevzet od starša, je to na kartici tudi navedeno: za oznako **E-pošta "
+"osebe** sledi ime tega starša. Sporočila in dopisi :ref:`dosežejo vsakega "
+"starša <parents_messages>`."
 
 #: ../usermanual/adherents.rst:442
 msgid ""
@@ -1265,13 +1268,15 @@ msgstr ""
 
 #: ../usermanual/adherents.rst:449
 msgid "What parents can do"
-msgstr ""
+msgstr "Kaj lahko počnejo starši"
 
 #: ../usermanual/adherents.rst:453
 msgid ""
 "A parent who **can edit the profile** changes the card of the child as their "
 "own."
 msgstr ""
+"Starš, ki **lahko ureja profil**, lahko spreminja otrokove podatke, kot bi "
+"spreminjal svoje lastne."
 
 #: ../usermanual/adherents.rst:455
 msgid ""
@@ -1280,18 +1285,22 @@ msgid ""
 "its adhesion form, when **Allow members to print card ?** is checked in the "
 "settings. But they cannot:"
 msgstr ""
+"Starš z dostopom **samo za branje** lahko vidi otrokov profil, njegovo "
+"fotografijo, prispevke in transakcije. Prav tako lahko natisne člansko "
+"izkaznico in pristopni obrazec, če je v nastavitvah označena možnost "
+"**Dovoli članom tiskanje izkaznice?**. Vendar pa takšen starš ne more:"
 
 #: ../usermanual/adherents.rst:457
 msgid "change the card,"
-msgstr ""
+msgstr "spreminjati podatkov v profilu,"
 
 #: ../usermanual/adherents.rst:458
 msgid "change the username or the password of the child,"
-msgstr ""
+msgstr "spreminjati otrokovega uporabniškega imena ali gesla,"
 
 #: ../usermanual/adherents.rst:459
 msgid "confirm the email address of the child."
-msgstr ""
+msgstr "potrditi otrokovega e-poštnega naslova."
 
 #: ../usermanual/adherents.rst:461
 msgid ""
@@ -1299,6 +1308,9 @@ msgid ""
 "Only those who manage the member, and that parent, see it: the other parents "
 "are not told."
 msgstr ""
+"V otrokovem profilu je za imenom takšnega starša dodana oznaka **(samo za "
+"branje)**. To vidijo le osebe, ki upravljajo s članom, ter zadevni starš; "
+"ostali starši o tem niso obveščeni."
 
 #: ../usermanual/adherents.rst:463
 msgid ""
@@ -1307,6 +1319,10 @@ msgid ""
 "an update from a previous version, every parent can edit the profile of "
 "their children, as before."
 msgstr ""
+"Starši ne morejo spreminjati lastnih pooblastil ali pooblastil drugih "
+"staršev; za to je potrebno dovoljenje *Upravljanje administrativnih podatkov "
+"članov*. Po posodobitvi iz prejšnje različice lahko vsi starši urejajo "
+"profile svojih otrok, tako kot so to počeli prej."
 
 #: ../usermanual/adherents.rst:465
 msgid ""
@@ -1317,34 +1333,50 @@ msgid ""
 "them, or change what they can do. This depends on a permission, "
 "see :ref:`roles <roles_own>`."
 msgstr ""
+"Starš, ki lahko ureja profil, lahko tudi :ref:`povabi drugo osebo <my_family>"
+"`, da postane starš otroka, pri čemer lahko določi, kakšna pooblastila bo ta "
+"oseba imela. Povabljeni član po sprejemu povabila postane »starš« in ima "
+"enak status kot kateri koli drug starš: le osebe, ki upravljajo člane, lahko "
+"prekinejo povezavo s članom ali spremenijo obseg njegovih pooblastil. To je "
+"odvisno od dodeljenih pravic; glejte :ref:`vloge <roles_own>`."
 
 #: ../usermanual/adherents.rst:470
 msgid "Writing to the parents"
-msgstr ""
+msgstr "Komuniciranje s starši"
 
 #: ../usermanual/adherents.rst:474
 msgid ""
 "A member who has no email address is reached through all their parents, "
 "whatever they can do:"
 msgstr ""
+"Če član nima e-poštnega naslova, se sporočila pošljejo vsem njegovim "
+"staršem, ne glede na njihova pooblastila:"
 
 #: ../usermanual/adherents.rst:476
 msgid ""
 ":ref:`reminders <reminders>`, contribution receipts and account emails are "
 "sent to each parent, in a message of their own,"
 msgstr ""
+":ref:`opomniki <reminders>`, potrdila o prispevkih in obvestila, povezana z "
+"računom, se pošljejo vsakemu staršu posebej (vsak prejme lastno sporočilo),"
 
 #: ../usermanual/adherents.rst:477
 msgid ""
 ":ref:`mailings <emailing>` are sent to the address of each parent. The "
 "member still is a single recipient in the list."
 msgstr ""
+":ref:`skupna e-poštna sporočila <emailing>` se pošljejo na e-poštni naslov "
+"vsakega starša. V seznamu prejemnikov je član kljub temu naveden kot en sam "
+"prejemnik."
 
 #: ../usermanual/adherents.rst:479
 msgid ""
 "The email sent when an account is created is an exception: it holds the link "
 "to set the password, so only the parents who can edit the profile receive it."
 msgstr ""
+"Izjema je e-poštno sporočilo, ki se pošlje ob ustvarjanju računa: ker "
+"vsebuje povezavo za nastavitev gesla, ga prejmejo le tisti starši, ki imajo "
+"pravico urejati profil člana."
 
 #: ../usermanual/adherents.rst:481
 msgid ""
@@ -1353,6 +1385,10 @@ msgid ""
 "single one; in the same way, parents who share an email address get a single "
 "message."
 msgstr ""
+"Če član nima navedenega poštnega naslova, se za vsak različen naslov "
+"njegovih staršev ustvari ena :ref:`nalepka <printing_labels>`. Starši, ki "
+"živijo na istem naslovu, prejmejo le eno nalepko; podobno velja za starše, "
+"ki si delijo e-poštni naslov – ti prejmejo le eno sporočilo."
 
 #: ../usermanual/adherents.rst:483
 msgid ""
@@ -1360,16 +1396,13 @@ msgid ""
 "child, and in the messages they receive, they only find their own. This does "
 "not apply to parents who also manage the member."
 msgstr ""
+"Starš nikoli ne vidi kontaktnih podatkov drugega starša: na kartici otroka "
+"in v prejetih sporočilih so prikazani le njegovi lastni podatki. To ne velja "
+"za starše, ki hkrati upravljajo zadevnega člana."
 
 #: ../usermanual/adherents.rst:485
-#, fuzzy
-#| msgid ""
-#| "Galette :ref:`sending limits <mail_throttling>` changes what happens once "
-#| "you confirm the sending:"
 msgid "With a :ref:`sending limit <mail_throttling>`, each address counts."
-msgstr ""
-"Galette :ref:`omejitve pošiljanja <mail_throttling>` spremeni, kaj se zgodi, "
-"ko potrdite pošiljanje:"
+msgstr "Pri :ref:`omejitvi pošiljanja <mail_throttling>` šteje vsak naslov."
 
 #: ../usermanual/adherents.rst:490
 msgid "Resetting a second factor"
@@ -1444,9 +1477,9 @@ msgid ""
 "report the issue upstream."
 msgstr ""
 "Kot superadministrator boste v meniju dejanj (**⋮**) na seznamu članov "
-"videli dodatno možnost **Prevzemi identiteto** (Impersonate), ki vam "
-"omogoča, da se prijavite kot izbrani uporabnik brez njegovih prijavnih "
-"podatkov. Ko prevzamete identiteto uporabnika, lahko poustvarite težavo in "
+"videli dodatno možnost **Prevzemi identiteto** (Impersonate), ki vam omogoča "
+"prijavo v sistem kot izbrani uporabnik, ne da bi potrebovali njegove podatke "
+"za prijavo. Ko prevzamete identiteto uporabnika, lahko poustvarite težavo in "
 "jo odpravite ali pa zberete vse potrebne informacije za prijavo težave "
 "pristojnim za nadaljnjo obravnavo."
 
