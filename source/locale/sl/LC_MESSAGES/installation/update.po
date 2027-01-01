@@ -2,15 +2,15 @@
 # Copyright (C) 2011-2024, Johan Cwiklinski
 # This file is distributed under the same license as the Galette package.
 # Jože Felicijan <joze@felicijan.com>, 2026.
-# Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>, 2026.
+# Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>, 2026, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: Galette 1.2\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
 "POT-Creation-Date: 2026-12-31 08:30+0100\n"
-"PO-Revision-Date: 2026-12-30 17:12+0000\n"
-"Last-Translator: Jože Felicijan "
-"<felicijan@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2027-01-01 18:09+0000\n"
+"Last-Translator: Jože Felicijan <felicijan@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/doc-"
 "install-update/sl/>\n"
 "Language: sl\n"
@@ -63,6 +63,11 @@ msgid ""
 "download/>`_ first and update your database with it, then install the "
 "current version and update again."
 msgstr ""
+"Od različice Galette 2.0 naprej neposredna posodobitev podatkovne zbirke, "
+"starejše od različice Galette 0.70, ni več mogoča. Najprej namestite "
+"`najnovejšo različico Galette 1.3 <https://galette.eu/download/>`_ in z njo "
+"posodobite podatkovno zbirko, nato namestite trenutno različico in postopek "
+"posodobitve ponovite."
 
 #: ../installation/update.rst:22
 msgid "Updating files"
@@ -431,6 +436,15 @@ msgid ""
 "queries that use ``parent_id``. CSV import models and local export fields "
 "that name ``parent_id`` still work,"
 msgstr ""
+"**Starši članov**: član ima lahko zdaj :ref:`več staršev <linkmembers>`. "
+"Člani ostajajo povezani s staršem, ki so ga imeli prej, ta pa lahko še vedno "
+"ureja njihove podatke. V podatkovni zbirki je stolpec ``parent_id`` v tabeli "
+"članov nadomeščen s tabelo ``galette_members_parents`` (s poljema ``id_adh`` "
+"za člana in ``id_parent`` za starša). Če ste pripravili :ref:`prilagojene "
+"izvoze <csv_exports>` ali če do podatkovne zbirke dostopajo druga orodja, "
+"ustrezno prilagodite poizvedbe, ki uporabljajo ``parent_id``. Predloge za "
+"uvoz datotek CSV in polja za izvoz, ki navajajo ``parent_id``, bodo še "
+"naprej delovale."
 
 #: ../installation/update.rst:88
 msgid ""
@@ -457,18 +471,12 @@ msgstr ""
 "glejte :ref:`shranjene skrivnosti <stored_secrets>`."
 
 #: ../installation/update.rst:94
-#, fuzzy
-#| msgid ""
-#| "If the update report tells that the key could not be created, make the "
-#| "``config`` directory writable, then :ref:`encrypt the secrets from the "
-#| "command line <cli_secrets>`."
 msgid ""
 "The update does not start if the key cannot be created: make the ``config`` "
 "directory writable, then try again."
 msgstr ""
-"Če poročilo o posodobitvi navaja, da ključa ni bilo mogoče ustvariti, "
-"omogočite pisanje v imenik ``config``, nato pa :ref:`šifrirajte skrivnosti "
-"prek ukazne vrstice <cli_secrets>`."
+"Posodobitev se ne zažene, če ključa ni mogoče ustvariti: omogočite pisanje v "
+"imenik ``config`` in poskusite znova."
 
 #: ../installation/update.rst:97
 msgid "Updating database"
@@ -495,52 +503,50 @@ msgid ""
 "click, or :ref:`from the command line <update_cli>`. Former steps, such as "
 "the selection of the previous version, have been removed."
 msgstr ""
+"Galette in njegovi vtičniki se posodabljajo sočasno – z ene same strani in z "
+"enim klikom – ali pa :ref:`prek ukazne vrstice <update_cli>`. Prejšnji "
+"koraki, kot je na primer izbira predhodne različice, so bili odstranjeni."
 
 #: ../installation/update.rst:109
-#, fuzzy
-#| msgid ""
-#| "The update reads the database type, host, port, name, user, password and "
-#| "table prefix from your configuration file, and goes straight to the "
-#| "access and permissions check. The form only comes back if that file "
-#| "cannot be read or is incomplete - fill it in with the very same "
-#| "information as before, the table prefix included."
 msgid ""
 "Everything the update needs, database password included, is read from your "
 "configuration file. Database information is only asked if that file cannot "
 "be read or is incomplete: fill it in with the very same information as "
 "before, the table prefix included."
 msgstr ""
-"Posodobitev prebere vrsto baze podatkov, gostitelja, vrata, ime, uporabnika, "
-"geslo in predpono tabele iz vaše konfiguracijske datoteke ter gre neposredno "
-"na preverjanje dostopa in dovoljenj. Obrazec se vrne le, če te datoteke ni "
-"mogoče prebrati ali je nepopolna - izpolnite jo z enakimi informacijami kot "
-"prej, vključno s predpono tabele."
+"Vse, kar je potrebno za posodobitev – vključno z geslom za zbirko podatkov – "
+"se prebere iz vaše konfiguracijske datoteke. Podatki o zbirki podatkov se "
+"zahtevajo le, če te datoteke ni mogoče prebrati ali če je nepopolna; vnesite "
+"vanjo povsem enake podatke kot prej, vključno s predpono tabel."
 
 #: ../installation/update.rst:112
-#, fuzzy
-#| msgid "After the update"
 msgid "Before the update"
-msgstr "Po posodobitvi"
+msgstr "Pred posodobitvijo"
 
 #: ../installation/update.rst:114
 msgid ""
 "Once you have entered the code of the installer, a page tells what is going "
 "to be updated. Nothing is changed until you click on **Update**:"
 msgstr ""
+"Ko vnesete kodo namestitvenega programa, se prikaže stran, na kateri je "
+"navedeno, kaj bo posodobljeno. Nič se ne spremeni, dokler ne kliknete na "
+"**Posodobi**:"
 
 #: ../installation/update.rst:116
 msgid "What is going to be updated, and the reminder to back up"
-msgstr ""
+msgstr "Kaj bo posodobljeno, ter opomnik za izdelavo varnostne kopije"
 
 #: ../installation/update.rst:121
 msgid "the installed version, and the new one,"
-msgstr ""
+msgstr "trenutno nameščene različice in nove različice,"
 
 #: ../installation/update.rst:122
 msgid ""
 "**Plugins to update**: their database will be updated right after the one of "
 "Galette,"
 msgstr ""
+"**Vtičniki za posodobitev**: njihova zbirka podatkov bo posodobljena takoj "
+"za zbirko podatkov sistema Galette,"
 
 #: ../installation/update.rst:123
 msgid ""
@@ -548,22 +554,31 @@ msgid ""
 "stay disabled until you install a version that works with this one. Their "
 "data are kept,"
 msgstr ""
+"**Nezdružljivi vtičniki**: zasnovani so za drugo različico sistema Galette "
+"in ostanejo onemogočeni, dokler ne namestite različice, ki je združljiva s "
+"trenutno nameščeno. Njihovi podatki se ohranijo,"
 
 #: ../installation/update.rst:124
 msgid ""
 "**Plugins that are now part of Galette**: remove their directories once the "
 "update is done."
 msgstr ""
+"**Vtičniki, ki so zdaj del sistema Galette**: po končani posodobitvi "
+"odstranite njihove mape."
 
 #: ../installation/update.rst:126
 msgid ""
 "Requirements, access to the database and permissions are checked as well, "
 "but only displayed when something is wrong. Fix it, then click on **Retry**."
 msgstr ""
+"Preverijo se tudi sistemske zahteve, dostop do zbirke podatkov in "
+"dovoljenja; težave so prikazane le, če pride do napake. Odpravite težavo in "
+"kliknite **Poskusi znova**."
 
 #: ../installation/update.rst:128
 msgid "Make sure your backup is done, then click on **Update**."
 msgstr ""
+"Prepričajte se, da ste izdelali varnostno kopijo, nato kliknite **Posodobi**."
 
 #: ../installation/update.rst:130
 msgid ""
@@ -571,12 +586,13 @@ msgid ""
 "nothing is run again: it only offers to update the plugins that need it, if "
 "any."
 msgstr ""
+"Če je zbirka podatkov sistema Galette že posodobljena, vas stran o tem "
+"obvesti in postopka ne izvede znova; ponudi le posodobitev tistih vtičnikov, "
+"ki to potrebujejo (če obstajajo)."
 
 #: ../installation/update.rst:133
-#, fuzzy
-#| msgid "After the update"
 msgid "During the update"
-msgstr "Po posodobitvi"
+msgstr "Med posodabljanjem"
 
 #: ../installation/update.rst:135
 msgid ""
@@ -584,40 +600,40 @@ msgid ""
 "may take a few minutes: do not close the page, the result is displayed at "
 "the end."
 msgstr ""
+"Med posodabljanjem sistema Galette in njegovih vtičnikov se čez stran "
+"prikaže prekrivno okno. Postopek lahko traja nekaj minut – strani ne "
+"zapirajte; rezultat bo prikazan na koncu."
 
 #: ../installation/update.rst:137
-#, fuzzy
-#| msgid "Updating files"
 msgid "Update in progress"
-msgstr "Posodabljanje datotek"
+msgstr "Posodobitev v teku"
 
 #: ../installation/update.rst:142
 msgid ""
 "If the update is interrupted anyway, open the installer again: it goes on "
 "from where it stopped."
 msgstr ""
+"Če se posodobitev vseeno prekine, znova odprite namestitveni program; "
+"nadaljeval bo tam, kjer se je ustavil."
 
 #: ../installation/update.rst:145
 msgid "Result"
-msgstr ""
+msgstr "Rezultat"
 
 #: ../installation/update.rst:147
 msgid "Result of a successful update"
-msgstr ""
+msgstr "Rezultat uspešne posodobitve"
 
 #: ../installation/update.rst:152
-#, fuzzy
-#| msgid ""
-#| "What is left for you to do or check, such as choosing the currency, is "
-#| "listed above the summary, under **To be checked**."
 msgid ""
 "What is left for you to do or check, such as choosing the currency, is "
 "listed under **To be checked**. The details of what has been done for "
 "Galette and for each plugin are folded at the bottom of the page."
 msgstr ""
-"Opravila ali nastavitve, ki jih morate še urediti oziroma preveriti (na "
-"primer izbira valute), so navedena nad povzetkom, pod razdelkom **Za "
-"preverjanje**."
+"Naloge, ki jih morate še opraviti ali preveriti – na primer izbiro valute – "
+"so navedene pod razdelkom **Za preverjanje**. Podrobnosti o tem, kaj je bilo "
+"že urejeno za sistem Galette in posamezne vtičnike, so prikazane v zloženem "
+"razdelku na dnu strani."
 
 #: ../installation/update.rst:154
 msgid ""
@@ -626,26 +642,32 @@ msgid ""
 "describes them, and displays the raw data; click on **Do not send** there to "
 "disable telemetry."
 msgstr ""
+"Če vaša namestitev še nikoli ni poslala :ref:`telemetričnih podatkov "
+"<telemetry>`, vas stran obvesti, da se bodo odslej pošiljali tedensko. V "
+"razdelku **Kaj bo poslano?** so podatki opisani in prikazani v surovi "
+"obliki; če želite telemetrijo onemogočiti, kliknite **Ne pošiljaj**."
 
 #: ../installation/update.rst:158
-#, fuzzy
-#| msgid ""
-#| "The ``data/ENABLE_INSTALL`` file is removed once the update has completed."
 msgid ""
 "The ``data/ENABLE_INSTALL`` file is removed once the update has completed. "
 "If Galette cannot remove it, the page tells so: remove it by hand."
 msgstr ""
-"Datoteka ``data/ENABLE_INSTALL`` se odstrani, ko je posodobitev končana."
+"Datoteka ``data/ENABLE_INSTALL`` se po končani posodobitvi odstrani. Če je "
+"Galette ne more odstraniti, vas stran na to opozori – v tem primeru jo "
+"odstranite ročno."
 
 #: ../installation/update.rst:163
 msgid "From the command line"
-msgstr ""
+msgstr "Prek ukazne vrstice"
 
 #: ../installation/update.rst:167
 msgid ""
 "The ``update`` :doc:`command </command-line>` does the same as the page: it "
 "updates Galette, then its plugins. The installer does not have to be enabled."
 msgstr ""
+"Ukaz ``update`` :doc:`command </command-line>` opravi isto kot stran: "
+"posodobi Galette in nato še njene vtičnike. Namestitveni program (installer) "
+"pri tem ne sme biti nujno omogočen."
 
 #: ../installation/update.rst:169
 msgid ""
@@ -653,20 +675,27 @@ msgid ""
 "installation directory, as the user of your web server: files created during "
 "the update, such as the encryption key, must be readable from there."
 msgstr ""
+"Ko so datoteke na svojem mestu in je varnostna kopija izdelana, zaženite "
+"postopek iz novega namestitvenega imenika, in sicer kot uporabnik, pod "
+"katerim deluje vaš spletni strežnik; datoteke, ustvarjene med posodabljanjem "
+"(na primer šifrirni ključ), morajo biti namreč od tam berljive."
 
 #: ../installation/update.rst:176
 msgid ""
 "It shows what is going to be updated, and asks for a confirmation. Two "
 "options are available:"
 msgstr ""
+"Prikazan je seznam elementov, ki bodo posodobljeni, sistem pa zahteva "
+"potrditev. Na voljo sta dve možnosti:"
 
 #: ../installation/update.rst:178
 msgid "``--dry-run`` only shows what would be done, without changing anything,"
 msgstr ""
+"``--dry-run``: prikaže le predvidena dejanja, ne da bi karkoli spremenil,"
 
 #: ../installation/update.rst:179
 msgid "``--no-interaction`` does not ask for a confirmation, for scripts."
-msgstr ""
+msgstr "``--no-interaction``: ne zahteva potrditve (uporabno za skripte)."
 
 #: ../installation/update.rst:214
 msgid ""
@@ -674,6 +703,9 @@ msgid ""
 "failed. Run the command again once the cause is fixed: it starts from what "
 "has failed."
 msgstr ""
+"Če posodobitev sistema Galette ali katerega od vtičnikov ne uspe, bo izhodna "
+"koda različna od nič. Ko odpravite vzrok težave, znova zaženite ukaz; "
+"postopek se bo nadaljeval od točke, kjer je prišlo do napake."
 
 #: ../installation/update.rst:217
 msgid "If the update fails"
@@ -685,12 +717,6 @@ msgstr ""
 "Posodobitev se ob prvi napaki ustavi, vendar jo je mogoče znova zagnati."
 
 #: ../installation/update.rst:223
-#, fuzzy
-#| msgid ""
-#| "The summary tells which operation failed, and why. Fix the cause, then "
-#| "click on **Retry**. You can also close the page and open the installer "
-#| "again later: the update resumes where it stopped. Until it is complete, "
-#| "Galette keeps asking for it."
 msgid ""
 "If the update of Galette itself fails, plugins are not updated. The page "
 "tells which operation failed, and why. Fix the cause, then click on "
@@ -698,11 +724,12 @@ msgid ""
 "the update resumes where it stopped. Until it is complete, Galette keeps "
 "asking for it."
 msgstr ""
-"Povzetek navaja, katera operacija ni uspela in zakaj. Odpravite vzrok, nato "
-"kliknite **Poskusi znova**. Stran lahko tudi zaprete in namestitveni program "
-"znova odprete pozneje – posodobitev se bo nadaljevala tam, kjer se je "
-"ustavila. Dokler postopek ni dokončan, bo Galette še naprej zahteval izvedbo "
-"posodobitve."
+"Če posodobitev samega sistema Galette ne uspe, se vtičniki ne posodobijo. Na "
+"strani je navedeno, katera operacija ni uspela in zakaj. Odpravite vzrok in "
+"nato kliknite **Poskusi znova**. Stran lahko tudi zaprete in namestitveni "
+"postopek znova zaženete pozneje – posodobitev se bo nadaljevala tam, kjer se "
+"je ustavila. Dokler postopek ni dokončan, bo Galette ob vsaki prijavi znova "
+"zahteval izvedbo posodobitve."
 
 #: ../installation/update.rst:225
 msgid ""
@@ -717,23 +744,22 @@ msgid ""
 "A plugin that fails does not prevent Galette and the other plugins from "
 "being updated:"
 msgstr ""
+"Če posodobitev določenega vtičnika ne uspe, to ne prepreči posodobitve "
+"sistema Galette in drugih vtičnikov:"
 
 #: ../installation/update.rst:229
 msgid "Galette has been updated, but not one of its plugins"
-msgstr ""
+msgstr "Sistem Galette je bil posodobljen, vendar eden od vtičnikov ni bil."
 
 #: ../installation/update.rst:234
-#, fuzzy
-#| msgid ""
-#| "Each plugin has its own database version. Once Galette is updated, open "
-#| "the :ref:`plugins management interface <plugins_managment>`:"
 msgid ""
 "**Retry** only runs again the plugins that failed. You can also use Galette, "
 "and update them later from the :ref:`plugins management interface "
 "<plugins_managment>`."
 msgstr ""
-"Vsak vtičnik ima svojo različico v zbirki podatkov. Ko posodobite sistem "
-"Galette, odprite :ref:`vmesnik za upravljanje vtičnikov <plugins_managment>`:"
+"**Ponovni poskus** (Retry) znova zažene le tiste vtičnike, pri katerih je "
+"prišlo do napake. Uporabite lahko tudi sistem Galette in vtičnike posodobite "
+"pozneje prek :ref:`vmesnika za upravljanje vtičnikov <plugins_managment>`."
 
 #: ../installation/update.rst:236
 msgid ""
@@ -741,22 +767,22 @@ msgid ""
 "version of this plugin that works, or remove its directory, then click on "
 "**Retry**. Its data are kept."
 msgstr ""
+"Če je na strani navedeno, da določen vtičnik preprečuje zagon sistema "
+"Galette, namestite delujočo različico tega vtičnika ali odstranite njegov "
+"imenik, nato pa kliknite **Ponovi poskus**. Podatki vtičnika se ohranijo."
 
 #: ../installation/update.rst:239
 msgid "If the installer refuses to update"
 msgstr "Če namestitveni program zavrne posodobitev"
 
 #: ../installation/update.rst:243
-#, fuzzy
-#| msgid ""
-#| "Before changing anything, the installer checks where the database comes "
-#| "from. It refuses to go further in two cases:"
 msgid ""
 "Before changing anything, the installer and the ``update`` command check "
 "where the database comes from. They refuse to go further in four cases:"
 msgstr ""
-"Pred kakršnimi koli spremembami namestitveni program preveri izvor zbirke "
-"podatkov. V dveh primerih postopek ustavi:"
+"Preden karkoli spremenita, namestitveni program in ukaz ``update`` "
+"preverita, od kod izvira zbirka podatkov. V štirih primerih zavrneta "
+"nadaljevanje postopka:"
 
 #: ../installation/update.rst:245
 msgid ""
@@ -765,12 +791,19 @@ msgid ""
 "first; or the installer does not look at the right place: check the name of "
 "the database and the tables prefix in the ``config/config.inc.php`` file,"
 msgstr ""
+"**V podatkovni zbirki ni najdene nobene različice sistema Galette**: to "
+"pomeni, da je različica starejša od Galette 0.70, zato jo je treba najprej "
+"posodobiti z najnovejšo izdajo Galette 1.3; ali pa namestitveni program ne "
+"išče na pravem mestu: preverite ime zbirke podatkov in predpono tabel v "
+"datoteki ``config/config.inc.php``,"
 
 #: ../installation/update.rst:246
 msgid ""
 "**The version of the database cannot be read**: the logs of Galette, in the "
 "``data/logs`` directory, tell why,"
 msgstr ""
+"**Različice zbirke podatkov ni mogoče prebrati**: razlog za to je naveden v "
+"dnevniških datotekah programa Galette v mapi ``data/logs``,"
 
 #: ../installation/update.rst:247
 msgid ""
@@ -857,43 +890,40 @@ msgid "After the update"
 msgstr "Po posodobitvi"
 
 #: ../installation/update.rst:269
-#, fuzzy
-#| msgid ""
-#| "Each plugin has its own database version. Once Galette is updated, open "
-#| "the :ref:`plugins management interface <plugins_managment>`:"
 msgid ""
 "The databases of your plugins have been updated along with Galette. "
 "The :ref:`plugins management interface <plugins_managment>` tells what "
 "remains to be done:"
 msgstr ""
-"Vsak vtičnik ima svojo različico v zbirki podatkov. Ko posodobite sistem "
-"Galette, odprite :ref:`vmesnik za upravljanje vtičnikov <plugins_managment>`:"
+"Podatkovne zbirke vaših vtičnikov so bile posodobljene skupaj s sistemom "
+"Galette. :ref:`Vmesnik za upravljanje vtičnikov <plugins_managment>"
+"`prikazuje, kaj je še treba storiti:"
 
 #: ../installation/update.rst:271
 msgid ""
 "a plugin marked as *Need update* has not been updated: click on its "
 "**Update** button,"
 msgstr ""
+"vtičnik z oznako *Potrebuje posodobitev* (Need update) še ni posodobljen: "
+"kliknite gumb **Posodobi** (Update) ob njem,"
 
 #: ../installation/update.rst:272
-#, fuzzy
-#| msgid ""
-#| "a plugin marked as *Incompatible with current version* is made for "
-#| "another Galette release: download a more recent version of it."
 msgid ""
 "a plugin marked as *Incompatible with current version* is made for another "
 "Galette release: download a more recent version of it, then update it from "
 "the same page,"
 msgstr ""
-"vtičnik, označen z *Incompatible with current version* (nezdružljiv s "
-"trenutno različico), je namenjen drugi izdaji sistema Galette – poiščite in "
-"prenesite njegovo novejšo različico."
+"Vtičnik, označen kot *Nezdružljiv s trenutno različico*, je narejen za drugo "
+"izdajo Galette: prenesite novejšo različico in jo nato posodobite z iste "
+"strani,"
 
 #: ../installation/update.rst:273
 msgid ""
 "a plugin marked as *Part of Galette now, can be removed* is of no use "
 "anymore: remove its directory."
 msgstr ""
+"vtičnik z oznako *Zdaj je del programa Galette, lahko ga odstranite* (Part "
+"of Galette now, can be removed) ni več potreben: izbrišite njegovo mapo."
 
 #: ../installation/update.rst:275
 msgid ""
